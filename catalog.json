@@ -67764,5 +67764,2551 @@
   "appleID": "307509926",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c4/e5/e3/c4e5e389-4eaf-357f-a7e4-1e6f3940dca5/cover.jpg/{w}x{h}bb.jpg",
   "tier": "w"
+ },
+ {
+  "id": 1045,
+  "artist": "Masabumi Kikuchi",
+  "title": "Poo-Sun",
+  "year": 1970,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Dancing Mist",
+    "seconds": 1220
+   },
+   {
+    "title": "Thanatos",
+    "seconds": 315
+   },
+   {
+    "title": "E.J",
+    "seconds": 359
+   },
+   {
+    "title": "Yellow Carcass In the Blue",
+    "seconds": 445
+   },
+   {
+    "title": "Puzzle Ring",
+    "seconds": 721
+   },
+   {
+    "title": "My Companion",
+    "seconds": 58
+   }
+  ],
+  "appleID": "1443746181",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a4/20/a1/a420a119-1267-f016-7296-fafd9acd5883/00600406643179.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 1081,
+  "artist": "Kingo Hamada",
+  "title": "Midnight Cruisin'",
+  "year": 1982,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Dakare Ni Kita Onna",
+    "seconds": 269
+   },
+   {
+    "title": "Yokogao No Taxi Driver",
+    "seconds": 256
+   },
+   {
+    "title": "So, I Love You",
+    "seconds": 236
+   },
+   {
+    "title": "Machi No Dorufin",
+    "seconds": 233
+   },
+   {
+    "title": "Honoka Na Iryujon",
+    "seconds": 245
+   },
+   {
+    "title": "Midnight Cruisin'",
+    "seconds": 283
+   },
+   {
+    "title": "Semete Karari To Harete Kure",
+    "seconds": 340
+   },
+   {
+    "title": "Shower Room No Aru Fukei",
+    "seconds": 312
+   },
+   {
+    "title": "Mayonaka No Tennis Coat",
+    "seconds": 261
+   }
+  ],
+  "appleID": "1445981452",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/af/b8/29/afb82976-e675-064e-1645-c4da9dc5bdb4/685738689361.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 1082,
+  "artist": "Akira Terao",
+  "title": "Reflections",
+  "year": 1981,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Habana Express",
+    "seconds": 254
+   },
+   {
+    "title": "Nagisa No Campari Soda",
+    "seconds": 269
+   },
+   {
+    "title": "Kiboho",
+    "seconds": 251
+   },
+   {
+    "title": "Niki Monogatari",
+    "seconds": 484
+   },
+   {
+    "title": "Ruby No Yubiwa",
+    "seconds": 258
+   },
+   {
+    "title": "Shadow City",
+    "seconds": 264
+   },
+   {
+    "title": "Yokisenu Dekigoto",
+    "seconds": 252
+   },
+   {
+    "title": "Dial M",
+    "seconds": 226
+   },
+   {
+    "title": "Kita Wing",
+    "seconds": 294
+   },
+   {
+    "title": "Sasurai",
+    "seconds": 245
+   }
+  ],
+  "appleID": "1442489774",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e3/83/df/e383dfdf-cbf0-8977-7f6f-0b8a160fd012/00600406808103.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1084,
+  "artist": "Junko Ohashi",
+  "title": "Magical",
+  "year": 1984,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Isn't It Magic",
+    "seconds": 232
+   },
+   {
+    "title": "Perfume",
+    "seconds": 248
+   },
+   {
+    "title": "A Love Affair",
+    "seconds": 279
+   },
+   {
+    "title": "I Love You So",
+    "seconds": 280
+   },
+   {
+    "title": "Lost Love",
+    "seconds": 264
+   },
+   {
+    "title": "Tasogare",
+    "seconds": 300
+   },
+   {
+    "title": "Telephone Number",
+    "seconds": 240
+   },
+   {
+    "title": "Sherry",
+    "seconds": 261
+   },
+   {
+    "title": "Another Day, Another Love",
+    "seconds": 250
+   },
+   {
+    "title": "Dancin'",
+    "seconds": 266
+   },
+   {
+    "title": "In Your Lovin'",
+    "seconds": 295
+   },
+   {
+    "title": "Sugao No Mamade",
+    "seconds": 339
+   }
+  ],
+  "appleID": "1779831238",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/c8/ef/59c8efdd-0344-3daa-1033-6d0068001ee0/24UM1IM22033.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1087,
+  "artist": "Yumi Matsutoya",
+  "title": "Pearl Pierce",
+  "year": 1982,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Come See the Amusement Park Illumination / Youkoso Kagayaku Jikan E",
+    "seconds": 279
+   },
+   {
+    "title": "Pearl Pierce / Shinju No Pierce",
+    "seconds": 344
+   },
+   {
+    "title": "Right When the Lunch Time Is Over / Lunch Time Ga Owaru Koro",
+    "seconds": 239
+   },
+   {
+    "title": "Focus",
+    "seconds": 317
+   },
+   {
+    "title": "Stay, Summer Dream / Yuu Suzumi",
+    "seconds": 267
+   },
+   {
+    "title": "My Lonesome Town / Watashi No Lonesome Town",
+    "seconds": 249
+   },
+   {
+    "title": "Dang Dang",
+    "seconds": 330
+   },
+   {
+    "title": "If You Were To See Your Ex-Boyfriend / Mukashi No Kare Ni Au Nonara",
+    "seconds": 220
+   },
+   {
+    "title": "Your Rainy Blue Sweater / Shousoku",
+    "seconds": 265
+   },
+   {
+    "title": "Don't Forget / Wasure Nai Dene",
+    "seconds": 257
+   }
+  ],
+  "appleID": "1436012454",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c2/6c/3b/c26c3b3f-a3b9-f50d-1dd6-eea5476f61ba/00602567988335.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 1088,
+  "artist": "Yumi Matsutoya",
+  "title": "Cobalt Hour",
+  "year": 1975,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Cobalt Hour",
+    "seconds": 214
+   },
+   {
+    "title": "Graduation Photograph / Sotsugyou Shashin",
+    "seconds": 252
+   },
+   {
+    "title": "Traveling Through Scatter Petals / Hanakikou",
+    "seconds": 169
+   },
+   {
+    "title": "Don't Ask Me Anything / Nani Mo Kikanai De",
+    "seconds": 192
+   },
+   {
+    "title": "Lipstick Message / Rouge No Dengon",
+    "seconds": 183
+   },
+   {
+    "title": "Logbook / Koukai Nisshi",
+    "seconds": 288
+   },
+   {
+    "title": "Chinese Soup",
+    "seconds": 203
+   },
+   {
+    "title": "I Love You More Than You Love Me / Sukoshi Dake Kataomoi",
+    "seconds": 197
+   },
+   {
+    "title": "Rainy Station / Ame No Station",
+    "seconds": 315
+   },
+   {
+    "title": "Take Me To Africa / Africa E Ikitai",
+    "seconds": 191
+   }
+  ],
+  "appleID": "1436010473",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/98/7c/15/987c1554-b1dd-5e00-c74b-97090c16ce1e/00602567988236.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 1091,
+  "artist": "Takako Mamiya",
+  "title": "Love Trip",
+  "year": 1982,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "LOVE TRIP",
+    "seconds": 241
+   },
+   {
+    "title": "Chinese Restaurant",
+    "seconds": 233
+   },
+   {
+    "title": "Mayonakano Joke",
+    "seconds": 293
+   },
+   {
+    "title": "Kanashimiwa Yoruno Muko",
+    "seconds": 245
+   },
+   {
+    "title": "ALL OR NOTHING",
+    "seconds": 264
+   },
+   {
+    "title": "Nagisade Dance",
+    "seconds": 258
+   },
+   {
+    "title": "ONE MORE NIGHT",
+    "seconds": 242
+   },
+   {
+    "title": "Morning Flight",
+    "seconds": 249
+   },
+   {
+    "title": "Tasogarewa Ginpakuno...",
+    "seconds": 268
+   },
+   {
+    "title": "WHAT A BROKEN HEART CAN DO",
+    "seconds": 253
+   }
+  ],
+  "appleID": "1671915477",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/3a/2b/e83a2b42-b8a7-b821-32e4-912a2ee9bfec/23UMGIM09953.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 1094,
+  "artist": "Yasuha",
+  "title": "Transit",
+  "year": 1981,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Koi 1/2",
+    "seconds": 244
+   },
+   {
+    "title": "Morning Date",
+    "seconds": 247
+   },
+   {
+    "title": "Arikitarina Sujigaki",
+    "seconds": 248
+   },
+   {
+    "title": "Bye-Bye Lover",
+    "seconds": 236
+   },
+   {
+    "title": "Kuchu Buranko",
+    "seconds": 275
+   },
+   {
+    "title": "Love Magic",
+    "seconds": 279
+   },
+   {
+    "title": "Fly-day Chinatown",
+    "seconds": 210
+   },
+   {
+    "title": "Midnight Train",
+    "seconds": 272
+   },
+   {
+    "title": "Alice No Restaurant",
+    "seconds": 180
+   },
+   {
+    "title": "Remember Summertime",
+    "seconds": 229
+   }
+  ],
+  "appleID": "1629786972",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/37/78/bf/3778bf81-0d56-d861-638c-f84e2ddc7704/22UMGIM61194.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1098,
+  "artist": "Junko Yagami",
+  "title": "Communication",
+  "year": 1985,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Imagination (2012 Remaster)",
+    "seconds": 250
+   },
+   {
+    "title": "Cheater (2012 Remaster)",
+    "seconds": 220
+   },
+   {
+    "title": "Communication (2012 Remaster)",
+    "seconds": 302
+   },
+   {
+    "title": "1984: Seireki 2000 Nen Ni Mukete (2012 Remaster)",
+    "seconds": 323
+   },
+   {
+    "title": "Miss D.J. (2012 Remaster)",
+    "seconds": 287
+   },
+   {
+    "title": "Cashmere No Hohoemi (2012 Remaster)",
+    "seconds": 273
+   },
+   {
+    "title": "Johannesburg (2012 Remaster)",
+    "seconds": 311
+   },
+   {
+    "title": "Donna Shudan Tsukattemo (2012 Remaster)",
+    "seconds": 243
+   },
+   {
+    "title": "Believing (2012 Remaster)",
+    "seconds": 255
+   },
+   {
+    "title": "Reaching Out (2012 Remaster)",
+    "seconds": 322
+   },
+   {
+    "title": "Communication (Extended Club Mix)",
+    "seconds": 566
+   },
+   {
+    "title": "Communication (Karaoke)",
+    "seconds": 301
+   },
+   {
+    "title": "Cheater (Karaoke)",
+    "seconds": 216
+   }
+  ],
+  "appleID": "6781121983",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/37/ac/aa37ac9d-aa55-6ffc-646d-1ba480660f56/1200214350246.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1101,
+  "artist": "Ginji Ito",
+  "title": "Deadly Drive",
+  "year": 2017,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Kaze Ni Nareru Nara",
+    "seconds": 248
+   },
+   {
+    "title": "I'm Telling You Now",
+    "seconds": 174
+   },
+   {
+    "title": "Deadly Drive",
+    "seconds": 243
+   },
+   {
+    "title": "Konukaame",
+    "seconds": 355
+   },
+   {
+    "title": "King Kong (Original 1977 mix 2017 Remaster)",
+    "seconds": 287
+   },
+   {
+    "title": "Anotoki Wa Doshaburi",
+    "seconds": 182
+   },
+   {
+    "title": "Sweet Daddy",
+    "seconds": 314
+   },
+   {
+    "title": "Hobo's Lullaby",
+    "seconds": 311
+   },
+   {
+    "title": "Kazeni Narerunara (2017 Re-Mix Back Track)",
+    "seconds": 247
+   },
+   {
+    "title": "I'm Telling You Now (2017 Re-Mix Back Track)",
+    "seconds": 172
+   },
+   {
+    "title": "Konukaame (2017 Re-Mix Back Track)",
+    "seconds": 352
+   },
+   {
+    "title": "King Kong (No SE) [2017 Re-Mix Back Track]",
+    "seconds": 270
+   },
+   {
+    "title": "Anotoki Wa Doshaburi (2017 Re-Mix Back Track)",
+    "seconds": 183
+   },
+   {
+    "title": "Hobo's Lullaby (2017 Re-Mix) [Back Track]",
+    "seconds": 311
+   },
+   {
+    "title": "Kazeni Narerunara (Single Version)",
+    "seconds": 216
+   },
+   {
+    "title": "Deadly Drive (Single Version)",
+    "seconds": 251
+   },
+   {
+    "title": "MASERATI MERAK \"SS\"",
+    "seconds": 288
+   },
+   {
+    "title": "Kazeni Narerunara (2017 Re-Mix)",
+    "seconds": 247
+   },
+   {
+    "title": "I'm Telling You Now (2017 Re-Mix)",
+    "seconds": 172
+   },
+   {
+    "title": "Deadly Drive (2017 Re-Mix No SE Long Version)",
+    "seconds": 344
+   },
+   {
+    "title": "Konukaame (2017 Re-Mix)",
+    "seconds": 351
+   },
+   {
+    "title": "King Kong (2017 Re-Mix)",
+    "seconds": 286
+   },
+   {
+    "title": "Anotoki Wa Doshaburi (2017 Re-Mix)",
+    "seconds": 182
+   },
+   {
+    "title": "Sweet Daddy (2017 Re-Mix)",
+    "seconds": 314
+   },
+   {
+    "title": "Hobo's Lullaby (2017 Re-Mix)",
+    "seconds": 308
+   },
+   {
+    "title": "Kazeni Narerunara (2017 Re-Mix) [Take 2 Outtake]",
+    "seconds": 331
+   },
+   {
+    "title": "Konukaame (2017 Re-Mix Take 1 Outtake Long Version)",
+    "seconds": 422
+   },
+   {
+    "title": "King Kong's SE (2017 Re-Mix)",
+    "seconds": 39
+   },
+   {
+    "title": "Anotoki Wa Doshaburi (2017 Re-Mix Long Version)",
+    "seconds": 332
+   },
+   {
+    "title": "Sweet Daddy (2017 Re-Mix Take 1 Outtake)",
+    "seconds": 331
+   },
+   {
+    "title": "Hobo's Lullaby (2017 Re-Mix) [Take 1 Outtake Long Version]",
+    "seconds": 244
+   },
+   {
+    "title": "Kazeni Narerunara (Live at Shibuya SONGLINES 2012/11/11)",
+    "seconds": 186
+   },
+   {
+    "title": "Konukaame (Live at Shibuya SONGLINES 2012/11/11)",
+    "seconds": 273
+   },
+   {
+    "title": "Konukaame (Live at Harajuku  Strobe Café 2016/10/30)",
+    "seconds": 212
+   }
+  ],
+  "appleID": "1237718922",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/55/14/6b/55146bfd-162e-0f80-dce5-301451290d67/190295789060.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1102,
+  "artist": "Shigeru Suzuki",
+  "title": "Band Wagon",
+  "year": 1975,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Suna No Onna",
+    "seconds": 236
+   },
+   {
+    "title": "Hachigatsu No Nioi",
+    "seconds": 219
+   },
+   {
+    "title": "Binetsu Shonen",
+    "seconds": 221
+   },
+   {
+    "title": "Snow Express",
+    "seconds": 234
+   },
+   {
+    "title": "Jinriki Hikouki No Yoru",
+    "seconds": 154
+   },
+   {
+    "title": "100watt No Koibito",
+    "seconds": 278
+   },
+   {
+    "title": "Wood Pecker",
+    "seconds": 192
+   },
+   {
+    "title": "Yuyake Hatoba",
+    "seconds": 285
+   },
+   {
+    "title": "Ginga Rhapsody",
+    "seconds": 229
+   }
+  ],
+  "appleID": "1481198152",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f3/5b/bd/f35bbdca-b6d8-1b40-ecbb-77764b7fa6bf/CRCP-20542.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1104,
+  "artist": "Mariya Takeuchi",
+  "title": "Request",
+  "year": 2017,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Koi No Arashi (2017 Remaster)",
+    "seconds": 278
+   },
+   {
+    "title": "OH NO, OH YES! (2017 Remaster)",
+    "seconds": 318
+   },
+   {
+    "title": "Kenka Wo Yamete (2017 Remaster)",
+    "seconds": 285
+   },
+   {
+    "title": "Shousoku (2017 Remaster)",
+    "seconds": 229
+   },
+   {
+    "title": "Genki Wo Dashite (2017 Remaster)",
+    "seconds": 287
+   },
+   {
+    "title": "Eki (2017 Remaster)",
+    "seconds": 301
+   },
+   {
+    "title": "Teko No Theme (2017 Remaster)",
+    "seconds": 264
+   },
+   {
+    "title": "Iro White Blend (2017 Remaster)",
+    "seconds": 244
+   },
+   {
+    "title": "Yume No Tsuzuki (2017 Remaster)",
+    "seconds": 322
+   },
+   {
+    "title": "Toki No Tabibito (2017 Remaster)",
+    "seconds": 267
+   },
+   {
+    "title": "Teko's Theme (Single Version) [2017 Remaster]",
+    "seconds": 265
+   },
+   {
+    "title": "Yume No Tsuzuki ('89 CD Single Mix) [2017 Remaster]",
+    "seconds": 323
+   },
+   {
+    "title": "Good Bye (Previously Unreleased) [2017 Remaster]",
+    "seconds": 248
+   },
+   {
+    "title": "Koi No Arashi (Karaoke) [2017 Remaster]",
+    "seconds": 277
+   },
+   {
+    "title": "Genki Wo Dashite (Karaoke) [2017 Remaster]",
+    "seconds": 288
+   },
+   {
+    "title": "Eki (Karaoke) [2017 Remaster]",
+    "seconds": 297
+   }
+  ],
+  "appleID": "1584649558",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/57/9a/ae/579aae46-6581-5d38-e1d2-b7088a643973/190295706791.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1105,
+  "artist": "Anri",
+  "title": "Bi・Ki・Ni",
+  "year": 1983,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Good Bye Boogie Dance",
+    "seconds": 272
+   },
+   {
+    "title": "Dancin' Blue",
+    "seconds": 196
+   },
+   {
+    "title": "September Walkin'",
+    "seconds": 231
+   },
+   {
+    "title": "Lady Sunshine",
+    "seconds": 222
+   },
+   {
+    "title": "Yes I'm In Love",
+    "seconds": 308
+   },
+   {
+    "title": "Surf City",
+    "seconds": 262
+   },
+   {
+    "title": "Just Be Yourself",
+    "seconds": 304
+   },
+   {
+    "title": "Beach Boy In My Heart",
+    "seconds": 245
+   },
+   {
+    "title": "Summer Focus",
+    "seconds": 196
+   },
+   {
+    "title": "Affection",
+    "seconds": 274
+   }
+  ],
+  "appleID": "283306315",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/68/a3/d6/mzi.fewsdykj.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1107,
+  "artist": "Junko Ohashi",
+  "title": "Tea for Tears",
+  "year": 2009,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Another Day,Another Love",
+    "seconds": 252
+   },
+   {
+    "title": "Koino Adlib",
+    "seconds": 239
+   },
+   {
+    "title": "Seiren",
+    "seconds": 254
+   },
+   {
+    "title": "La Rosa",
+    "seconds": 263
+   },
+   {
+    "title": "Telephone Number",
+    "seconds": 239
+   },
+   {
+    "title": "Maroon Person",
+    "seconds": 335
+   },
+   {
+    "title": "Sisyphus No Asa",
+    "seconds": 252
+   },
+   {
+    "title": "Bock End",
+    "seconds": 227
+   },
+   {
+    "title": "Namaeno Nai Uma",
+    "seconds": 200
+   },
+   {
+    "title": "Tea For Tears",
+    "seconds": 259
+   },
+   {
+    "title": "Fantasic Woman",
+    "seconds": 239
+   },
+   {
+    "title": "Applause",
+    "seconds": 215
+   },
+   {
+    "title": "Sugitekita Kawa",
+    "seconds": 185
+   },
+   {
+    "title": "Natsuno Arashi",
+    "seconds": 291
+   }
+  ],
+  "appleID": "1443304405",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/cd/dc/c3/cddcc3d7-da09-a677-41ac-cf8bda380ed5/09UMGIM17886.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1108,
+  "artist": "Makoto Matsushita",
+  "title": "First Light",
+  "year": 1981,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "First Light (2018 Remaster)",
+    "seconds": 273
+   },
+   {
+    "title": "One Hot Love (2018 Remaster)",
+    "seconds": 261
+   },
+   {
+    "title": "Resort for Blue (2018 Remaster)",
+    "seconds": 84
+   },
+   {
+    "title": "September Rain (2018 Remaster)",
+    "seconds": 269
+   },
+   {
+    "title": "Lazy Night (2018 Remaster)",
+    "seconds": 289
+   },
+   {
+    "title": "This Is All I Have for You (2018 Remaster)",
+    "seconds": 308
+   },
+   {
+    "title": "I Know... (2018 Remaster)",
+    "seconds": 120
+   },
+   {
+    "title": "Love Was Really Gone (2018 Remaster)",
+    "seconds": 347
+   },
+   {
+    "title": "Sunset (2018 Remaster)",
+    "seconds": 499
+   },
+   {
+    "title": "September Rain (Japanese Version) [2018 Remaster]",
+    "seconds": 271
+   }
+  ],
+  "appleID": "1447532396",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/c3/46/a8c34672-80ba-a73c-a489-753039570a60/190295491505.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1111,
+  "artist": "Tomoko Aran",
+  "title": "More Relax",
+  "year": 1984,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Drive to Love (ainoumihe)",
+    "seconds": 238
+   },
+   {
+    "title": "Slow Nights",
+    "seconds": 224
+   },
+   {
+    "title": "Relax",
+    "seconds": 240
+   },
+   {
+    "title": "I Can't Say Good-bye",
+    "seconds": 245
+   },
+   {
+    "title": "E.SPY",
+    "seconds": 234
+   },
+   {
+    "title": "Waterless Pool (mizunonai Pool)",
+    "seconds": 261
+   },
+   {
+    "title": "mouichido South Wind",
+    "seconds": 209
+   },
+   {
+    "title": "hadashino Sarome",
+    "seconds": 223
+   },
+   {
+    "title": "13 gatsunokiseki",
+    "seconds": 201
+   },
+   {
+    "title": "Privacy",
+    "seconds": 244
+   }
+  ],
+  "appleID": "339666047",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/9d/e7/00/mzi.gzqajfgh.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 1114,
+  "artist": "Akina Nakamori",
+  "title": "Bitter and Sweet",
+  "year": 1985,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Kazari Ja Nai Noyo Namida Wa (BITTER AND SWEET Remix Version) [2012 Remastered]",
+    "seconds": 271
+   },
+   {
+    "title": "Romantic Na Yoru Dawa (2012 Remastered)",
+    "seconds": 220
+   },
+   {
+    "title": "Yokan (2012 Remastered)",
+    "seconds": 243
+   },
+   {
+    "title": "Tsukiyo No Venus (2012 Remastered)",
+    "seconds": 215
+   },
+   {
+    "title": "BABYLON (2012 Remastered)",
+    "seconds": 277
+   },
+   {
+    "title": "UNSTEADY LOVE (2012 Remastered)",
+    "seconds": 271
+   },
+   {
+    "title": "DREAMING (2012 Remastered)",
+    "seconds": 272
+   },
+   {
+    "title": "Koibito No Iru Jikan (2012 Remastered)",
+    "seconds": 234
+   },
+   {
+    "title": "SO LONG (2012 Remastered)",
+    "seconds": 299
+   },
+   {
+    "title": "APRIL STARS (2012 Remastered)",
+    "seconds": 305
+   }
+  ],
+  "appleID": "1391110902",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b1/22/e4/b122e497-0b82-5594-13a0-43bd9a6db9e8/825646249756.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1118,
+  "artist": "Kirinji",
+  "title": "3",
+  "year": 2000,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Goodday Goodbye",
+    "seconds": 325
+   },
+   {
+    "title": "Ikalosno Matsuei",
+    "seconds": 338
+   },
+   {
+    "title": "Alcadia (Album Version)",
+    "seconds": 327
+   },
+   {
+    "title": "Kuruma to Onna",
+    "seconds": 302
+   },
+   {
+    "title": "Akudama",
+    "seconds": 365
+   },
+   {
+    "title": "Aliens",
+    "seconds": 364
+   },
+   {
+    "title": "Shurrasco Ver. 3",
+    "seconds": 184
+   },
+   {
+    "title": "Musunde Hiraite",
+    "seconds": 339
+   },
+   {
+    "title": "Kiminomuneni Dakaretai",
+    "seconds": 257
+   },
+   {
+    "title": "Anoyode Batsuwo Ukeruhodo",
+    "seconds": 273
+   },
+   {
+    "title": "Mesutokosume",
+    "seconds": 339
+   },
+   {
+    "title": "Siren No Uta",
+    "seconds": 333
+   },
+   {
+    "title": "Sennnenkimatsuni Furuyukiha",
+    "seconds": 431
+   }
+  ],
+  "appleID": "258411790",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/66/37/f2/6637f21a-7a52-6072-62af-6009a6f5bd48/dj.nssfghzp.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 1122,
+  "artist": "Hiroshi Takano",
+  "title": "Cue",
+  "year": 2007,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "I.O.N",
+    "seconds": 247
+   },
+   {
+    "title": "Niji no Miyako e",
+    "seconds": 224
+   },
+   {
+    "title": "Yagatefuru",
+    "seconds": 255
+   },
+   {
+    "title": "Eye to Eye",
+    "seconds": 233
+   },
+   {
+    "title": "Ikkiichiyu",
+    "seconds": 200
+   },
+   {
+    "title": "Dan Dan",
+    "seconds": 204
+   },
+   {
+    "title": "Maboroshi",
+    "seconds": 198
+   },
+   {
+    "title": "From Poltamba",
+    "seconds": 83
+   },
+   {
+    "title": "Ningyoutoudemitasyonen",
+    "seconds": 200
+   },
+   {
+    "title": "Tomodachinituite",
+    "seconds": 221
+   },
+   {
+    "title": "Taisetsunamono",
+    "seconds": 255
+   },
+   {
+    "title": "Kasekinokioku",
+    "seconds": 247
+   },
+   {
+    "title": "9Nojidai",
+    "seconds": 271
+   },
+   {
+    "title": "October",
+    "seconds": 154
+   },
+   {
+    "title": "nijinomiyakohe PCD Ver.",
+    "seconds": 226
+   }
+  ],
+  "appleID": "720540206",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/72/06/02/720602ba-8a4b-5752-2231-ca116b2fcc53/05099951925055.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 1156,
+  "artist": "Isao Suzuki",
+  "title": "Self-Portrait",
+  "year": 1981,
+  "genre": "Fusion",
+  "note": "",
+  "tracks": [
+   {
+    "title": "MY MUSIC STARTS,MY LIFE BEGINS",
+    "seconds": 364
+   },
+   {
+    "title": "VISION-DAYS TO COME",
+    "seconds": 383
+   },
+   {
+    "title": "THE GENTLE RAIN",
+    "seconds": 308
+   },
+   {
+    "title": "LOVING LASH",
+    "seconds": 341
+   },
+   {
+    "title": "CHINA ON MY MIND",
+    "seconds": 139
+   },
+   {
+    "title": "DIALOGUE IN MYSELF",
+    "seconds": 350
+   },
+   {
+    "title": "IN A SENTIMENTAL MOOD",
+    "seconds": 198
+   }
+  ],
+  "appleID": "1789253299",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/09/00/c209003f-40d7-a799-5f70-a69c9ec1a715/NOPA-6591.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 1195,
+  "artist": "Jun Fukamachi",
+  "title": "Spiral Steps",
+  "year": 1976,
+  "genre": "Fusion",
+  "note": "",
+  "tracks": [
+   {
+    "title": "In The Holiday Groove",
+    "seconds": 346
+   },
+   {
+    "title": "Taft 1082",
+    "seconds": 413
+   },
+   {
+    "title": "Spiral Steps",
+    "seconds": 495
+   },
+   {
+    "title": "Scoto Phonobine Type-I",
+    "seconds": 350
+   },
+   {
+    "title": "Scoto Phonobine Type-II",
+    "seconds": 361
+   },
+   {
+    "title": "Scoto Phonobine Type-III",
+    "seconds": 325
+   }
+  ],
+  "appleID": "6837162289",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/10/cf/f010cf8e-7f27-0b63-ae10-070af48a9ad4/26UM1IM48759.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 1199,
+  "artist": "Donny Hathaway",
+  "title": "Extension of a Man",
+  "year": 1973,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [
+   {
+    "title": "I Love the Lord / He Heard My Cry, Pts. I & II",
+    "seconds": 332
+   },
+   {
+    "title": "Someday We'll All Be Free",
+    "seconds": 251
+   },
+   {
+    "title": "Flying Easy",
+    "seconds": 191
+   },
+   {
+    "title": "Valdez In the Country",
+    "seconds": 211
+   },
+   {
+    "title": "I Love You More Than You'll Ever Know",
+    "seconds": 320
+   },
+   {
+    "title": "Come Little Children",
+    "seconds": 272
+   },
+   {
+    "title": "Love, Love, Love",
+    "seconds": 202
+   },
+   {
+    "title": "The Slums",
+    "seconds": 309
+   },
+   {
+    "title": "Magdelena",
+    "seconds": 186
+   },
+   {
+    "title": "I Know It's You",
+    "seconds": 310
+   },
+   {
+    "title": "Lord Help Me",
+    "seconds": 246
+   }
+  ],
+  "appleID": "486399800",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/ea/ff/12eaff8e-e299-6862-142d-3b82cadb9a1b/mzi.hyspgjnp.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 1451,
+  "artist": "Elis Regina & Tom Jobim",
+  "title": "Elis & Tom",
+  "year": 1974,
+  "genre": "Bossa nova",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Águas de Março",
+    "seconds": 214
+   },
+   {
+    "title": "Pois É",
+    "seconds": 104
+   },
+   {
+    "title": "Só Tinha de Ser Com Você",
+    "seconds": 233
+   },
+   {
+    "title": "Modinha",
+    "seconds": 138
+   },
+   {
+    "title": "Triste",
+    "seconds": 162
+   },
+   {
+    "title": "Corcovado",
+    "seconds": 237
+   },
+   {
+    "title": "O Que Tinha de Ser",
+    "seconds": 103
+   },
+   {
+    "title": "Retrato em Branco e Preto",
+    "seconds": 186
+   },
+   {
+    "title": "Brigas Nunca Mais",
+    "seconds": 102
+   },
+   {
+    "title": "Por Toda a Minha Vida",
+    "seconds": 124
+   },
+   {
+    "title": "Fotografia",
+    "seconds": 169
+   },
+   {
+    "title": "Soneto de Separação",
+    "seconds": 142
+   },
+   {
+    "title": "Chovendo na Roseira",
+    "seconds": 194
+   },
+   {
+    "title": "Inútil Paisagem",
+    "seconds": 186
+   }
+  ],
+  "appleID": "1438430508",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f1/6e/0c/f16e0cca-3d7a-bd6c-6695-846b583c53b4/18UMGIM64810.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 1455,
+  "artist": "Marcos Valle",
+  "title": "Garra",
+  "year": 1971,
+  "genre": "Bossa nova",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Jesus Meu Rei",
+    "seconds": 192
+   },
+   {
+    "title": "Com Mais de 30",
+    "seconds": 164
+   },
+   {
+    "title": "Garra",
+    "seconds": 180
+   },
+   {
+    "title": "Black Is Beautiful (feat. Marizinha)",
+    "seconds": 258
+   },
+   {
+    "title": "Ao Amigo Tom",
+    "seconds": 123
+   },
+   {
+    "title": "Paz e Futebol",
+    "seconds": 155
+   },
+   {
+    "title": "Que Bandeira",
+    "seconds": 184
+   },
+   {
+    "title": "Wanda Vidal",
+    "seconds": 130
+   },
+   {
+    "title": "Minha Voz Virá do Sol da América",
+    "seconds": 264
+   },
+   {
+    "title": "Vinte e Seis Anos de Vida Normal",
+    "seconds": 145
+   },
+   {
+    "title": "O Cafona",
+    "seconds": 208
+   },
+   {
+    "title": "Com Mais de 30 (Instrumental / Bonus Track)",
+    "seconds": 169
+   },
+   {
+    "title": "Garra (Versão Alternativa Instrumental Em Sol / Bonus Track)",
+    "seconds": 176
+   },
+   {
+    "title": "Black Is Beautiful (Versão Instrumental Alternativa / Bonus Track)",
+    "seconds": 268
+   },
+   {
+    "title": "Que Bandeira (Versão Instrumental Alternativa / Bonus Track)",
+    "seconds": 171
+   },
+   {
+    "title": "Que Bandeira (Versão Instrumental / Bonus Track)",
+    "seconds": 197
+   },
+   {
+    "title": "Wanda Vidal (Versão Instrumental / Bonus Track)",
+    "seconds": 133
+   }
+  ],
+  "appleID": "1597218187",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/97/33/48/97334878-d9bd-5dc9-9ec4-3074f80f49ae/19UMGIM39837.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1469,
+  "artist": "Milton Nascimento & Lô Borges",
+  "title": "Clube da Esquina",
+  "year": 1972,
+  "genre": "Bossa nova",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Tudo o Que Você Podia Ser",
+    "seconds": 177
+   },
+   {
+    "title": "Cais",
+    "seconds": 165
+   },
+   {
+    "title": "O Trem Azul",
+    "seconds": 246
+   },
+   {
+    "title": "Saídas e Bandeiras Nº 1",
+    "seconds": 45
+   },
+   {
+    "title": "Nuvem Cigana",
+    "seconds": 180
+   },
+   {
+    "title": "Cravo e Canela",
+    "seconds": 152
+   },
+   {
+    "title": "Dos Cruces",
+    "seconds": 322
+   },
+   {
+    "title": "Um Girassol da Cor do Seu Cabelo",
+    "seconds": 253
+   },
+   {
+    "title": "San Vicente",
+    "seconds": 167
+   },
+   {
+    "title": "Estrelas",
+    "seconds": 29
+   },
+   {
+    "title": "Clube da Esquina Nº 2",
+    "seconds": 219
+   },
+   {
+    "title": "Paisagem da Janela",
+    "seconds": 178
+   },
+   {
+    "title": "Me Deixa em Paz",
+    "seconds": 186
+   },
+   {
+    "title": "Os Povos",
+    "seconds": 271
+   },
+   {
+    "title": "Saídas e Bandeiras Nº 2",
+    "seconds": 91
+   },
+   {
+    "title": "Um Gosto de Sol",
+    "seconds": 261
+   },
+   {
+    "title": "Pelo Amor de Deus",
+    "seconds": 126
+   },
+   {
+    "title": "Lilia",
+    "seconds": 154
+   },
+   {
+    "title": "Trem de Doido",
+    "seconds": 238
+   },
+   {
+    "title": "Nada Será Como Antes",
+    "seconds": 204
+   },
+   {
+    "title": "Ao Que Vai Nascer",
+    "seconds": 202
+   }
+  ],
+  "appleID": "1473446573",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/16/fe/be/16febeb7-b081-c66c-a26b-1f7cd097bd45/19UMGIM66061.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 1471,
+  "artist": "Tom Zé",
+  "title": "Estudando o Samba",
+  "year": 1976,
+  "genre": "Bossa nova",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Mã",
+    "seconds": 236
+   },
+   {
+    "title": "A felicidade",
+    "seconds": 199
+   },
+   {
+    "title": "Toc (Instrumental)",
+    "seconds": 180
+   },
+   {
+    "title": "Tô",
+    "seconds": 171
+   },
+   {
+    "title": "Vai (Menina amanhã de manhã)",
+    "seconds": 140
+   },
+   {
+    "title": "Ui (Você inventa)",
+    "seconds": 181
+   },
+   {
+    "title": "Dói",
+    "seconds": 213
+   },
+   {
+    "title": "Mãe (Mãe solteira)",
+    "seconds": 222
+   },
+   {
+    "title": "Hein? (Participação especial de Vicente Barreto) [feat. Vicente Barreto]",
+    "seconds": 222
+   },
+   {
+    "title": "Só (Solidão)",
+    "seconds": 268
+   },
+   {
+    "title": "Se",
+    "seconds": 150
+   },
+   {
+    "title": "Indice (Participação especial de Osório) [feat. Osorio]",
+    "seconds": 86
+   },
+   {
+    "title": "Contos de fraldas",
+    "seconds": 239
+   },
+   {
+    "title": "Teu coração bate, o meu apanha",
+    "seconds": 133
+   }
+  ],
+  "appleID": "1272259315",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/8e/8e/14/8e8e146f-3f05-bdf2-427b-2830ba8918ec/190296988646.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 1474,
+  "artist": "Arthur Verocai",
+  "title": "Arthur Verocai",
+  "year": 1972,
+  "genre": "Bossa nova",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Caboclo",
+    "seconds": 174
+   },
+   {
+    "title": "Pelas Sombras",
+    "seconds": 137
+   },
+   {
+    "title": "Sylvia",
+    "seconds": 183
+   },
+   {
+    "title": "Presente Grego",
+    "seconds": 152
+   },
+   {
+    "title": "Dedicada a Ela",
+    "seconds": 213
+   },
+   {
+    "title": "Seriado",
+    "seconds": 108
+   },
+   {
+    "title": "Na Boca do Sol",
+    "seconds": 180
+   },
+   {
+    "title": "Velho Parente",
+    "seconds": 139
+   },
+   {
+    "title": "Que Mapa?",
+    "seconds": 163
+   },
+   {
+    "title": "Karina (Domingo No Grajaú)",
+    "seconds": 315
+   }
+  ],
+  "appleID": "495578530",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/54/01/f7/mzi.mvxgwhys.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 1491,
+  "artist": "Elza Soares",
+  "title": "A Bossa Negra",
+  "year": 1960,
+  "genre": "Bossa nova",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Tenha Pena De Mim (Ai Meu Deus) [Remastered]",
+    "seconds": 163
+   },
+   {
+    "title": "Boato (Remastered)",
+    "seconds": 197
+   },
+   {
+    "title": "Fala Baixinho",
+    "seconds": 136
+   },
+   {
+    "title": "Só Vendo Que Beleza (Marambaia) [Remastered]",
+    "seconds": 124
+   },
+   {
+    "title": "O Samba Está Com Tudo",
+    "seconds": 150
+   },
+   {
+    "title": "Cadeira Vazia (Remastered)",
+    "seconds": 201
+   },
+   {
+    "title": "Perdão",
+    "seconds": 137
+   },
+   {
+    "title": "Beija-Me (Remastered)",
+    "seconds": 143
+   },
+   {
+    "title": "O Bilhete",
+    "seconds": 133
+   },
+   {
+    "title": "O Samba Brasileiro",
+    "seconds": 144
+   },
+   {
+    "title": "As Polegadas Da Mulata",
+    "seconds": 125
+   },
+   {
+    "title": "Eu Quero É Sorongar",
+    "seconds": 168
+   },
+   {
+    "title": "Mack The Knife (Die Moritat Von Mackie Messer) [feat. Oswaldo Borba e Sua Orquestra] [Bônus]",
+    "seconds": 175
+   },
+   {
+    "title": "Edmundo (In The Mood) [Bônus]",
+    "seconds": 117
+   },
+   {
+    "title": "Avec No Leblon (Bônus)",
+    "seconds": 123
+   },
+   {
+    "title": "Aconteceu Um Novo Amor (Bônus)",
+    "seconds": 138
+   },
+   {
+    "title": "A Barata Serafina (Bônus)",
+    "seconds": 253
+   }
+  ],
+  "appleID": "1438459708",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/1a/4e/ca/1a4eca17-2474-b948-e2c9-8c76c1612cc2/00602567882800.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1492,
+  "artist": "Wilson Simonal",
+  "title": "Alegria, Alegria",
+  "year": 1967,
+  "genre": "Bossa nova",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Os Escravos De Jó",
+    "seconds": 187
+   },
+   {
+    "title": "Agora É Cinza",
+    "seconds": 159
+   },
+   {
+    "title": "Vesti Azul",
+    "seconds": 185
+   },
+   {
+    "title": "Aos Pés Da Cruz",
+    "seconds": 150
+   },
+   {
+    "title": "Belinha",
+    "seconds": 152
+   },
+   {
+    "title": "Pra Que?",
+    "seconds": 170
+   },
+   {
+    "title": "Nem Vem Que Não Tem",
+    "seconds": 153
+   },
+   {
+    "title": "Fim De Semana Em Paquetá",
+    "seconds": 204
+   },
+   {
+    "title": "Para Pedro",
+    "seconds": 174
+   },
+   {
+    "title": "Está Chegando A Hora",
+    "seconds": 184
+   },
+   {
+    "title": "Remelexo",
+    "seconds": 145
+   },
+   {
+    "title": "Discussão",
+    "seconds": 163
+   }
+  ],
+  "appleID": "1721556222",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/99/a2/7f/99a27f4b-9dc0-8a44-ae81-9301504fa212/14UMGIM36898.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1501,
+  "artist": "Lisa Ono",
+  "title": "Boas Festas",
+  "year": 2000,
+  "genre": "Bossa nova",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Winter Wonderland",
+    "seconds": 179
+   },
+   {
+    "title": "Depois Do Natal",
+    "seconds": 178
+   },
+   {
+    "title": "Let It Snow, Let It Snow, Let It Snow (E o Amor, E o Amor, E o Amor)",
+    "seconds": 228
+   },
+   {
+    "title": "Caroling Caroling",
+    "seconds": 236
+   },
+   {
+    "title": "Jingle Bell Rock",
+    "seconds": 140
+   },
+   {
+    "title": "White Christmas (Noite de Natal)",
+    "seconds": 228
+   },
+   {
+    "title": "Paz Azul (Brahms Lullaby)",
+    "seconds": 219
+   },
+   {
+    "title": "Ave Maria",
+    "seconds": 236
+   },
+   {
+    "title": "The Christmas Song",
+    "seconds": 221
+   },
+   {
+    "title": "Boas Festas",
+    "seconds": 284
+   },
+   {
+    "title": "Um Anjo do Ceu",
+    "seconds": 328
+   },
+   {
+    "title": "In the Wee Small Hours of the Morning - When You Wish Upon a Star (Se Uma Estrela Aparecer)",
+    "seconds": 277
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 60
+   }
+  ],
+  "appleID": "720491378",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/65/1b/f9/651bf993-5556-e6fb-1746-312cc5e22bdc/00724359591650.jpg/{w}x{h}bb.jpg",
+  "tier": "w",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 1502,
+  "artist": "Lisa Ono",
+  "title": "Dream",
+  "year": 1999,
+  "genre": "Bossa nova",
+  "note": "",
+  "tracks": [
+   {
+    "title": "On the Sunny Side of the Street",
+    "seconds": 142
+   },
+   {
+    "title": "Moonlight Serenade",
+    "seconds": 163
+   },
+   {
+    "title": "Undecided",
+    "seconds": 171
+   },
+   {
+    "title": "Tea for Two",
+    "seconds": 203
+   },
+   {
+    "title": "Night and Day",
+    "seconds": 159
+   },
+   {
+    "title": "As Time Goes By",
+    "seconds": 236
+   },
+   {
+    "title": "Stompin' At the Savoy",
+    "seconds": 209
+   },
+   {
+    "title": "The Boy Next Door",
+    "seconds": 236
+   },
+   {
+    "title": "In the Mood",
+    "seconds": 203
+   },
+   {
+    "title": "Dream",
+    "seconds": 256
+   },
+   {
+    "title": "Angel's Eyes",
+    "seconds": 202
+   },
+   {
+    "title": "Sentimental Journey",
+    "seconds": 284
+   },
+   {
+    "title": "Chattanooga Choo-Choo",
+    "seconds": 222
+   }
+  ],
+  "appleID": "715733953",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/0e/db/2c/0edb2c1f-c92a-9b48-a453-bf3c2e78e07f/00094631311758.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1503,
+  "artist": "Nara Leão",
+  "title": "Opinião de Nara",
+  "year": 1964,
+  "genre": "Bossa nova",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Opinião",
+    "seconds": 152
+   },
+   {
+    "title": "Acender As Velas",
+    "seconds": 128
+   },
+   {
+    "title": "Derradeira Primavera",
+    "seconds": 130
+   },
+   {
+    "title": "Berimbau (Ritmo de Capoeira)",
+    "seconds": 173
+   },
+   {
+    "title": "Sina De Caboclo",
+    "seconds": 169
+   },
+   {
+    "title": "Deixa",
+    "seconds": 123
+   },
+   {
+    "title": "Esse Mundo E Meu",
+    "seconds": 90
+   },
+   {
+    "title": "Labareda",
+    "seconds": 90
+   },
+   {
+    "title": "Em Tempo De Adeus",
+    "seconds": 130
+   },
+   {
+    "title": "Chegança",
+    "seconds": 130
+   },
+   {
+    "title": "Na Roda Da Capoeira",
+    "seconds": 129
+   },
+   {
+    "title": "Mal-Me-Quer",
+    "seconds": 155
+   },
+   {
+    "title": "Opinião (Espanhol) [Bonus]",
+    "seconds": 110
+   },
+   {
+    "title": "Acender As Velas (Espanhol) [Bonus]",
+    "seconds": 133
+   }
+  ],
+  "appleID": "1443859757",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/35/31/1f/35311fbb-240b-4770-afbf-8d867d2518ba/00731454633529.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1514,
+  "artist": "Moacir Santos",
+  "title": "Coisas",
+  "year": 1965,
+  "genre": "Bossa nova",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Coisa Nº 4",
+    "seconds": 243
+   },
+   {
+    "title": "Coisa Nº 10",
+    "seconds": 188
+   },
+   {
+    "title": "Coisa Nº 3",
+    "seconds": 183
+   },
+   {
+    "title": "Coisa Nº 2",
+    "seconds": 296
+   },
+   {
+    "title": "Coisa Nº 6",
+    "seconds": 204
+   },
+   {
+    "title": "Coisa Nº 1",
+    "seconds": 166
+   }
+  ],
+  "appleID": "6836870036",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/86/66/b086661d-e64f-cac5-9f9a-d0c0e51ad59c/26UM1IM30018.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 1520,
+  "artist": "Roberto Menescal",
+  "title": "A Bossa Nova de Roberto Menescal",
+  "year": 1963,
+  "genre": "Bossa nova",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Desafinado",
+    "seconds": 137
+   },
+   {
+    "title": "Batida Diferente",
+    "seconds": 109
+   },
+   {
+    "title": "Balansamba",
+    "seconds": 117
+   },
+   {
+    "title": "O Amor Que Acabou",
+    "seconds": 206
+   },
+   {
+    "title": "Você E Eu",
+    "seconds": 110
+   },
+   {
+    "title": "Samba Torto",
+    "seconds": 104
+   },
+   {
+    "title": "Garota De Ipanema",
+    "seconds": 196
+   },
+   {
+    "title": "Rio",
+    "seconds": 109
+   },
+   {
+    "title": "Baiãozinho",
+    "seconds": 124
+   },
+   {
+    "title": "Dan-Cha-Cha-Cha",
+    "seconds": 123
+   },
+   {
+    "title": "Nós E O Mar",
+    "seconds": 175
+   },
+   {
+    "title": "Só Danço Samba",
+    "seconds": 121
+   }
+  ],
+  "appleID": "1443723606",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4d/f9/ad/4df9adae-324e-d2eb-f5f4-dd55d51d5ca6/00602498001226.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1601,
+  "artist": "Nobuyasu Okabayashi",
+  "title": "Miru Mae ni Tobe",
+  "year": 1970,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Aisuru Hitohe",
+    "seconds": 349
+   },
+   {
+    "title": "Omawarisan Ni Sasageruuta",
+    "seconds": 318
+   },
+   {
+    "title": "Sei to Bunka No Kakumei",
+    "seconds": 269
+   },
+   {
+    "title": "Jiyuheno Nagaitabi",
+    "seconds": 250
+   },
+   {
+    "title": "Watashitachi no Nozomumonoha",
+    "seconds": 398
+   },
+   {
+    "title": "NHK Ni Sasageru Uta",
+    "seconds": 206
+   },
+   {
+    "title": "Datenshi Rock",
+    "seconds": 223
+   },
+   {
+    "title": "Love Generation",
+    "seconds": 329
+   },
+   {
+    "title": "Muyu No Suke",
+    "seconds": 210
+   },
+   {
+    "title": "Kyou Wo Koete",
+    "seconds": 270
+   }
+  ],
+  "appleID": "720538518",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/a2/91/3f/a2913f25-1e7a-8a53-fb00-e30c7b434c72/05099960639356.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 1602,
+  "artist": "Morio Agata",
+  "title": "Otome no Roman",
+  "year": 1972,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Otome no Roman",
+    "seconds": 343
+   },
+   {
+    "title": "Haru no Shirabe",
+    "seconds": 59
+   },
+   {
+    "title": "Bara Ruri Gakuen",
+    "seconds": 346
+   },
+   {
+    "title": "Amagasa",
+    "seconds": 409
+   },
+   {
+    "title": "Onna no Yujou",
+    "seconds": 216
+   },
+   {
+    "title": "Daidougeinin",
+    "seconds": 244
+   },
+   {
+    "title": "Kyokubadan Goya",
+    "seconds": 61
+   },
+   {
+    "title": "Denki Bran",
+    "seconds": 111
+   },
+   {
+    "title": "Aki no Shirabe",
+    "seconds": 70
+   },
+   {
+    "title": "Sekishoku Elegy",
+    "seconds": 359
+   },
+   {
+    "title": "Kimi wa Heart no Queen dayo",
+    "seconds": 300
+   },
+   {
+    "title": "Fuyu no Sanatorium",
+    "seconds": 194
+   },
+   {
+    "title": "Seien Yakyoku",
+    "seconds": 368
+   }
+  ],
+  "appleID": "1642724492",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a4/a9/95/a4a995a8-cac3-dd66-af05-8255a4c10107/NOPA-3228.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 1603,
+  "artist": "Kazuhiko Kato",
+  "title": "Gardenia",
+  "year": 1978,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Gardenia",
+    "seconds": 269
+   },
+   {
+    "title": "Today",
+    "seconds": 223
+   },
+   {
+    "title": "Kibun Wo Dashite Mou Ichido",
+    "seconds": 346
+   },
+   {
+    "title": "Toki No Nagare",
+    "seconds": 250
+   },
+   {
+    "title": "Spicy Girl",
+    "seconds": 198
+   },
+   {
+    "title": "Together",
+    "seconds": 333
+   },
+   {
+    "title": "Mamonaku Taiyou Ga Shizumu",
+    "seconds": 280
+   },
+   {
+    "title": "Owarinaki Carnaval",
+    "seconds": 261
+   },
+   {
+    "title": "Maria",
+    "seconds": 230
+   }
+  ],
+  "appleID": "720317917",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/26/a7/89/26a789a4-2749-a1ba-cd8b-6fe71eea28e1/00094631325359.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 1672,
+  "artist": "Number Girl",
+  "title": "Sappukei",
+  "year": 2000,
+  "genre": "Rock",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Brutal Number Girl",
+    "seconds": 123
+   },
+   {
+    "title": "Zegen vs Undercover",
+    "seconds": 163
+   },
+   {
+    "title": "Sasu-You",
+    "seconds": 140
+   },
+   {
+    "title": "Urban Guitar Sayonara",
+    "seconds": 270
+   },
+   {
+    "title": "Abstract Truth",
+    "seconds": 208
+   },
+   {
+    "title": "Tattoo Ari",
+    "seconds": 205
+   },
+   {
+    "title": "Sappukei",
+    "seconds": 227
+   },
+   {
+    "title": "U-Rei",
+    "seconds": 258
+   },
+   {
+    "title": "Yaruse Nakio no Beat",
+    "seconds": 306
+   },
+   {
+    "title": "Trampoline Girl",
+    "seconds": 268
+   },
+   {
+    "title": "Brutal Man",
+    "seconds": 173
+   }
+  ],
+  "appleID": "720393471",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/eb/0a/8e/eb0a8e77-9a15-c633-35f8-e55fb9bfe426/00094631425752.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1678,
+  "artist": "Fishmans",
+  "title": "Kuuchuu Camp",
+  "year": 1996,
+  "genre": "Rock",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Zuttomae",
+    "seconds": 301
+   },
+   {
+    "title": "Baby Blue",
+    "seconds": 369
+   },
+   {
+    "title": "Slow Days",
+    "seconds": 281
+   },
+   {
+    "title": "Sunny Blue",
+    "seconds": 355
+   },
+   {
+    "title": "Night Cruising",
+    "seconds": 362
+   },
+   {
+    "title": "Shiawasemono",
+    "seconds": 277
+   },
+   {
+    "title": "Subarashikute Nice Choice",
+    "seconds": 407
+   },
+   {
+    "title": "Atarashiihito",
+    "seconds": 407
+   }
+  ],
+  "appleID": "1416941115",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/41/2a/6b/412a6bcb-68ac-e2f1-9598-198ffa36cdaf/00602567908593.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1706,
+  "artist": "Cluster",
+  "title": "Zuckerzeit",
+  "year": 1974,
+  "genre": "Electronic",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Hollywood",
+    "seconds": 286
+   },
+   {
+    "title": "Caramel",
+    "seconds": 189
+   },
+   {
+    "title": "Rote Riki",
+    "seconds": 360
+   },
+   {
+    "title": "Rosa",
+    "seconds": 250
+   },
+   {
+    "title": "Caramba",
+    "seconds": 236
+   },
+   {
+    "title": "Fotschi Tong",
+    "seconds": 258
+   },
+   {
+    "title": "James",
+    "seconds": 200
+   },
+   {
+    "title": "Marzipan",
+    "seconds": 193
+   },
+   {
+    "title": "Rotor",
+    "seconds": 158
+   },
+   {
+    "title": "Heiße Lippen",
+    "seconds": 141
+   }
+  ],
+  "appleID": "1443282938",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/15/3b/6a/153b6a6e-fb1b-2913-e28f-bf6206a5bab8/00731452756527.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1738,
+  "artist": "Röyksopp",
+  "title": "Melody A.M.",
+  "year": 2001,
+  "genre": "Electronic",
+  "note": "",
+  "tracks": [
+   {
+    "title": "So Easy",
+    "seconds": 249
+   },
+   {
+    "title": "Eple",
+    "seconds": 218
+   },
+   {
+    "title": "Sparks",
+    "seconds": 325
+   },
+   {
+    "title": "In Space",
+    "seconds": 211
+   },
+   {
+    "title": "Poor Leno",
+    "seconds": 236
+   },
+   {
+    "title": "A Higher Place",
+    "seconds": 271
+   },
+   {
+    "title": "Röyksopp's Night Out",
+    "seconds": 490
+   },
+   {
+    "title": "Remind Me",
+    "seconds": 220
+   },
+   {
+    "title": "She's So",
+    "seconds": 324
+   },
+   {
+    "title": "40 Years Back Come",
+    "seconds": 286
+   }
+  ],
+  "appleID": "1049806381",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/36/01/13/360113a3-63b8-6c1b-3ac6-c60d4d25b4d4/724385092022.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 2011,
+  "artist": "Towa Tei",
+  "title": "Sound Museum",
+  "year": 1998,
+  "genre": "Trip hop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "THE SOUND MUSEUM",
+    "seconds": 209
+   },
+   {
+    "title": "TIME AFTER TIME",
+    "seconds": 313
+   },
+   {
+    "title": "HAPPY",
+    "seconds": 309
+   },
+   {
+    "title": "BMT",
+    "seconds": 209
+   },
+   {
+    "title": "HIGHER",
+    "seconds": 254
+   },
+   {
+    "title": "CORRIDOR",
+    "seconds": 156
+   },
+   {
+    "title": "GBI (GERMAN BOLD ITALIC)",
+    "seconds": 419
+   },
+   {
+    "title": "TAMILANO",
+    "seconds": 258
+   },
+   {
+    "title": "PRIVATE EYES",
+    "seconds": 231
+   },
+   {
+    "title": "EVERYTHING WE DO IS MUSIC",
+    "seconds": 629
+   }
+  ],
+  "appleID": "910758613",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/97/23/cd/9723cdf3-b45f-a9d3-fefd-8ece279867a6/825646217878.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
  }
 ]
