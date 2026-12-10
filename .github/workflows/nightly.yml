@@ -25,9 +25,9 @@ jobs:
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
       - name: Spotify links
-        timeout-minutes: 45
+        timeout-minutes: 60
         continue-on-error: true
-        run: python3 spotify.py 150
+        run: python3 spotify.py 200
       - name: Save the updated list
         if: always()
         run: |

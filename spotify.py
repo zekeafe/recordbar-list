@@ -70,7 +70,7 @@ def main():
     catalog, seen, today = load('catalog.json', []), load('spotify.json', {}), datetime.date.today()
     for i, s in wikidata(catalog).items():
         seen.setdefault(str(i), {}).update(id=s, by='wikidata')
-    asked, busy, stop = 0, 0, time.time() + 25 * 60      # so a slow night doesn't hold up the rest
+    asked, busy, stop = 0, 0, time.time() + 45 * 60      # so a slow night doesn't hold up the rest
     for r in in_order(catalog):
         e = seen.setdefault(str(r['id']), {})
         if e.get('id') or asked >= limit or busy >= 5 or time.time() > stop: continue
