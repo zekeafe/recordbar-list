@@ -129,6 +129,25 @@ def add_pool(catalog):
     return waiting
 
 
+def featured(catalog, day):
+    """The app's Featured crate for a day (the same shuffle as DailyCrate.swift)."""
+    seed = 2166136261
+    b = f'crate{day.year}-{day.month}-{day.day}'.encode('utf-16-le')
+    for i in range(0, len(b), 2): seed = ((seed ^ (b[i] | b[i + 1] << 8)) * 16777619) & 0xffffffff
+    x, p = seed % 2147483646 + 1, list(catalog)
+    for i in range(len(p) - 1, 0, -1):
+        x = x * 16807 % 2147483647
+        j = int(x / 2147483647 * (i + 1))
+        p[i], p[j] = p[j], p[i]
+    return p[:12]
+
+
+def in_order(catalog):
+    """What to search first: the coming week's Featured crates, then everything else."""
+    soon = [r for n in range(8) for r in featured(catalog, datetime.date.today() + datetime.timedelta(n))]
+    return list({r['id']: r for r in soon + catalog}.values())
+
+
 # ---- 2 and 3. YouTube
 
 def details(ids):
@@ -232,7 +251,7 @@ def main():
     why = 'nothing left to search'
     try:
         check(catalog, state)
-        for r in catalog:                               # every record once
+        for r in in_order(catalog):                     # every record once
             e = state[str(r['id'])]
             if e.get('searched') or all(e['songs']): continue
             fill(r, e, search(f"{r['artist']} {r['title']} full album", 'video,playlist', 20))
