@@ -13,10 +13,11 @@ concurrency: nightly
 jobs:
   match:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - name: New releases (Fridays)
+        timeout-minutes: 40
         if: github.event_name == 'schedule'
         continue-on-error: true
         run: if [ "$(date -u +%u)" = 5 ]; then python3 releases.py; fi
@@ -24,6 +25,7 @@ jobs:
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
       - name: Spotify links
+        timeout-minutes: 45
         continue-on-error: true
         run: python3 spotify.py 150
       - name: Save the updated list
