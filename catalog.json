@@ -81,7 +81,8 @@
    }
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c9/8c/a6/c98ca691-2006-6116-81f6-52ec22f5e25c/825646183807.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "appleID": "1591437245"
  },
  {
   "id": 2,
@@ -131,7 +132,8 @@
     "title": "振子の山羊",
     "seconds": 343
    }
-  ]
+  ],
+  "appleID": "1481223997"
  },
  {
   "id": 3,
@@ -622,7 +624,8 @@
    }
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/72/26/5d/72265d48-d844-8217-1944-288436a50820/mzi.jgyybcqg.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "appleID": "283306771"
  },
  {
   "id": 13,
@@ -907,68 +910,44 @@
   "note": "Space between the notes. Live in Chicago.",
   "tracks": [
    {
-    "title": "Too Late Now (Live)",
-    "seconds": 151
+    "title": "But Not For Me (Live at The Pershing, Chicago, 1958)",
+    "seconds": 213
    },
    {
-    "title": "All the Things You Are (Live)",
-    "seconds": 193
+    "title": "Surrey With The Fringe On The Top (Live at The Pershing, Chicago, 1958)",
+    "seconds": 156
    },
    {
-    "title": "Cherokee (Live)",
-    "seconds": 223
+    "title": "Moonlight In Vermont (Live at The Pershing, Chicago, 1958)",
+    "seconds": 190
    },
    {
-    "title": "It Might As Well Be Spring (Live)",
-    "seconds": 207
+    "title": "Music, Music, Music (Live at The Pershing, Chicago, 1958)",
+    "seconds": 177
    },
    {
-    "title": "I'll Remember April (Live)",
-    "seconds": 161
+    "title": "No Greater Love (Live at The Pershing, Chicago, 1958)",
+    "seconds": 204
    },
    {
-    "title": "My Funny Valentine (Live)",
-    "seconds": 208
+    "title": "Poinciana (Live at The Pershing, Chicago, 1958)",
+    "seconds": 489
    },
    {
-    "title": "Gone With the Wind (Live)",
-    "seconds": 205
+    "title": "Wood'yn You (Live at The Pershing, Chicago, 1958)",
+    "seconds": 221
    },
    {
-    "title": "Billy Boy (Live)",
-    "seconds": 181
-   },
-   {
-    "title": "It's You Or No One (Live)",
-    "seconds": 214
-   },
-   {
-    "title": "They Can't Take That Away From Me (Live)",
-    "seconds": 285
-   },
-   {
-    "title": "Poor Butterfly (Live)",
-    "seconds": 220
+    "title": "What's New (Live at The Pershing, Chicago, 1958)",
+    "seconds": 250
    }
-  ],
-  "youtubeSongs": [
-   "-4PPbPo6hbY",
-   "7abDRy155jU",
-   "-LT42SEXNmc",
-   "TZknLNT8788",
-   "y_mN270-MT4",
-   "oi3Ug5dQSSI",
-   "UvDTuvS62go",
-   "RPXOrM42p5s",
-   "-2R643i0ThE",
-   "NKC4iJjuEAg",
-   "Vjs9f3SC1N8"
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/6b/11/1b6b1146-f163-863a-3084-82016fbfc6ca/00602577194573.rgb.jpg/{w}x{h}bb.jpg",
   "tier": "c",
   "seasons": [
    "winter"
-  ]
+  ],
+  "appleID": "1445769114"
  },
  {
   "id": 21,
@@ -1497,7 +1476,8 @@
   "tier": "c",
   "seasons": [
    "winter"
-  ]
+  ],
+  "appleID": "1567147188"
  },
  {
   "id": 30,
@@ -1649,7 +1629,8 @@
    }
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/f3/95/07/f39507fc-93bc-bcbe-ff63-5eee27936310/dj.tbywneqv.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "appleID": "78928362"
  },
  {
   "id": 33,
@@ -2786,7 +2767,8 @@
    "wrP05Hb4mbY"
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/83/9c/45/839c451c-4a4c-45f1-2bc8-1f5e41800434/4560427466828.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "appleID": "1597423751"
  },
  {
   "id": 66,
@@ -2965,7 +2947,8 @@
    "8I4rmgJNccU"
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3f/06/49/3f0649cf-8943-3842-d718-f3dff208aca3/4547366498417.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "appleID": "1556260397"
  },
  {
   "id": 80,
@@ -3116,60 +3099,45 @@
   "note": "Japan's fusion anthem, lyricon and all.",
   "tracks": [
    {
-    "title": "Knight's Song",
-    "seconds": 336
+    "title": "Grand Prix",
+    "seconds": 162
    },
    {
-    "title": "CHACE",
-    "seconds": 178
+    "title": "Celebration",
+    "seconds": 286
    },
    {
-    "title": "Megalith",
-    "seconds": 253
+    "title": "Beat In Beat",
+    "seconds": 304
    },
    {
-    "title": "L'eau Rouge",
-    "seconds": 318
+    "title": "Unexpected Lover",
+    "seconds": 331
    },
    {
-    "title": "Good-Bye Hero",
-    "seconds": 341
+    "title": "Truth",
+    "seconds": 260
    },
    {
-    "title": "Little Mermaid",
-    "seconds": 280
+    "title": "Breeze And You",
+    "seconds": 285
    },
    {
-    "title": "The Face",
-    "seconds": 315
+    "title": "Giant Side Steps",
+    "seconds": 334
    },
    {
-    "title": "It's Happening Again",
-    "seconds": 275
-   },
-   {
-    "title": "Truth 21c (T-Square Plus)",
+    "title": "Because",
     "seconds": 298
    },
    {
-    "title": "GOOD-BYE BLUE WIND",
-    "seconds": 184
+    "title": "Twilight in Upper West",
+    "seconds": 325
    }
   ],
-  "youtubeSongs": [
-   "t_sAnDZdfpk",
-   "7O7vewyG1vY",
-   "pb4P8iE88SA",
-   "omkv7UM5fxA",
-   "cdJBD5d6ric",
-   "N3Rt7emQsyA",
-   "uNhyPR1VApU",
-   "h1or6mHz5x4",
-   "K3qGkITdk2o",
-   "NWrCwmWfFpI"
-  ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5a/b1/ca/5ab1cacc-f7e7-de6e-e1aa-286b6c0e7ee1/jacket_MHXX00901B00Z_550.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "appleID": "1538800804"
  },
  {
   "id": 84,
@@ -3300,7 +3268,8 @@
     "title": "Brazilian Love Affair (Single Version)",
     "seconds": 231
    }
-  ]
+  ],
+  "appleID": "1336158513"
  },
  {
   "id": 86,
@@ -4258,76 +4227,97 @@
   "note": "Short loops, dense rhymes.",
   "tracks": [
    {
-    "title": "Accordian",
-    "seconds": 114
+    "title": "The Illest Villains",
+    "seconds": 115
+   },
+   {
+    "title": "Accordion",
+    "seconds": 119
    },
    {
     "title": "Meat Grinder",
-    "seconds": 141
+    "seconds": 132
    },
    {
-    "title": "Raid",
-    "seconds": 157
+    "title": "Bistro",
+    "seconds": 68
    },
    {
-    "title": "America's Most Blunted",
-    "seconds": 204
+    "title": "Raid (feat. MED)",
+    "seconds": 151
+   },
+   {
+    "title": "America's Most Blunted (feat. Quasimoto)",
+    "seconds": 234
+   },
+   {
+    "title": "Sickfit (Instrumental)",
+    "seconds": 82
    },
    {
     "title": "Rainbows",
-    "seconds": 173
+    "seconds": 172
    },
    {
     "title": "Curls",
-    "seconds": 98
+    "seconds": 96
+   },
+   {
+    "title": "Do Not Fire! (Instrumental)",
+    "seconds": 53
    },
    {
     "title": "Money Folder",
-    "seconds": 154
+    "seconds": 183
    },
    {
-    "title": "Shadows of Tomorrow",
+    "title": "Shadows of Tomorrow (feat. Quasimoto)",
     "seconds": 156
    },
    {
-    "title": "Operation Lifesaver",
-    "seconds": 93
+    "title": "Operation Lifesaver a.K.A. Mint Test",
+    "seconds": 90
    },
    {
     "title": "Figaro",
-    "seconds": 148
+    "seconds": 146
    },
    {
-    "title": "Hardcore Hustle",
-    "seconds": 84
+    "title": "Hardcore Hustle (feat. Wildchild)",
+    "seconds": 82
    },
    {
     "title": "Strange Ways",
-    "seconds": 85
+    "seconds": 112
    },
    {
-    "title": "Fancy Clown",
-    "seconds": 105
+    "title": "Fancy Clown (feat. Viktor Vaughn)",
+    "seconds": 116
    },
    {
-    "title": "Eye",
-    "seconds": 120
+    "title": "Eye (feat. Stacy Epps)",
+    "seconds": 118
+   },
+   {
+    "title": "Supervillain Theme (Instrumental)",
+    "seconds": 51
    },
    {
     "title": "All Caps",
-    "seconds": 134
+    "seconds": 130
    },
    {
     "title": "Great Day",
-    "seconds": 139
+    "seconds": 137
    },
    {
     "title": "Rhinestone Cowboy",
-    "seconds": 238
+    "seconds": 240
    }
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/18/b4/9a/18b49ad5-6407-7169-27f4-d1c8bcb5504b/s05.nqwebndj.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "appleID": "887699504"
  },
  {
   "id": 125,
@@ -5175,75 +5165,56 @@
   "note": "Quiet grief, fingerpicked.",
   "tracks": [
    {
-    "title": "Redford (For Yia-Yia and Pappou) [Live]",
-    "seconds": 208
+    "title": "Death with Dignity",
+    "seconds": 240
    },
    {
-    "title": "Death with Dignity (Live)",
-    "seconds": 247
+    "title": "Should Have Known Better",
+    "seconds": 308
    },
    {
-    "title": "Should Have Known Better (Live)",
-    "seconds": 364
+    "title": "All of Me Wants All of You",
+    "seconds": 222
    },
    {
-    "title": "All of Me Wants All of You (Live)",
-    "seconds": 390
+    "title": "Drawn to the Blood",
+    "seconds": 198
    },
    {
-    "title": "John My Beloved (Live)",
-    "seconds": 349
+    "title": "Eugene",
+    "seconds": 147
    },
    {
-    "title": "The Only Thing (Live)",
-    "seconds": 342
+    "title": "Fourth of July",
+    "seconds": 279
    },
    {
-    "title": "Fourth of July (Live)",
-    "seconds": 401
-   },
-   {
-    "title": "No Shade in the Shadow of the Cross (Live)",
-    "seconds": 214
-   },
-   {
-    "title": "Carrie & Lowell (Live)",
-    "seconds": 278
-   },
-   {
-    "title": "Drawn to the Blood (Live)",
-    "seconds": 267
-   },
-   {
-    "title": "Eugene (Live)",
-    "seconds": 172
-   },
-   {
-    "title": "Vesuvius (Live)",
-    "seconds": 494
-   },
-   {
-    "title": "Futile Devices (Live)",
-    "seconds": 216
-   },
-   {
-    "title": "Blue Bucket of Gold (Live)",
-    "seconds": 335
-   },
-   {
-    "title": "Blue Bucket Outro (Live)",
-    "seconds": 766
-   },
-   {
-    "title": "Hotline Bling (Encore) [feat. Gallant] [Live]",
+    "title": "The Only Thing",
     "seconds": 284
+   },
+   {
+    "title": "Carrie & Lowell",
+    "seconds": 195
+   },
+   {
+    "title": "John My Beloved",
+    "seconds": 305
+   },
+   {
+    "title": "No Shade in the Shadow of The Cross",
+    "seconds": 161
+   },
+   {
+    "title": "Blue Bucket of Gold",
+    "seconds": 285
    }
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ba/61/bc/ba61bcaf-2034-f13e-6f66-fdb578d618dc/656605609966.jpg/{w}x{h}bb.jpg",
   "tier": "c",
   "seasons": [
    "winter"
-  ]
+  ],
+  "appleID": "955572616"
  },
  {
   "id": 154,
