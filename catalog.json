@@ -3405,28 +3405,45 @@
   "note": "A soundtrack that outgrew the film.",
   "tracks": [
    {
-    "title": "Superfly",
-    "seconds": 234
-   },
-   {
-    "title": "Superfly (Little Louie Vega EOL Mix)",
-    "seconds": 430
-   },
-   {
-    "title": "Superfly (Single Version)",
-    "seconds": 188
-   },
-   {
-    "title": "Superfly (Live In Chicago)",
-    "seconds": 235
+    "title": "Little Child Runnin' Wild",
+    "seconds": 325
    },
    {
     "title": "Pusherman",
-    "seconds": 301
+    "seconds": 305
+   },
+   {
+    "title": "Freddie's Dead (Theme from \"Superfly\")",
+    "seconds": 329
+   },
+   {
+    "title": "Junkie Chase",
+    "seconds": 101
+   },
+   {
+    "title": "Give Me Your Love (Love Song)",
+    "seconds": 258
+   },
+   {
+    "title": "Eddie You Should Know Better",
+    "seconds": 140
+   },
+   {
+    "title": "No Thing On Me (Cocaine Song)",
+    "seconds": 297
+   },
+   {
+    "title": "Think",
+    "seconds": 228
+   },
+   {
+    "title": "Superfly",
+    "seconds": 232
    }
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c4/34/f0/c434f094-4c7e-3c62-8f15-cd02028e1ce7/603497885978.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "appleID": "1048472205"
  },
  {
   "id": 91,
@@ -6468,7 +6485,8 @@
   "tier": "c",
   "seasons": [
    "winter"
-  ]
+  ],
+  "appleID": "908005350"
  },
  {
   "id": 193,
@@ -7107,52 +7125,45 @@
   "note": "Where it began.",
   "tracks": [
    {
-    "title": "Daydreaming (Luv It Mix)",
-    "seconds": 328
+    "title": "Safe From Harm (feat. Shara Nelson) [2012 Mix/Master]",
+    "seconds": 320
    },
    {
-    "title": "Daydreaming (Brixton Bass Mix)",
-    "seconds": 323
+    "title": "One Love (feat. Horace Andy) [2012 Mix/Master]",
+    "seconds": 288
    },
    {
-    "title": "Daydreaming (Luv It Dub)",
-    "seconds": 327
+    "title": "Blue Lines (feat. Tricky) [2012 Mix/Master]",
+    "seconds": 262
    },
    {
-    "title": "Unfinished Sympathy (Nellee Hooper 12'' Mix)",
-    "seconds": 352
+    "title": "Be Thankful For What You've Got (feat. Tony Bryan) [2012 Mix/Master]",
+    "seconds": 250
    },
    {
-    "title": "Unfinished Sympathy (Perfecto Mix)",
-    "seconds": 319
+    "title": "Five Man Army (feat. Horace Andy & Tricky) [2012 Mix/Master]",
+    "seconds": 364
    },
    {
-    "title": "Safe From Harm (Perfecto Mix)",
-    "seconds": 494
+    "title": "Unfinished Sympathy (feat. Shara Nelson) [2012 Mix/Master]",
+    "seconds": 308
    },
    {
-    "title": "Safe From Harm (Just a Groove Dub)",
-    "seconds": 198
+    "title": "Daydreaming (feat. Shara Nelson & Tricky) [2012 Mix/Master]",
+    "seconds": 255
    },
    {
-    "title": "Safe From Harm (Just a Dub)",
-    "seconds": 193
+    "title": "Lately (feat. Shara Nelson) [2012 Mix/Master]",
+    "seconds": 266
    },
    {
-    "title": "Hymn of the Big Wheel (Nellee Hooper Mix)",
-    "seconds": 352
-   },
-   {
-    "title": "Be Thankful for What You've Got (Perfecto Mix)",
-    "seconds": 377
-   },
-   {
-    "title": "Any Love (Larry Heard Mix)",
-    "seconds": 268
+    "title": "Hymn Of The Big Wheel (feat. Horace Andy) [2012 Mix/Master]",
+    "seconds": 382
    }
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e5/f7/c0/e5f7c07d-2182-e732-8ad6-be03814fe93c/13UABIM04453.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "appleID": "715864097"
  },
  {
   "id": 205,
