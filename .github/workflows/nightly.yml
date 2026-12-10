@@ -23,7 +23,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add catalog.json state.json
+          git add catalog.json state.json heldback.json
           git diff --cached --quiet && exit 0
           git commit -m "Update matches"
           git pull --rebase

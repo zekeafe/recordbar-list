@@ -462,7 +462,10 @@
    "sr4vIBaumiM"
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/13/07/89/1307897d-b463-5a49-0af9-d8d895259c84/D000000002855.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 10,
@@ -665,7 +668,10 @@
    "RGSGvEWVCS4"
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/7f/9f/d6/mzi.vtnaewef.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 16,
@@ -727,6 +733,9 @@
    "zhryAynlo9Q",
    "trhNFrj8zcU",
    "PM-J1OwbgX8"
+  ],
+  "seasons": [
+   "winter"
   ]
  },
  {
@@ -779,6 +788,9 @@
    "SsXprfyx99w",
    "U8NVh5f-vLU",
    "W-QPfDk2GPg"
+  ],
+  "seasons": [
+   "winter"
   ]
  },
  {
@@ -941,7 +953,10 @@
    "Vjs9f3SC1N8"
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/6b/11/1b6b1146-f163-863a-3084-82016fbfc6ca/00602577194573.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 21,
@@ -1387,7 +1402,10 @@
    "y4WVZncHaLo"
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/00/a2/43/00a24363-cf69-bfd2-a26a-a042d57ab141/075992719926.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 29,
@@ -1456,7 +1474,10 @@
    "xPe5ZQx0OpQ"
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2f/9a/a0/2f9aa0ed-18c9-5e42-4630-2637efbc876a/00042284292320.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 30,
@@ -2431,7 +2452,10 @@
    "SpRvuVOCJac"
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/99/e5/2f99e569-3920-07ab-b29e-c2da9b50468d/16UMGIM49055.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 49,
@@ -4822,7 +4846,10 @@
    "zZ0gIgmNXGo"
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/34/6e/4d/346e4d1c-c9ef-cf7f-96d9-aad97286febb/074643323529.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 149,
@@ -4886,7 +4913,10 @@
    "tHwcyGQ58fg"
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/5a/08/d85a084b-2295-680e-871f-226daa83de5c/196873434049.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 150,
@@ -4960,7 +4990,10 @@
    "j6R-5ik-jSo"
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/1c/3c/09/1c3c0934-8ae5-fc87-2647-e104057d41f4/074640952920.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 151,
@@ -5120,7 +5153,10 @@
    }
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ba/61/bc/ba61bcaf-2034-f13e-6f66-fdb578d618dc/656605609966.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 154,
@@ -5180,7 +5216,10 @@
    }
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ff/ea/28/ffea28a4-988a-f02e-7e1a-8566db3cab02/mzi.uoqucyoy.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 155,
@@ -5249,7 +5288,10 @@
    "A9fj2PQ4Y6k"
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/74/4e/93/744e930f-65d9-dffb-5d86-1360bb5a6bc5/724596932452.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 162,
@@ -5816,7 +5858,10 @@
    "MEFSU7WeZt0"
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/b5/4c/c2/b54cc20d-03f5-f2c4-4a0d-9b51ad65af89/dj.txuslqgv.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 178,
@@ -5959,6 +6004,9 @@
    "IfpjdHuO62I",
    "h5VTS0s9PCk",
    "m98aIEbdWII"
+  ],
+  "seasons": [
+   "winter"
   ]
  },
  {
@@ -6305,6 +6353,9 @@
     "title": "Meditation No. 2",
     "seconds": 471
    }
+  ],
+  "seasons": [
+   "winter"
   ]
  },
  {
@@ -6325,7 +6376,10 @@
    }
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/21/83/b4/2183b43a-c048-e050-1732-42e76f9ddf44/57549.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 193,
@@ -6449,7 +6503,10 @@
    }
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d2/0c/e5/d20ce58d-27dc-a429-a4c2-41096d901ee6/mzi.ixtppvys.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 196,
@@ -6938,7 +6995,10 @@
    "c417rIku6Iw"
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c1/71/93/c1719342-df7d-e9c5-c87c-53dae5afb289/00042282855329.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 204,
@@ -7186,7 +7246,10 @@
    }
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/f4/77/74f477a0-24ea-b7e9-b4b6-65e3788a59fd/885012034522.png/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 209,
@@ -7839,7 +7902,10 @@
   ],
   "appleID": "1443768982",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/24/c7/6a/24c76a46-496b-ef6a-c7e1-7ba7997c7c24/13UABIM41432.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1017,
@@ -8127,7 +8193,10 @@
   ],
   "appleID": "891763751",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f7/7a/f6/f77af67c-6a99-da43-ec8d-a800078680d1/689466687163.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1025,
@@ -8554,7 +8623,10 @@
   ],
   "appleID": "724267459",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/dc/0d/ae/dc0daef8-093e-757d-2b09-90a3d0943075/13ULAIM49008.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1036,
@@ -8595,7 +8667,10 @@
   ],
   "appleID": "1863144515",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/4a/c7/ab4ac72a-3b39-cc4d-17c3-c2dda10dadf3/25UM1IM98120.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1037,
@@ -8817,7 +8892,10 @@
   ],
   "appleID": "1329458465",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/09/46/de/0946de7e-3218-39e3-db75-e2817e1ba8fc/4941135450413.itmsp.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1043,
@@ -9798,7 +9876,10 @@
   ],
   "appleID": "1568988846",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/96/91/02/969102f0-5629-ca7d-f952-6856248b935e/4050538685794.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1062,
@@ -9855,7 +9936,10 @@
   ],
   "appleID": "1469584174",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ac/4b/53/ac4b5314-43aa-666b-43b2-845117e9c402/06UMGIM08714.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1063,
@@ -9908,7 +9992,10 @@
   ],
   "appleID": "1434889193",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/2e/ab/51/2eab51c2-0da6-18f7-4796-674871ee58b4/06UMGIM17900.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1064,
@@ -9965,7 +10052,10 @@
   ],
   "appleID": "1778110033",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/94/c5/8a94c5a3-6c33-1e9a-c3bb-70c7d04308c5/0.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1065,
@@ -10334,7 +10424,10 @@
   ],
   "appleID": "1446912991",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/06/2e/d2/062ed23d-4ba7-f39d-572a-8189ec854dbb/00602577364235.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1076,
@@ -33060,7 +33153,10 @@
   ],
   "appleID": "1440656068",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/be/97/b3/be97b362-d4aa-c0d5-368f-e3a154a94671/00042284291521.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1525,
@@ -33113,7 +33209,10 @@
   ],
   "appleID": "1443804309",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/6e/27/23/6e272382-f99f-7ead-c948-c423b8f9ecc4/00042284255424.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1526,
@@ -33215,7 +33314,10 @@
   ],
   "appleID": "1492262288",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/38/42/0b/38420bcf-f3aa-ba5b-2594-d9b3db6bb637/075596061421.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1528,
@@ -33382,7 +33484,10 @@
   ],
   "appleID": "1827107326",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/d4/cc/38d4cc8b-ad0a-d168-0cf6-355606a31759/196873437873.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1531,
@@ -33484,7 +33589,10 @@
   ],
   "appleID": "1031002336",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/88/91/1b/88911b7b-a63f-4624-3fb1-2976b628c59a/603497886340.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1533,
@@ -33932,7 +34040,10 @@
   ],
   "appleID": "722298531",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/14/57/78/14577894-f936-a51f-bb49-06d8ee669e7e/888003356313.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1541,
@@ -35501,7 +35612,10 @@
   ],
   "appleID": "1469551646",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4a/c2/bf/4ac2bff7-e9e6-faec-37e0-1ec13e3778bf/06UMGIM07204.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1568,
@@ -36014,7 +36128,10 @@
   ],
   "appleID": "3274325",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2003/m10/d20/h22/s05.yrpbclon.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1577,
@@ -36188,7 +36305,10 @@
   ],
   "appleID": "281086394",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b5/13/5d/b5135d6b-97e1-19cb-4234-5f711b77972e/098787077766.png/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1579,
@@ -36237,7 +36357,10 @@
   ],
   "appleID": "947059824",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/21/2f/ea/212fea18-5fdc-ba4d-5dd7-1b07aaa88b67/656605211565.tif/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1580,
@@ -36465,7 +36588,10 @@
   ],
   "appleID": "1785241792",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/03/1a/94031af0-f128-9818-2966-c23bb8d93221/539774.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1584,
@@ -36514,7 +36640,10 @@
   ],
   "appleID": "1775750316",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/17/ab/26/17ab263c-6078-8e5f-d790-a27c99ba586e/184923123968_cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1585,
@@ -36571,7 +36700,10 @@
   ],
   "appleID": "1526437437",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/70/f0/a6/70f0a6a5-cd71-9da2-174b-41927d331cdd/cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1586,
@@ -36681,7 +36813,10 @@
   ],
   "appleID": "1504699857",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/39/91/4f/39914f60-e9aa-4ae9-3962-44b0a5e5d570/656605150062.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1588,
@@ -36783,7 +36918,10 @@
   ],
   "appleID": "1641478117",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/34/9a/73/349a73cf-dddc-5b7c-bb6a-2f8e249d15c2/5060168043832.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1590,
@@ -36954,7 +37092,10 @@
   ],
   "appleID": "280377293",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/d9/87/5c/d9875cb2-93fb-c5d4-0db1-220a75c3c803/781484802228.png/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1593,
@@ -44580,7 +44721,10 @@
   ],
   "appleID": "1030953710",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9a/94/32/9a9432f2-748a-4ce4-a3ed-a0a568d6994c/889845575757.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1732,
@@ -44926,7 +45070,10 @@
   ],
   "appleID": "1451077320",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/f2/63/60f263ac-0348-2f85-30e7-2e4fb6655724/4050486109618_cover.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1739,
@@ -45664,7 +45811,10 @@
   ],
   "appleID": "1833283420",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/84/39/43/843943be-3850-b1b4-8e55-6695abab850a/cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1751,
@@ -47438,7 +47588,10 @@
   ],
   "appleID": "714499703",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7d/f7/8a/7df78a98-2a85-9175-828f-8aa997eb1bfe/00094633197657.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1782,
@@ -47491,7 +47644,10 @@
   ],
   "appleID": "724653175",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/77/34/cb/7734cb44-688f-0a0f-6d09-ed12977f4c5e/00724386649751.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1785,
@@ -47691,7 +47847,10 @@
   ],
   "appleID": "1488023157",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7b/a2/ce/7ba2ce4d-a220-9715-7704-b11efff6a1be/881036000000_cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1790,
@@ -47780,7 +47939,10 @@
   ],
   "appleID": "1500818100",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/62/d7/35/62d735b2-a993-a2ad-e08c-5edd9be06202/886448177739.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1791,
@@ -47841,7 +48003,10 @@
   ],
   "appleID": "1653999635",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fe/69/a8/fe69a874-1d8f-4d45-72f1-c201e8a73b39/196589655219.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1792,
@@ -47947,7 +48112,10 @@
   ],
   "appleID": "473220496",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/c2/4a/60/mzi.qyiwbiwy.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1794,
@@ -48336,7 +48504,10 @@
   ],
   "appleID": "218111332",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/58/cf/4b/58cf4be7-3c52-66ad-2cef-01501cc647fd/dj.bwdoajsf.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1801,
@@ -48503,7 +48674,10 @@
   ],
   "appleID": "909173677",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/72/6a/33726aba-b0f9-803f-ca35-eb023b08d0ab/888831637257.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1804,
@@ -48653,7 +48827,10 @@
   ],
   "appleID": "1191753743",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9b/dc/4e/9bdc4ea6-89dc-bd60-2252-63ec068eed66/5050580665347.png/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1806,
@@ -48941,7 +49118,10 @@
   ],
   "appleID": "1440775286",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/11/12/7d/11127dd5-936e-4ef9-66fc-2a4760940859/16UMGIM02397.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1810,
@@ -49026,7 +49206,10 @@
   ],
   "appleID": "1368089903",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/58/ec/d7/58ecd75d-8df8-c05f-5e1a-b144292c6493/17UM1IM64259.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1811,
@@ -49087,7 +49270,10 @@
   ],
   "appleID": "1390704147",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9b/20/71/9b20711d-7ffe-2b59-4bae-6d6f614a1451/18UMGIM24750.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1812,
@@ -49193,7 +49379,10 @@
   ],
   "appleID": "1451056840",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1a/8b/63/1a8b63a7-1ca6-c4a6-d982-750de6e64ee7/4050486051450_cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1814,
@@ -49246,7 +49435,10 @@
   ],
   "appleID": "1578451491",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7e/99/6a/7e996a6a-353e-2262-1df9-add09c8f889c/5050580701854_cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1816,
@@ -49299,7 +49491,10 @@
   ],
   "appleID": "1509790769",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/2c/1a/f7/2c1af72f-43ff-28b1-9c1c-acc5814a48d7/5056163017817_cover.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1817,
@@ -49438,7 +49633,10 @@
   ],
   "appleID": "319144519",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/d5/61/89/mzi.bksamgig.tif/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1820,
@@ -49568,7 +49766,10 @@
   ],
   "appleID": "443010643",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/44/14/d2/mzi.jhevwkcn.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1822,
@@ -49748,7 +49949,10 @@
   ],
   "appleID": "1518708337",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/df/f4/c6/dff4c6a9-e47e-86d7-b079-d13dc3a7b06d/dj.sljtdyix.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1826,
@@ -50363,7 +50567,10 @@
   ],
   "appleID": "714393472",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/db/cf/df/dbcfdfa9-869e-d5b4-e317-2b865a76999c/00017046156653.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1839,
@@ -50416,7 +50623,10 @@
   ],
   "appleID": "1477532178",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/8e/04/c8/8e04c83f-4e68-c66b-eaea-02fbc1eb0b01/633367883520.png/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1840,
@@ -50531,7 +50741,10 @@
   ],
   "appleID": "1443091305",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/95/ee/01/95ee01ef-ce33-b575-6b8d-b3b28fb89257/00602547884435.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1845,
@@ -50915,7 +51128,10 @@
   ],
   "appleID": "1028832848",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/76/1f/55/761f5585-2cc4-b442-2fcf-eeb9e74976fb/652637060201.png/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1855,
@@ -51168,7 +51384,10 @@
   ],
   "appleID": "997913392",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/09/e0/d5/09e0d559-0682-f0f0-5e0c-3cd11e3114fd/beachhouse_depressioncherry_2400_300.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1860,
@@ -51225,7 +51444,10 @@
   ],
   "appleID": "714593839",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/d0/52/7e/d0527e73-3ee4-5126-f192-c1c0a223dc5e/00094637442753.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1861,
@@ -51648,7 +51870,10 @@
   ],
   "appleID": "300947363",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/39/67/75/396775b5-242b-9235-f3d9-0a6b6d011f04/075992585927.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1868,
@@ -51803,7 +52028,10 @@
   ],
   "appleID": "1137845938",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fc/ee/d4/fceed443-e060-3701-4466-65c0472ca700/652637501384.png/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1872,
@@ -51868,7 +52096,10 @@
   ],
   "appleID": "1589242414",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8c/a9/48/8ca94808-6ff9-85e4-48b3-7c76ddfa0fdd/744861037132.png/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1873,
@@ -52092,7 +52323,10 @@
   ],
   "appleID": "1356343547",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/48/36/f2/4836f27c-aa29-3f6a-4b8f-7c78ba6e946a/796441821723.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1877,
@@ -52145,7 +52379,10 @@
   ],
   "appleID": "1217977525",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b3/5e/0f/b35e0fbe-2370-fc48-0f0c-977525e93bf2/720841214601_Cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1878,
@@ -53226,7 +53463,10 @@
   ],
   "appleID": "730848986",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/86/b7/5d/86b75de5-5781-f9f6-6038-8a5d80f57f17/887158617966_Cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1895,
@@ -53759,7 +53999,10 @@
   ],
   "appleID": "257131744",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/20/96/39/2096390c-a094-aecb-1f54-e093d680b16c/652637061185.png/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1904,
@@ -53820,7 +54063,10 @@
   ],
   "appleID": "1675375084",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2c/3e/c9/2c3ec991-0f6e-bec3-7eff-750f50c5b3a6/cover.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1905,
@@ -54927,7 +55173,10 @@
   ],
   "appleID": "714204335",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cd/63/ea/cd63ea51-e1f3-04ae-4c9b-87807d92ee55/05099923723559.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1926,
@@ -54964,7 +55213,10 @@
   ],
   "appleID": "701395363",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/36/84/e8/3684e84e-5b87-f5d3-3e93-500c9807aefd/724385712951.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1927,
@@ -57460,7 +57712,10 @@
   ],
   "appleID": "905056226",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7d/11/0c/7d110c9d-6844-36be-75d9-126c792a10d1/859713069510_cover.tif/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1963,
@@ -58167,7 +58422,10 @@
   ],
   "appleID": "1443794694",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/67/80/ab/6780ab9f-6b3a-c9c2-f328-b77429c51449/00044006657424.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1974,
@@ -58630,7 +58888,10 @@
   ],
   "appleID": "255464394",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/de/73/f2/de73f26c-42b9-168c-e003-592f44b7857e/801390015120.png/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ]
  },
  {
   "id": 1981,
@@ -60864,5 +61125,3729 @@
   "appleID": "1435646598",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e5/ab/fa/e5abfa3f-2226-53d3-a180-1194c08a94b8/0724359476858.jpg/{w}x{h}bb.jpg",
   "tier": "c"
+ },
+ {
+  "id": 5000,
+  "artist": "Vince Guaraldi Trio",
+  "title": "A Charlie Brown Christmas",
+  "year": 1965,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "1650319526",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/69/09/b6/6909b604-c967-e6cf-6b9b-dba54e42a2f2/22CRGIM33543.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "O Tannenbaum",
+    "seconds": 310
+   },
+   {
+    "title": "What Child Is This",
+    "seconds": 144
+   },
+   {
+    "title": "My Little Drum",
+    "seconds": 192
+   },
+   {
+    "title": "Linus And Lucy",
+    "seconds": 186
+   },
+   {
+    "title": "Christmas Time Is Here (Instrumental)",
+    "seconds": 366
+   },
+   {
+    "title": "Christmas Time Is Here (Vocal)",
+    "seconds": 166
+   },
+   {
+    "title": "Skating",
+    "seconds": 146
+   },
+   {
+    "title": "Hark, The Herald Angels Sing",
+    "seconds": 115
+   },
+   {
+    "title": "Christmas Is Coming",
+    "seconds": 205
+   },
+   {
+    "title": "Für Elise",
+    "seconds": 65
+   },
+   {
+    "title": "The Christmas Song",
+    "seconds": 195
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5002,
+  "artist": "Kenny Burrell",
+  "title": "Have Yourself a Soulful Little Christmas",
+  "year": 1966,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "1444137392",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e9/0b/f5/e90bf5f2-a921-7b3c-5608-503d42c17f12/06UMGIM16928.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "The Little Drummer Boy",
+    "seconds": 212
+   },
+   {
+    "title": "Have Yourself a Merry Little Christmas",
+    "seconds": 202
+   },
+   {
+    "title": "My Favorite Things",
+    "seconds": 210
+   },
+   {
+    "title": "Away in a Manger",
+    "seconds": 182
+   },
+   {
+    "title": "Mary's Little Boy Chile",
+    "seconds": 149
+   },
+   {
+    "title": "White Christmas",
+    "seconds": 187
+   },
+   {
+    "title": "God Rest Ye, Merry Gentlemen",
+    "seconds": 228
+   },
+   {
+    "title": "The Christmas Song",
+    "seconds": 180
+   },
+   {
+    "title": "Children Go Where I Send Thee",
+    "seconds": 184
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 157
+   },
+   {
+    "title": "Twelve Days of Christmas",
+    "seconds": 133
+   },
+   {
+    "title": "Merry Christmas Baby",
+    "seconds": 203
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5003,
+  "artist": "Jimmy Smith",
+  "title": "Christmas Cookin'",
+  "year": 1964,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "1443159755",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f3/69/e2/f369e21f-a74a-1ec4-0534-3f6db2f1446d/06UMGIM10751.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "God Rest Ye Merry Gentlemen",
+    "seconds": 259
+   },
+   {
+    "title": "Jingle Bells",
+    "seconds": 192
+   },
+   {
+    "title": "We Three Kings (Of Orient Are)",
+    "seconds": 226
+   },
+   {
+    "title": "The Christmas Song",
+    "seconds": 273
+   },
+   {
+    "title": "White Christmas",
+    "seconds": 171
+   },
+   {
+    "title": "Santa Claus Is Coming To Town",
+    "seconds": 325
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 245
+   },
+   {
+    "title": "God Rest Ye Merry Gentlemen",
+    "seconds": 368
+   },
+   {
+    "title": "Baby, It's Cold Outside",
+    "seconds": 359
+   },
+   {
+    "title": "Greensleeves",
+    "seconds": 536
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5004,
+  "artist": "Oscar Peterson",
+  "title": "An Oscar Peterson Christmas",
+  "year": 1995,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "1660323817",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/14/bd/2a/14bd2a14-5fb6-a233-30c9-e1e65b622c57/22CRGIM35105.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "God Rest Ye Merry, Gentlemen",
+    "seconds": 206
+   },
+   {
+    "title": "What Child Is This?",
+    "seconds": 287
+   },
+   {
+    "title": "Let It Snow",
+    "seconds": 220
+   },
+   {
+    "title": "White Christmas",
+    "seconds": 233
+   },
+   {
+    "title": "Jingle Bells",
+    "seconds": 195
+   },
+   {
+    "title": "I'll Be Home For Christmas",
+    "seconds": 170
+   },
+   {
+    "title": "Santa Claus Is Coming To Town",
+    "seconds": 209
+   },
+   {
+    "title": "O Little Town Of Bethlehem",
+    "seconds": 196
+   },
+   {
+    "title": "Christmas Waltz",
+    "seconds": 412
+   },
+   {
+    "title": "Have Yourself A Merry Little Christmas",
+    "seconds": 236
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 188
+   },
+   {
+    "title": "Winter Wonderland",
+    "seconds": 247
+   },
+   {
+    "title": "Away In A Manger",
+    "seconds": 214
+   },
+   {
+    "title": "O Christmas Tree",
+    "seconds": 138
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5005,
+  "artist": "Duke Pearson",
+  "title": "Merry Ole Soul",
+  "year": 1969,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "1443872276",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c8/dd/bf/c8ddbf20-0f95-c6e8-5750-56033befa5d5/00602547864772.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Sleigh Ride",
+    "seconds": 386
+   },
+   {
+    "title": "Little Drummer Boy",
+    "seconds": 343
+   },
+   {
+    "title": "Have Yourself a Merry Little Christmas",
+    "seconds": 122
+   },
+   {
+    "title": "Jingle Bells",
+    "seconds": 312
+   },
+   {
+    "title": "Santa Claus Is Coming To Town",
+    "seconds": 249
+   },
+   {
+    "title": "Go Tell It On the Mountain",
+    "seconds": 227
+   },
+   {
+    "title": "Wassail Song",
+    "seconds": 184
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 256
+   },
+   {
+    "title": "O Little Town of Bethlehem",
+    "seconds": 77
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5006,
+  "artist": "Ramsey Lewis Trio",
+  "title": "Sound of Christmas",
+  "year": 1961,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "1443828069",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f6/5b/d6/f65bd650-6232-9490-b1fa-494422bde6da/06UMGIM16093.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Merry Christmas Baby",
+    "seconds": 242
+   },
+   {
+    "title": "Winter Wonderland",
+    "seconds": 128
+   },
+   {
+    "title": "Santa Claus Is Coming to Town",
+    "seconds": 143
+   },
+   {
+    "title": "Christmas Blues",
+    "seconds": 168
+   },
+   {
+    "title": "Here Comes Santa Claus",
+    "seconds": 159
+   },
+   {
+    "title": "The Sound of Christmas",
+    "seconds": 140
+   },
+   {
+    "title": "The Christmas Song",
+    "seconds": 196
+   },
+   {
+    "title": "God Rest Ye Merry Gentlemen",
+    "seconds": 197
+   },
+   {
+    "title": "Sleigh Ride",
+    "seconds": 176
+   },
+   {
+    "title": "What Are You Doing New Year's Eve?",
+    "seconds": 208
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5007,
+  "artist": "Ramsey Lewis Trio",
+  "title": "More Sounds of Christmas",
+  "year": 1964,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "1474722812",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/22/b2/07/22b207dc-a8fa-0d14-c5be-f214d5c5160d/19UMGIM65755.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Snowbound",
+    "seconds": 220
+   },
+   {
+    "title": "Twelve Days of Christmas",
+    "seconds": 145
+   },
+   {
+    "title": "Egg Nog",
+    "seconds": 210
+   },
+   {
+    "title": "Rudolph the Red-Nosed Reindeer",
+    "seconds": 151
+   },
+   {
+    "title": "Jingle Bells",
+    "seconds": 153
+   },
+   {
+    "title": "Plum Puddin'",
+    "seconds": 171
+   },
+   {
+    "title": "Snowfall",
+    "seconds": 130
+   },
+   {
+    "title": "We Three Kings",
+    "seconds": 242
+   },
+   {
+    "title": "White Christmas",
+    "seconds": 263
+   },
+   {
+    "title": "The Little Drummer Boy",
+    "seconds": 146
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5008,
+  "artist": "Nat King Cole",
+  "title": "The Christmas Song",
+  "year": 1960,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "6833710052",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/db/2d/24/db2d24f9-f4d0-5a16-aed7-f01e871a0e38/18UMGIM52342.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "The Christmas Song (Merry Christmas To You)",
+    "seconds": 192
+   },
+   {
+    "title": "Deck The Hall",
+    "seconds": 69
+   },
+   {
+    "title": "Adeste Fideles",
+    "seconds": 148
+   },
+   {
+    "title": "O Tannenbaum",
+    "seconds": 180
+   },
+   {
+    "title": "O Little Town Of Bethlehem",
+    "seconds": 139
+   },
+   {
+    "title": "I Saw Three Ships",
+    "seconds": 88
+   },
+   {
+    "title": "O Holy Night",
+    "seconds": 176
+   },
+   {
+    "title": "Hark! The Herald Angels Sing",
+    "seconds": 109
+   },
+   {
+    "title": "A Cradle In Bethlehem",
+    "seconds": 205
+   },
+   {
+    "title": "Away In A Manger",
+    "seconds": 120
+   },
+   {
+    "title": "Joy To The World",
+    "seconds": 85
+   },
+   {
+    "title": "The First Noel",
+    "seconds": 117
+   },
+   {
+    "title": "Caroling, Caroling",
+    "seconds": 122
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 131
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5009,
+  "artist": "Louis Armstrong",
+  "title": "Louis Wishes You a Cool Yule",
+  "year": 2022,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "1644157235",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2a/af/6d/2aaf6db6-1757-9599-97c1-8b0708980d48/22UM1IM00901.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Cool Yule (feat. The Commanders)",
+    "seconds": 177
+   },
+   {
+    "title": "Winter Wonderland (Single Version)",
+    "seconds": 181
+   },
+   {
+    "title": "I've Got My Love To Keep Me Warm",
+    "seconds": 191
+   },
+   {
+    "title": "'Zat You, Santa Claus? (Single Version)",
+    "seconds": 169
+   },
+   {
+    "title": "Christmas In New Orleans",
+    "seconds": 175
+   },
+   {
+    "title": "White Christmas (Single Version)",
+    "seconds": 160
+   },
+   {
+    "title": "Christmas Night In Harlem (Single Version)",
+    "seconds": 160
+   },
+   {
+    "title": "Baby It's Cold Outside",
+    "seconds": 161
+   },
+   {
+    "title": "Moments To Remember",
+    "seconds": 188
+   },
+   {
+    "title": "What A Wonderful World",
+    "seconds": 139
+   },
+   {
+    "title": "A Visit from St. Nicholas",
+    "seconds": 381
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5010,
+  "artist": "Wynton Marsalis",
+  "title": "Crescent City Christmas Card",
+  "year": 1989,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "192789708",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e1/f7/43/e1f74357-4f9f-8eb7-f2ce-f043d0d8aae6/dj.nzkhjgbd.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Carol Of The Bells",
+    "seconds": 293
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 283
+   },
+   {
+    "title": "Hark! The Herald Angels Sing",
+    "seconds": 186
+   },
+   {
+    "title": "Little Drummer Boy",
+    "seconds": 328
+   },
+   {
+    "title": "We Three Kings",
+    "seconds": 321
+   },
+   {
+    "title": "Oh Tannenbaum",
+    "seconds": 96
+   },
+   {
+    "title": "Sleigh Ride",
+    "seconds": 267
+   },
+   {
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "seconds": 258
+   },
+   {
+    "title": "God Rest Ye Merry Gentlemen",
+    "seconds": 343
+   },
+   {
+    "title": "Winter Wonderland",
+    "seconds": 173
+   },
+   {
+    "title": "Jingle Bells",
+    "seconds": 201
+   },
+   {
+    "title": "O Come All Ye Faithful",
+    "seconds": 96
+   },
+   {
+    "title": "'Twas The Night Before Christmas",
+    "seconds": 488
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5011,
+  "artist": "Diana Krall",
+  "title": "Christmas Songs",
+  "year": 2005,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "1440812728",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0e/be/7e/0ebe7ed7-c556-09dd-5a01-3f242d89ca39/14UMGIM42658.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Jingle Bells (feat. The Clayton-Hamilton Jazz Orchestra)",
+    "seconds": 206
+   },
+   {
+    "title": "Let It Snow",
+    "seconds": 241
+   },
+   {
+    "title": "The Christmas Song",
+    "seconds": 264
+   },
+   {
+    "title": "Winter Wonderland (feat. The Clayton-Hamilton Jazz Orchestra)",
+    "seconds": 195
+   },
+   {
+    "title": "I'll Be Home For Christmas (feat. The Clayton-Hamilton Jazz Orchestra)",
+    "seconds": 187
+   },
+   {
+    "title": "Christmas Time Is Here",
+    "seconds": 215
+   },
+   {
+    "title": "Santa Claus Is Coming To Town (feat. The Clayton-Hamilton Jazz Orchestra)",
+    "seconds": 174
+   },
+   {
+    "title": "Have Yourself a Merry Little Christmas",
+    "seconds": 260
+   },
+   {
+    "title": "White Christmas",
+    "seconds": 272
+   },
+   {
+    "title": "What Are You Doing New Year's Eve?",
+    "seconds": 250
+   },
+   {
+    "title": "Sleigh Ride",
+    "seconds": 207
+   },
+   {
+    "title": "Count Your Blessings Instead of Sheep",
+    "seconds": 222
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5012,
+  "artist": "Tony Bennett",
+  "title": "Snowfall",
+  "year": 1968,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "1580485327",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b7/97/9d/b7979d27-9596-093c-3b3d-c1f35b6def8d/886449482290.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Snowfall",
+    "seconds": 168
+   },
+   {
+    "title": "My Favourite Things",
+    "seconds": 197
+   },
+   {
+    "title": "The Christmas Song (Chestnuts Roasting on an Open Fire)",
+    "seconds": 157
+   },
+   {
+    "title": "Santa Claus Is Comin' To Town",
+    "seconds": 158
+   },
+   {
+    "title": "Medley: We Wish You A Merry Christmas / Silent Night / O Come All You Faithful / Jingle Bells / Where Is Love?",
+    "seconds": 348
+   },
+   {
+    "title": "Christmasland",
+    "seconds": 143
+   },
+   {
+    "title": "Medley: I Love The Winter Weather / I've Got My Love To Keep Me Warm",
+    "seconds": 131
+   },
+   {
+    "title": "White Christmas",
+    "seconds": 125
+   },
+   {
+    "title": "Winter Wonderland",
+    "seconds": 133
+   },
+   {
+    "title": "Have Yourself A Merry Little Christmas",
+    "seconds": 182
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5013,
+  "artist": "Bobby Timmons",
+  "title": "Holiday Soul",
+  "year": 1964,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "1443227005",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/36/df/77/36df7783-5a6d-e73e-57fb-287c7c0ebe84/00888072373853.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Deck the Halls",
+    "seconds": 192
+   },
+   {
+    "title": "White Christmas",
+    "seconds": 426
+   },
+   {
+    "title": "The Christmas Song",
+    "seconds": 320
+   },
+   {
+    "title": "Auld Lang Syne",
+    "seconds": 280
+   },
+   {
+    "title": "Santa Claus Is Coming to Town",
+    "seconds": 389
+   },
+   {
+    "title": "Winter Wonderland",
+    "seconds": 336
+   },
+   {
+    "title": "We Three Kings",
+    "seconds": 306
+   },
+   {
+    "title": "You're All I Want for Christmas",
+    "seconds": 292
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5014,
+  "artist": "Don Patterson",
+  "title": "Holiday Soul",
+  "year": 1964,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "1443110628",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/88/2f/d3/882fd3d7-2438-297f-aaca-d55a1b75e1e2/00888072373822.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Rudolph the Red-Nosed Reindeer",
+    "seconds": 195
+   },
+   {
+    "title": "What Are You Doing New Year's Eve?",
+    "seconds": 338
+   },
+   {
+    "title": "You're All I Want for Christmas",
+    "seconds": 182
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 177
+   },
+   {
+    "title": "O Holy Night",
+    "seconds": 194
+   },
+   {
+    "title": "Santa Claus Is Coming to Town",
+    "seconds": 335
+   },
+   {
+    "title": "Merry Christmas Baby",
+    "seconds": 366
+   },
+   {
+    "title": "Jingle Bells",
+    "seconds": 522
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5016,
+  "artist": "Dave Brubeck",
+  "title": "A Dave Brubeck Christmas",
+  "year": 1996,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "1667032083",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e2/66/e0/e266e049-37e2-1acc-dd7c-caa004f359f8/22CRGIM35845.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "\"Homecoming\" Jingle Bells",
+    "seconds": 200
+   },
+   {
+    "title": "Santa Claus Is Coming To Town",
+    "seconds": 218
+   },
+   {
+    "title": "Joy To The World",
+    "seconds": 173
+   },
+   {
+    "title": "Away In A Manger",
+    "seconds": 303
+   },
+   {
+    "title": "Winter Wonderland",
+    "seconds": 259
+   },
+   {
+    "title": "O Little Town Of Bethlehem",
+    "seconds": 334
+   },
+   {
+    "title": "What Child Is This? (Greensleeves)",
+    "seconds": 207
+   },
+   {
+    "title": "To Us Is Given",
+    "seconds": 212
+   },
+   {
+    "title": "O Tannenbaum",
+    "seconds": 218
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 293
+   },
+   {
+    "title": "Cantos Para Pedir Las Posadas",
+    "seconds": 239
+   },
+   {
+    "title": "Run, Run, Run To Bethlehem",
+    "seconds": 228
+   },
+   {
+    "title": "\"Farewell\" Jingle Bells",
+    "seconds": 179
+   },
+   {
+    "title": "The Christmas Song",
+    "seconds": 268
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5017,
+  "artist": "Stan Kenton",
+  "title": "A Merry Christmas!",
+  "year": 1961,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "1542322316",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4f/c2/3f/4fc23fa7-8bd9-68e3-068d-7fa64c48b9fd/13UABIM08706.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "O Tannenbaum (Remastered)",
+    "seconds": 118
+   },
+   {
+    "title": "The Holly And The Ivy (Remastered)",
+    "seconds": 112
+   },
+   {
+    "title": "We Three Kings Of Orient Are (Remastered 2003)",
+    "seconds": 134
+   },
+   {
+    "title": "Good King Wenceslas (Remastered)",
+    "seconds": 106
+   },
+   {
+    "title": "The Twelve Days Of Christmas (Remastered)",
+    "seconds": 247
+   },
+   {
+    "title": "Once In Royal David's City (Remastered)",
+    "seconds": 125
+   },
+   {
+    "title": "God Rest Ye Merry Gentlemen (Remastered)",
+    "seconds": 106
+   },
+   {
+    "title": "O Come, All Ye Faithful (Remastered)",
+    "seconds": 197
+   },
+   {
+    "title": "Angels We Have Heard On High (Remastered)",
+    "seconds": 132
+   },
+   {
+    "title": "O Holy Night (Remastered)",
+    "seconds": 130
+   },
+   {
+    "title": "Christmas Medley (Remastered)",
+    "seconds": 504
+   },
+   {
+    "title": "What Is Santa Claus? (Remastered)",
+    "seconds": 152
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5018,
+  "artist": "Count Basie Orchestra",
+  "title": "A Very Swingin' Basie Christmas!",
+  "year": 2015,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "1442968275",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/89/a2/2e/89a22eeb-9e65-602a-6a65-b57ba7cc7c66/00888072384521.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Jingle Bells",
+    "seconds": 157
+   },
+   {
+    "title": "Let It Snow (feat. Ellis Marsalis)",
+    "seconds": 357
+   },
+   {
+    "title": "It’s the Holiday Season (feat. Johnny Mathis)",
+    "seconds": 243
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 205
+   },
+   {
+    "title": "Good “Swing” Wenceslas",
+    "seconds": 216
+   },
+   {
+    "title": "The Christmas Song (feat. Ledisi)",
+    "seconds": 223
+   },
+   {
+    "title": "Little Drummer Boy",
+    "seconds": 291
+   },
+   {
+    "title": "Sleigh Ride",
+    "seconds": 231
+   },
+   {
+    "title": "Have Yourself a Merry Little Christmas (feat. Carmen Bradford)",
+    "seconds": 305
+   },
+   {
+    "title": "Winter Wonderland",
+    "seconds": 190
+   },
+   {
+    "title": "I’ll Be Home for Christmas (feat. Ellis Marsalis & Plas Johnson)",
+    "seconds": 272
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5019,
+  "artist": "Carla Bley",
+  "title": "Carla's Christmas Carols",
+  "year": 2009,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "1444098017",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d3/60/51/d36051bb-fac0-dbca-e65b-43e8a44d1136/00602527124131.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "O Tannenbaum",
+    "seconds": 148
+   },
+   {
+    "title": "Away In a Manger",
+    "seconds": 352
+   },
+   {
+    "title": "The Christmas Song",
+    "seconds": 316
+   },
+   {
+    "title": "Ring Christmas Bells",
+    "seconds": 348
+   },
+   {
+    "title": "God Rest Ye Merry Gentlemen, Pt. 1",
+    "seconds": 287
+   },
+   {
+    "title": "God Rest Ye Merry Gentlemen, Pt. 2",
+    "seconds": 318
+   },
+   {
+    "title": "It Came Upon a Midnight Clear",
+    "seconds": 293
+   },
+   {
+    "title": "Hell's Bells",
+    "seconds": 314
+   },
+   {
+    "title": "Jesus Maria",
+    "seconds": 508
+   },
+   {
+    "title": "Jingle Bells",
+    "seconds": 185
+   },
+   {
+    "title": "O Holy Night",
+    "seconds": 449
+   },
+   {
+    "title": "Joy to the World",
+    "seconds": 98
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5021,
+  "artist": "Frank Sinatra",
+  "title": "A Jolly Christmas from Frank Sinatra",
+  "year": 1957,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "1440862061",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b2/dd/ff/b2ddffc3-a222-6046-e40b-ddc154c9020b/13UAAIM05202.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Jingle Bells",
+    "seconds": 119
+   },
+   {
+    "title": "The Christmas Song (Merry Christmas To You)",
+    "seconds": 208
+   },
+   {
+    "title": "Mistletoe and Holly",
+    "seconds": 137
+   },
+   {
+    "title": "I'll Be Home for Christmas (If Only In My Dreams)",
+    "seconds": 189
+   },
+   {
+    "title": "The Christmas Waltz",
+    "seconds": 181
+   },
+   {
+    "title": "Have Yourself a Merry Little Christmas",
+    "seconds": 206
+   },
+   {
+    "title": "The First Noël",
+    "seconds": 162
+   },
+   {
+    "title": "Hark! The Herald Angels Sing",
+    "seconds": 141
+   },
+   {
+    "title": "O Little Town of Bethlehem",
+    "seconds": 124
+   },
+   {
+    "title": "Adeste Fideles",
+    "seconds": 151
+   },
+   {
+    "title": "It Came Upon a Midnight Clear",
+    "seconds": 170
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 146
+   },
+   {
+    "title": "White Christmas",
+    "seconds": 155
+   },
+   {
+    "title": "The Christmas Waltz",
+    "seconds": 180
+   },
+   {
+    "title": "Christmas Seals Public Service Announcement (Bonus Track)",
+    "seconds": 28
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5022,
+  "artist": "Dean Martin",
+  "title": "A Winter Romance",
+  "year": 1959,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "724322340",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/6f/84/a56f8452-ab01-07c7-b395-29af364caa06/13UACIM76530.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "A Winter Romance",
+    "seconds": 180
+   },
+   {
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "seconds": 117
+   },
+   {
+    "title": "The Things We Did Last Summer",
+    "seconds": 220
+   },
+   {
+    "title": "I've Got My Love to Keep Me Warm",
+    "seconds": 163
+   },
+   {
+    "title": "June In January",
+    "seconds": 168
+   },
+   {
+    "title": "Canadian Sunset",
+    "seconds": 196
+   },
+   {
+    "title": "Winter Wonderland",
+    "seconds": 114
+   },
+   {
+    "title": "Out In the Cold Again",
+    "seconds": 217
+   },
+   {
+    "title": "Baby, It's Cold Outside",
+    "seconds": 144
+   },
+   {
+    "title": "Rudolph the Red-Nosed Reindeer",
+    "seconds": 136
+   },
+   {
+    "title": "White Christmas",
+    "seconds": 150
+   },
+   {
+    "title": "It Won't Cool Off",
+    "seconds": 147
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5023,
+  "artist": "Peggy Lee",
+  "title": "Christmas Carousel",
+  "year": 1960,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "715884649",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3e/3a/93/3e3a93ae-00ea-9783-ed72-6a3b2be35da8/14ULAIM00909.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "I Like a Sleighride (Jingle Bells)",
+    "seconds": 125
+   },
+   {
+    "title": "The Christmas Song (Merry Christmas to You)",
+    "seconds": 151
+   },
+   {
+    "title": "Don't Forget to Feed the Reindeer",
+    "seconds": 168
+   },
+   {
+    "title": "The Star Carol",
+    "seconds": 162
+   },
+   {
+    "title": "The Christmas List",
+    "seconds": 160
+   },
+   {
+    "title": "Christmas Carousel",
+    "seconds": 143
+   },
+   {
+    "title": "Santa Claus Is Comin' to Town",
+    "seconds": 138
+   },
+   {
+    "title": "The Christmas Waltz",
+    "seconds": 173
+   },
+   {
+    "title": "The Christmas Riddle",
+    "seconds": 200
+   },
+   {
+    "title": "The Tree",
+    "seconds": 104
+   },
+   {
+    "title": "Deck the Halls",
+    "seconds": 130
+   },
+   {
+    "title": "White Christmas",
+    "seconds": 129
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5024,
+  "artist": "June Christy",
+  "title": "This Time of Year",
+  "year": 1961,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "715993542",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ef/d3/a1/efd3a1ff-04db-5b6f-eab8-e8948d50c885/05099945678950.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Christmas Heart",
+    "seconds": 178
+   },
+   {
+    "title": "Ring a Merry Bell",
+    "seconds": 185
+   },
+   {
+    "title": "Hang Them On the Tree",
+    "seconds": 141
+   },
+   {
+    "title": "The Little Star",
+    "seconds": 189
+   },
+   {
+    "title": "The Merriest",
+    "seconds": 130
+   },
+   {
+    "title": "This Time of Year",
+    "seconds": 214
+   },
+   {
+    "title": "Seven Shades of Snow",
+    "seconds": 212
+   },
+   {
+    "title": "Sorry to See You Go",
+    "seconds": 144
+   },
+   {
+    "title": "The Magic Gift",
+    "seconds": 206
+   },
+   {
+    "title": "Winter's Got Spring Up It's Sleeve",
+    "seconds": 156
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5025,
+  "artist": "Norah Jones",
+  "title": "I Dream of Christmas",
+  "year": 2021,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "1586254158",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/83/7d/d5/837dd55c-ce96-ca4e-ae81-32e17881505e/21UMGIM83122.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Christmas Calling (Jolly Jones)",
+    "seconds": 200
+   },
+   {
+    "title": "Christmas Don't Be Late",
+    "seconds": 160
+   },
+   {
+    "title": "Christmas Glow",
+    "seconds": 165
+   },
+   {
+    "title": "White Christmas",
+    "seconds": 185
+   },
+   {
+    "title": "Christmastime",
+    "seconds": 240
+   },
+   {
+    "title": "Blue Christmas",
+    "seconds": 205
+   },
+   {
+    "title": "It's Only Christmas Once a Year",
+    "seconds": 124
+   },
+   {
+    "title": "You're Not Alone",
+    "seconds": 232
+   },
+   {
+    "title": "Winter Wonderland",
+    "seconds": 213
+   },
+   {
+    "title": "A Holiday with You",
+    "seconds": 160
+   },
+   {
+    "title": "Run Rudolph Run",
+    "seconds": 192
+   },
+   {
+    "title": "Christmas Time Is Here",
+    "seconds": 225
+   },
+   {
+    "title": "What Are You Doing New Year's Eve?",
+    "seconds": 244
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5026,
+  "artist": "Various Artists",
+  "title": "A Christmas Gift for You from Phil Spector",
+  "year": 1963,
+  "genre": "Soul",
+  "note": "",
+  "appleID": "336036941",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "White Christmas",
+    "seconds": 177
+   },
+   {
+    "title": "Frosty the Snowman",
+    "seconds": 141
+   },
+   {
+    "title": "The Bells of St. Mary",
+    "seconds": 179
+   },
+   {
+    "title": "Santa Claus Is Coming to Town",
+    "seconds": 208
+   },
+   {
+    "title": "Sleigh Ride",
+    "seconds": 186
+   },
+   {
+    "title": "A Marshmallow World",
+    "seconds": 146
+   },
+   {
+    "title": "I Saw Mommy Kissing Santa Claus",
+    "seconds": 161
+   },
+   {
+    "title": "Rudolph the Red-Nosed Reindeer",
+    "seconds": 155
+   },
+   {
+    "title": "Winter Wonderland",
+    "seconds": 150
+   },
+   {
+    "title": "Parade Of The Wooden Soldiers",
+    "seconds": 179
+   },
+   {
+    "title": "Christmas (Baby Please Come Home)",
+    "seconds": 170
+   },
+   {
+    "title": "Here Comes Santa Claus",
+    "seconds": 128
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 129
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5027,
+  "artist": "Jackson 5",
+  "title": "Jackson 5 Christmas Album",
+  "year": 1970,
+  "genre": "Soul",
+  "note": "",
+  "appleID": "1452949481",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/89/c0/56/89c05699-ce9c-05f0-bda9-fcb090e27075/19UMGIM10617.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Have Yourself A Merry Little Christmas",
+    "seconds": 322
+   },
+   {
+    "title": "Santa Claus Is Coming To Town",
+    "seconds": 148
+   },
+   {
+    "title": "The Christmas Song",
+    "seconds": 176
+   },
+   {
+    "title": "Up On The House Top",
+    "seconds": 200
+   },
+   {
+    "title": "Frosty The Snowman",
+    "seconds": 162
+   },
+   {
+    "title": "Little Drummer Boy",
+    "seconds": 199
+   },
+   {
+    "title": "Rudolph The Red-Nosed Reindeer",
+    "seconds": 157
+   },
+   {
+    "title": "Christmas Won't Be The Same This Year",
+    "seconds": 154
+   },
+   {
+    "title": "Give Love On Christmas Day",
+    "seconds": 188
+   },
+   {
+    "title": "Someday At Christmas",
+    "seconds": 168
+   },
+   {
+    "title": "I Saw Mommy Kissing Santa Claus",
+    "seconds": 182
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5028,
+  "artist": "Stevie Wonder",
+  "title": "Someday at Christmas",
+  "year": 1967,
+  "genre": "Soul",
+  "note": "",
+  "appleID": "1749926249",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Someday At Christmas",
+    "seconds": 171
+   },
+   {
+    "title": "Silver Bells",
+    "seconds": 145
+   },
+   {
+    "title": "Ave Maria",
+    "seconds": 238
+   },
+   {
+    "title": "The Little Drummer Boy",
+    "seconds": 188
+   },
+   {
+    "title": "One Little Christmas Tree",
+    "seconds": 169
+   },
+   {
+    "title": "The Day That Love Began",
+    "seconds": 218
+   },
+   {
+    "title": "The Christmas Song",
+    "seconds": 189
+   },
+   {
+    "title": "Bedtime For Toys",
+    "seconds": 211
+   },
+   {
+    "title": "Christmastime",
+    "seconds": 154
+   },
+   {
+    "title": "Twinkle Twinkle Little Me",
+    "seconds": 196
+   },
+   {
+    "title": "A Warm Little Home On A Hill",
+    "seconds": 208
+   },
+   {
+    "title": "What Christmas Means To Me",
+    "seconds": 151
+   },
+   {
+    "title": "The Miracles Of Christmas (Bonus Track)",
+    "seconds": 146
+   },
+   {
+    "title": "Everyone's A Kid At Christmas (Bonus Track)",
+    "seconds": 172
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5029,
+  "artist": "The Supremes",
+  "title": "Merry Christmas",
+  "year": 1965,
+  "genre": "Soul",
+  "note": "",
+  "appleID": "1469616514",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b4/86/2a/b4862a4b-dca3-e2ea-449f-b90ab1d0bd87/06UMGIM07591.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "White Christmas",
+    "seconds": 236
+   },
+   {
+    "title": "Silver Bells (Stereo)",
+    "seconds": 182
+   },
+   {
+    "title": "Born of Mary",
+    "seconds": 171
+   },
+   {
+    "title": "Children's Christmas Song",
+    "seconds": 173
+   },
+   {
+    "title": "The Little Drummer Boy",
+    "seconds": 191
+   },
+   {
+    "title": "My Christmas Tree",
+    "seconds": 194
+   },
+   {
+    "title": "Rudolph the Red-Nosed Reindeer",
+    "seconds": 164
+   },
+   {
+    "title": "Santa Claus Is Coming To Town",
+    "seconds": 164
+   },
+   {
+    "title": "My Favorite Things (Stereo)",
+    "seconds": 172
+   },
+   {
+    "title": "Twinkle Twinkle Little Me",
+    "seconds": 186
+   },
+   {
+    "title": "Little Bright Star",
+    "seconds": 149
+   },
+   {
+    "title": "Joy To the World",
+    "seconds": 129
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5030,
+  "artist": "The Temptations",
+  "title": "Give Love at Christmas",
+  "year": 1980,
+  "genre": "Soul",
+  "note": "",
+  "appleID": "1440862973",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d2/6c/61/d26c61db-b9b1-0d5e-fc6d-bef989e4c9d6/13UAEIM14951.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Give Love On Christmas Day",
+    "seconds": 219
+   },
+   {
+    "title": "The Christmas Song",
+    "seconds": 313
+   },
+   {
+    "title": "Love Comes With Christmas",
+    "seconds": 228
+   },
+   {
+    "title": "The Little Drummer Boy",
+    "seconds": 256
+   },
+   {
+    "title": "This Christmas",
+    "seconds": 267
+   },
+   {
+    "title": "Everything For Christmas",
+    "seconds": 256
+   },
+   {
+    "title": "Christmas Everyday",
+    "seconds": 177
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 366
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5031,
+  "artist": "The Temptations",
+  "title": "The Temptations Christmas Card",
+  "year": 1970,
+  "genre": "Soul",
+  "note": "",
+  "appleID": "1443107636",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/13/75/42/137542f3-16ed-b91f-1ef5-4fc2d48f6046/13UAEIM13806.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Rudolph the Red-Nosed Reindeer",
+    "seconds": 180
+   },
+   {
+    "title": "My Christmas Tree",
+    "seconds": 200
+   },
+   {
+    "title": "Santa Claus Is Comin' to Town",
+    "seconds": 205
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 145
+   },
+   {
+    "title": "Someday At Christmas",
+    "seconds": 207
+   },
+   {
+    "title": "White Christmas",
+    "seconds": 267
+   },
+   {
+    "title": "Let It Snow",
+    "seconds": 216
+   },
+   {
+    "title": "Silver Bells",
+    "seconds": 134
+   },
+   {
+    "title": "The Christmas Song",
+    "seconds": 214
+   },
+   {
+    "title": "The Little Drummer Boy",
+    "seconds": 204
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5032,
+  "artist": "Smokey Robinson & The Miracles",
+  "title": "Christmas with the Miracles",
+  "year": 1963,
+  "genre": "Soul",
+  "note": "",
+  "appleID": "1444107060",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5d/98/fb/5d98fb4d-8d75-5400-941c-7ae1d5de2480/13UMGIM00704.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Santa Claus Is Coming To Town",
+    "seconds": 112
+   },
+   {
+    "title": "Let It Snow",
+    "seconds": 100
+   },
+   {
+    "title": "Winter Wonderland",
+    "seconds": 138
+   },
+   {
+    "title": "Christmas Every Day",
+    "seconds": 147
+   },
+   {
+    "title": "I'll Be Home For Christmas",
+    "seconds": 145
+   },
+   {
+    "title": "The Christmas Song",
+    "seconds": 158
+   },
+   {
+    "title": "White Christmas",
+    "seconds": 185
+   },
+   {
+    "title": "Silver Bells",
+    "seconds": 121
+   },
+   {
+    "title": "Noel",
+    "seconds": 149
+   },
+   {
+    "title": "O Holy Night",
+    "seconds": 131
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5033,
+  "artist": "James Brown",
+  "title": "A Soulful Christmas",
+  "year": 1968,
+  "genre": "Soul",
+  "note": "",
+  "appleID": "1469585947",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f8/64/86/f86486af-0307-ceb7-1071-06dca0bfec47/13UAEIM14935.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Santa Claus Go Straight to the Ghetto",
+    "seconds": 183
+   },
+   {
+    "title": "Santa Claus, Santa Claus",
+    "seconds": 245
+   },
+   {
+    "title": "Believers Shall Enjoy (Non Believers Shall Suffer)",
+    "seconds": 137
+   },
+   {
+    "title": "Soulful Christmas",
+    "seconds": 189
+   },
+   {
+    "title": "Tit for Tat (Ain't No Taking Back)",
+    "seconds": 187
+   },
+   {
+    "title": "Christmas Is Coming",
+    "seconds": 160
+   },
+   {
+    "title": "Say It Loud (I'm Black and I'm Proud), Pts. 1 & 2",
+    "seconds": 288
+   },
+   {
+    "title": "In the Middle, Pt. 1",
+    "seconds": 164
+   },
+   {
+    "title": "Let's Unite the Whole World At Christmas",
+    "seconds": 165
+   },
+   {
+    "title": "You Know It",
+    "seconds": 143
+   },
+   {
+    "title": "Santa Claus Gave Me a Brand New Start",
+    "seconds": 229
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5034,
+  "artist": "Aretha Franklin",
+  "title": "This Christmas",
+  "year": 2008,
+  "genre": "Soul",
+  "note": "",
+  "appleID": "1556697463",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/07/a6/fc/07a6fc52-74e9-3724-312a-1b95155d40fc/21UMGIM16484.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Angels We Have Heard On High",
+    "seconds": 326
+   },
+   {
+    "title": "This Christmas",
+    "seconds": 323
+   },
+   {
+    "title": "My Grown-Up Christmas List",
+    "seconds": 315
+   },
+   {
+    "title": "The Lord Will Make A Way",
+    "seconds": 343
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 306
+   },
+   {
+    "title": "Ave Maria",
+    "seconds": 297
+   },
+   {
+    "title": "Christmas Ain't Christmas (Without The One You Love)",
+    "seconds": 233
+   },
+   {
+    "title": "14 Angels",
+    "seconds": 128
+   },
+   {
+    "title": "One Night With The King",
+    "seconds": 369
+   },
+   {
+    "title": "Hark! The Hearald Angels Sing",
+    "seconds": 324
+   },
+   {
+    "title": "'Twas The Night Before Christmas",
+    "seconds": 112
+   },
+   {
+    "title": "Silent Night (Solo Piano Version)",
+    "seconds": 230
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5035,
+  "artist": "Booker T. & the M.G.'s",
+  "title": "In the Christmas Spirit",
+  "year": 1966,
+  "genre": "Soul",
+  "note": "",
+  "appleID": "36400299",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2004/m12/d08/h22/s06.pcxtxjck.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Jingle Bells",
+    "seconds": 159
+   },
+   {
+    "title": "Santa Claus Is Coming to Town",
+    "seconds": 156
+   },
+   {
+    "title": "Winter Wonderland (LP Version)",
+    "seconds": 126
+   },
+   {
+    "title": "White Christmas",
+    "seconds": 185
+   },
+   {
+    "title": "The Christmas Song",
+    "seconds": 201
+   },
+   {
+    "title": "Silver Bells (LP Version)",
+    "seconds": 153
+   },
+   {
+    "title": "Merry Christmas Baby",
+    "seconds": 197
+   },
+   {
+    "title": "Blue Christmas",
+    "seconds": 193
+   },
+   {
+    "title": "Sweet Little Jesus Boy",
+    "seconds": 172
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 206
+   },
+   {
+    "title": "We Three Kings",
+    "seconds": 157
+   },
+   {
+    "title": "We Wish You a Merry Christmas",
+    "seconds": 144
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5036,
+  "artist": "Sharon Jones & The Dap-Kings",
+  "title": "It's a Holiday Soul Party",
+  "year": 2015,
+  "genre": "Soul",
+  "note": "",
+  "appleID": "1485052420",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4b/6a/b4/4b6ab414-4af9-3b21-ec3d-41bbec6a790f/889845404378.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "8 Days (Of Hanukkah)",
+    "seconds": 223
+   },
+   {
+    "title": "Ain't No Chimneys In the Projects",
+    "seconds": 143
+   },
+   {
+    "title": "White Christmas",
+    "seconds": 138
+   },
+   {
+    "title": "Just Another Christmas Song (This Time I'll Sing Along)",
+    "seconds": 189
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 256
+   },
+   {
+    "title": "Big Bulbs (feat. Saun & Starr)",
+    "seconds": 177
+   },
+   {
+    "title": "Please Come Home for Christmas",
+    "seconds": 179
+   },
+   {
+    "title": "Funky Little Drummer Boy",
+    "seconds": 199
+   },
+   {
+    "title": "Silver Bells",
+    "seconds": 199
+   },
+   {
+    "title": "World of Love",
+    "seconds": 199
+   },
+   {
+    "title": "God Rest Ye Merry Gents",
+    "seconds": 137
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5037,
+  "artist": "Charles Brown",
+  "title": "Cool Christmas Blues",
+  "year": 1994,
+  "genre": "Soul",
+  "note": "",
+  "appleID": "1468204908",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4e/c5/28/4ec528cf-07f9-12bf-bb36-f84a4e3a588c/19CRGIM10901.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Merry Christmas Baby (1994 Re-Recorded Version)",
+    "seconds": 288
+   },
+   {
+    "title": "Santa's Blues (1994 Re-Recorded Version)",
+    "seconds": 205
+   },
+   {
+    "title": "Blue Holiday (1994 Re-Recorded Version)",
+    "seconds": 275
+   },
+   {
+    "title": "Silent Night (1994 Re-Recorded Version)",
+    "seconds": 295
+   },
+   {
+    "title": "Christmas Comes But Once A Year (1994 Re-Recorded Version)",
+    "seconds": 259
+   },
+   {
+    "title": "Please Come Home For Christmas (1994 Re-Recorded Version)",
+    "seconds": 198
+   },
+   {
+    "title": "A Song For Christmas (feat. Crescent City Horns) [1994 Re-Recorded Version]",
+    "seconds": 379
+   },
+   {
+    "title": "Stay With Me (1994 Re-Recorded Version)",
+    "seconds": 286
+   },
+   {
+    "title": "To Someone That I Love (1994 Re-Recorded Version)",
+    "seconds": 290
+   },
+   {
+    "title": "Christmas In Heaven (1994 Re-Recorded Version)",
+    "seconds": 239
+   },
+   {
+    "title": "Bringing In A Brand New Year (1994 Re-Recorded Version)",
+    "seconds": 331
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5038,
+  "artist": "Mahalia Jackson",
+  "title": "Silent Night",
+  "year": 1962,
+  "genre": "Soul",
+  "note": "",
+  "appleID": "192664197",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/b8/3b/a7/mzi.nwmeklwe.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Sweet Liitle Jesus Boy",
+    "seconds": 316
+   },
+   {
+    "title": "A Star Stood Still (Song of The Nativity)",
+    "seconds": 249
+   },
+   {
+    "title": "Hark! The Herald Angels Sing",
+    "seconds": 216
+   },
+   {
+    "title": "Christmas Comes to Us All Once a Year",
+    "seconds": 151
+   },
+   {
+    "title": "Joy To The World!",
+    "seconds": 142
+   },
+   {
+    "title": "O Come, All Ye Faithful (Adeste Fideles)",
+    "seconds": 283
+   },
+   {
+    "title": "O Little Town of Bethlehem",
+    "seconds": 234
+   },
+   {
+    "title": "What Can I Give",
+    "seconds": 318
+   },
+   {
+    "title": "Go Tell It On the Mountain",
+    "seconds": 165
+   },
+   {
+    "title": "Silent Night, Holy Night",
+    "seconds": 303
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5039,
+  "artist": "The O'Jays",
+  "title": "Home for Christmas",
+  "year": 1991,
+  "genre": "Soul",
+  "note": "",
+  "appleID": "724257732",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cb/c1/d9/cbc1d997-f04c-327a-5beb-84943bf25844/00077779642052.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "I Can Hardly Wait 'Til Christmas",
+    "seconds": 287
+   },
+   {
+    "title": "Merry Christmas Baby",
+    "seconds": 270
+   },
+   {
+    "title": "White Christmas",
+    "seconds": 239
+   },
+   {
+    "title": "The Christmas Song (Merry Christmas To You)",
+    "seconds": 297
+   },
+   {
+    "title": "Wanna Be Home For Christmas",
+    "seconds": 273
+   },
+   {
+    "title": "Christmas Time In The City",
+    "seconds": 230
+   },
+   {
+    "title": "(Tell 'Em) Santa's On His Way",
+    "seconds": 256
+   },
+   {
+    "title": "Have Yourself A Merry Little Christmas",
+    "seconds": 299
+   },
+   {
+    "title": "What Are You Doing New Year's Eve?",
+    "seconds": 316
+   },
+   {
+    "title": "Carol Of The Bells",
+    "seconds": 245
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5040,
+  "artist": "Luther Vandross",
+  "title": "This Is Christmas",
+  "year": 1995,
+  "genre": "Soul",
+  "note": "",
+  "appleID": "209536636",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fd/6c/ee/fd6cee17-0440-9c45-f8b2-37762ec26740/mzm.xmofrbjl.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "With a Christmas Heart",
+    "seconds": 245
+   },
+   {
+    "title": "This Is Christmas",
+    "seconds": 286
+   },
+   {
+    "title": "The Mistletoe Jam (Everybody Kiss Somebody)",
+    "seconds": 286
+   },
+   {
+    "title": "Every Year, Every Christmas",
+    "seconds": 307
+   },
+   {
+    "title": "My Favorite Things",
+    "seconds": 358
+   },
+   {
+    "title": "Have Yourself a Merry Little Christmas",
+    "seconds": 306
+   },
+   {
+    "title": "I Listen to the Bells (with Darlene Love)",
+    "seconds": 367
+   },
+   {
+    "title": "Please Come Home for Christmas",
+    "seconds": 218
+   },
+   {
+    "title": "A Kiss for Christmas",
+    "seconds": 252
+   },
+   {
+    "title": "O' Come All Ye Faithful",
+    "seconds": 259
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5042,
+  "artist": "Boyz II Men",
+  "title": "Christmas Interpretations",
+  "year": 1993,
+  "genre": "Soul",
+  "note": "",
+  "appleID": "1772797314",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/86/29/fe8629ff-c42a-f3cc-a482-aae1518d88c4/24UM1IM08706.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Silent Night (Intro) [Remastered 2024]",
+    "seconds": 73
+   },
+   {
+    "title": "Let It Snow (feat. Brian McKnight) [Remastered 2024]",
+    "seconds": 253
+   },
+   {
+    "title": "Share Love (Remastered 2024)",
+    "seconds": 214
+   },
+   {
+    "title": "You're Not Alone (Remastered 2024)",
+    "seconds": 310
+   },
+   {
+    "title": "A Joyous Song (Remastered 2024)",
+    "seconds": 354
+   },
+   {
+    "title": "Why Christmas (Remastered 2024)",
+    "seconds": 297
+   },
+   {
+    "title": "Cold December Nights (Remastered 2024)",
+    "seconds": 253
+   },
+   {
+    "title": "Do They Know (Remastered 2024)",
+    "seconds": 211
+   },
+   {
+    "title": "Who Would Have Thought (Remastered 2024)",
+    "seconds": 368
+   },
+   {
+    "title": "Silent Night (Remastered 2024)",
+    "seconds": 155
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5043,
+  "artist": "Lou Rawls",
+  "title": "Merry Christmas Ho! Ho! Ho!",
+  "year": 1967,
+  "genre": "Soul",
+  "note": "",
+  "appleID": "1640593637",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fc/41/d9/fc41d9c1-e0b1-a49e-1cdb-9822862d0a50/22UMGIM89403.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "The Little Drummer Boy",
+    "seconds": 179
+   },
+   {
+    "title": "Good Time Christmas",
+    "seconds": 137
+   },
+   {
+    "title": "Little Boy Dear",
+    "seconds": 237
+   },
+   {
+    "title": "Christmas Is",
+    "seconds": 198
+   },
+   {
+    "title": "Have Yourself A Merry Little Christmas",
+    "seconds": 226
+   },
+   {
+    "title": "Santa Claus Is Comin' To Town",
+    "seconds": 179
+   },
+   {
+    "title": "Merry Christmas, Baby",
+    "seconds": 157
+   },
+   {
+    "title": "The Christmas Song (Merry Christmas To You)",
+    "seconds": 277
+   },
+   {
+    "title": "Christmas Will Really Be Christmas",
+    "seconds": 149
+   },
+   {
+    "title": "What Are You Doing New Year's Eve?",
+    "seconds": 191
+   },
+   {
+    "title": "A Child With A Toy",
+    "seconds": 203
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5044,
+  "artist": "The Staple Singers",
+  "title": "The 25th Day of December",
+  "year": 1962,
+  "genre": "Soul",
+  "note": "",
+  "appleID": "1443739804",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/7a/0c/45/7a0c45a6-85b7-c34e-3024-367255be8277/00888072303546.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "The Last Month of the Year",
+    "seconds": 145
+   },
+   {
+    "title": "The Virgin Mary Had One Son",
+    "seconds": 167
+   },
+   {
+    "title": "Go Tell It On the Mountain",
+    "seconds": 160
+   },
+   {
+    "title": "Joy to the World",
+    "seconds": 107
+   },
+   {
+    "title": "Holy Unto the Lord",
+    "seconds": 204
+   },
+   {
+    "title": "The Savior Is Born",
+    "seconds": 133
+   },
+   {
+    "title": "Sweet Little Jesus Boy",
+    "seconds": 222
+   },
+   {
+    "title": "No Room at the Inn",
+    "seconds": 172
+   },
+   {
+    "title": "There Was a Star",
+    "seconds": 147
+   },
+   {
+    "title": "O Little Town of Bethlehem",
+    "seconds": 125
+   },
+   {
+    "title": "Wasn't That a Mighty Day",
+    "seconds": 114
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 138
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5047,
+  "artist": "Low",
+  "title": "Christmas",
+  "year": 1999,
+  "genre": "Folk",
+  "note": "",
+  "appleID": "40889437",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features/a3/2d/f4/dj.fphhfbxd.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Just Like Christmas",
+    "seconds": 189
+   },
+   {
+    "title": "Long Way Around the Sea",
+    "seconds": 279
+   },
+   {
+    "title": "Little Drummer Boy",
+    "seconds": 292
+   },
+   {
+    "title": "If You Were Born Today",
+    "seconds": 290
+   },
+   {
+    "title": "Blue Christmas",
+    "seconds": 202
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 263
+   },
+   {
+    "title": "Taking Down the Tree",
+    "seconds": 164
+   },
+   {
+    "title": "One Special Gift",
+    "seconds": 109
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5048,
+  "artist": "Sufjan Stevens",
+  "title": "Songs for Christmas",
+  "year": 2006,
+  "genre": "Folk",
+  "note": "",
+  "appleID": "325236654",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/e3/f6/f9e3f621-26fc-6317-3e27-0eda7334e92c/mzi.lzywdoju.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Silent Night",
+    "seconds": 45
+   },
+   {
+    "title": "O Come, O Come Emmanuel",
+    "seconds": 240
+   },
+   {
+    "title": "We're Going to the Country!",
+    "seconds": 137
+   },
+   {
+    "title": "Lo How a Rose E'er Blooming",
+    "seconds": 202
+   },
+   {
+    "title": "It's Christmas! Let's Be Glad!",
+    "seconds": 115
+   },
+   {
+    "title": "Holy, Holy, Etc.",
+    "seconds": 41
+   },
+   {
+    "title": "Amazing Grace",
+    "seconds": 249
+   },
+   {
+    "title": "Angels We Have Heard On High",
+    "seconds": 45
+   },
+   {
+    "title": "Put the Lights On the Tree",
+    "seconds": 108
+   },
+   {
+    "title": "Come Thou Fount of Every Blessing",
+    "seconds": 283
+   },
+   {
+    "title": "I Saw Three Ships",
+    "seconds": 155
+   },
+   {
+    "title": "Only At Christmas Time",
+    "seconds": 134
+   },
+   {
+    "title": "Once In David's Royal City",
+    "seconds": 220
+   },
+   {
+    "title": "Hark! The Herald Angels Sing!",
+    "seconds": 46
+   },
+   {
+    "title": "What Child Is This Anyway?",
+    "seconds": 407
+   },
+   {
+    "title": "Bring a Torch, Jeanette, Isabella",
+    "seconds": 99
+   },
+   {
+    "title": "O Come, O Come Emmanuel",
+    "seconds": 64
+   },
+   {
+    "title": "Come On! Let's Boogey to the Elf Dance!",
+    "seconds": 230
+   },
+   {
+    "title": "We Three Kings",
+    "seconds": 179
+   },
+   {
+    "title": "O Holy Night",
+    "seconds": 244
+   },
+   {
+    "title": "That Was the Worst Christmas Ever!",
+    "seconds": 198
+   },
+   {
+    "title": "Ding! Dong!",
+    "seconds": 56
+   },
+   {
+    "title": "All the King's Horns",
+    "seconds": 179
+   },
+   {
+    "title": "The Friendly Beasts",
+    "seconds": 222
+   },
+   {
+    "title": "The Little Drummer Boy",
+    "seconds": 224
+   },
+   {
+    "title": "Away In a Manger",
+    "seconds": 174
+   },
+   {
+    "title": "Hey Guys! It's Christmas Time!",
+    "seconds": 281
+   },
+   {
+    "title": "The First Noel",
+    "seconds": 53
+   },
+   {
+    "title": "Did I Make You Cry On Christmas? (Well, You Deserved It!)",
+    "seconds": 201
+   },
+   {
+    "title": "The Incarnation",
+    "seconds": 143
+   },
+   {
+    "title": "Joy to the World",
+    "seconds": 261
+   },
+   {
+    "title": "Once In Royal David's City",
+    "seconds": 121
+   },
+   {
+    "title": "Get Behind Me, Santa!",
+    "seconds": 229
+   },
+   {
+    "title": "Jingle Bells",
+    "seconds": 36
+   },
+   {
+    "title": "Christmas In July",
+    "seconds": 197
+   },
+   {
+    "title": "Lo! How a Rose E'er Blooming",
+    "seconds": 106
+   },
+   {
+    "title": "Jupiter Winter",
+    "seconds": 231
+   },
+   {
+    "title": "Sister Winter",
+    "seconds": 305
+   },
+   {
+    "title": "O Come, O Come Emmanuel",
+    "seconds": 66
+   },
+   {
+    "title": "Star of Wonder",
+    "seconds": 428
+   },
+   {
+    "title": "Holy, Holy, Holy",
+    "seconds": 230
+   },
+   {
+    "title": "The Winter Solstice",
+    "seconds": 203
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5049,
+  "artist": "John Fahey",
+  "title": "The New Possibility",
+  "year": 1968,
+  "genre": "Folk",
+  "note": "",
+  "appleID": "1444149515",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cf/a8/25/cfa825a9-9571-1fb3-bb63-964e693daffe/00025218891226.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Joy to the World (Instrumental)",
+    "seconds": 113
+   },
+   {
+    "title": "What Child Is This (Instrumental)",
+    "seconds": 182
+   },
+   {
+    "title": "Hark, the Herald Angels Sing / O Come All Ye Faithful",
+    "seconds": 190
+   },
+   {
+    "title": "Auld Lang Syne (Instrumental)",
+    "seconds": 122
+   },
+   {
+    "title": "The Bells of St. Mary's (Instrumental)",
+    "seconds": 131
+   },
+   {
+    "title": "Good King Wencelas (Instrumental)",
+    "seconds": 70
+   },
+   {
+    "title": "We Three Kings of Orient Are (Instrumental)",
+    "seconds": 110
+   },
+   {
+    "title": "God Rest Ye Merry Gentlemen (Instrumental)",
+    "seconds": 162
+   },
+   {
+    "title": "The First Noel (Instrumental)",
+    "seconds": 132
+   },
+   {
+    "title": "Christ's Saints of God Fantasy (Instrumental)",
+    "seconds": 618
+   },
+   {
+    "title": "It Came Upon a Midnight Clear (Instrumental)",
+    "seconds": 89
+   },
+   {
+    "title": "Go I Will Send Thee (Instrumental)",
+    "seconds": 180
+   },
+   {
+    "title": "Lo, How a Rose E'er Blooming (Instrumental)",
+    "seconds": 225
+   },
+   {
+    "title": "Silent Night, Holy Night (Instrumental)",
+    "seconds": 73
+   },
+   {
+    "title": "O Holy Night (Instrumental)",
+    "seconds": 208
+   },
+   {
+    "title": "Christmas Medley (Instrumental)",
+    "seconds": 211
+   },
+   {
+    "title": "Russian Christmas Overture (Instrumental)",
+    "seconds": 407
+   },
+   {
+    "title": "White Christmas (Instrumental)",
+    "seconds": 300
+   },
+   {
+    "title": "Carol of the Bells (feat. Richard Ruskin) [Instrumental]",
+    "seconds": 157
+   },
+   {
+    "title": "Christmas Fantasy, Pt. 2",
+    "seconds": 745
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5050,
+  "artist": "Joan Baez",
+  "title": "Noël",
+  "year": 1966,
+  "genre": "Folk",
+  "note": "",
+  "appleID": "712149800",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/02/dc/ff/02dcff7d-3981-69aa-ebce-46d34275fcbe/13UABIM54470.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "O Come, O Come, Emmanuel",
+    "seconds": 185
+   },
+   {
+    "title": "Coventry Carol",
+    "seconds": 120
+   },
+   {
+    "title": "Good King Wenceslas (Instrumental)",
+    "seconds": 27
+   },
+   {
+    "title": "The Little Drummer Boy",
+    "seconds": 189
+   },
+   {
+    "title": "I Wonder As I Wander",
+    "seconds": 235
+   },
+   {
+    "title": "Bring a Torch, Jeannette, Isabella (Instrumental)",
+    "seconds": 39
+   },
+   {
+    "title": "Down In Yon Forrest",
+    "seconds": 102
+   },
+   {
+    "title": "The Carol of the Birds",
+    "seconds": 211
+   },
+   {
+    "title": "Angels We Have Heard On High (Instrumental)",
+    "seconds": 84
+   },
+   {
+    "title": "Ave Maria (Sung In German)",
+    "seconds": 250
+   },
+   {
+    "title": "Mary's Wandering",
+    "seconds": 199
+   },
+   {
+    "title": "Deck the Halls (Instrumental)",
+    "seconds": 23
+   },
+   {
+    "title": "Away In a Manger",
+    "seconds": 119
+   },
+   {
+    "title": "Adeste Fidelis (Instrumental)",
+    "seconds": 51
+   },
+   {
+    "title": "Cantique de Noël (Oh Holy Night, Sung In German)",
+    "seconds": 230
+   },
+   {
+    "title": "What Child Is This?",
+    "seconds": 150
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 150
+   },
+   {
+    "title": "The First Noël",
+    "seconds": 152
+   },
+   {
+    "title": "We Three Kings",
+    "seconds": 111
+   },
+   {
+    "title": "Virgin Mary",
+    "seconds": 184
+   },
+   {
+    "title": "Good Christian Kings",
+    "seconds": 56
+   },
+   {
+    "title": "Burgundian Carol",
+    "seconds": 278
+   },
+   {
+    "title": "Away In a Manger (French Version)",
+    "seconds": 118
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5051,
+  "artist": "Odetta",
+  "title": "Christmas Spirituals",
+  "year": 1960,
+  "genre": "Folk",
+  "note": "",
+  "appleID": "711734041",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/e7/61/8c/e7618c00-595b-f7c4-2005-00943a06f30a/00015707907958.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Virgin Mary Had One Son",
+    "seconds": 164
+   },
+   {
+    "title": "Somebody's Talking About Jesus",
+    "seconds": 169
+   },
+   {
+    "title": "Ain't That a-Rocking",
+    "seconds": 124
+   },
+   {
+    "title": "Mary Had a Baby",
+    "seconds": 108
+   },
+   {
+    "title": "Go Tell It On the Mountain",
+    "seconds": 127
+   },
+   {
+    "title": "Beautiful Star",
+    "seconds": 162
+   },
+   {
+    "title": "Poor Little Jesus",
+    "seconds": 144
+   },
+   {
+    "title": "Shout for Joy",
+    "seconds": 103
+   },
+   {
+    "title": "Oh, Jerusalem",
+    "seconds": 88
+   },
+   {
+    "title": "Rise Up Shepherds & Follow",
+    "seconds": 109
+   },
+   {
+    "title": "If Anybody Asks You",
+    "seconds": 156
+   },
+   {
+    "title": "What Month Was Jesus Born In?",
+    "seconds": 124
+   },
+   {
+    "title": "Children, Go Where I Send Thee",
+    "seconds": 420
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5052,
+  "artist": "Emmylou Harris",
+  "title": "Light of the Stable",
+  "year": 1979,
+  "genre": "Folk",
+  "note": "",
+  "appleID": "28457929",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2004/m11/d03/h22/s06.qcdpyveo.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Christmas Time's A-Coming",
+    "seconds": 171
+   },
+   {
+    "title": "O Little Town of Bethlehm",
+    "seconds": 224
+   },
+   {
+    "title": "Away In a Manger",
+    "seconds": 157
+   },
+   {
+    "title": "Angel Eyes",
+    "seconds": 198
+   },
+   {
+    "title": "The First Noel",
+    "seconds": 161
+   },
+   {
+    "title": "Beautiful Star of Bethlehem",
+    "seconds": 185
+   },
+   {
+    "title": "Little Drummer Boy",
+    "seconds": 241
+   },
+   {
+    "title": "There's a Light",
+    "seconds": 170
+   },
+   {
+    "title": "Cherry Tree Carol",
+    "seconds": 210
+   },
+   {
+    "title": "Golden Cradle",
+    "seconds": 126
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 213
+   },
+   {
+    "title": "Man Is an Island",
+    "seconds": 285
+   },
+   {
+    "title": "Light of the Stable",
+    "seconds": 151
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5053,
+  "artist": "Aimee Mann",
+  "title": "One More Drifter in the Snow",
+  "year": 2006,
+  "genre": "Folk",
+  "note": "",
+  "appleID": "550527518",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/dd/96/fa/dd96fa05-f60d-1c64-95f0-2b57fa06714e/Cover.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Whatever Happened to Christmas",
+    "seconds": 172
+   },
+   {
+    "title": "The Christmas Song (Chestnuts Roasting On an Open Fire)",
+    "seconds": 200
+   },
+   {
+    "title": "Christmastime",
+    "seconds": 199
+   },
+   {
+    "title": "I'll Be Home for Christams",
+    "seconds": 199
+   },
+   {
+    "title": "You're a Mean One Mr. Grinch",
+    "seconds": 207
+   },
+   {
+    "title": "Winter Wonderland",
+    "seconds": 227
+   },
+   {
+    "title": "Have Yourself a Merry Little Christmas",
+    "seconds": 234
+   },
+   {
+    "title": "God Rest Ye Merry Gentlemen",
+    "seconds": 127
+   },
+   {
+    "title": "White Christmas",
+    "seconds": 179
+   },
+   {
+    "title": "Calling On Mary",
+    "seconds": 243
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5054,
+  "artist": "She & Him",
+  "title": "A Very She & Him Christmas",
+  "year": 2011,
+  "genre": "Folk",
+  "note": "",
+  "appleID": "1839071621",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/ea/af/f4eaafe7-e71b-f955-732f-fdf0659a80aa/64977.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "The Christmas Waltz",
+    "seconds": 157
+   },
+   {
+    "title": "Christmas Day",
+    "seconds": 204
+   },
+   {
+    "title": "Have Yourself a Merry Little Christmas",
+    "seconds": 222
+   },
+   {
+    "title": "I'll Be Home for Christmas",
+    "seconds": 146
+   },
+   {
+    "title": "Christmas Wish",
+    "seconds": 178
+   },
+   {
+    "title": "Sleigh Ride",
+    "seconds": 164
+   },
+   {
+    "title": "Rockin' Around the Christmas Tree",
+    "seconds": 120
+   },
+   {
+    "title": "Silver Bells",
+    "seconds": 117
+   },
+   {
+    "title": "Baby, It's Cold Outside",
+    "seconds": 137
+   },
+   {
+    "title": "Blue Christmas",
+    "seconds": 204
+   },
+   {
+    "title": "Little Saint Nick",
+    "seconds": 130
+   },
+   {
+    "title": "The Christmas Song",
+    "seconds": 146
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5055,
+  "artist": "Tracey Thorn",
+  "title": "Tinsel and Lights",
+  "year": 2012,
+  "genre": "Folk",
+  "note": "",
+  "appleID": "1839081838",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/60/16/766016fd-a6da-e923-81e1-eacce412936c/56649.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Joy",
+    "seconds": 240
+   },
+   {
+    "title": "Hard Candy Christmas",
+    "seconds": 204
+   },
+   {
+    "title": "Like a Snowman",
+    "seconds": 158
+   },
+   {
+    "title": "Maybe This Christmas",
+    "seconds": 132
+   },
+   {
+    "title": "In the Cold, Cold Night",
+    "seconds": 158
+   },
+   {
+    "title": "Snow",
+    "seconds": 160
+   },
+   {
+    "title": "Snow in Sun",
+    "seconds": 139
+   },
+   {
+    "title": "Have Yourself a Merry Little Christmas",
+    "seconds": 196
+   },
+   {
+    "title": "Tinsel and Lights",
+    "seconds": 206
+   },
+   {
+    "title": "River",
+    "seconds": 204
+   },
+   {
+    "title": "Taking Down the Tree",
+    "seconds": 251
+   },
+   {
+    "title": "Sister Winter",
+    "seconds": 270
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5056,
+  "artist": "Bruce Cockburn",
+  "title": "Christmas",
+  "year": 1993,
+  "genre": "Folk",
+  "note": "",
+  "appleID": "181500889",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/d6/7e/d1/mzi.wpsqxtjl.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Adeste Fidelis",
+    "seconds": 53
+   },
+   {
+    "title": "Early On One Christmas Morn",
+    "seconds": 182
+   },
+   {
+    "title": "O Little Town Of Bethlehem",
+    "seconds": 218
+   },
+   {
+    "title": "Riu Rui Chiu",
+    "seconds": 387
+   },
+   {
+    "title": "I Saw Three Ships",
+    "seconds": 258
+   },
+   {
+    "title": "Down In Yon Forest",
+    "seconds": 248
+   },
+   {
+    "title": "Les Anges Dans Nos Campagnes",
+    "seconds": 188
+   },
+   {
+    "title": "Go Tell It On The Mountain",
+    "seconds": 190
+   },
+   {
+    "title": "Shepards",
+    "seconds": 170
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 249
+   },
+   {
+    "title": "Jesus Ahatonnia (The Huron Carol",
+    "seconds": 392
+   },
+   {
+    "title": "God Rest Ye Merry, Gentlemen",
+    "seconds": 172
+   },
+   {
+    "title": "It Came Upon A Midnight Clear",
+    "seconds": 401
+   },
+   {
+    "title": "Mary Had A Baby",
+    "seconds": 282
+   },
+   {
+    "title": "Joy To The World",
+    "seconds": 45
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5057,
+  "artist": "Nick Lowe",
+  "title": "Quality Street",
+  "year": 2013,
+  "genre": "Folk",
+  "note": "",
+  "appleID": "668197351",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/23/61/5e/23615e58-d80b-1f70-1601-0bb0e3843057/93194.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Children Go Where I Send Thee",
+    "seconds": 159
+   },
+   {
+    "title": "Christmas Can't Be Far Away",
+    "seconds": 209
+   },
+   {
+    "title": "Christmas At the Airport",
+    "seconds": 227
+   },
+   {
+    "title": "Old Toy Trains",
+    "seconds": 178
+   },
+   {
+    "title": "The North Pole Express",
+    "seconds": 163
+   },
+   {
+    "title": "Hooves On the Roof",
+    "seconds": 211
+   },
+   {
+    "title": "I Was Born in Bethlehem",
+    "seconds": 202
+   },
+   {
+    "title": "Just to Be With You (This Christmas)",
+    "seconds": 210
+   },
+   {
+    "title": "Rise Up Shepherd",
+    "seconds": 176
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 158
+   },
+   {
+    "title": "A Dollar Short of Happy",
+    "seconds": 164
+   },
+   {
+    "title": "I Wish It Could Be Christmas Every Day",
+    "seconds": 261
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5058,
+  "artist": "Johnny Cash",
+  "title": "The Christmas Spirit",
+  "year": 1963,
+  "genre": "Folk",
+  "note": "",
+  "appleID": "824802873",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e9/4d/96/e94d9648-9baf-f3c6-34fd-bdba11c5ed9f/886444471121.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "The Christmas Spirit",
+    "seconds": 301
+   },
+   {
+    "title": "I Heard the Bells on Christmas Day",
+    "seconds": 151
+   },
+   {
+    "title": "Blue Christmas",
+    "seconds": 145
+   },
+   {
+    "title": "The Gifts They Gave",
+    "seconds": 214
+   },
+   {
+    "title": "Here Was a Man",
+    "seconds": 164
+   },
+   {
+    "title": "Christmas As I Knew It",
+    "seconds": 220
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 210
+   },
+   {
+    "title": "The Little Drummer Boy",
+    "seconds": 155
+   },
+   {
+    "title": "Ringing the Bells for Jim",
+    "seconds": 168
+   },
+   {
+    "title": "We Are the Shepherds",
+    "seconds": 193
+   },
+   {
+    "title": "Who Kept the Sheep",
+    "seconds": 118
+   },
+   {
+    "title": "The Ballad of the Harp Weaver",
+    "seconds": 260
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5059,
+  "artist": "Willie Nelson",
+  "title": "Pretty Paper",
+  "year": 1979,
+  "genre": "Folk",
+  "note": "",
+  "appleID": "192483844",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/7f/38/cd/7f38cd87-9049-d21e-94b8-611ea9d2ecfc/074643618922.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Pretty Paper",
+    "seconds": 148
+   },
+   {
+    "title": "White Christmas",
+    "seconds": 166
+   },
+   {
+    "title": "Winter Wonderland",
+    "seconds": 146
+   },
+   {
+    "title": "Rudolph the Red-Nosed Reindeer",
+    "seconds": 132
+   },
+   {
+    "title": "Jingle Bells",
+    "seconds": 132
+   },
+   {
+    "title": "Here Comes Santa Claus",
+    "seconds": 114
+   },
+   {
+    "title": "Blue Christmas",
+    "seconds": 160
+   },
+   {
+    "title": "Santa Claus Is Coming to Town",
+    "seconds": 134
+   },
+   {
+    "title": "Frosty the Snowman",
+    "seconds": 148
+   },
+   {
+    "title": "Silent Night, Holy Night",
+    "seconds": 226
+   },
+   {
+    "title": "O Little Town of Bethlehem",
+    "seconds": 87
+   },
+   {
+    "title": "Christmas Blues",
+    "seconds": 193
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5060,
+  "artist": "Over the Rhine",
+  "title": "Snow Angels",
+  "year": 2006,
+  "genre": "Folk",
+  "note": "",
+  "appleID": "295641865",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/8c/b8/7d/mzi.whpecbup.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "All I Ever Get for Christmas Is Blue",
+    "seconds": 266
+   },
+   {
+    "title": "Darlin' (Christmas Is Coming)",
+    "seconds": 216
+   },
+   {
+    "title": "White Horse",
+    "seconds": 256
+   },
+   {
+    "title": "Little Town",
+    "seconds": 205
+   },
+   {
+    "title": "New Redemption Song",
+    "seconds": 147
+   },
+   {
+    "title": "Goodbye Charles",
+    "seconds": 140
+   },
+   {
+    "title": "Snowed In With You",
+    "seconds": 310
+   },
+   {
+    "title": "North Pole Man",
+    "seconds": 190
+   },
+   {
+    "title": "Here It Is",
+    "seconds": 207
+   },
+   {
+    "title": "One Olive Jingle",
+    "seconds": 241
+   },
+   {
+    "title": "Snow Angel",
+    "seconds": 268
+   },
+   {
+    "title": "We're Gonna Pull Through",
+    "seconds": 167
+   },
+   {
+    "title": "Darlin' (Christmas Is Coming) [Live]",
+    "seconds": 231
+   },
+   {
+    "title": "All I Ever Get for Christmas Is Blue (Live)",
+    "seconds": 286
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5061,
+  "artist": "Rosie Thomas",
+  "title": "A Very Rosie Christmas",
+  "year": 2008,
+  "genre": "Folk",
+  "note": "",
+  "appleID": "582745308",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/a6/5a/98/a65a98e4-25fc-a6f0-8ce3-1f0bc47112e0/859709242484_cover.tif/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Christmastime Is Here",
+    "seconds": 188
+   },
+   {
+    "title": "Why Can't It Be Christmastime All Year",
+    "seconds": 265
+   },
+   {
+    "title": "River",
+    "seconds": 186
+   },
+   {
+    "title": "Winter Wonderland",
+    "seconds": 204
+   },
+   {
+    "title": "Silent Night",
+    "seconds": 255
+   },
+   {
+    "title": "O Come O Come Emmanuel",
+    "seconds": 215
+   },
+   {
+    "title": "Snow Day",
+    "seconds": 235
+   },
+   {
+    "title": "Alone At Christmastime",
+    "seconds": 180
+   },
+   {
+    "title": "Christmas Don't Be Late",
+    "seconds": 400
+   },
+   {
+    "title": "Let It Snow",
+    "seconds": 159
+   },
+   {
+    "title": "Sheila's Christmas Miracle",
+    "seconds": 534
+   },
+   {
+    "title": "Rosie's Christmas Wish",
+    "seconds": 141
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 5001,
+  "artist": "Ella Fitzgerald",
+  "title": "Ella Wishes You a Swinging Christmas",
+  "year": 1960,
+  "genre": "Jazz",
+  "note": "",
+  "appleID": "1469551473",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b6/0b/c0/b60bc03c-e899-8bf7-0632-8067aa00795b/06UMGIM12344.rgb.jpg/{w}x{h}bb.jpg",
+  "tracks": [
+   {
+    "title": "Jingle Bells",
+    "seconds": 145
+   },
+   {
+    "title": "Santa Claus Is Coming To Town",
+    "seconds": 140
+   },
+   {
+    "title": "Have Yourself A Merry Little Christmas",
+    "seconds": 178
+   },
+   {
+    "title": "What Are You Doing New Year's Eve?",
+    "seconds": 215
+   },
+   {
+    "title": "Sleigh Ride",
+    "seconds": 178
+   },
+   {
+    "title": "The Christmas Song",
+    "seconds": 184
+   },
+   {
+    "title": "Good Morning Blues",
+    "seconds": 197
+   },
+   {
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "seconds": 165
+   },
+   {
+    "title": "Winter Wonderland",
+    "seconds": 137
+   },
+   {
+    "title": "Rudolph The Red-Nosed Reindeer",
+    "seconds": 175
+   },
+   {
+    "title": "Frosty The Snowman",
+    "seconds": 135
+   },
+   {
+    "title": "White Christmas",
+    "seconds": 182
+   }
+  ],
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
  }
 ]

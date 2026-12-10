@@ -1,0 +1,834 @@
+[
+ {
+  "id": 1045,
+  "artist": "Masabumi Kikuchi",
+  "title": "Poo-Sun",
+  "genre": "Jazz",
+  "appleID": "1443746181",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1046,
+  "artist": "Isao Suzuki",
+  "title": "Blow Up",
+  "genre": "Jazz",
+  "appleID": "6819971409",
+  "reason": "Apple has: Isao Suzuki Trio & Isao Suzuki Quartet - ブロー・アップ"
+ },
+ {
+  "id": 1068,
+  "artist": "Don Cherry",
+  "title": "Brown Rice",
+  "genre": "Jazz",
+  "appleID": "1460716901",
+  "reason": "Apple has: Don Cherry - Don Cherry"
+ },
+ {
+  "id": 1075,
+  "artist": "Tatsuro Yamashita",
+  "title": "Big Wave",
+  "genre": "City pop",
+  "appleID": "1538790131",
+  "reason": "Apple has: Haruomi Hosono, Shigeru Suzuki & Tatsuro Yamashita - PACIFIC"
+ },
+ {
+  "id": 1077,
+  "artist": "Hiroshi Sato",
+  "title": "Orient Express",
+  "genre": "City pop",
+  "appleID": "1533629908",
+  "reason": "Apple has: Hiroshi Sato - Time"
+ },
+ {
+  "id": 1081,
+  "artist": "Kingo Hamada",
+  "title": "Midnight Cruisin'",
+  "genre": "City pop",
+  "appleID": "1445981452",
+  "reason": "Apple has: Hamada Kingo - Midnight Cruisin'"
+ },
+ {
+  "id": 1082,
+  "artist": "Akira Terao",
+  "title": "Reflections",
+  "genre": "City pop",
+  "appleID": "1442489774",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1084,
+  "artist": "Junko Ohashi",
+  "title": "Magical",
+  "genre": "City pop",
+  "appleID": "1779831238",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1087,
+  "artist": "Yumi Matsutoya",
+  "title": "Pearl Pierce",
+  "genre": "City pop",
+  "appleID": "1436012454",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1088,
+  "artist": "Yumi Matsutoya",
+  "title": "Cobalt Hour",
+  "genre": "City pop",
+  "appleID": "1436010473",
+  "reason": "Apple has: Yumi Arai - Cobalt Hour"
+ },
+ {
+  "id": 1091,
+  "artist": "Takako Mamiya",
+  "title": "Love Trip",
+  "genre": "City pop",
+  "appleID": "1671915477",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1094,
+  "artist": "Yasuha",
+  "title": "Transit",
+  "genre": "City pop",
+  "appleID": "1629786972",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1096,
+  "artist": "Kimiko Kasai",
+  "title": "Tokyo Special",
+  "genre": "City pop",
+  "appleID": "1596709137",
+  "reason": "Apple has: KASAI KIMIKO - トーキョー・スペシャル"
+ },
+ {
+  "id": 1097,
+  "artist": "Yukiko Okada",
+  "title": "Venus Tanjou",
+  "genre": "City pop",
+  "appleID": "1476650568",
+  "reason": "Apple has: Yukiko Okada - ヴィーナス誕生"
+ },
+ {
+  "id": 1098,
+  "artist": "Junko Yagami",
+  "title": "Communication",
+  "genre": "City pop",
+  "appleID": "6781121983",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1100,
+  "artist": "Tomoko Aran",
+  "title": "Imitation",
+  "genre": "City pop",
+  "appleID": "339701492",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1101,
+  "artist": "Ginji Ito",
+  "title": "Deadly Drive",
+  "genre": "City pop",
+  "appleID": "1237718922",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1102,
+  "artist": "Shigeru Suzuki",
+  "title": "Band Wagon",
+  "genre": "City pop",
+  "appleID": "1481198152",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1103,
+  "artist": "Eiichi Ohtaki",
+  "title": "Each Time",
+  "genre": "City pop",
+  "appleID": "1734731460",
+  "reason": "Apple has: Eiichi Otaki - EACH TIME"
+ },
+ {
+  "id": 1104,
+  "artist": "Mariya Takeuchi",
+  "title": "Request",
+  "genre": "City pop",
+  "appleID": "1584649558",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1105,
+  "artist": "Anri",
+  "title": "Bi・Ki・Ni",
+  "genre": "City pop",
+  "appleID": "283306315",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1106,
+  "artist": "Taeko Ohnuki",
+  "title": "Aventure",
+  "genre": "City pop",
+  "appleID": "1597425655",
+  "reason": "Apple has: Taeko Onuki - AVENTURE (Mastered by Bernie Grundman)"
+ },
+ {
+  "id": 1107,
+  "artist": "Junko Ohashi",
+  "title": "Tea for Tears",
+  "genre": "City pop",
+  "appleID": "1443304405",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1108,
+  "artist": "Makoto Matsushita",
+  "title": "First Light",
+  "genre": "City pop",
+  "appleID": "1447532396",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1111,
+  "artist": "Tomoko Aran",
+  "title": "More Relax",
+  "genre": "City pop",
+  "appleID": "339666047",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1114,
+  "artist": "Akina Nakamori",
+  "title": "Bitter and Sweet",
+  "genre": "City pop",
+  "appleID": "1391110902",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1116,
+  "artist": "Seiko Matsuda",
+  "title": "Kaze Tachinu",
+  "genre": "City pop",
+  "appleID": "1536761590",
+  "reason": "Apple has: Seiko Matsuda - 風立ちぬ"
+ },
+ {
+  "id": 1118,
+  "artist": "Kirinji",
+  "title": "3",
+  "genre": "City pop",
+  "appleID": "258411790",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1119,
+  "artist": "Lamp",
+  "title": "Yume",
+  "genre": "City pop",
+  "appleID": "805520623",
+  "reason": "Apple has: Lamp - ゆめ"
+ },
+ {
+  "id": 1120,
+  "artist": "Taeko Ohnuki",
+  "title": "Cliché",
+  "genre": "City pop",
+  "appleID": "1597425468",
+  "reason": "Apple has: Taeko Onuki - cliche (Mastered by Bernie Grundman)"
+ },
+ {
+  "id": 1122,
+  "artist": "Hiroshi Takano",
+  "title": "Cue",
+  "genre": "City pop",
+  "appleID": "720540206",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1156,
+  "artist": "Isao Suzuki",
+  "title": "Self-Portrait",
+  "genre": "Fusion",
+  "appleID": "1789253299",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1195,
+  "artist": "Jun Fukamachi",
+  "title": "Spiral Steps",
+  "genre": "Fusion",
+  "appleID": "6837162289",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1199,
+  "artist": "Donny Hathaway",
+  "title": "Extension of a Man",
+  "genre": "Soul",
+  "appleID": "486399800",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1214,
+  "artist": "The Isley Brothers",
+  "title": "The Heat Is On",
+  "genre": "Soul",
+  "appleID": "198017385",
+  "reason": "Apple has: The Isley Brothers - The Essential Isley Brothers"
+ },
+ {
+  "id": 1217,
+  "artist": "The Chi-Lites",
+  "title": "A Lonely Man",
+  "genre": "Soul",
+  "appleID": "1479928140",
+  "reason": "Apple has: The Chi-Lites - Happy Being Lonely"
+ },
+ {
+  "id": 1235,
+  "artist": "Erykah Badu",
+  "title": "Baduizm",
+  "genre": "Soul",
+  "appleID": "1440764608",
+  "reason": "Apple has: Erykah Badu - New Amerykah, Pt. 2: Return of the Ankh"
+ },
+ {
+  "id": 1288,
+  "artist": "Bootsy's Rubber Band",
+  "title": "Stretchin' Out in Bootsy's Rubber Band",
+  "genre": "Funk",
+  "appleID": "256606872",
+  "reason": "Apple has: Bootsy Collins - Stretchin' Out In Bootsy's Rubber Band"
+ },
+ {
+  "id": 1318,
+  "artist": "Maceo Parker",
+  "title": "Us",
+  "genre": "Funk",
+  "appleID": "339049841",
+  "reason": "Apple has: Maceo Parker - Mo' Roots"
+ },
+ {
+  "id": 1366,
+  "artist": "A Tribe Called Quest",
+  "title": "The Low End Theory",
+  "genre": "Hip hop",
+  "appleID": "1806751228",
+  "reason": "Apple has: A Tribe Called Quest - People's Instinctive Travels and the Paths of Rhythm (25th Anniversary Edition)"
+ },
+ {
+  "id": 1375,
+  "artist": "Beastie Boys",
+  "title": "Paul's Boutique",
+  "genre": "Hip hop",
+  "appleID": "1440912031",
+  "reason": "Apple has: Beastie Boys - Licensed to Ill"
+ },
+ {
+  "id": 1376,
+  "artist": "Dr. Dre",
+  "title": "The Chronic",
+  "genre": "Hip hop",
+  "appleID": "1442929075",
+  "reason": "Apple has: Dr. Dre - Compton"
+ },
+ {
+  "id": 1381,
+  "artist": "MF DOOM",
+  "title": "Mm..Food",
+  "genre": "Hip hop",
+  "appleID": "1654798248",
+  "reason": "Apple has: MF DOOM - Metal Fingers Presents: Special Herbs Vol. 5 & 6"
+ },
+ {
+  "id": 1402,
+  "artist": "GZA",
+  "title": "Liquid Swords",
+  "genre": "Hip hop",
+  "appleID": "1442827326",
+  "reason": "Apple has: GZA - Legend of the Liquid Sword"
+ },
+ {
+  "id": 1403,
+  "artist": "Nujabes",
+  "title": "Modal Soul",
+  "genre": "Hip hop",
+  "appleID": "1361503700",
+  "reason": "Apple has: Nujabes - Luv(sic) Hexalogy"
+ },
+ {
+  "id": 1404,
+  "artist": "DJ Krush",
+  "title": "Meiso",
+  "genre": "Hip hop",
+  "appleID": "1238070085",
+  "reason": "Apple has: DJ KRUSH - 軌跡"
+ },
+ {
+  "id": 1412,
+  "artist": "Earl Sweatshirt",
+  "title": "Some Rap Songs",
+  "genre": "Hip hop",
+  "appleID": "1605070128",
+  "reason": "Apple has: Earl Sweatshirt - SICK!"
+ },
+ {
+  "id": 1414,
+  "artist": "billy woods & Kenny Segal",
+  "title": "Maps",
+  "genre": "Hip hop",
+  "appleID": "1761289521",
+  "reason": "Apple has: billy woods & Kenny Segal - Hiding Places"
+ },
+ {
+  "id": 1420,
+  "artist": "Anderson .Paak & Knxwledge",
+  "title": "Yes Lawd!",
+  "genre": "Hip hop",
+  "appleID": "1828319564",
+  "reason": "Apple has: NxWorries, Anderson .Paak & Knxwledge - Why Lawd?"
+ },
+ {
+  "id": 1421,
+  "artist": "Mac Miller",
+  "title": "Swimming",
+  "genre": "Hip hop",
+  "appleID": "1846449959",
+  "reason": "Apple has: Mac Miller - Blue Slide Park"
+ },
+ {
+  "id": 1423,
+  "artist": "Tyler, the Creator",
+  "title": "Igor",
+  "genre": "Hip hop",
+  "appleID": "1828766736",
+  "reason": "Apple has: Tyler, The Creator - DON'T TAP THE GLASS"
+ },
+ {
+  "id": 1430,
+  "artist": "Blu & Exile",
+  "title": "Below the Heavens",
+  "genre": "Hip hop",
+  "appleID": "341047902",
+  "reason": "Apple has: EXILE - Aisubeki Mirai He"
+ },
+ {
+  "id": 1451,
+  "artist": "Elis Regina & Tom Jobim",
+  "title": "Elis & Tom",
+  "genre": "Bossa nova",
+  "appleID": "1438430508",
+  "reason": "Apple has: Elis Regina & Antônio Carlos Jobim - Elis & Tom"
+ },
+ {
+  "id": 1453,
+  "artist": "Sérgio Mendes & Brasil '66",
+  "title": "Herb Alpert Presents Sergio Mendes & Brasil '66",
+  "genre": "Bossa nova",
+  "appleID": "1440847098",
+  "reason": "Apple has: Sergio Mendes & Brasil '66 - Herb Alpert Presents: Sergio Mendes & Brazil '66"
+ },
+ {
+  "id": 1455,
+  "artist": "Marcos Valle",
+  "title": "Garra",
+  "genre": "Bossa nova",
+  "appleID": "1597218187",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1469,
+  "artist": "Milton Nascimento & Lô Borges",
+  "title": "Clube da Esquina",
+  "genre": "Bossa nova",
+  "appleID": "1473446573",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1471,
+  "artist": "Tom Zé",
+  "title": "Estudando o Samba",
+  "genre": "Bossa nova",
+  "appleID": "1272259315",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1474,
+  "artist": "Arthur Verocai",
+  "title": "Arthur Verocai",
+  "genre": "Bossa nova",
+  "appleID": "495578530",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1491,
+  "artist": "Elza Soares",
+  "title": "A Bossa Negra",
+  "genre": "Bossa nova",
+  "appleID": "1438459708",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1492,
+  "artist": "Wilson Simonal",
+  "title": "Alegria, Alegria",
+  "genre": "Bossa nova",
+  "appleID": "1721556222",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1501,
+  "artist": "Lisa Ono",
+  "title": "Boas Festas",
+  "genre": "Bossa nova",
+  "appleID": "720491378",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1502,
+  "artist": "Lisa Ono",
+  "title": "Dream",
+  "genre": "Bossa nova",
+  "appleID": "715733953",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1503,
+  "artist": "Nara Leão",
+  "title": "Opinião de Nara",
+  "genre": "Bossa nova",
+  "appleID": "1443859757",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1514,
+  "artist": "Moacir Santos",
+  "title": "Coisas",
+  "genre": "Bossa nova",
+  "appleID": "6836870036",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1520,
+  "artist": "Roberto Menescal",
+  "title": "A Bossa Nova de Roberto Menescal",
+  "genre": "Bossa nova",
+  "appleID": "1443723606",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1564,
+  "artist": "Bill Fay",
+  "title": "Bill Fay",
+  "genre": "Folk",
+  "appleID": "1484871905",
+  "reason": "Apple has: Bill Fay - Countless Branches (Deluxe Edition)"
+ },
+ {
+  "id": 1566,
+  "artist": "Kath Bloom & Loren Mazzacane Connors",
+  "title": "Sing the Children Over",
+  "genre": "Folk",
+  "appleID": "1329190667",
+  "reason": "Apple has: Kath Bloom & Loren Connors - Sing the Children Over & Sand In My Shoe"
+ },
+ {
+  "id": 1594,
+  "artist": "Gillian Welch",
+  "title": "Time (The Revelator)",
+  "genre": "Folk",
+  "appleID": "1520470022",
+  "reason": "Apple has: Gillian Welch & David Rawlings - All the Good Times"
+ },
+ {
+  "id": 1598,
+  "artist": "Happy End",
+  "title": "Kazemachi Roman",
+  "genre": "Folk",
+  "appleID": "1675259114",
+  "reason": "Apple has: Happy End - 風街ろまん"
+ },
+ {
+  "id": 1600,
+  "artist": "Takuro Yoshida",
+  "title": "Genki Desu",
+  "genre": "Folk",
+  "appleID": "1536890570",
+  "reason": "Apple has: Takuro Yoshida - 元気です。"
+ },
+ {
+  "id": 1601,
+  "artist": "Nobuyasu Okabayashi",
+  "title": "Miru Mae ni Tobe",
+  "genre": "Folk",
+  "appleID": "720538518",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1602,
+  "artist": "Morio Agata",
+  "title": "Otome no Roman",
+  "genre": "Folk",
+  "appleID": "1642724492",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1603,
+  "artist": "Kazuhiko Kato",
+  "title": "Gardening",
+  "genre": "Folk",
+  "appleID": "720317917",
+  "reason": "Apple has: Kazuhiko Kato - ガーディニア"
+ },
+ {
+  "id": 1607,
+  "artist": "Vetiver",
+  "title": "Things of the Past",
+  "genre": "Folk",
+  "appleID": "277774122",
+  "reason": "Apple has: Vetiver - Thing of the Past"
+ },
+ {
+  "id": 1617,
+  "artist": "Pink Floyd",
+  "title": "The Dark Side of the Moon",
+  "genre": "Rock",
+  "appleID": "1065975041",
+  "reason": "Apple has: Pink Floyd - The Piper at the Gates of Dawn"
+ },
+ {
+  "id": 1655,
+  "artist": "The Strokes",
+  "title": "Is This It",
+  "genre": "Rock",
+  "appleID": "601140186",
+  "reason": "Apple has: The Strokes - Comedown Machine"
+ },
+ {
+  "id": 1660,
+  "artist": "The National",
+  "title": "Boxer",
+  "genre": "Rock",
+  "appleID": "368054407",
+  "reason": "Apple has: The National - High Violet (Bonus Track Version)"
+ },
+ {
+  "id": 1672,
+  "artist": "Number Girl",
+  "title": "Sappukei",
+  "genre": "Rock",
+  "appleID": "720393471",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1678,
+  "artist": "Fishmans",
+  "title": "Kuuchuu Camp",
+  "genre": "Rock",
+  "appleID": "1416941115",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1706,
+  "artist": "Cluster",
+  "title": "Zuckerzeit",
+  "genre": "Electronic",
+  "appleID": "1443282938",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1722,
+  "artist": "Larry Heard",
+  "title": "Sceneries Not Songs, Vol. 1",
+  "genre": "Electronic",
+  "appleID": "1706159425",
+  "reason": "Apple has: Larry Heard - Sceneries Not Songs, Volume 1"
+ },
+ {
+  "id": 1723,
+  "artist": "Mr. Fingers",
+  "title": "Ammnesia",
+  "genre": "Electronic",
+  "appleID": "1272313113",
+  "reason": "Apple has: Mr. Fingers - Amnesia"
+ },
+ {
+  "id": 1727,
+  "artist": "LTJ Bukem",
+  "title": "Logical Progression",
+  "genre": "Electronic",
+  "appleID": "595791772",
+  "reason": "Apple has: LTJ Bukem - Producer 05"
+ },
+ {
+  "id": 1738,
+  "artist": "Röyksopp",
+  "title": "Melody A.M.",
+  "genre": "Electronic",
+  "appleID": "1049806381",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1742,
+  "artist": "Justice",
+  "title": "†",
+  "genre": "Electronic",
+  "appleID": "1151157609",
+  "reason": "Apple has: Justice - Woman"
+ },
+ {
+  "id": 1749,
+  "artist": "Ryoji Ikeda",
+  "title": "+/-",
+  "genre": "Electronic",
+  "appleID": "203093045",
+  "reason": "Apple has: Ryoji Ikeda - + / -"
+ },
+ {
+  "id": 1758,
+  "artist": "Tujiko Noriko",
+  "title": "Make Me Hard",
+  "genre": "Electronic",
+  "appleID": "1799285534",
+  "reason": "Apple has: Noriko Tujiko - Make Me Hard"
+ },
+ {
+  "id": 1783,
+  "artist": "Jon Hassell",
+  "title": "Fourth World, Vol. 1: Possible Musics",
+  "genre": "Ambient",
+  "appleID": "489805649",
+  "reason": "Apple has: Jon Hassell & Ry Cooder - Fascinoma"
+ },
+ {
+  "id": 1788,
+  "artist": "Joe Hisaishi",
+  "title": "Nausicaä of the Valley of the Wind (Image Album)",
+  "genre": "Ambient",
+  "appleID": "881802202",
+  "reason": "Apple has: Joe Hisaishi - Nausicaä of the Valley of the Wind (Original Soundtrack)"
+ },
+ {
+  "id": 1798,
+  "artist": "Steve Hiett",
+  "title": "Down on the Road by the Beach",
+  "genre": "Ambient",
+  "appleID": "1474600089",
+  "reason": "Apple has: Steve Hiett - Girls In The Grass"
+ },
+ {
+  "id": 1799,
+  "artist": "Reinbert de Leeuw",
+  "title": "Satie: Gymnopédies, Gnossiennes",
+  "genre": "Ambient",
+  "appleID": "1452187001",
+  "reason": "Apple has: Reinbert de Leeuw - Satie: Gymnopédies & Gnossiennes"
+ },
+ {
+  "id": 1815,
+  "artist": "Ryuichi Sakamoto & Alva Noto",
+  "title": "Vrioon",
+  "genre": "Ambient",
+  "appleID": "1510553383",
+  "reason": "Apple has: Alva Noto & Ryuichi Sakamoto - Vrioon"
+ },
+ {
+  "id": 1828,
+  "artist": "Masahiro Sugaya",
+  "title": "Horizon, Vol. 1",
+  "genre": "Ambient",
+  "appleID": "1790522080",
+  "reason": "Apple has: Masahiro Sugaya - Horizon, Volume 1"
+ },
+ {
+  "id": 1832,
+  "artist": "Ana Roxanne",
+  "title": "~~~",
+  "genre": "Ambient",
+  "appleID": "1530605436",
+  "reason": "Apple has: Ana Roxanne - Because of a Flower"
+ },
+ {
+  "id": 1841,
+  "artist": "Klaus Schulze",
+  "title": "Timewind",
+  "genre": "Ambient",
+  "appleID": "1444212130",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1842,
+  "artist": "Manuel Göttsching",
+  "title": "E2-E4",
+  "genre": "Ambient",
+  "appleID": "1585980285",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ },
+ {
+  "id": 1847,
+  "artist": "Sigur Rós",
+  "title": "( )",
+  "genre": "Ambient",
+  "appleID": "1447442814",
+  "reason": "Apple has: Sigur Rós - Ágætis Byrjun"
+ },
+ {
+  "id": 1849,
+  "artist": "Toshifumi Hinata",
+  "title": "Broken Belief",
+  "genre": "Ambient",
+  "appleID": "1603030828",
+  "reason": "Apple has: Toshifumi Hinata - STORY"
+ },
+ {
+  "id": 1871,
+  "artist": "Red House Painters",
+  "title": "Red House Painters (Rollercoaster)",
+  "genre": "Dream pop",
+  "appleID": "311195427",
+  "reason": "Apple has: Red House Painters - Red House Painters I"
+ },
+ {
+  "id": 1920,
+  "artist": "Supercar",
+  "title": "Three Out Change",
+  "genre": "Dream pop",
+  "appleID": "1536220293",
+  "reason": "Apple has: Supercar - スリーアウトチェンジ"
+ },
+ {
+  "id": 1921,
+  "artist": "Lamp",
+  "title": "Lamp Genso",
+  "genre": "Dream pop",
+  "appleID": "297101313",
+  "reason": "Apple has: Lamp - ランプ幻想"
+ },
+ {
+  "id": 1995,
+  "artist": "Tricky",
+  "title": "Nearly God",
+  "genre": "Trip hop",
+  "appleID": "641130887",
+  "reason": "Apple has: Tricky - False Idols (Bonus Track Version)"
+ },
+ {
+  "id": 2008,
+  "artist": "Esbjörn Svensson Trio",
+  "title": "Seven Days of Falling",
+  "genre": "Trip hop",
+  "appleID": "307509926",
+  "reason": "Apple has: e.s.t. - Seven Days of Falling"
+ },
+ {
+  "id": 2011,
+  "artist": "Towa Tei",
+  "title": "Sound Museum",
+  "genre": "Trip hop",
+  "appleID": "910758613",
+  "reason": "Apple returned no songs (or was not asked yet)"
+ }
+]

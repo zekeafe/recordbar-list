@@ -88,7 +88,7 @@ def add_pool(catalog):
     by_title = {}
     for r in catalog: by_title.setdefault(plain(re.sub(r'^the ', '', r['title'], flags=re.I)), []).append(r)
     ids = {r['id'] for r in catalog}
-    todo, ready, waiting = [], [], 0
+    todo, ready, waiting, held = [], [], 0, []
     for p in load('catalog-pools.json', []):
         twins = by_title.setdefault(plain(re.sub(r'^the ', '', p['title'], flags=re.I)), [])
         have = next((r for r in twins if same(r, p)), None)
@@ -108,6 +108,7 @@ def add_pool(catalog):
         twins.append(r)
         ready.append(r)
         if not r['tracks'] and r.get('appleID'): todo.append(r)
+    why = {}
     for i in range(0, len(todo), 15):
         batch = todo[i:i + 15]
         try:
@@ -120,12 +121,15 @@ def add_pool(catalog):
             if alike(a.get('collectionName'), r['title']) and alike(a.get('artistName'), r['artist']):
                 r['tracks'] = songs.get(r['appleID'], [])
             else:
-                print('check the appleID:', r['id'], r['artist'], '-', r['title'], '| Apple has:',
-                      a.get('artistName'), '-', a.get('collectionName'))
+                why[r['id']] = f"Apple has: {a.get('artistName')} - {a.get('collectionName')}" if a else 'Apple has no such album ID'
         time.sleep(3.2)         # Apple allows about 20 a minute
     for r in ready:
         if r['tracks']: catalog.append(r)
-        else: waiting += 1
+        else:
+            waiting += 1
+            held.append(dict(id=r['id'], artist=r['artist'], title=r['title'], genre=r['genre'], appleID=r.get('appleID'),
+                             reason=why.get(r['id'], 'Apple returned no songs (or was not asked yet)')))
+    save('heldback.json', held)
     return waiting
 
 
@@ -140,14 +144,24 @@ def mix(x):
     return h ^ h >> 16
 
 
+def season(day):
+    md = (day.month, day.day)
+    if (11, 27) <= md <= (12, 25): return 'holiday'
+    if md >= (12, 26) or md[0] <= 2: return 'winter'
+
+
 def crates(catalog, until):
-    """The app's crates, day by day: {date: [Featured, then the genres]}. The same picks as DailyCrate.swift."""
+    """The app's crates, day by day: {date: [[ids], ...]} in shop order. The same picks as DailyCrate.swift."""
     def pick(n, ids, d, salt, rank):
         base = mix(mix(d) ^ salt)
         return sorted(ids, key=lambda i: (rank(i), mix(base ^ i), i))[:n]
-    ids = [r['id'] for r in catalog]
-    genre = {g: [r['id'] for r in catalog if r['genre'] == g] for g in GENRES}
+    place = {r['id']: GENRES.index(r['genre']) if r['genre'] in GENRES else 99 for r in catalog}
+
+    def by_genre(list_): return sorted(list_, key=lambda i: place[i])
+    ids = [r['id'] for r in catalog if not r.get('seasonOnly')]
+    genre = {g: [r['id'] for r in catalog if r['genre'] == g and not r.get('seasonOnly')] for g in GENRES}
     seen_on, featured_on, featured_times, times, out = {}, {}, {}, {}, {}
+    season_on, season_times = {}, {}
     epoch, day = datetime.date(1970, 1, 1), datetime.date(2026, 12, 10)
     while day <= until:
         d = (day - epoch).days
@@ -157,16 +171,30 @@ def crates(catalog, until):
             late = away == 1 or (i in featured_on and d - featured_on[i] <= len(ids) // 12 // 2)
             return (1000000 if late else 0) + featured_times.get(i, 0) * 10 + max(0, 4 - away)
         featured = pick(12, ids, d, 1, fresh)
-        out_today = set(featured)
-        out_today |= set(pick(5, [i for i in ids if i not in out_today], d, 2, lambda i: 0))
-        today = [featured]
+        taken = set(featured)
+        taken |= set(pick(5, [i for i in ids if i not in taken], d, 2, lambda i: 0))
+        today = [by_genre(featured)]
+        name = season(day)
+        if name:
+            of_season = [r['id'] for r in catalog if name in r.get('seasons', [])]
+            wait = max(1, len(of_season) // 12 // 2)
+
+            def seasonal(i):
+                late = seen_on.get(i) == d - 1 or (i in season_on and d - season_on[i] <= wait)
+                return (1000000 if late else 0) + season_times.get(i, 0)
+            list_ = pick(12, [i for i in of_season if i not in taken], d, 50, seasonal)
+            if list_: today.append(by_genre(list_))
+            for i in list_:
+                season_on[i] = d
+                season_times[i] = season_times.get(i, 0) + 1
+            taken |= set(list_)
         for k, g in enumerate(GENRES):
             wait = max(1, len(genre[g]) // 12 // 2)
 
             def turn(i):
                 if i in seen_on and d - seen_on[i] <= wait: return 1000000 - (d - seen_on[i])
                 return times.get(i, 0)
-            today.append(pick(12, [i for i in genre[g] if i not in out_today], d, 100 + k, turn))
+            today.append(pick(12, [i for i in genre[g] if i not in taken], d, 100 + k, turn))
         for i in featured:
             featured_on[i] = d
             featured_times[i] = featured_times.get(i, 0) + 1
@@ -180,11 +208,12 @@ def crates(catalog, until):
 
 
 def in_order(catalog):
-    """What to search first: the coming week's Featured crates, then everything else."""
+    """What to search first: the shop from front to back (Featured, the season, then the genres) for today,
+    then the next day and so on for two weeks, then everything else."""
     today = datetime.date.today()
     by_id = {r['id']: r for r in catalog}
-    week = crates(catalog, today + datetime.timedelta(7))
-    soon = [by_id[i] for day, c in week.items() if day >= today for i in c[0]]
+    soon = [by_id[i] for day, shop in crates(catalog, today + datetime.timedelta(14)).items() if day >= today
+            for crate in shop for i in crate]
     return list({r['id']: r for r in soon + catalog}.values())
 
 
