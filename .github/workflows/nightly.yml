@@ -1,0 +1,30 @@
+name: Nightly YouTube batch
+
+on:
+  schedule:
+    - cron: "20 8 * * *"     # 12:20 or 1:20 a.m. Pacific, just after YouTube's daily limit resets
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: nightly
+
+jobs:
+  match:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 match.py
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      - name: Save the updated list
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog.json state.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update matches"
+          git pull --rebase
+          git push

@@ -1,0 +1,6 @@
+key
+*.key
+.env
+__pycache__/
+*.tmp
+.DS_Store
