@@ -64872,5 +64872,2897 @@
    "holiday"
   ],
   "seasonOnly": true
+ },
+ {
+  "id": 1214,
+  "artist": "The Isley Brothers",
+  "title": "The Heat Is On",
+  "year": 1975,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Fight the Power, Pts. 1 & 2",
+    "seconds": 320
+   },
+   {
+    "title": "The Heat Is On, Pts. 1 & 2",
+    "seconds": 336
+   },
+   {
+    "title": "Hope You Feel Better Love, Pts. 1 & 2",
+    "seconds": 363
+   },
+   {
+    "title": "For the Love of You, Pts. 1 & 2",
+    "seconds": 340
+   },
+   {
+    "title": "Sensuality, Pts. 1 & 2",
+    "seconds": 413
+   },
+   {
+    "title": "Make Me Say It Again Girl, Pts. 1 & 2",
+    "seconds": 459
+   },
+   {
+    "title": "Fight the Power, Pt. 1 (Radio Edit)",
+    "seconds": 200
+   }
+  ],
+  "appleID": "1030451209",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b3/18/a9/b318a9b2-38f8-a01d-5c76-17f96be159be/886445446654.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1235,
+  "artist": "Erykah Badu",
+  "title": "Baduizm",
+  "year": 1997,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Rim Shot (Intro)",
+    "seconds": 117
+   },
+   {
+    "title": "On & On",
+    "seconds": 226
+   },
+   {
+    "title": "Appletree",
+    "seconds": 265
+   },
+   {
+    "title": "Other Side of the Game",
+    "seconds": 394
+   },
+   {
+    "title": "Sometimes (Mix #9)",
+    "seconds": 44
+   },
+   {
+    "title": "Next Lifetime",
+    "seconds": 387
+   },
+   {
+    "title": "Afro (Freestyle Skit)",
+    "seconds": 124
+   },
+   {
+    "title": "Certainly",
+    "seconds": 283
+   },
+   {
+    "title": "4 Leaf Clover",
+    "seconds": 275
+   },
+   {
+    "title": "No Love",
+    "seconds": 309
+   },
+   {
+    "title": "Drama",
+    "seconds": 363
+   },
+   {
+    "title": "Sometimes",
+    "seconds": 251
+   },
+   {
+    "title": "Certainly (Flipped It)",
+    "seconds": 326
+   },
+   {
+    "title": "Rim Shot (Outro)",
+    "seconds": 140
+   }
+  ],
+  "appleID": "1440837269",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/86/ce/c1/86cec101-bf1f-c565-e794-656b108f3ee1/15UMGIM77651.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 1366,
+  "artist": "A Tribe Called Quest",
+  "title": "The Low End Theory",
+  "year": 1991,
+  "genre": "Hip hop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Excursions",
+    "seconds": 235
+   },
+   {
+    "title": "Buggin' Out",
+    "seconds": 217
+   },
+   {
+    "title": "Rap Promoter",
+    "seconds": 133
+   },
+   {
+    "title": "Butter",
+    "seconds": 219
+   },
+   {
+    "title": "Verses from the Abstract (feat. Vinia Mojica & Ron Carter)",
+    "seconds": 239
+   },
+   {
+    "title": "Show Business (feat. Diamond D, Lord Jamar & Sadat X)",
+    "seconds": 233
+   },
+   {
+    "title": "Vibes and Stuff",
+    "seconds": 258
+   },
+   {
+    "title": "Infamous Date Rape",
+    "seconds": 174
+   },
+   {
+    "title": "Check the Rhime",
+    "seconds": 217
+   },
+   {
+    "title": "Everything Is Fair",
+    "seconds": 178
+   },
+   {
+    "title": "Jazz (We've Got)",
+    "seconds": 250
+   },
+   {
+    "title": "Skypager",
+    "seconds": 132
+   },
+   {
+    "title": "What?",
+    "seconds": 149
+   },
+   {
+    "title": "Scenario (feat. Busta Rhymes, Dinco D & Charlie Brown) [LP Mix]",
+    "seconds": 250
+   }
+  ],
+  "appleID": "278911460",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e0/14/c8/e014c80a-425b-e01a-1124-cee985bcb5e6/dj.qafpkddz.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 1375,
+  "artist": "Beastie Boys",
+  "title": "Paul's Boutique",
+  "year": 1989,
+  "genre": "Hip hop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "To All the Girls",
+    "seconds": 89
+   },
+   {
+    "title": "Shake Your Rump",
+    "seconds": 200
+   },
+   {
+    "title": "Johnny Ryall",
+    "seconds": 180
+   },
+   {
+    "title": "Egg Man",
+    "seconds": 177
+   },
+   {
+    "title": "High Plains Drifter",
+    "seconds": 253
+   },
+   {
+    "title": "The Sounds of Science",
+    "seconds": 192
+   },
+   {
+    "title": "3-Minute Rule",
+    "seconds": 219
+   },
+   {
+    "title": "Hey Ladies",
+    "seconds": 227
+   },
+   {
+    "title": "5-Piece Chicken Dinner",
+    "seconds": 23
+   },
+   {
+    "title": "Looking Down the Barrel of a Gun",
+    "seconds": 208
+   },
+   {
+    "title": "Car Thief",
+    "seconds": 220
+   },
+   {
+    "title": "What Comes Around",
+    "seconds": 188
+   },
+   {
+    "title": "Shadrach",
+    "seconds": 248
+   },
+   {
+    "title": "Ask for Janice",
+    "seconds": 11
+   },
+   {
+    "title": "B-Boy Bouillabaisse: 59 Chrystie Street / Get On the Mic / Stop That Train / A Year and a Day / Hello Brooklyn / Dropping Names / Lay It On Me / Mike On the Mic / A.W.O.L.",
+    "seconds": 754
+   }
+  ],
+  "appleID": "723654366",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/8c/46/638c461c-7bdd-5181-13c5-619b9c178a9f/13UABIM29394.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 1376,
+  "artist": "Dr. Dre",
+  "title": "The Chronic",
+  "year": 1992,
+  "genre": "Hip hop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "The Chronic (Intro)",
+    "seconds": 117
+   },
+   {
+    "title": "F**k Wit Dre Day (And Everybody's Celebratin')",
+    "seconds": 291
+   },
+   {
+    "title": "Let Me Ride (feat. Jewell)",
+    "seconds": 260
+   },
+   {
+    "title": "The Day The N****z Took Over (feat. Daz, Snoop Dogg & RBX)",
+    "seconds": 273
+   },
+   {
+    "title": "Nuthin' But A \"G\" Thang",
+    "seconds": 238
+   },
+   {
+    "title": "Deeez Nuuuts",
+    "seconds": 307
+   },
+   {
+    "title": "Lil' Ghetto Boy (feat. Daz & Snoop Dogg)",
+    "seconds": 325
+   },
+   {
+    "title": "A N***a Witta Gun",
+    "seconds": 231
+   },
+   {
+    "title": "Rat-Tat-Tat-Tat",
+    "seconds": 228
+   },
+   {
+    "title": "The $20 Sack Pyramid",
+    "seconds": 173
+   },
+   {
+    "title": "Lyrical G******g",
+    "seconds": 244
+   },
+   {
+    "title": "High Powered",
+    "seconds": 164
+   },
+   {
+    "title": "The Doctor's Office (feat. Jewell, Rage & Kevin Lewis)",
+    "seconds": 64
+   },
+   {
+    "title": "Stranded On Death Row (feat. Bushwick Bill)",
+    "seconds": 286
+   },
+   {
+    "title": "The Roach (The Chronic Outro)",
+    "seconds": 276
+   },
+   {
+    "title": "Bitches Ain't Shit",
+    "seconds": 289
+   }
+  ],
+  "appleID": "1668460963",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/22/55/6c/22556ce7-92fb-3a7a-af98-33b0e4bed0d8/23UMGIM07603.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 1381,
+  "artist": "MF DOOM",
+  "title": "Mm..Food",
+  "year": 2004,
+  "genre": "Hip hop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Beef Rap",
+    "seconds": 280
+   },
+   {
+    "title": "Hoe Cakes",
+    "seconds": 234
+   },
+   {
+    "title": "Potholderz (feat. Count Bass D)",
+    "seconds": 201
+   },
+   {
+    "title": "One Beer",
+    "seconds": 259
+   },
+   {
+    "title": "Deep Fried Frenz",
+    "seconds": 300
+   },
+   {
+    "title": "Poo-Putt Platter",
+    "seconds": 74
+   },
+   {
+    "title": "Fillet-O-Rapper",
+    "seconds": 64
+   },
+   {
+    "title": "Gumbo",
+    "seconds": 49
+   },
+   {
+    "title": "Fig Leaf Bi-Carbonate",
+    "seconds": 199
+   },
+   {
+    "title": "Kon Karne",
+    "seconds": 172
+   },
+   {
+    "title": "Guinnesses (feat. Angelika & 4ize)",
+    "seconds": 282
+   },
+   {
+    "title": "Kon Queso",
+    "seconds": 240
+   },
+   {
+    "title": "Rapp Snitch Knishes (feat. Mr Fantastik)",
+    "seconds": 173
+   },
+   {
+    "title": "Vomitspit",
+    "seconds": 168
+   },
+   {
+    "title": "Kookies",
+    "seconds": 242
+   },
+   {
+    "title": "Hoe Cakes (Jake One Remix)",
+    "seconds": 176
+   },
+   {
+    "title": "Beef Rap [Live]",
+    "seconds": 264
+   }
+  ],
+  "appleID": "1558162066",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/55/8f/de/558fdee2-8da6-99f6-692c-0660234318c6/433.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1402,
+  "artist": "GZA",
+  "title": "Liquid Swords",
+  "year": 1995,
+  "genre": "Hip hop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Liquid Swords",
+    "seconds": 272
+   },
+   {
+    "title": "Duel of the Iron Mic (feat. Masta Killa, Dreddy Kruger, Inspectah Deck & Ol' Dirty Bastard)",
+    "seconds": 245
+   },
+   {
+    "title": "Living In the World Today",
+    "seconds": 263
+   },
+   {
+    "title": "Gold",
+    "seconds": 237
+   },
+   {
+    "title": "Cold World (feat. Inspectah Deck)",
+    "seconds": 331
+   },
+   {
+    "title": "Labels",
+    "seconds": 174
+   },
+   {
+    "title": "4th Chamber (feat. RZA, Ghostface Killah & Killah Priest)",
+    "seconds": 277
+   },
+   {
+    "title": "Shadowboxin' (feat. Method Man)",
+    "seconds": 210
+   },
+   {
+    "title": "Hell's Wind Staff / Killah Hills 10304",
+    "seconds": 309
+   },
+   {
+    "title": "Investigative Reports (feat. Chef Raekwon, Ghostface Killah & U-God)",
+    "seconds": 230
+   },
+   {
+    "title": "Swordsman (feat. Killah Priest)",
+    "seconds": 201
+   },
+   {
+    "title": "I Gotcha Back (feat. Killah Priest) [feat. Killah Priest]",
+    "seconds": 300
+   },
+   {
+    "title": "B.I.B.L.E. (Basic Instructions Before Leaving Earth) [feat. Killah Priest]",
+    "seconds": 271
+   }
+  ],
+  "appleID": "1440835438",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/13/f6/27/13f62737-00fa-e459-5306-961cbbdfe685/00602547742261.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 1403,
+  "artist": "Nujabes",
+  "title": "Modal Soul",
+  "year": 2005,
+  "genre": "Hip hop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Feather (feat. Cise Star & Akin Yai)",
+    "seconds": 175
+   },
+   {
+    "title": "Ordinary Joe (feat. Terry Callier)",
+    "seconds": 308
+   },
+   {
+    "title": "Reflection Eternal",
+    "seconds": 258
+   },
+   {
+    "title": "Luv(sic.), Pt. 3 [feat. Shing02]",
+    "seconds": 337
+   },
+   {
+    "title": "Music is Mine",
+    "seconds": 260
+   },
+   {
+    "title": "Eclipse (feat. Substantial)",
+    "seconds": 214
+   },
+   {
+    "title": "The Sign (feat. Pase Rock)",
+    "seconds": 290
+   },
+   {
+    "title": "Thank you (feat. Apani B)",
+    "seconds": 249
+   },
+   {
+    "title": "World's End Rhapsody",
+    "seconds": 341
+   },
+   {
+    "title": "Modal Soul (feat. Uyama Hiroto)",
+    "seconds": 281
+   },
+   {
+    "title": "Flowers",
+    "seconds": 240
+   },
+   {
+    "title": "Sea of Cloud",
+    "seconds": 182
+   },
+   {
+    "title": "Light on the Land",
+    "seconds": 235
+   },
+   {
+    "title": "Horizon",
+    "seconds": 440
+   }
+  ],
+  "appleID": "1078914477",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/79/7e/a1/797ea11f-b90c-c4c5-f874-6a6ccd2c22a7/HPD5.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 1412,
+  "artist": "Earl Sweatshirt",
+  "title": "Some Rap Songs",
+  "year": 2018,
+  "genre": "Hip hop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Shattered Dreams",
+    "seconds": 141
+   },
+   {
+    "title": "Red Water",
+    "seconds": 104
+   },
+   {
+    "title": "Cold Summers",
+    "seconds": 66
+   },
+   {
+    "title": "Nowhere2go",
+    "seconds": 114
+   },
+   {
+    "title": "December 24",
+    "seconds": 107
+   },
+   {
+    "title": "Ontheway! (feat. Standing On the Corner)",
+    "seconds": 102
+   },
+   {
+    "title": "The Mint (feat. Navy Blue)",
+    "seconds": 165
+   },
+   {
+    "title": "The Bends",
+    "seconds": 95
+   },
+   {
+    "title": "Loosie",
+    "seconds": 59
+   },
+   {
+    "title": "Azucar",
+    "seconds": 86
+   },
+   {
+    "title": "Eclipse",
+    "seconds": 94
+   },
+   {
+    "title": "Veins",
+    "seconds": 120
+   },
+   {
+    "title": "Playing Possum (feat. Cheryl Harris & Keorapetse Kgositsile)",
+    "seconds": 95
+   },
+   {
+    "title": "Peanut",
+    "seconds": 74
+   },
+   {
+    "title": "Riot!",
+    "seconds": 66
+   }
+  ],
+  "appleID": "1442399872",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/37/76/22/377622f7-e06e-a1a3-359f-2d305aad0064/886447287286.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1420,
+  "artist": "Anderson .Paak & Knxwledge",
+  "title": "Yes Lawd!",
+  "year": 2016,
+  "genre": "Hip hop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Intro",
+    "seconds": 48
+   },
+   {
+    "title": "Livvin",
+    "seconds": 166
+   },
+   {
+    "title": "Wngs",
+    "seconds": 97
+   },
+   {
+    "title": "Best One",
+    "seconds": 195
+   },
+   {
+    "title": "What More Can I Say",
+    "seconds": 156
+   },
+   {
+    "title": "Kutless",
+    "seconds": 128
+   },
+   {
+    "title": "Lyk Dis",
+    "seconds": 151
+   },
+   {
+    "title": "Can’t Stop",
+    "seconds": 121
+   },
+   {
+    "title": "Get Bigger / Do U Luv",
+    "seconds": 244
+   },
+   {
+    "title": "Khadijah",
+    "seconds": 122
+   },
+   {
+    "title": "H.A.N.",
+    "seconds": 170
+   },
+   {
+    "title": "Scared Money",
+    "seconds": 177
+   },
+   {
+    "title": "Suede",
+    "seconds": 175
+   },
+   {
+    "title": "Starlite",
+    "seconds": 204
+   },
+   {
+    "title": "Sidepiece",
+    "seconds": 226
+   },
+   {
+    "title": "Jodi",
+    "seconds": 69
+   },
+   {
+    "title": "Link Up",
+    "seconds": 211
+   },
+   {
+    "title": "Another Time",
+    "seconds": 148
+   },
+   {
+    "title": "Fkku",
+    "seconds": 132
+   }
+  ],
+  "appleID": "1828291444",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/ad/a0/0eada087-db80-4c42-7701-ff597d55b18c/2100.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1421,
+  "artist": "Mac Miller",
+  "title": "Swimming",
+  "year": 2018,
+  "genre": "Hip hop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Come Back to Earth",
+    "seconds": 162
+   },
+   {
+    "title": "Hurt Feelings",
+    "seconds": 246
+   },
+   {
+    "title": "What's the Use?",
+    "seconds": 289
+   },
+   {
+    "title": "Perfecto",
+    "seconds": 215
+   },
+   {
+    "title": "Self Care",
+    "seconds": 345
+   },
+   {
+    "title": "Wings",
+    "seconds": 250
+   },
+   {
+    "title": "Ladders",
+    "seconds": 287
+   },
+   {
+    "title": "Small Worlds",
+    "seconds": 272
+   },
+   {
+    "title": "Conversation, Pt. 1",
+    "seconds": 210
+   },
+   {
+    "title": "Dunno",
+    "seconds": 237
+   },
+   {
+    "title": "Jet Fuel",
+    "seconds": 345
+   },
+   {
+    "title": "2009",
+    "seconds": 348
+   },
+   {
+    "title": "So It Goes",
+    "seconds": 313
+   }
+  ],
+  "appleID": "1408996052",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e3/38/b5/e338b529-da3f-b4b9-b8f9-1fae428e7a23/093624905899.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1423,
+  "artist": "Tyler, the Creator",
+  "title": "Igor",
+  "year": 2019,
+  "genre": "Hip hop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "IGOR'S THEME",
+    "seconds": 201
+   },
+   {
+    "title": "EARFQUAKE",
+    "seconds": 190
+   },
+   {
+    "title": "I THINK",
+    "seconds": 212
+   },
+   {
+    "title": "EXACTLY WHAT YOU RUN FROM YOU END UP CHASING",
+    "seconds": 15
+   },
+   {
+    "title": "RUNNING OUT OF TIME",
+    "seconds": 177
+   },
+   {
+    "title": "NEW MAGIC WAND",
+    "seconds": 195
+   },
+   {
+    "title": "A BOY IS A GUN",
+    "seconds": 210
+   },
+   {
+    "title": "PUPPET",
+    "seconds": 179
+   },
+   {
+    "title": "WHAT'S GOOD",
+    "seconds": 206
+   },
+   {
+    "title": "GONE, GONE / THANK YOU",
+    "seconds": 375
+   },
+   {
+    "title": "I DON'T LOVE YOU ANYMORE",
+    "seconds": 161
+   },
+   {
+    "title": "ARE WE STILL FRIENDS?",
+    "seconds": 265
+   }
+  ],
+  "appleID": "1463409338",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0c/06/05/0c060581-6242-6a2a-a677-20170f2cf8da/886447710180.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1430,
+  "artist": "Blu & Exile",
+  "title": "Below the Heavens",
+  "year": 2007,
+  "genre": "Hip hop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "My World Is...",
+    "seconds": 223
+   },
+   {
+    "title": "The Narrow Path",
+    "seconds": 311
+   },
+   {
+    "title": "So(ul) Amazin' (Steel Blazin')",
+    "seconds": 281
+   },
+   {
+    "title": "Juice N' Dranks (feat. Ta'Raach)",
+    "seconds": 227
+   },
+   {
+    "title": "In Remembrance of Me",
+    "seconds": 246
+   },
+   {
+    "title": "Blu Collar Workers",
+    "seconds": 273
+   },
+   {
+    "title": "Dancing In the Rain",
+    "seconds": 268
+   },
+   {
+    "title": "First Things First (feat. Miguel)",
+    "seconds": 232
+   },
+   {
+    "title": "No Greater Love",
+    "seconds": 257
+   },
+   {
+    "title": "Show Me the Good Life (feat. Aloe Blacc & Joseph.)",
+    "seconds": 325
+   },
+   {
+    "title": "Simply Amazin'",
+    "seconds": 211
+   },
+   {
+    "title": "Cold Hearted (feat. Miguel)",
+    "seconds": 194
+   },
+   {
+    "title": "The World Is... (Below the Heavens)",
+    "seconds": 269
+   },
+   {
+    "title": "You Are Now In the Clouds With (The Koochie Monstas)",
+    "seconds": 231
+   },
+   {
+    "title": "I Am...",
+    "seconds": 443
+   }
+  ],
+  "appleID": "1667432044",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f6/e2/96/f6e29602-e3c8-7dcd-ce7a-a871fed8ea11/11337.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1594,
+  "artist": "Gillian Welch",
+  "title": "Time (The Revelator)",
+  "year": 2001,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Revelator",
+    "seconds": 383
+   },
+   {
+    "title": "My First Lover",
+    "seconds": 228
+   },
+   {
+    "title": "Dear Someone",
+    "seconds": 194
+   },
+   {
+    "title": "Red Clay Halo",
+    "seconds": 195
+   },
+   {
+    "title": "April the 14th Part 1",
+    "seconds": 311
+   },
+   {
+    "title": "I Want to Sing That Rock and Roll",
+    "seconds": 171
+   },
+   {
+    "title": "Elvis Presley Blues",
+    "seconds": 294
+   },
+   {
+    "title": "Ruination Day Part 2",
+    "seconds": 157
+   },
+   {
+    "title": "Everything Is Free",
+    "seconds": 288
+   },
+   {
+    "title": "I Dream a Highway",
+    "seconds": 880
+   }
+  ],
+  "appleID": "79765126",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/e1/e3/fe/e1e3fe7a-2529-7693-875a-d2d5d6ae53a1/dj.chvgianr.tif/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 1617,
+  "artist": "Pink Floyd",
+  "title": "The Dark Side of the Moon",
+  "year": 1973,
+  "genre": "Rock",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Speak to Me",
+    "seconds": 64
+   },
+   {
+    "title": "Breathe (In the Air)",
+    "seconds": 170
+   },
+   {
+    "title": "On the Run",
+    "seconds": 216
+   },
+   {
+    "title": "Time",
+    "seconds": 423
+   },
+   {
+    "title": "The Great Gig In the Sky",
+    "seconds": 284
+   },
+   {
+    "title": "Money",
+    "seconds": 380
+   },
+   {
+    "title": "Us and Them",
+    "seconds": 473
+   },
+   {
+    "title": "Any Colour You Like",
+    "seconds": 206
+   },
+   {
+    "title": "Brain Damage",
+    "seconds": 230
+   },
+   {
+    "title": "Eclipse",
+    "seconds": 127
+   }
+  ],
+  "appleID": "1065973699",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/76/b0/3e76b0e3-762b-2286-a019-8afb19cee541/886445635829.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 1655,
+  "artist": "The Strokes",
+  "title": "Is This It",
+  "year": 2001,
+  "genre": "Rock",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Is This It",
+    "seconds": 151
+   },
+   {
+    "title": "The Modern Age",
+    "seconds": 208
+   },
+   {
+    "title": "Soma",
+    "seconds": 154
+   },
+   {
+    "title": "Barely Legal",
+    "seconds": 235
+   },
+   {
+    "title": "Someday",
+    "seconds": 183
+   },
+   {
+    "title": "Alone, Together",
+    "seconds": 189
+   },
+   {
+    "title": "Last Nite",
+    "seconds": 193
+   },
+   {
+    "title": "Hard to Explain",
+    "seconds": 224
+   },
+   {
+    "title": "When It Started",
+    "seconds": 175
+   },
+   {
+    "title": "Trying Your Luck",
+    "seconds": 203
+   },
+   {
+    "title": "Take It or Leave It",
+    "seconds": 196
+   }
+  ],
+  "appleID": "266376953",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/ea/04/d4/ea04d45d-6f5d-ede6-fb64-71f3e6a6e62f/dj.ojkzzidd.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 1660,
+  "artist": "The National",
+  "title": "Boxer",
+  "year": 2007,
+  "genre": "Rock",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Fake Empire",
+    "seconds": 205
+   },
+   {
+    "title": "Mistaken for Strangers",
+    "seconds": 211
+   },
+   {
+    "title": "Brainy",
+    "seconds": 198
+   },
+   {
+    "title": "Squalor Victoria",
+    "seconds": 179
+   },
+   {
+    "title": "Green Gloves",
+    "seconds": 219
+   },
+   {
+    "title": "Slow Show",
+    "seconds": 248
+   },
+   {
+    "title": "Apartment Story",
+    "seconds": 213
+   },
+   {
+    "title": "Start a War",
+    "seconds": 196
+   },
+   {
+    "title": "Guest Room",
+    "seconds": 199
+   },
+   {
+    "title": "Racing Like a Pro",
+    "seconds": 204
+   },
+   {
+    "title": "Ada",
+    "seconds": 243
+   },
+   {
+    "title": "Gospel",
+    "seconds": 269
+   },
+   {
+    "title": "Blank Slate",
+    "seconds": 196
+   },
+   {
+    "title": "Santa Clara",
+    "seconds": 245
+   }
+  ],
+  "appleID": "220281465",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/21/8a/d8/218ad80a-d90c-c277-f5e8-fc8227d267e6/607618825263.png/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1742,
+  "artist": "Justice",
+  "title": "†",
+  "year": 2007,
+  "genre": "Electronic",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Genesis",
+    "seconds": 235
+   },
+   {
+    "title": "Let There Be Light",
+    "seconds": 296
+   },
+   {
+    "title": "D.A.N.C.E.",
+    "seconds": 242
+   },
+   {
+    "title": "Newjack",
+    "seconds": 217
+   },
+   {
+    "title": "Phantom",
+    "seconds": 262
+   },
+   {
+    "title": "Phantom Pt. II",
+    "seconds": 201
+   },
+   {
+    "title": "Valentine",
+    "seconds": 176
+   },
+   {
+    "title": "The PartyTTHHEE PPAARRTTYY",
+    "seconds": 243
+   },
+   {
+    "title": "DVNO",
+    "seconds": 236
+   },
+   {
+    "title": "Stress",
+    "seconds": 299
+   },
+   {
+    "title": "Waters of Nazareth",
+    "seconds": 265
+   },
+   {
+    "title": "One Minute to Midnight",
+    "seconds": 221
+   },
+   {
+    "title": "TTHHEE PPAARRTTYY (Demo)",
+    "seconds": 213
+   },
+   {
+    "title": "Valentine (Demo)",
+    "seconds": 140
+   },
+   {
+    "title": "D.A.N.C.E. (Demo)",
+    "seconds": 246
+   },
+   {
+    "title": "Donna (Outtake)",
+    "seconds": 183
+   },
+   {
+    "title": "B.E.A.T (Instrumental)",
+    "seconds": 142
+   },
+   {
+    "title": "D.A.N.C.E. (Logic Reprise)",
+    "seconds": 196
+   }
+  ],
+  "appleID": "1656264331",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/e0/8c/68e08c2d-0176-7790-5aa4-26da7d688c72/5056556115564_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1847,
+  "artist": "Sigur Rós",
+  "title": "( )",
+  "year": 2002,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Untitled #1 (Vaka)",
+    "seconds": 398
+   },
+   {
+    "title": "Untitled #2 (Fyrsta)",
+    "seconds": 454
+   },
+   {
+    "title": "Untitled #3 (Samskeyti)",
+    "seconds": 393
+   },
+   {
+    "title": "Untitled #4 (Njósnavélin)",
+    "seconds": 417
+   },
+   {
+    "title": "Untitled #5 (Álafoss)",
+    "seconds": 597
+   },
+   {
+    "title": "Untitled #6 (E-Bow)",
+    "seconds": 529
+   },
+   {
+    "title": "Untitled #7 (Dauðalagið)",
+    "seconds": 780
+   },
+   {
+    "title": "Untitled #8 (Popplagið)",
+    "seconds": 705
+   }
+  ],
+  "appleID": "1448737462",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/be/7a/64be7a82-8d5a-d9a2-91b9-fc8ca608be5c/190296913341.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1841,
+  "artist": "Klaus Schulze",
+  "title": "Timewind",
+  "year": 1975,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Bayreuth Return",
+    "seconds": 1822
+   },
+   {
+    "title": "Wahnfried 1883",
+    "seconds": 1710
+   }
+  ],
+  "appleID": "714562581",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/53/a6/ae/53a6ae3c-98fe-cbf7-d6ba-89a4268835bd/05099968890353.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 1842,
+  "artist": "Manuel Göttsching",
+  "title": "E2-E4",
+  "year": 1984,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [
+   {
+    "title": "E2-E4",
+    "seconds": 3519
+   }
+  ],
+  "appleID": "1585987796",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ab/4d/2b/ab4d2b84-99b1-cfc4-2a52-78fdc456cd1e/4260017594848_3000.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 1046,
+  "artist": "Isao Suzuki",
+  "title": "Blow Up",
+  "year": 1973,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Aqua Marine",
+    "seconds": 297
+   },
+   {
+    "title": "Everything Happens To Me",
+    "seconds": 344
+   },
+   {
+    "title": "Blow Up",
+    "seconds": 447
+   },
+   {
+    "title": "Like It Is",
+    "seconds": 334
+   },
+   {
+    "title": "I Can't Get Started",
+    "seconds": 299
+   },
+   {
+    "title": "Low Flight",
+    "seconds": 341
+   }
+  ],
+  "appleID": "6819971409",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/80/fe/28/80fe2872-fcd4-b6d1-a60a-4b9185114999/4547366853094.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1068,
+  "artist": "Don Cherry",
+  "title": "Brown Rice",
+  "year": 1975,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Brown Rice",
+    "seconds": 314
+   },
+   {
+    "title": "Malkauns",
+    "seconds": 839
+   },
+   {
+    "title": "Chenrezig",
+    "seconds": 769
+   },
+   {
+    "title": "Degi-Degi",
+    "seconds": 426
+   }
+  ],
+  "appleID": "1460716901",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a5/ba/60/a5ba6018-6b5b-4801-3fcf-dd4a5b949a16/19UMGIM37596.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 1096,
+  "artist": "Kimiko Kasai",
+  "title": "Tokyo Special",
+  "year": 1977,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Love Celebration",
+    "seconds": 259
+   },
+   {
+    "title": "Yarikake No Jinsei",
+    "seconds": 383
+   },
+   {
+    "title": "Natsu No Hajime No Image",
+    "seconds": 287
+   },
+   {
+    "title": "Very Special Moment",
+    "seconds": 180
+   },
+   {
+    "title": "Just Another Love Song",
+    "seconds": 276
+   },
+   {
+    "title": "Manhattan Special",
+    "seconds": 239
+   },
+   {
+    "title": "Sequoia Forest",
+    "seconds": 333
+   },
+   {
+    "title": "Take Me",
+    "seconds": 262
+   },
+   {
+    "title": "Laid Back Mad Or Mellow",
+    "seconds": 323
+   }
+  ],
+  "appleID": "1596709137",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c4/34/c0/c434c02b-d587-a139-0536-d9f7fbd38f50/4547366533057.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1097,
+  "artist": "Yukiko Okada",
+  "title": "Venus Tanjou",
+  "year": 1986,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Wonder Trip Lover",
+    "seconds": 309
+   },
+   {
+    "title": "Ai … Illusion",
+    "seconds": 205
+   },
+   {
+    "title": "Venus Tanjou",
+    "seconds": 281
+   },
+   {
+    "title": "Spring Accident",
+    "seconds": 255
+   },
+   {
+    "title": "Ginga no Vacation",
+    "seconds": 277
+   },
+   {
+    "title": "Jupiter",
+    "seconds": 251
+   },
+   {
+    "title": "Kuchibiru Network",
+    "seconds": 232
+   },
+   {
+    "title": "Nemurenu Yoru no Aquarius",
+    "seconds": 295
+   },
+   {
+    "title": "Suisyou no Ie",
+    "seconds": 250
+   },
+   {
+    "title": "Ai no Colony",
+    "seconds": 226
+   },
+   {
+    "title": "Koi no Etude",
+    "seconds": 243
+   }
+  ],
+  "appleID": "1476650568",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/37/d0/c7/37d0c7df-86a3-1968-9a5c-15e67bf5783b/PCCA_50215.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1103,
+  "artist": "Eiichi Ohtaki",
+  "title": "Each Time",
+  "year": 1984,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "MULTI SCOPE",
+    "seconds": 125
+   },
+   {
+    "title": "Natsuno Paperback",
+    "seconds": 237
+   },
+   {
+    "title": "Bachelor Girl",
+    "seconds": 279
+   },
+   {
+    "title": "Mahono Hitomi",
+    "seconds": 290
+   },
+   {
+    "title": "Konohano Sketch",
+    "seconds": 259
+   },
+   {
+    "title": "Koino Knuckle Ball",
+    "seconds": 194
+   },
+   {
+    "title": "Ginirono Jet",
+    "seconds": 250
+   },
+   {
+    "title": "1969nenno Drag Race",
+    "seconds": 291
+   },
+   {
+    "title": "Garasubinno Nakano Fune",
+    "seconds": 324
+   },
+   {
+    "title": "Peppermint Blue",
+    "seconds": 302
+   },
+   {
+    "title": "Lakeside Story",
+    "seconds": 326
+   },
+   {
+    "title": "Fjord no Syojo",
+    "seconds": 239
+   }
+  ],
+  "appleID": "1734731460",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/a3/23/aaa323e7-f5f7-1291-4812-939d2f33f370/4547366675535.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1106,
+  "artist": "Taeko Ohnuki",
+  "title": "Aventure",
+  "year": 1981,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Koibitotachi No Ashita",
+    "seconds": 248
+   },
+   {
+    "title": "Samba De Mar",
+    "seconds": 250
+   },
+   {
+    "title": "Ai No Yukue",
+    "seconds": 220
+   },
+   {
+    "title": "Aventurier",
+    "seconds": 284
+   },
+   {
+    "title": "Terminee",
+    "seconds": 203
+   },
+   {
+    "title": "Chance",
+    "seconds": 263
+   },
+   {
+    "title": "Grand Prix",
+    "seconds": 222
+   },
+   {
+    "title": "La Mer, Le Ciel",
+    "seconds": 224
+   },
+   {
+    "title": "Breeker Street No Seisyun",
+    "seconds": 223
+   },
+   {
+    "title": "Saigo No Hiduke",
+    "seconds": 208
+   }
+  ],
+  "appleID": "1597425655",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e0/c8/7e/e0c87ee6-3478-1063-30d8-6b82696f753f/4560427466842.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1116,
+  "artist": "Seiko Matsuda",
+  "title": "Kaze Tachinu",
+  "year": 1981,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Fuyu No Yousei",
+    "seconds": 224
+   },
+   {
+    "title": "Glass No Irie",
+    "seconds": 220
+   },
+   {
+    "title": "Issen Ichibyou Monogatari",
+    "seconds": 262
+   },
+   {
+    "title": "Ichigobatake De Tsukamaete",
+    "seconds": 238
+   },
+   {
+    "title": "Kaze Tachinu",
+    "seconds": 278
+   },
+   {
+    "title": "Ryuusei Night",
+    "seconds": 264
+   },
+   {
+    "title": "Tasogare Wa Orange Lime",
+    "seconds": 259
+   },
+   {
+    "title": "Shiroi Parasol",
+    "seconds": 212
+   },
+   {
+    "title": "Ame No Resort",
+    "seconds": 260
+   },
+   {
+    "title": "December Morning",
+    "seconds": 279
+   },
+   {
+    "title": "Shiroi Parasol (Karaoke)",
+    "seconds": 213
+   },
+   {
+    "title": "Kaze Tachinu (Karaoke)",
+    "seconds": 275
+   }
+  ],
+  "appleID": "1536761590",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/36/56/7136565f-c32c-04c0-2b86-075694866c1e/jacket_MHCL20149B00Z_550.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1119,
+  "artist": "Lamp",
+  "title": "Yume",
+  "year": 2014,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Symphony",
+    "seconds": 405
+   },
+   {
+    "title": "A Toshi No Aki",
+    "seconds": 248
+   },
+   {
+    "title": "Tameiki No Yukue",
+    "seconds": 268
+   },
+   {
+    "title": "6 Goushitsu",
+    "seconds": 340
+   },
+   {
+    "title": "Sora Ha Gray",
+    "seconds": 281
+   },
+   {
+    "title": "Nagisa a la mode",
+    "seconds": 286
+   },
+   {
+    "title": "Zanzou No Sketch",
+    "seconds": 259
+   },
+   {
+    "title": "Futari No Ita Fukei",
+    "seconds": 405
+   },
+   {
+    "title": "Shizuka Ni Asaha",
+    "seconds": 310
+   },
+   {
+    "title": "Sachiko",
+    "seconds": 337
+   }
+  ],
+  "appleID": "805520623",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9f/6c/a9/9f6ca964-59c0-a6db-23e3-f53ddf7a78f5/UVCA-3019_LAMP.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 1120,
+  "artist": "Taeko Ohnuki",
+  "title": "Cliché",
+  "year": 1982,
+  "genre": "City pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Kuro No Claire",
+    "seconds": 300
+   },
+   {
+    "title": "Shikisai Toshi",
+    "seconds": 214
+   },
+   {
+    "title": "Peter Rabbit To Watashi",
+    "seconds": 192
+   },
+   {
+    "title": "Labyrinth",
+    "seconds": 277
+   },
+   {
+    "title": "Kaze No Michi",
+    "seconds": 213
+   },
+   {
+    "title": "Hikari No Carnival",
+    "seconds": 197
+   },
+   {
+    "title": "Tsumujikaze (Tourbillon)",
+    "seconds": 191
+   },
+   {
+    "title": "Omohide (Memoire)",
+    "seconds": 223
+   },
+   {
+    "title": "Natsu Iro No Fuku",
+    "seconds": 191
+   },
+   {
+    "title": "Kuro No Claire (Reprise)",
+    "seconds": 191
+   }
+  ],
+  "appleID": "1597425468",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3e/56/74/3e567450-6b53-fa17-fbc7-1a35b48f17f2/4560427466873.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1288,
+  "artist": "Bootsy's Rubber Band",
+  "title": "Stretchin' Out in Bootsy's Rubber Band",
+  "year": 1976,
+  "genre": "Funk",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Stretchin' Out (In a Rubber Band)",
+    "seconds": 411
+   },
+   {
+    "title": "Psychoticbumpschool",
+    "seconds": 321
+   },
+   {
+    "title": "Another Point of View",
+    "seconds": 425
+   },
+   {
+    "title": "I'd Rather Be With You",
+    "seconds": 298
+   },
+   {
+    "title": "Love Vibes",
+    "seconds": 295
+   },
+   {
+    "title": "Physical Love",
+    "seconds": 289
+   },
+   {
+    "title": "Vanish In Our Sleep",
+    "seconds": 347
+   }
+  ],
+  "appleID": "256606872",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/42/b4/b8/mzi.ynstcqwq.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1453,
+  "artist": "Sérgio Mendes & Brasil '66",
+  "title": "Herb Alpert Presents Sergio Mendes & Brasil '66",
+  "year": 1966,
+  "genre": "Bossa nova",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Mais Que Nada",
+    "seconds": 162
+   },
+   {
+    "title": "One Note Samba / Spanish Flea",
+    "seconds": 109
+   },
+   {
+    "title": "The Joker",
+    "seconds": 162
+   },
+   {
+    "title": "Going Out of My Head",
+    "seconds": 187
+   },
+   {
+    "title": "Tim Dom Dom",
+    "seconds": 116
+   },
+   {
+    "title": "Day Tripper",
+    "seconds": 188
+   },
+   {
+    "title": "Agua De Beber",
+    "seconds": 152
+   },
+   {
+    "title": "Slow Hot Wind",
+    "seconds": 154
+   },
+   {
+    "title": "O Pato",
+    "seconds": 121
+   },
+   {
+    "title": "Berimbau",
+    "seconds": 196
+   }
+  ],
+  "appleID": "1440847098",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/41/f4/b5/41f4b5db-982b-afe4-55e2-88a18e91c62a/00602547748515.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 1566,
+  "artist": "Kath Bloom & Loren Mazzacane Connors",
+  "title": "Sing the Children Over",
+  "year": 1982,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Last Fair Deal",
+    "seconds": 229
+   },
+   {
+    "title": "The Breeze / My Baby Cries",
+    "seconds": 260
+   },
+   {
+    "title": "Can't Nobody Hide",
+    "seconds": 130
+   },
+   {
+    "title": "Nobody's Fault but Mine",
+    "seconds": 112
+   },
+   {
+    "title": "All My Trials Here",
+    "seconds": 195
+   },
+   {
+    "title": "It's so Hard to Come Home",
+    "seconds": 267
+   },
+   {
+    "title": "I've Been Working on the Railroad",
+    "seconds": 308
+   },
+   {
+    "title": "Moses",
+    "seconds": 222
+   },
+   {
+    "title": "In the Garden",
+    "seconds": 260
+   },
+   {
+    "title": "Light from the Lighthouse",
+    "seconds": 194
+   },
+   {
+    "title": "There Was a Boy",
+    "seconds": 256
+   },
+   {
+    "title": "Lullaby",
+    "seconds": 196
+   },
+   {
+    "title": "I Was Wondering",
+    "seconds": 176
+   },
+   {
+    "title": "We're On Our Way",
+    "seconds": 119
+   },
+   {
+    "title": "Window",
+    "seconds": 176
+   },
+   {
+    "title": "Give It Slow",
+    "seconds": 237
+   },
+   {
+    "title": "Baby Now",
+    "seconds": 134
+   },
+   {
+    "title": "You Make My Dreams Come True",
+    "seconds": 125
+   },
+   {
+    "title": "My Stupid Little Heart",
+    "seconds": 278
+   },
+   {
+    "title": "I'm as Good as I Want to Be",
+    "seconds": 187
+   },
+   {
+    "title": "Sand in My Shoe",
+    "seconds": 211
+   },
+   {
+    "title": "When You Smile",
+    "seconds": 168
+   },
+   {
+    "title": "This River",
+    "seconds": 203
+   },
+   {
+    "title": "Same Streets",
+    "seconds": 151
+   },
+   {
+    "title": "Seems Like I'm Always Waiting for You",
+    "seconds": 154
+   },
+   {
+    "title": "Since I Met You",
+    "seconds": 176
+   },
+   {
+    "title": "I Just Have to Tell You (Live)",
+    "seconds": 227
+   },
+   {
+    "title": "Pretty Little Flowers (Live)",
+    "seconds": 185
+   },
+   {
+    "title": "Little Tree (Live)",
+    "seconds": 148
+   }
+  ],
+  "appleID": "1329190667",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/35/9a/ca/359aca56-763e-669d-582d-c42b84738184/cover.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 1598,
+  "artist": "Happy End",
+  "title": "Kazemachi Roman",
+  "year": 1971,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Dakishimetai",
+    "seconds": 215
+   },
+   {
+    "title": "Sorairo no Kureyon",
+    "seconds": 250
+   },
+   {
+    "title": "Kaze Wo Atsumete",
+    "seconds": 246
+   },
+   {
+    "title": "Kurayami-zaka Musasabi Henge",
+    "seconds": 119
+   },
+   {
+    "title": "Haikarahakuchi",
+    "seconds": 217
+   },
+   {
+    "title": "Haikara Byuuchifuru",
+    "seconds": 35
+   },
+   {
+    "title": "Natsunandesu",
+    "seconds": 196
+   },
+   {
+    "title": "Hanaichimonme",
+    "seconds": 236
+   },
+   {
+    "title": "Ashita Tenki ni naare",
+    "seconds": 133
+   },
+   {
+    "title": "Taifuu",
+    "seconds": 390
+   },
+   {
+    "title": "Haru Ranman",
+    "seconds": 176
+   },
+   {
+    "title": "Aiuewo",
+    "seconds": 32
+   }
+  ],
+  "appleID": "1675259114",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2f/7a/1b/2f7a1bc6-d06c-decd-f87f-fa30f5ccee2b/4547366604283.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 1600,
+  "artist": "Takuro Yoshida",
+  "title": "Genki Desu",
+  "year": 1972,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Haru Dattane",
+    "seconds": 192
+   },
+   {
+    "title": "Senko-Hanabi",
+    "seconds": 131
+   },
+   {
+    "title": "Kagawa Ryo No Tegami",
+    "seconds": 236
+   },
+   {
+    "title": "Shinsetsu",
+    "seconds": 268
+   },
+   {
+    "title": "Natsu Yasumi",
+    "seconds": 184
+   },
+   {
+    "title": "Uma",
+    "seconds": 76
+   },
+   {
+    "title": "Tadori Tsuitara Itsumo Amefuri",
+    "seconds": 174
+   },
+   {
+    "title": "Ko-enji",
+    "seconds": 91
+   },
+   {
+    "title": "Kocchiwo Muitekure",
+    "seconds": 209
+   },
+   {
+    "title": "Maniau Kamo Shirenai",
+    "seconds": 147
+   },
+   {
+    "title": "Ringo",
+    "seconds": 114
+   },
+   {
+    "title": "Mata Aou",
+    "seconds": 192
+   },
+   {
+    "title": "A Night Of Our Trip",
+    "seconds": 155
+   },
+   {
+    "title": "Matsuri No Ato",
+    "seconds": 261
+   },
+   {
+    "title": "Glass No Kotoba",
+    "seconds": 183
+   }
+  ],
+  "appleID": "1536890570",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7b/8d/10/7b8d10a4-ac02-bf84-6f19-42af3b77174c/4582290391304.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1607,
+  "artist": "Vetiver",
+  "title": "Thing of the Past",
+  "year": 2008,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Houses",
+    "seconds": 223
+   },
+   {
+    "title": "Roll On Babe",
+    "seconds": 267
+   },
+   {
+    "title": "Sleep a Million Years",
+    "seconds": 174
+   },
+   {
+    "title": "Hook & Ladder",
+    "seconds": 190
+   },
+   {
+    "title": "To Baby",
+    "seconds": 267
+   },
+   {
+    "title": "Road to Ronderlin",
+    "seconds": 144
+   },
+   {
+    "title": "Lon Chaney",
+    "seconds": 261
+   },
+   {
+    "title": "Hurry On Sundown",
+    "seconds": 389
+   },
+   {
+    "title": "The Swimming Song",
+    "seconds": 161
+   },
+   {
+    "title": "Blue Driver",
+    "seconds": 235
+   },
+   {
+    "title": "Standin'",
+    "seconds": 219
+   },
+   {
+    "title": "I Must Be In a Good Place Now",
+    "seconds": 270
+   }
+  ],
+  "appleID": "277774122",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/bf/ed/d4/bfedd4d7-9958-617d-9393-8ea39f10685f/dj.huonvivw.tif/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 1722,
+  "artist": "Larry Heard",
+  "title": "Sceneries Not Songs, Vol. 1",
+  "year": 1994,
+  "genre": "Electronic",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Dolphin Dream",
+    "seconds": 510
+   },
+   {
+    "title": "Tahiti Dusk",
+    "seconds": 475
+   },
+   {
+    "title": "Midnight Movement",
+    "seconds": 623
+   },
+   {
+    "title": "Snowcaps",
+    "seconds": 328
+   },
+   {
+    "title": "Summertime Breeze",
+    "seconds": 462
+   },
+   {
+    "title": "Winter Winds & Chills",
+    "seconds": 199
+   },
+   {
+    "title": "Caribbean Coast",
+    "seconds": 321
+   },
+   {
+    "title": "One, Three, Five, Seven, Eight",
+    "seconds": 321
+   },
+   {
+    "title": "Question of Time",
+    "seconds": 320
+   }
+  ],
+  "appleID": "1706159425",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c9/4b/ed/c94bedd8-5c5e-df56-1fb9-000a16537f01/8718723149693.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 1723,
+  "artist": "Mr. Fingers",
+  "title": "Ammnesia",
+  "year": 1989,
+  "genre": "Electronic",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Can You Feel It",
+    "seconds": 354
+   },
+   {
+    "title": "Washing Machine",
+    "seconds": 272
+   },
+   {
+    "title": "Beyond the Clouds",
+    "seconds": 494
+   },
+   {
+    "title": "Slam Dance",
+    "seconds": 300
+   },
+   {
+    "title": "Stars",
+    "seconds": 295
+   },
+   {
+    "title": "Waterfall",
+    "seconds": 319
+   },
+   {
+    "title": "Let's Dance All Night",
+    "seconds": 349
+   },
+   {
+    "title": "Bye Bye",
+    "seconds": 316
+   },
+   {
+    "title": "For So Long",
+    "seconds": 314
+   },
+   {
+    "title": "Amnesia",
+    "seconds": 393
+   },
+   {
+    "title": "Mystery of Love",
+    "seconds": 431
+   },
+   {
+    "title": "The Juice",
+    "seconds": 304
+   }
+  ],
+  "appleID": "1272313113",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f1/e8/c1/f1e8c10a-df1a-2a90-4dc6-0c903d6432ac/827170141889.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1749,
+  "artist": "Ryoji Ikeda",
+  "title": "+/-",
+  "year": 1996,
+  "genre": "Electronic",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Headphonics 0_0",
+    "seconds": 193
+   },
+   {
+    "title": "Headphonics 0_1",
+    "seconds": 192
+   },
+   {
+    "title": "Headphonics 1_0",
+    "seconds": 257
+   },
+   {
+    "title": "+",
+    "seconds": 171
+   },
+   {
+    "title": "+.",
+    "seconds": 307
+   },
+   {
+    "title": "+..",
+    "seconds": 656
+   },
+   {
+    "title": "-",
+    "seconds": 397
+   },
+   {
+    "title": "-.",
+    "seconds": 712
+   },
+   {
+    "title": "-..",
+    "seconds": 805
+   },
+   {
+    "title": "+ / -",
+    "seconds": 65
+   }
+  ],
+  "appleID": "203093045",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/83/23/4d/mzi.fzqzfebt.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 1758,
+  "artist": "Tujiko Noriko",
+  "title": "Make Me Hard",
+  "year": 2002,
+  "genre": "Electronic",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Shore Angel",
+    "seconds": 359
+   },
+   {
+    "title": "Give Face",
+    "seconds": 433
+   },
+   {
+    "title": "Fly",
+    "seconds": 459
+   },
+   {
+    "title": "Call My Name",
+    "seconds": 390
+   },
+   {
+    "title": "Empty",
+    "seconds": 325
+   },
+   {
+    "title": "Penguin",
+    "seconds": 482
+   },
+   {
+    "title": "7",
+    "seconds": 373
+   },
+   {
+    "title": "Bikini",
+    "seconds": 183
+   },
+   {
+    "title": "Sea",
+    "seconds": 656
+   }
+  ],
+  "appleID": "1799285534",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/77/ac/4e77ac6a-02b5-862e-308f-f04afaa5c862/880918271958.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 1788,
+  "artist": "Joe Hisaishi",
+  "title": "Nausicaä of the Valley of the Wind (Soundtrack)",
+  "year": 1984,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Nausicaä of the Valley of the Wind – Opening",
+    "seconds": 279
+   },
+   {
+    "title": "Stampede of the Ohmu",
+    "seconds": 155
+   },
+   {
+    "title": "The Valley of the Wind",
+    "seconds": 193
+   },
+   {
+    "title": "The Princess Who Loves Insects",
+    "seconds": 191
+   },
+   {
+    "title": "The Invasion of Kushana",
+    "seconds": 208
+   },
+   {
+    "title": "Battle",
+    "seconds": 193
+   },
+   {
+    "title": "Contact with the Ohmu",
+    "seconds": 99
+   },
+   {
+    "title": "In the Sea of Corruption",
+    "seconds": 154
+   },
+   {
+    "title": "Annihilation of Pejite",
+    "seconds": 231
+   },
+   {
+    "title": "The Battle between Mehve and Corvette",
+    "seconds": 77
+   },
+   {
+    "title": "The Resurrection of the Giant Warrior",
+    "seconds": 208
+   },
+   {
+    "title": "Nausicaä Requiem",
+    "seconds": 175
+   },
+   {
+    "title": "The Bird Man – Ending",
+    "seconds": 228
+   }
+  ],
+  "appleID": "881802202",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/18/cf/0218cf4b-6850-28b1-6fd3-8cb5278e34b5/TKCA-72717.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 1799,
+  "artist": "Reinbert de Leeuw",
+  "title": "Satie: Gymnopédies, Gnossiennes",
+  "year": 1980,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Petite ouverture à danser (Ed. Robert Caby)",
+    "seconds": 140
+   },
+   {
+    "title": "Gymnopédie No. 1",
+    "seconds": 357
+   },
+   {
+    "title": "Gymnopédie No. 2",
+    "seconds": 300
+   },
+   {
+    "title": "Gymnopédie No. 3",
+    "seconds": 292
+   },
+   {
+    "title": "Sonneries de la rose et la croix: Air de l'ordre",
+    "seconds": 311
+   },
+   {
+    "title": "Sonneries de la rose et la croix: Air du grand maître",
+    "seconds": 367
+   },
+   {
+    "title": "Sonneries de la rose et la croix: Air du grand prieur",
+    "seconds": 226
+   },
+   {
+    "title": "Pièces froides, Airs à faire fuir: I. D'une manière très particulière",
+    "seconds": 220
+   },
+   {
+    "title": "Pièces froides, Airs à faire fuir: II. Modestement",
+    "seconds": 111
+   },
+   {
+    "title": "Pièces froides, Airs à faire fuir: III. S'inviter",
+    "seconds": 219
+   },
+   {
+    "title": "Pièces froides, Danses de travers: I",
+    "seconds": 102
+   },
+   {
+    "title": "Pièces froides, Danses de travers: II",
+    "seconds": 85
+   },
+   {
+    "title": "Pièces froides, Danses de travers: III",
+    "seconds": 138
+   },
+   {
+    "title": "Gnossiennes: No. 1, Lent",
+    "seconds": 337
+   },
+   {
+    "title": "Gnossiennes: No. 2, Avec étonnement",
+    "seconds": 187
+   },
+   {
+    "title": "Gnossiennes: No. 3, Lent",
+    "seconds": 259
+   },
+   {
+    "title": "Gnossiennes: No. 4",
+    "seconds": 184
+   },
+   {
+    "title": "Gnossiennes: No. 5",
+    "seconds": 204
+   },
+   {
+    "title": "Gnossiennes: No. 6",
+    "seconds": 150
+   }
+  ],
+  "appleID": "1452187001",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/11/67/90/116790a4-51f3-e7f1-d402-a5e1d917417f/00028947833642.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 1815,
+  "artist": "Ryuichi Sakamoto & Alva Noto",
+  "title": "Vrioon",
+  "year": 2002,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Uoon I",
+    "seconds": 831
+   },
+   {
+    "title": "Uoon II",
+    "seconds": 581
+   },
+   {
+    "title": "Duoon",
+    "seconds": 347
+   },
+   {
+    "title": "Noon",
+    "seconds": 613
+   },
+   {
+    "title": "Trioon I",
+    "seconds": 309
+   },
+   {
+    "title": "Trioon II",
+    "seconds": 598
+   }
+  ],
+  "appleID": "1510553383",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/32/68/95/32689544-858f-7f1c-cc22-d9f3ef1aaa3f/5056163017633_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1828,
+  "artist": "Masahiro Sugaya",
+  "title": "Horizon, Vol. 1",
+  "year": 2019,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Horizon (Intro)",
+    "seconds": 50
+   },
+   {
+    "title": "Future Green",
+    "seconds": 414
+   },
+   {
+    "title": "Afternoon of the Appearing Fish",
+    "seconds": 578
+   },
+   {
+    "title": "Grain of Sand by the Sea",
+    "seconds": 115
+   },
+   {
+    "title": "Straight Line Floating in the Sky",
+    "seconds": 513
+   },
+   {
+    "title": "Wind Conversation",
+    "seconds": 248
+   },
+   {
+    "title": "Until the End of the World",
+    "seconds": 365
+   },
+   {
+    "title": "Horizon (Outro)",
+    "seconds": 113
+   }
+  ],
+  "appleID": "1790522080",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/89/e6/c089e693-0b0f-c402-086c-d83f41f91d56/195.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 1871,
+  "artist": "Red House Painters",
+  "title": "Red House Painters (Rollercoaster)",
+  "year": 1993,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Grace Cathedral Park",
+    "seconds": 232
+   },
+   {
+    "title": "Down Through",
+    "seconds": 159
+   },
+   {
+    "title": "Katy Song",
+    "seconds": 503
+   },
+   {
+    "title": "Mistress",
+    "seconds": 246
+   },
+   {
+    "title": "Things Mean a Lot",
+    "seconds": 204
+   },
+   {
+    "title": "Funhouse",
+    "seconds": 558
+   },
+   {
+    "title": "Take Me Out",
+    "seconds": 288
+   },
+   {
+    "title": "Rollercoaster",
+    "seconds": 258
+   },
+   {
+    "title": "New Jersey",
+    "seconds": 238
+   },
+   {
+    "title": "Dragonflies",
+    "seconds": 238
+   },
+   {
+    "title": "Mistress (Piano Version)",
+    "seconds": 273
+   },
+   {
+    "title": "Mother",
+    "seconds": 787
+   },
+   {
+    "title": "Strawberry Hill",
+    "seconds": 455
+   },
+   {
+    "title": "Brown Eyes",
+    "seconds": 108
+   }
+  ],
+  "appleID": "311195427",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/db/31/d5/db31d53d-8352-5aa2-3b90-743a8a58b0b0/5014436300882.png/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 1920,
+  "artist": "Supercar",
+  "title": "Three Out Change",
+  "year": 1998,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Cream Soda",
+    "seconds": 193
+   },
+   {
+    "title": "(Am I) Confusing You?",
+    "seconds": 283
+   },
+   {
+    "title": "Smart",
+    "seconds": 181
+   },
+   {
+    "title": "Drive",
+    "seconds": 218
+   },
+   {
+    "title": "Greenage",
+    "seconds": 195
+   },
+   {
+    "title": "U",
+    "seconds": 211
+   },
+   {
+    "title": "Autmatic Wing",
+    "seconds": 312
+   },
+   {
+    "title": "Lucky",
+    "seconds": 254
+   },
+   {
+    "title": "333",
+    "seconds": 156
+   },
+   {
+    "title": "Top 10",
+    "seconds": 172
+   },
+   {
+    "title": "My Way",
+    "seconds": 222
+   },
+   {
+    "title": "Sea Girl",
+    "seconds": 170
+   },
+   {
+    "title": "Happy Talking",
+    "seconds": 167
+   },
+   {
+    "title": "Trash & Lemmon",
+    "seconds": 189
+   },
+   {
+    "title": "Planet",
+    "seconds": 318
+   },
+   {
+    "title": "Yes",
+    "seconds": 205
+   },
+   {
+    "title": "I Need The Sun",
+    "seconds": 265
+   },
+   {
+    "title": "Hello",
+    "seconds": 216
+   },
+   {
+    "title": "Trip Sky",
+    "seconds": 769
+   }
+  ],
+  "appleID": "1536220293",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a4/54/2d/a4542d3c-eac1-8184-bf79-62f6f62f3c3c/jacket_ESCB03226B00Z_550.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 1921,
+  "artist": "Lamp",
+  "title": "Lamp Genso",
+  "year": 2008,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Hakanaki Haru No Hitomaku",
+    "seconds": 327
+   },
+   {
+    "title": "Hisoyakani",
+    "seconds": 174
+   },
+   {
+    "title": "Yugure",
+    "seconds": 332
+   },
+   {
+    "title": "Ame Furu Yoru No Mukou",
+    "seconds": 312
+   },
+   {
+    "title": "Yume Utsutsu",
+    "seconds": 316
+   },
+   {
+    "title": "Hakucyumu",
+    "seconds": 242
+   },
+   {
+    "title": "Nihon Syonen No Natsu",
+    "seconds": 356
+   },
+   {
+    "title": "Hatachi No Koi",
+    "seconds": 193
+   },
+   {
+    "title": "Fuyu No Kage Ha Kanashimi",
+    "seconds": 193
+   },
+   {
+    "title": "End of a Holiday",
+    "seconds": 292
+   },
+   {
+    "title": "A Summer Vacation",
+    "seconds": 263
+   }
+  ],
+  "appleID": "297101313",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/25/19/08/mzi.ncyyqxsr.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 2008,
+  "artist": "Esbjörn Svensson Trio",
+  "title": "Seven Days of Falling",
+  "year": 2003,
+  "genre": "Trip hop",
+  "note": "",
+  "tracks": [
+   {
+    "title": "Ballad for the Unborn",
+    "seconds": 332
+   },
+   {
+    "title": "Seven Days of Falling",
+    "seconds": 387
+   },
+   {
+    "title": "Mingle In the Mincing-Machine",
+    "seconds": 413
+   },
+   {
+    "title": "Evening In Atlantis",
+    "seconds": 51
+   },
+   {
+    "title": "Did They Ever Tell Cousteau?",
+    "seconds": 365
+   },
+   {
+    "title": "Believe, Beleft, Below",
+    "seconds": 291
+   },
+   {
+    "title": "Elevation of Love",
+    "seconds": 404
+   },
+   {
+    "title": "In My Garage",
+    "seconds": 259
+   },
+   {
+    "title": "Why She Could't Come",
+    "seconds": 390
+   },
+   {
+    "title": "O.D.R.I.P",
+    "seconds": 865
+   }
+  ],
+  "appleID": "307509926",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c4/e5/e3/c4e5e389-4eaf-357f-a7e4-1e6f3940dca5/cover.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
  }
 ]
