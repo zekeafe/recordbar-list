@@ -129,22 +129,53 @@ def add_pool(catalog):
     return waiting
 
 
-def featured(catalog, day):
-    """The app's Featured crate for a day (the same shuffle as DailyCrate.swift)."""
-    seed = 2166136261
-    b = f'crate{day.year}-{day.month}-{day.day}'.encode('utf-16-le')
-    for i in range(0, len(b), 2): seed = ((seed ^ (b[i] | b[i + 1] << 8)) * 16777619) & 0xffffffff
-    x, p = seed % 2147483646 + 1, list(catalog)
-    for i in range(len(p) - 1, 0, -1):
-        x = x * 16807 % 2147483647
-        j = int(x / 2147483647 * (i + 1))
-        p[i], p[j] = p[j], p[i]
-    return p[:12]
+GENRES = ['Jazz', 'City pop', 'Fusion', 'Soul', 'Funk', 'Hip hop', 'Bossa nova',
+          'Folk', 'Rock', 'Electronic', 'Ambient', 'Dream pop', 'Trip hop']
+
+
+def mix(x):
+    h = (x + 0x9E3779B9) & 0xffffffff
+    h = ((h ^ h >> 16) * 0x85EBCA6B) & 0xffffffff
+    h = ((h ^ h >> 13) * 0xC2B2AE35) & 0xffffffff
+    return h ^ h >> 16
+
+
+def crates(catalog, until):
+    """The app's crates, day by day: {date: [Featured, then the genres]}. The same picks as DailyCrate.swift."""
+    def pick(n, ids, d, salt, rank):
+        base = mix(mix(d) ^ salt)
+        return sorted(ids, key=lambda i: (rank(i), mix(base ^ i), i))[:n]
+    ids = [r['id'] for r in catalog]
+    genre = {g: [r['id'] for r in catalog if r['genre'] == g] for g in GENRES}
+    featured_on, seen_on, out = {}, {}, {}
+    epoch, day = datetime.date(1970, 1, 1), datetime.date(2026, 12, 10)
+    while day <= until:
+        d = (day - epoch).days
+
+        def fresh(i):
+            if i in featured_on and d - featured_on[i] < 30: return 1000 - (d - featured_on[i])
+            if i in seen_on and d - seen_on[i] <= 3: return 4 - (d - seen_on[i])
+            return 0
+        featured = pick(12, ids, d, 1, fresh)
+        out_today = set(featured)
+        out_today |= set(pick(5, [i for i in ids if i not in out_today], d, 2, lambda i: 0))
+        today = [featured] + [pick(12, [i for i in genre[g] if i not in out_today], d, 100 + k,
+                                   lambda i: max(0, 30 - (d - seen_on[i])) if i in seen_on else 0)
+                              for k, g in enumerate(GENRES)]
+        for i in featured: featured_on[i] = d
+        for c in today:
+            for i in c: seen_on[i] = d
+        out[day] = today
+        day += datetime.timedelta(1)
+    return out
 
 
 def in_order(catalog):
     """What to search first: the coming week's Featured crates, then everything else."""
-    soon = [r for n in range(8) for r in featured(catalog, datetime.date.today() + datetime.timedelta(n))]
+    today = datetime.date.today()
+    by_id = {r['id']: r for r in catalog}
+    week = crates(catalog, today + datetime.timedelta(7))
+    soon = [by_id[i] for day, c in week.items() if day >= today for i in c[0]]
     return list({r['id']: r for r in soon + catalog}.values())
 
 
