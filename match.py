@@ -9,7 +9,6 @@ from concurrent.futures import ThreadPoolExecutor
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 KEY = os.environ.get('YOUTUBE_API_KEY', '').strip()
 SEARCHES = int(os.environ.get('SEARCHES', '100'))
-TRACKLISTS = int(os.environ.get('TRACKLISTS', '400'))
 used = 0
 
 
@@ -64,15 +63,38 @@ def alike(a, b):
 
 # ---- 1. Records and tracklists
 
+def same(a, b):
+    """The same album, even if one list says "Velvet Underground" and the other "The Velvet Underground & Nico"."""
+    x, y = plain(a['artist']), plain(b['artist'])
+    t, u = plain(re.sub(r'^the ', '', a['title'], flags=re.I)), plain(re.sub(r'^the ', '', b['title'], flags=re.I))
+    return t == u and x and y and (x in y or y in x)
+
+
+def apple(ids):
+    """Apple's albums and their songs, for up to 15 album IDs at once."""
+    d = fetch('https://itunes.apple.com/lookup?' + urllib.parse.urlencode(
+        dict(id=','.join(ids), entity='song', limit=200, country='US'))).get('results', [])
+    albums = {str(x['collectionId']): x for x in d if x.get('wrapperType') == 'collection'}
+    songs = {}
+    for x in d:
+        if x.get('kind') == 'song' and x.get('trackTimeMillis'):
+            songs.setdefault(str(x['collectionId']), []).append(x)
+    return albums, {k: [{'title': x['trackName'], 'seconds': round(x['trackTimeMillis'] / 1000)}
+                        for x in sorted(v, key=lambda x: (x.get('discNumber', 1), x.get('trackNumber', 0)))]
+                    for k, v in songs.items()}
+
+
 def add_pool(catalog):
-    names = {(plain(r['artist']), plain(r['title'])): r for r in catalog}
+    by_title = {}
+    for r in catalog: by_title.setdefault(plain(re.sub(r'^the ', '', r['title'], flags=re.I)), []).append(r)
     ids = {r['id'] for r in catalog}
-    waiting = 0
-    done = 0
+    todo, ready, waiting = [], [], 0
     for p in load('catalog-pools.json', []):
-        have = names.get((plain(p['artist']), plain(p['title'])))
+        twins = by_title.setdefault(plain(re.sub(r'^the ', '', p['title'], flags=re.I)), [])
+        have = next((r for r in twins if same(r, p)), None)
         if have:
-            for k in ('appleID', 'artwork', 'tier'):
+            # Already in the list, with its own tracklist. Its appleID could be another edition, so that's left out.
+            for k in ('artwork', 'tier'):
                 if p.get(k) and not have.get(k): have[k] = p[k]
             continue
         if p['id'] in ids:
@@ -82,33 +104,28 @@ def add_pool(catalog):
              'note': p.get('note') or '', 'tracks': p.get('tracks') or []}
         for k in ('appleID', 'artwork', 'tier'):
             if p.get(k): r[k] = p[k]
-        if not r['tracks']:
-            if done >= TRACKLISTS or not r.get('appleID'):
-                waiting += 1
-                continue
-            done += 1
-            time.sleep(float(os.environ.get('APPLE_PAUSE', '3.2')))      # Apple allows about 20 a minute
-            try:
-                d = fetch('https://itunes.apple.com/lookup?' + urllib.parse.urlencode(
-                    dict(id=r['appleID'], entity='song', limit=200, country='US')))
-            except Stop as e:
-                print('tracklists stopped:', e)
-                done = TRACKLISTS
-                waiting += 1
-                continue
-            album = next((x for x in d.get('results', []) if x.get('wrapperType') == 'collection'), {})
-            if not (alike(album.get('collectionName'), r['title']) and alike(album.get('artistName'), r['artist'])):
-                print('wrong appleID?', r['id'], r['artist'], '-', r['title'], '| Apple has:', album.get('artistName'), '-', album.get('collectionName'))
-                waiting += 1
-                continue
-            r['tracks'] = [{'title': x['trackName'], 'seconds': round(x['trackTimeMillis'] / 1000)}
-                           for x in d.get('results', []) if x.get('kind') == 'song' and x.get('trackTimeMillis')]
-            if not r['tracks']:
-                waiting += 1
-                continue
-        catalog.append(r)
         ids.add(r['id'])
-        names[(plain(r['artist']), plain(r['title']))] = r
+        twins.append(r)
+        ready.append(r)
+        if not r['tracks'] and r.get('appleID'): todo.append(r)
+    for i in range(0, len(todo), 15):
+        batch = todo[i:i + 15]
+        try:
+            albums, songs = apple([r['appleID'] for r in batch])
+        except Stop as e:
+            print('tracklists stopped:', e)
+            break
+        for r in batch:
+            a = albums.get(r['appleID'], {})
+            if alike(a.get('collectionName'), r['title']) and alike(a.get('artistName'), r['artist']):
+                r['tracks'] = songs.get(r['appleID'], [])
+            else:
+                print('check the appleID:', r['id'], r['artist'], '-', r['title'], '| Apple has:',
+                      a.get('artistName'), '-', a.get('collectionName'))
+        time.sleep(3.2)         # Apple allows about 20 a minute
+    for r in ready:
+        if r['tracks']: catalog.append(r)
+        else: waiting += 1
     return waiting
 
 
