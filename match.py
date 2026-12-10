@@ -147,24 +147,33 @@ def crates(catalog, until):
         return sorted(ids, key=lambda i: (rank(i), mix(base ^ i), i))[:n]
     ids = [r['id'] for r in catalog]
     genre = {g: [r['id'] for r in catalog if r['genre'] == g] for g in GENRES}
-    featured_on, seen_on, out = {}, {}, {}
+    seen_on, featured_on, featured_times, times, out = {}, {}, {}, {}, {}
     epoch, day = datetime.date(1970, 1, 1), datetime.date(2026, 12, 10)
     while day <= until:
         d = (day - epoch).days
 
         def fresh(i):
-            if i in featured_on and d - featured_on[i] < 30: return 1000 - (d - featured_on[i])
-            if i in seen_on and d - seen_on[i] <= 3: return 4 - (d - seen_on[i])
-            return 0
+            away = d - seen_on[i] if i in seen_on else 99
+            late = away == 1 or (i in featured_on and d - featured_on[i] <= len(ids) // 12 // 2)
+            return (1000000 if late else 0) + featured_times.get(i, 0) * 10 + max(0, 4 - away)
         featured = pick(12, ids, d, 1, fresh)
         out_today = set(featured)
         out_today |= set(pick(5, [i for i in ids if i not in out_today], d, 2, lambda i: 0))
-        today = [featured] + [pick(12, [i for i in genre[g] if i not in out_today], d, 100 + k,
-                                   lambda i: max(0, 30 - (d - seen_on[i])) if i in seen_on else 0)
-                              for k, g in enumerate(GENRES)]
-        for i in featured: featured_on[i] = d
+        today = [featured]
+        for k, g in enumerate(GENRES):
+            wait = max(1, len(genre[g]) // 12 // 2)
+
+            def turn(i):
+                if i in seen_on and d - seen_on[i] <= wait: return 1000000 - (d - seen_on[i])
+                return times.get(i, 0)
+            today.append(pick(12, [i for i in genre[g] if i not in out_today], d, 100 + k, turn))
+        for i in featured:
+            featured_on[i] = d
+            featured_times[i] = featured_times.get(i, 0) + 1
         for c in today:
-            for i in c: seen_on[i] = d
+            for i in c:
+                seen_on[i] = d
+                times[i] = times.get(i, 0) + 1
         out[day] = today
         day += datetime.timedelta(1)
     return out
