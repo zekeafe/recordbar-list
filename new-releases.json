@@ -1,0 +1,5014 @@
+{
+ "cut": [
+  {
+   "artist": "Wiz Khalifa",
+   "title": "Cool",
+   "appleID": "6836917708"
+  },
+  {
+   "artist": "Cesária Evora",
+   "title": "Reina da Morna",
+   "appleID": "6800706867"
+  },
+  {
+   "artist": "Gucci Mane",
+   "title": "Against All Odds",
+   "appleID": "6822478641"
+  },
+  {
+   "artist": "Asia",
+   "title": "Indigo",
+   "appleID": "6786070473"
+  }
+ ],
+ "albums": [
+  {
+   "id": 9000,
+   "artist": "Bonobo",
+   "title": "Distance in Static",
+   "genre": "Trip hop",
+   "date": "2026-09-11",
+   "score": 75.1,
+   "appleID": "1895659203",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/7d/5e/8d7d5e2a-31a9-50ba-9e04-3ce2b53d0c8c/5054429211276.png/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Dawn",
+     "seconds": 74
+    },
+    {
+     "title": "Cycles",
+     "seconds": 292
+    },
+    {
+     "title": "Fire on the Water",
+     "seconds": 183
+    },
+    {
+     "title": "Drift",
+     "seconds": 270
+    },
+    {
+     "title": "Talk to Me",
+     "seconds": 223
+    },
+    {
+     "title": "Uncasually",
+     "seconds": 262
+    },
+    {
+     "title": "Always on Your Side",
+     "seconds": 209
+    },
+    {
+     "title": "Youth’s Fountain",
+     "seconds": 238
+    },
+    {
+     "title": "Shokoufeh",
+     "seconds": 207
+    },
+    {
+     "title": "Can’t You See",
+     "seconds": 226
+    },
+    {
+     "title": "ID700",
+     "seconds": 237
+    },
+    {
+     "title": "Me and You",
+     "seconds": 229
+    },
+    {
+     "title": "Equinoctial",
+     "seconds": 179
+    },
+    {
+     "title": "Mercury",
+     "seconds": 179
+    }
+   ],
+   "days": [
+    "2026-12-13"
+   ]
+  },
+  {
+   "id": 9001,
+   "artist": "Neil Young & Neil Young & The Chrome Hearts",
+   "title": "Second Song",
+   "genre": "Folk",
+   "date": "2026-09-18",
+   "score": 35.42,
+   "appleID": "6795697221",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/42/55/554255fb-ab31-d614-16a3-df9fb2eb3ca1/093624820208.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "The Foggy Edge of Time",
+     "seconds": 246
+    },
+    {
+     "title": "Day after Day",
+     "seconds": 424
+    },
+    {
+     "title": "Earth Girl",
+     "seconds": 212
+    },
+    {
+     "title": "Second Song",
+     "seconds": 675
+    },
+    {
+     "title": "Casting Me Away From You",
+     "seconds": 158
+    },
+    {
+     "title": "Soon I Might Be Going",
+     "seconds": 555
+    },
+    {
+     "title": "I’ll Love You Forever",
+     "seconds": 269
+    }
+   ],
+   "days": [
+    "2026-12-12"
+   ]
+  },
+  {
+   "id": 9002,
+   "artist": "Beck",
+   "title": "Ride Lonesome",
+   "genre": "Rock",
+   "date": "2026-09-18",
+   "score": 34.75,
+   "appleID": "6788956584",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/06/e4/45/06e445e7-9c2d-2a52-99b5-b6aa6a35a307/26UMGIM84718.rgb.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Ride Lonesome",
+     "seconds": 268
+    },
+    {
+     "title": "Run Away",
+     "seconds": 219
+    },
+    {
+     "title": "In The Night",
+     "seconds": 179
+    },
+    {
+     "title": "Failed Words",
+     "seconds": 213
+    },
+    {
+     "title": "Bleed",
+     "seconds": 198
+    },
+    {
+     "title": "Disappearing Act",
+     "seconds": 179
+    },
+    {
+     "title": "For Your Love",
+     "seconds": 204
+    },
+    {
+     "title": "Slow Canyon",
+     "seconds": 262
+    },
+    {
+     "title": "It Ends Right Here",
+     "seconds": 176
+    },
+    {
+     "title": "Falling Through My Hands",
+     "seconds": 274
+    },
+    {
+     "title": "If You Don't Know What Love Is",
+     "seconds": 346
+    },
+    {
+     "title": "Beyond The Light",
+     "seconds": 334
+    }
+   ],
+   "days": [
+    "2026-12-13"
+   ]
+  },
+  {
+   "id": 9003,
+   "artist": "Nils Frahm",
+   "title": "Room for the Elephant",
+   "genre": "Ambient",
+   "date": "2026-12-08",
+   "score": 28.82,
+   "appleID": "6833570173",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d1/5c/5a/d15c5a34-d509-61aa-11dc-7aa317f6e6a7/4069472018117_3000.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "One is Music, One is Laughter",
+     "seconds": 686
+    },
+    {
+     "title": "Sound or Silence",
+     "seconds": 521
+    },
+    {
+     "title": "A New Study",
+     "seconds": 840
+    },
+    {
+     "title": "Finds That",
+     "seconds": 690
+    },
+    {
+     "title": "Little Understanding",
+     "seconds": 1206
+    },
+    {
+     "title": "Coming to You From It",
+     "seconds": 446
+    },
+    {
+     "title": "To Sober and Quiet",
+     "seconds": 690
+    }
+   ],
+   "days": [
+    "2026-12-10",
+    "2026-12-13"
+   ]
+  },
+  {
+   "id": 9004,
+   "artist": "M83",
+   "title": "I Wrote You A Letter",
+   "genre": "Dream pop",
+   "date": "2026-09-25",
+   "score": 27.23,
+   "appleID": "6796319106",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/df/b4/b6dfb40f-8643-ec29-a4d8-10d5a515be34/cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Blister Sunrise",
+     "seconds": 201
+    },
+    {
+     "title": "Opera",
+     "seconds": 409
+    },
+    {
+     "title": "Siren / Behold...Beasts",
+     "seconds": 308
+    },
+    {
+     "title": "Aged",
+     "seconds": 398
+    },
+    {
+     "title": "Losing Ground",
+     "seconds": 279
+    },
+    {
+     "title": "Soldiers of Lust",
+     "seconds": 126
+    },
+    {
+     "title": "Heart Motion Foto",
+     "seconds": 174
+    },
+    {
+     "title": "Feeding Time",
+     "seconds": 351
+    },
+    {
+     "title": "Traces of Love",
+     "seconds": 158
+    }
+   ],
+   "days": [
+    "2026-12-10",
+    "2026-12-14"
+   ]
+  },
+  {
+   "id": 9005,
+   "artist": "Chaka Khan",
+   "title": "Chakzilla",
+   "genre": "Funk",
+   "date": "2026-09-18",
+   "score": 25.47,
+   "appleID": "6774651333",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/3a/31/973a31ae-d0aa-4614-176c-5cd0832cbc9f/4099964257809.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Chakzilla",
+     "seconds": 208
+    },
+    {
+     "title": "Boogie's in My Soul",
+     "seconds": 222
+    },
+    {
+     "title": "Curious Subject",
+     "seconds": 234
+    },
+    {
+     "title": "Cool You Down",
+     "seconds": 210
+    },
+    {
+     "title": "I Know You Can",
+     "seconds": 173
+    },
+    {
+     "title": "Bring the Party",
+     "seconds": 237
+    },
+    {
+     "title": "Always Love the Challenge",
+     "seconds": 163
+    },
+    {
+     "title": "Heart of Gold",
+     "seconds": 210
+    },
+    {
+     "title": "Now and Forever",
+     "seconds": 201
+    },
+    {
+     "title": "Dreamy Stuff",
+     "seconds": 173
+    }
+   ],
+   "days": [
+    "2026-12-13"
+   ]
+  },
+  {
+   "id": 9006,
+   "artist": "Toro y Moi",
+   "title": "Unusua",
+   "genre": "Dream pop",
+   "date": "2026-11-20",
+   "score": 18.18,
+   "appleID": "6823370459",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/0d/42/420d42e6-04cc-3588-be3e-aa58f9c1e03b/193436491488_TyMUnusuax.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Keynote",
+     "seconds": 232
+    },
+    {
+     "title": "Motive",
+     "seconds": 236
+    },
+    {
+     "title": "Proof",
+     "seconds": 334
+    },
+    {
+     "title": "Poor Connection",
+     "seconds": 204
+    },
+    {
+     "title": "Interval",
+     "seconds": 535
+    },
+    {
+     "title": "Lull",
+     "seconds": 185
+    },
+    {
+     "title": "Obsolete",
+     "seconds": 239
+    }
+   ],
+   "days": [
+    "2026-12-11"
+   ]
+  },
+  {
+   "id": 9007,
+   "artist": "Emancipator",
+   "title": "Chrysalis",
+   "genre": "Trip hop",
+   "date": "2026-09-25",
+   "score": 16.67,
+   "appleID": "6811986536",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/51/e8/5051e806-06f7-6199-7361-38dfb316b419/881453978814_cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Silent Clay",
+     "seconds": 130
+    },
+    {
+     "title": "Thirty Three",
+     "seconds": 224
+    },
+    {
+     "title": "The Painted Lady (feat. Kishi Bashi)",
+     "seconds": 213
+    },
+    {
+     "title": "Solarium",
+     "seconds": 237
+    },
+    {
+     "title": "Koda",
+     "seconds": 180
+    },
+    {
+     "title": "Moray",
+     "seconds": 188
+    },
+    {
+     "title": "Anemonesia",
+     "seconds": 219
+    },
+    {
+     "title": "Liminal Mindstate",
+     "seconds": 245
+    },
+    {
+     "title": "Tiger Moth",
+     "seconds": 190
+    },
+    {
+     "title": "Snowbrush",
+     "seconds": 236
+    },
+    {
+     "title": "Wells",
+     "seconds": 267
+    },
+    {
+     "title": "When the Rain Stops",
+     "seconds": 212
+    },
+    {
+     "title": "Embers",
+     "seconds": 335
+    },
+    {
+     "title": "Dogwood",
+     "seconds": 261
+    },
+    {
+     "title": "Eclipse",
+     "seconds": 163
+    },
+    {
+     "title": "Chrysalis",
+     "seconds": 195
+    }
+   ],
+   "days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "id": 9008,
+   "artist": "DIIV",
+   "title": "ZIRP!",
+   "genre": "Dream pop",
+   "date": "2026-10-30",
+   "score": 16.08,
+   "appleID": "6790597250",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/31/87/54318724-e4d1-7254-a7d4-d2e671dff8ea/26CRGIM55137.rgb.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "The Fountain",
+     "seconds": 205
+    },
+    {
+     "title": "Kid",
+     "seconds": 220
+    },
+    {
+     "title": "When The Glow Came For Us",
+     "seconds": 279
+    },
+    {
+     "title": "Dare Me",
+     "seconds": 243
+    },
+    {
+     "title": "The Crash",
+     "seconds": 218
+    },
+    {
+     "title": "Trillions",
+     "seconds": 181
+    },
+    {
+     "title": "Us Against You",
+     "seconds": 244
+    },
+    {
+     "title": "Evangelizer",
+     "seconds": 220
+    },
+    {
+     "title": "Underground",
+     "seconds": 261
+    },
+    {
+     "title": "My Star",
+     "seconds": 217
+    },
+    {
+     "title": "Idiot In The Sky",
+     "seconds": 208
+    }
+   ],
+   "days": [
+    "2026-12-12"
+   ]
+  },
+  {
+   "id": 9009,
+   "artist": "Menahan Street Band",
+   "title": "Illusions",
+   "genre": "Funk",
+   "date": "2026-11-13",
+   "score": 14.77,
+   "appleID": "6797648062",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/6c/34/a16c3413-5750-eb45-2638-20112b799057/67978.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Palace of Illusions",
+     "seconds": 162
+    },
+    {
+     "title": "Aurora Was Her Name",
+     "seconds": 216
+    },
+    {
+     "title": "Gentleman's Getaway",
+     "seconds": 200
+    },
+    {
+     "title": "El-Onta's Dance",
+     "seconds": 210
+    },
+    {
+     "title": "Sound of Distant Thunder",
+     "seconds": 162
+    },
+    {
+     "title": "The Emerald Courtyard",
+     "seconds": 228
+    },
+    {
+     "title": "Crystal Crown",
+     "seconds": 190
+    },
+    {
+     "title": "Another Magic Morning",
+     "seconds": 179
+    },
+    {
+     "title": "There Before the Sun",
+     "seconds": 203
+    },
+    {
+     "title": "City After City",
+     "seconds": 173
+    }
+   ],
+   "days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "id": 9010,
+   "artist": "Joyce Moreno",
+   "title": "Never Too Soon",
+   "genre": "Bossa nova",
+   "date": "2026-10-30",
+   "score": 13.83,
+   "appleID": "6799953352",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/7b/58/f77b584c-8ba5-1e92-76ac-491f502d3f54/cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Não À Toa",
+     "seconds": 118
+    },
+    {
+     "title": "Never Too Soon",
+     "seconds": 209
+    },
+    {
+     "title": "Beija Me",
+     "seconds": 205
+    },
+    {
+     "title": "Chovendo Na Horta (For My Brother Toninho) [feat. Toninho Horta]",
+     "seconds": 245
+    },
+    {
+     "title": "Saudade",
+     "seconds": 261
+    },
+    {
+     "title": "Respira Fundo",
+     "seconds": 197
+    },
+    {
+     "title": "Aldeia De Ogum",
+     "seconds": 262
+    },
+    {
+     "title": "Luanda",
+     "seconds": 321
+    },
+    {
+     "title": "4:08 (Four-Oh-eight)",
+     "seconds": 237
+    }
+   ],
+   "days": [
+    "2026-12-13"
+   ]
+  },
+  {
+   "id": 9011,
+   "artist": "William Basinski",
+   "title": "Passing the Cup of Sorrows",
+   "genre": "Ambient",
+   "date": "2026-10-23",
+   "score": 13.75,
+   "appleID": "6790437018",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/1f/38/f41f381d-2aea-eca5-b195-7e68efa4c0c1/67417.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Passing the Cup of Sorrows 1.1",
+     "seconds": 177
+    },
+    {
+     "title": "Passing the Cup of Sorrows 1.2",
+     "seconds": 446
+    },
+    {
+     "title": "Passing the Cup of Sorrows 1.3",
+     "seconds": 214
+    },
+    {
+     "title": "Passing the Cup of Sorrows 1.4",
+     "seconds": 331
+    },
+    {
+     "title": "Passing the Cup of Sorrows 1.5",
+     "seconds": 262
+    },
+    {
+     "title": "Passing the Cup of Sorrows 1.6",
+     "seconds": 200
+    },
+    {
+     "title": "Passing the Cup of Sorrows 1.7",
+     "seconds": 125
+    },
+    {
+     "title": "Passing the Cup of Sorrows 1.8",
+     "seconds": 221
+    },
+    {
+     "title": "Passing the Cup of Sorrows 1.9",
+     "seconds": 289
+    },
+    {
+     "title": "Passing the Cup of Sorrows",
+     "seconds": 2266
+    }
+   ],
+   "days": [
+    "2026-12-13"
+   ]
+  },
+  {
+   "id": 9012,
+   "artist": "Chihei Hatakeyama",
+   "title": "Children of Phoenix",
+   "genre": "Ambient",
+   "date": "2026-11-27",
+   "score": 11.88,
+   "appleID": "6804752966",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/12/02/d4/1202d459-87e8-0f64-baf1-21af44db4821/3663729462589_cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Inside the Cosmos",
+     "seconds": 303
+    },
+    {
+     "title": "Beautiful Landing",
+     "seconds": 145
+    },
+    {
+     "title": "Anchored",
+     "seconds": 257
+    },
+    {
+     "title": "A Future Approaching",
+     "seconds": 298
+    },
+    {
+     "title": "First Departure",
+     "seconds": 135
+    },
+    {
+     "title": "Island Interlude",
+     "seconds": 249
+    },
+    {
+     "title": "Blue Spring",
+     "seconds": 254
+    },
+    {
+     "title": "Life Descending",
+     "seconds": 276
+    },
+    {
+     "title": "Beneath the Earth",
+     "seconds": 77
+    },
+    {
+     "title": "Among the Seasons",
+     "seconds": 338
+    },
+    {
+     "title": "Children of Phoenix",
+     "seconds": 312
+    }
+   ],
+   "days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "id": 9013,
+   "artist": "Echo & The Bunnymen",
+   "title": "Apples For Isaac",
+   "genre": "Rock",
+   "date": "2026-09-18",
+   "score": 11.77,
+   "appleID": "6775448742",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cd/80/44/cd804458-1a0b-37a3-1d95-1dbdeb572cd1/4099964180633.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Take Me By The Hand",
+     "seconds": 213
+    },
+    {
+     "title": "Can't Be Sold",
+     "seconds": 189
+    },
+    {
+     "title": "Brussels Is Haunted",
+     "seconds": 202
+    },
+    {
+     "title": "I'll Be Your Sunshine",
+     "seconds": 214
+    },
+    {
+     "title": "Hijacked",
+     "seconds": 206
+    },
+    {
+     "title": "The Honey",
+     "seconds": 231
+    },
+    {
+     "title": "An Unstoppable Force",
+     "seconds": 193
+    },
+    {
+     "title": "The Light That Surrounds You",
+     "seconds": 220
+    },
+    {
+     "title": "Lab Rats Ran",
+     "seconds": 195
+    },
+    {
+     "title": "Asimov",
+     "seconds": 191
+    },
+    {
+     "title": "We Prayed In the Dark",
+     "seconds": 193
+    }
+   ],
+   "days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "id": 9014,
+   "artist": "Richard Thompson",
+   "title": "Hippies, Thugs and Heroes",
+   "genre": "Folk",
+   "date": "2026-10-16",
+   "score": 11.17,
+   "appleID": "6790938632",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9e/7b/a3/9e7ba32a-6655-c8eb-0751-7751ce7276fe/3687.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Sorcerer’s Apprentice",
+     "seconds": 226
+    },
+    {
+     "title": "Cocaine Walking, Booze Talking",
+     "seconds": 256
+    },
+    {
+     "title": "Pauper’s Grave",
+     "seconds": 337
+    },
+    {
+     "title": "Unsung Hero",
+     "seconds": 307
+    },
+    {
+     "title": "Make Believe You Don’t Know Me",
+     "seconds": 254
+    },
+    {
+     "title": "She Burns It All",
+     "seconds": 244
+    },
+    {
+     "title": "Everybody’s Stealing",
+     "seconds": 271
+    },
+    {
+     "title": "The Soul In Me",
+     "seconds": 207
+    },
+    {
+     "title": "Pipe Dreams",
+     "seconds": 228
+    },
+    {
+     "title": "The Big Smoke",
+     "seconds": 223
+    },
+    {
+     "title": "Stringer",
+     "seconds": 324
+    },
+    {
+     "title": "Siren",
+     "seconds": 189
+    }
+   ],
+   "days": [
+    "2026-12-13"
+   ]
+  },
+  {
+   "id": 9015,
+   "artist": "The Fall",
+   "title": "Post Script",
+   "genre": "Rock",
+   "date": "2026-10-02",
+   "score": 11.0,
+   "appleID": "6793614687",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/61/97/74/6197743f-77ef-1214-7715-cdff9bc8d3a0/885288037074.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "30 Degrees",
+     "seconds": 242
+    },
+    {
+     "title": "So Long",
+     "seconds": 248
+    },
+    {
+     "title": "Colonel's Retreat",
+     "seconds": 302
+    },
+    {
+     "title": "A Caveat",
+     "seconds": 250
+    },
+    {
+     "title": "Final Position",
+     "seconds": 332
+    },
+    {
+     "title": "Retro Song",
+     "seconds": 249
+    },
+    {
+     "title": "Irish Northern Man",
+     "seconds": 422
+    },
+    {
+     "title": "Dehydrated",
+     "seconds": 234
+    },
+    {
+     "title": "The Book",
+     "seconds": 382
+    }
+   ],
+   "days": [
+    "2026-12-15"
+   ]
+  },
+  {
+   "id": 9016,
+   "artist": "Kid Loco",
+   "title": "Terrible Blues (The Lost Album from 1996)",
+   "genre": "Trip hop",
+   "date": "2026-09-18",
+   "score": 10.88,
+   "appleID": "6793594700",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/58/57/205857a9-22eb-e5cf-b631-5629429dbcab/3596975156592_cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "A Terrible Intro",
+     "seconds": 119
+    },
+    {
+     "title": "A Moonlight Groover",
+     "seconds": 112
+    },
+    {
+     "title": "Bob's Jam",
+     "seconds": 405
+    },
+    {
+     "title": "We Burn Our Deads, Don't We ?",
+     "seconds": 133
+    },
+    {
+     "title": "Dial-Siba Song",
+     "seconds": 361
+    },
+    {
+     "title": "Father Divine Cool Disco",
+     "seconds": 417
+    },
+    {
+     "title": "Creation Blues",
+     "seconds": 90
+    },
+    {
+     "title": "King Salomon's Dead",
+     "seconds": 365
+    },
+    {
+     "title": "Meet The Blues Uptown",
+     "seconds": 474
+    },
+    {
+     "title": "Ode to MG Kelly",
+     "seconds": 379
+    },
+    {
+     "title": "When You Sing the Blues",
+     "seconds": 134
+    },
+    {
+     "title": "What Way ?",
+     "seconds": 423
+    },
+    {
+     "title": "Uptown Reprise",
+     "seconds": 60
+    }
+   ],
+   "days": [
+    "2026-12-15"
+   ]
+  },
+  {
+   "id": 9017,
+   "artist": "The Album Leaf",
+   "title": "A Body Of Voices",
+   "genre": "Ambient",
+   "date": "2026-10-02",
+   "score": 10.73,
+   "appleID": "6787248040",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/be/4f/aabe4ff7-302d-8840-8078-1bf627c5d102/067003025935.png/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Floating",
+     "seconds": 239
+    },
+    {
+     "title": "Take Me",
+     "seconds": 307
+    },
+    {
+     "title": "Turns",
+     "seconds": 298
+    },
+    {
+     "title": "True Love, Don't Be Afraid",
+     "seconds": 328
+    },
+    {
+     "title": "Falling (feat. Maiah Manser)",
+     "seconds": 336
+    },
+    {
+     "title": "Fight or Flight",
+     "seconds": 264
+    },
+    {
+     "title": "Intertwine (feat. TT)",
+     "seconds": 276
+    },
+    {
+     "title": "Cry When I'm Nervous",
+     "seconds": 226
+    },
+    {
+     "title": "Allow Yourself",
+     "seconds": 276
+    },
+    {
+     "title": "A Known Tomorrow (feat. Aelatan)",
+     "seconds": 333
+    },
+    {
+     "title": "A Body Of Voices",
+     "seconds": 287
+    }
+   ],
+   "days": [
+    "2026-12-15"
+   ]
+  },
+  {
+   "id": 9018,
+   "artist": "Bibio & Dorian Concept",
+   "title": "Answers",
+   "genre": "Electronic",
+   "date": "2026-10-16",
+   "score": 10.65,
+   "appleID": "6782087382",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/c7/cf/f5c7cfa1-1163-501c-396c-11ddccadfa85/5056818807497.png/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Womb Glow",
+     "seconds": 207
+    },
+    {
+     "title": "Lichen Trip",
+     "seconds": 171
+    },
+    {
+     "title": "Shame",
+     "seconds": 277
+    },
+    {
+     "title": "Pigeon Harp",
+     "seconds": 180
+    },
+    {
+     "title": "Hammock Portal",
+     "seconds": 264
+    },
+    {
+     "title": "Jelly Pencil",
+     "seconds": 167
+    },
+    {
+     "title": "Pearl Net",
+     "seconds": 80
+    },
+    {
+     "title": "Pins & Needles",
+     "seconds": 198
+    },
+    {
+     "title": "Sugar Rain",
+     "seconds": 161
+    },
+    {
+     "title": "The Unknown",
+     "seconds": 118
+    },
+    {
+     "title": "Star Bird",
+     "seconds": 187
+    },
+    {
+     "title": "Stratocumulus",
+     "seconds": 245
+    },
+    {
+     "title": "Pomegranate",
+     "seconds": 170
+    }
+   ],
+   "days": [
+    "2026-12-11"
+   ]
+  },
+  {
+   "id": 9019,
+   "artist": "Goldmund & Keith Kenniff",
+   "title": "In Each Moment",
+   "genre": "Ambient",
+   "date": "2026-10-09",
+   "score": 10.63,
+   "appleID": "6778589167",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/9c/70/8b9c7068-7b16-8e26-f0de-b903ef057c7b/067003017794.png/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Joy Of Giving",
+     "seconds": 191
+    },
+    {
+     "title": "Clear Light (feat. Christopher Tignor)",
+     "seconds": 228
+    },
+    {
+     "title": "Garland Of White Flowers",
+     "seconds": 215
+    },
+    {
+     "title": "Here Together",
+     "seconds": 144
+    },
+    {
+     "title": "Go Not Against The Wind",
+     "seconds": 152
+    },
+    {
+     "title": "Tree Of Miracles",
+     "seconds": 211
+    },
+    {
+     "title": "Rainbow Body",
+     "seconds": 158
+    },
+    {
+     "title": "Suchness",
+     "seconds": 158
+    },
+    {
+     "title": "Safe To The World",
+     "seconds": 232
+    },
+    {
+     "title": "All Trials Turned to Worth",
+     "seconds": 125
+    },
+    {
+     "title": "Of These Windows",
+     "seconds": 231
+    },
+    {
+     "title": "It is Enough",
+     "seconds": 278
+    },
+    {
+     "title": "Maitri",
+     "seconds": 111
+    },
+    {
+     "title": "To Return",
+     "seconds": 164
+    }
+   ],
+   "days": [
+    "2026-12-16"
+   ]
+  },
+  {
+   "id": 9020,
+   "artist": "Pet Shop Boys",
+   "title": "A man from the future",
+   "genre": "Electronic",
+   "date": "2026-10-09",
+   "score": 10.13,
+   "appleID": "6806305498",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/ae/59/35ae59e4-81e3-75e6-fd95-e917e19e7941/1200214337230.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Natural wonders every child should know",
+     "seconds": 459
+    },
+    {
+     "title": "He dreamed of machines",
+     "seconds": 366
+    },
+    {
+     "title": "The Enigma",
+     "seconds": 300
+    },
+    {
+     "title": "Other ranks",
+     "seconds": 276
+    },
+    {
+     "title": "The memory and the control",
+     "seconds": 267
+    },
+    {
+     "title": "The trial",
+     "seconds": 429
+    },
+    {
+     "title": "Only in his death",
+     "seconds": 344
+    },
+    {
+     "title": "A man from the future",
+     "seconds": 429
+    },
+    {
+     "title": "Natural wonders every child should know (Instrumental Version)",
+     "seconds": 459
+    },
+    {
+     "title": "He dreamed of machines (Instrumental Version)",
+     "seconds": 366
+    },
+    {
+     "title": "The Enigma (Instrumental Version)",
+     "seconds": 300
+    },
+    {
+     "title": "Other ranks (Instrumental Version)",
+     "seconds": 276
+    },
+    {
+     "title": "The memory and the control (Instrumental Version)",
+     "seconds": 267
+    },
+    {
+     "title": "The trial (Instrumental Version)",
+     "seconds": 429
+    },
+    {
+     "title": "Only in his death (Instrumental Version)",
+     "seconds": 339
+    },
+    {
+     "title": "A man from the future (Instrumental Version)",
+     "seconds": 429
+    }
+   ],
+   "days": [
+    "2026-12-12"
+   ]
+  },
+  {
+   "id": 9021,
+   "artist": "Romare",
+   "title": "Oblivion",
+   "genre": "Electronic",
+   "date": "2026-09-18",
+   "score": 9.23,
+   "appleID": "1893607461",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/c5/1c/07c51c55-6a5a-19aa-d4b2-c7f45b5651d8/5059801245078.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "War Path",
+     "seconds": 172
+    },
+    {
+     "title": "Take Us",
+     "seconds": 279
+    },
+    {
+     "title": "Computer Love",
+     "seconds": 223
+    },
+    {
+     "title": "Machines",
+     "seconds": 346
+    },
+    {
+     "title": "They Love It",
+     "seconds": 317
+    },
+    {
+     "title": "The Need",
+     "seconds": 240
+    },
+    {
+     "title": "Breathe",
+     "seconds": 250
+    },
+    {
+     "title": "Deeds, Not Words",
+     "seconds": 269
+    },
+    {
+     "title": "Fearful Symmetry",
+     "seconds": 262
+    },
+    {
+     "title": "Questions",
+     "seconds": 293
+    },
+    {
+     "title": "Change",
+     "seconds": 331
+    },
+    {
+     "title": "The Last Lullaby",
+     "seconds": 244
+    }
+   ],
+   "days": [
+    "2026-12-13"
+   ]
+  },
+  {
+   "id": 9022,
+   "artist": "Andy Stott",
+   "title": "Late Loop",
+   "genre": "Ambient",
+   "date": "2026-10-30",
+   "score": 9.22,
+   "appleID": "6805585492",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/32/aa/f832aa4d-f909-daac-947c-0ceae0c369ad/5060165488810.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Cold welcome (feat. Alison Skidmore)",
+     "seconds": 239
+    },
+    {
+     "title": "Something in mind (feat. Elaine Howley)",
+     "seconds": 260
+    },
+    {
+     "title": "Sunday fast (feat. Alison Skidmore)",
+     "seconds": 253
+    },
+    {
+     "title": "2024-2 (feat. Alison Skidmore)",
+     "seconds": 212
+    },
+    {
+     "title": "The hardest thing (feat. Elaine Howley)",
+     "seconds": 217
+    },
+    {
+     "title": "Mirror signal (feat. Elaine Howley)",
+     "seconds": 294
+    },
+    {
+     "title": "Songbird (feat. Elaine Howley)",
+     "seconds": 270
+    },
+    {
+     "title": "Late loop (feat. Alison Skidmore)",
+     "seconds": 414
+    }
+   ],
+   "days": [
+    "2026-12-10",
+    "2026-12-15"
+   ]
+  },
+  {
+   "id": 9023,
+   "artist": "Kaitlyn Aurelia Smith",
+   "title": "RUIN: It's Not Just Music",
+   "genre": "Ambient",
+   "date": "2026-10-02",
+   "score": 8.63,
+   "appleID": "1890182100",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/d7/85/5ed78531-b57c-8fbc-8f41-dcfb12e16849/3663729437259_cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Introduction",
+     "seconds": 159
+    },
+    {
+     "title": "Ruin",
+     "seconds": 340
+    },
+    {
+     "title": "GTP!",
+     "seconds": 246
+    },
+    {
+     "title": "I'm Just Being Honest",
+     "seconds": 278
+    },
+    {
+     "title": "Obsessed",
+     "seconds": 279
+    },
+    {
+     "title": "I Don't Know What It Is",
+     "seconds": 323
+    },
+    {
+     "title": "That Is Like You",
+     "seconds": 281
+    },
+    {
+     "title": "It's In Everything You Say",
+     "seconds": 265
+    },
+    {
+     "title": "On The Low",
+     "seconds": 272
+    }
+   ],
+   "days": [
+    "2026-12-11"
+   ]
+  },
+  {
+   "id": 9024,
+   "artist": "Leon Bridges",
+   "title": "Happiness Anytime",
+   "genre": "Soul",
+   "date": "2026-09-25",
+   "score": 8.35,
+   "appleID": "6789289866",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/ac/34/17ac34a9-7e57-faec-2fe9-eeaa14827ce0/196874421079.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Light the Way",
+     "seconds": 212
+    },
+    {
+     "title": "Tears of Joy",
+     "seconds": 163
+    },
+    {
+     "title": "Illusion",
+     "seconds": 185
+    },
+    {
+     "title": "Your Love Is Electric",
+     "seconds": 222
+    },
+    {
+     "title": "Talk It Over",
+     "seconds": 179
+    },
+    {
+     "title": "Happiness Anytime",
+     "seconds": 158
+    },
+    {
+     "title": "All Day, All Night",
+     "seconds": 243
+    },
+    {
+     "title": "Fly Baby",
+     "seconds": 182
+    },
+    {
+     "title": "Watch You Dance",
+     "seconds": 148
+    },
+    {
+     "title": "The Way It Goes",
+     "seconds": 186
+    },
+    {
+     "title": "Take My Hand",
+     "seconds": 216
+    },
+    {
+     "title": "Please Don't Say Goodbye",
+     "seconds": 169
+    }
+   ],
+   "days": [
+    "2026-12-12"
+   ]
+  },
+  {
+   "id": 9025,
+   "artist": "De-Phazz",
+   "title": "belooped (MPS Remixed)",
+   "genre": "Trip hop",
+   "date": "2026-11-13",
+   "score": 8.35,
+   "appleID": "6818446432",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c3/6b/95/c36b951b-b479-3747-be3b-440c936c7c05/cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Both Sides Now (belooped RMX)",
+     "seconds": 219
+    },
+    {
+     "title": "Ach Kina (Belooped RMX)",
+     "seconds": 238
+    },
+    {
+     "title": "This Girl's in Love with You (belooped RMX)",
+     "seconds": 238
+    },
+    {
+     "title": "Shelda (belooped RMX)",
+     "seconds": 225
+    },
+    {
+     "title": "Love & Happiness (belooped RMX)",
+     "seconds": 208
+    },
+    {
+     "title": "Bass-Ically speaking (belooped RMX)",
+     "seconds": 174
+    },
+    {
+     "title": "Feel Like Making Love (feat. Joo Kraus) [belooped RMX]",
+     "seconds": 264
+    },
+    {
+     "title": "Do I Have To? (belooped RMX)",
+     "seconds": 247
+    },
+    {
+     "title": "Capricorn (feat. Joo Kraus) [belooped RMX]",
+     "seconds": 241
+    },
+    {
+     "title": "The Continental (belooped RMX)",
+     "seconds": 169
+    }
+   ],
+   "days": [
+    "2026-12-16"
+   ]
+  },
+  {
+   "id": 9026,
+   "artist": "João Bosco",
+   "title": "Amigos Novos e Antigos",
+   "genre": "Bossa nova",
+   "date": "2026-09-25",
+   "score": 7.37,
+   "appleID": "6811131086",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/44/35/3344359a-5aa7-2a59-c367-6aa3b86fe921/196874517833.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Odilê, Odilá (Abertura)",
+     "seconds": 193
+    },
+    {
+     "title": "Incompatibilidade de Gênios",
+     "seconds": 384
+    },
+    {
+     "title": "Nação",
+     "seconds": 342
+    },
+    {
+     "title": "Toma Lá, Dá Cá",
+     "seconds": 182
+    },
+    {
+     "title": "Casa De Marimbondo",
+     "seconds": 282
+    },
+    {
+     "title": "Amigos Novos e Antigos",
+     "seconds": 276
+    },
+    {
+     "title": "Sinhá",
+     "seconds": 333
+    },
+    {
+     "title": "Jade",
+     "seconds": 301
+    },
+    {
+     "title": "Perfeição",
+     "seconds": 251
+    },
+    {
+     "title": "Boca De Sapo",
+     "seconds": 228
+    },
+    {
+     "title": "Siri Recheado e o Cacete",
+     "seconds": 221
+    },
+    {
+     "title": "Kid Cavaquinho",
+     "seconds": 197
+    },
+    {
+     "title": "Quando O Amor Acontece",
+     "seconds": 338
+    },
+    {
+     "title": "Memória da Pele",
+     "seconds": 340
+    },
+    {
+     "title": "O Bêbado e a Equilibrista",
+     "seconds": 270
+    },
+    {
+     "title": "Papel Machê",
+     "seconds": 259
+    },
+    {
+     "title": "Corsário",
+     "seconds": 569
+    },
+    {
+     "title": "Odilê, Odilá (Encerramento)",
+     "seconds": 190
+    }
+   ],
+   "days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "id": 9027,
+   "artist": "Faust",
+   "title": "Fliegen lernen (curated by Gunther Wüsthoff)",
+   "genre": "Ambient",
+   "date": "2026-09-25",
+   "score": 6.93,
+   "appleID": "6787133147",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/76/a5/3176a542-bde2-a62b-5f2b-e1a9ef876782/4015698815719.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Hörst du die Schritte",
+     "seconds": 368
+    },
+    {
+     "title": "Sonntag Nachmittag",
+     "seconds": 272
+    },
+    {
+     "title": "Charm Quarks Boogie",
+     "seconds": 71
+    },
+    {
+     "title": "Down, Down And Come To Me",
+     "seconds": 176
+    },
+    {
+     "title": "Fliegen lernen schnell",
+     "seconds": 311
+    },
+    {
+     "title": "Sandra tanzt",
+     "seconds": 372
+    },
+    {
+     "title": "Sendepause",
+     "seconds": 317
+    },
+    {
+     "title": "Erstbesteigung",
+     "seconds": 280
+    },
+    {
+     "title": "Schongang",
+     "seconds": 207
+    },
+    {
+     "title": "Ganz gut, oder?",
+     "seconds": 414
+    }
+   ],
+   "days": [
+    "2026-12-12"
+   ]
+  },
+  {
+   "id": 9028,
+   "artist": "Michael Kiwanuka",
+   "title": "FUDGE",
+   "genre": "Soul",
+   "date": "2026-10-23",
+   "score": 6.78,
+   "appleID": "1828246469",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/87/68/8a8768b3-d686-dac5-25da-fca1ea373114/25UMGIM95889.rgb.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Summer Clothes",
+     "seconds": 266
+    },
+    {
+     "title": "California",
+     "seconds": 328
+    },
+    {
+     "title": "Just Another Moment",
+     "seconds": 387
+    },
+    {
+     "title": "Drowning In Your Heart",
+     "seconds": 257
+    },
+    {
+     "title": "Love In My Heart",
+     "seconds": 430
+    },
+    {
+     "title": "Across The Sky",
+     "seconds": 202
+    },
+    {
+     "title": "Stars",
+     "seconds": 311
+    },
+    {
+     "title": "You Sent Me Flying",
+     "seconds": 297
+    },
+    {
+     "title": "Move In My Direction",
+     "seconds": 258
+    },
+    {
+     "title": "Steve's Paradise",
+     "seconds": 360
+    },
+    {
+     "title": "Sing",
+     "seconds": 372
+    },
+    {
+     "title": "Swings and Roundabouts",
+     "seconds": 206
+    }
+   ],
+   "days": [
+    "2026-12-13"
+   ]
+  },
+  {
+   "id": 9029,
+   "artist": "Ezra Collective",
+   "title": "Here Because of Hope",
+   "genre": "Jazz",
+   "date": "2026-09-11",
+   "score": 6.72,
+   "appleID": "6767014278",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/84/ba/af84ba41-bcb5-0002-26b6-0647fee2272e/0720841306900_Cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Part 1",
+     "seconds": 45
+    },
+    {
+     "title": "Blow Your Trumpet",
+     "seconds": 260
+    },
+    {
+     "title": "Sweet Echo",
+     "seconds": 317
+    },
+    {
+     "title": "Don't Worry",
+     "seconds": 225
+    },
+    {
+     "title": "Only Love (feat. Pa Salieu)",
+     "seconds": 203
+    },
+    {
+     "title": "Someday",
+     "seconds": 348
+    },
+    {
+     "title": "Part 2",
+     "seconds": 36
+    },
+    {
+     "title": "Birdie Sings",
+     "seconds": 254
+    },
+    {
+     "title": "The Last Stand",
+     "seconds": 232
+    },
+    {
+     "title": "Well Organised (feat. Lila Iké)",
+     "seconds": 212
+    },
+    {
+     "title": "El Corazón",
+     "seconds": 246
+    },
+    {
+     "title": "Bunny on the Rise",
+     "seconds": 262
+    },
+    {
+     "title": "Part 3",
+     "seconds": 48
+    },
+    {
+     "title": "All I Need (feat. Leona Lewis)",
+     "seconds": 272
+    },
+    {
+     "title": "Jubilee Feeling",
+     "seconds": 255
+    },
+    {
+     "title": "Black Flag",
+     "seconds": 263
+    },
+    {
+     "title": "Most High (feat. Libianca)",
+     "seconds": 322
+    }
+   ],
+   "days": [
+    "2026-12-15"
+   ]
+  },
+  {
+   "id": 9030,
+   "artist": "Bloc Party",
+   "title": "Anatomy Of A Brief Romance",
+   "genre": "Rock",
+   "date": "2026-09-11",
+   "score": 6.08,
+   "appleID": "1895408368",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0a/0d/b8/0a0db826-0f7a-b80c-6e1a-5119342c860f/823375136125_Cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "22.01.22",
+     "seconds": 206
+    },
+    {
+     "title": "Coming On Strong",
+     "seconds": 188
+    },
+    {
+     "title": "Love Bombs",
+     "seconds": 206
+    },
+    {
+     "title": "Pigwig",
+     "seconds": 210
+    },
+    {
+     "title": "Lagoon Blue",
+     "seconds": 250
+    },
+    {
+     "title": "Muscleworks",
+     "seconds": 200
+    },
+    {
+     "title": "Clark Kent",
+     "seconds": 239
+    },
+    {
+     "title": "Worst Birthday Ever",
+     "seconds": 158
+    },
+    {
+     "title": "Not Your Problem",
+     "seconds": 211
+    },
+    {
+     "title": "Now We Can't Be Friends",
+     "seconds": 210
+    },
+    {
+     "title": "Rotherhithe",
+     "seconds": 222
+    },
+    {
+     "title": "Stories",
+     "seconds": 174
+    },
+    {
+     "title": "Moving On",
+     "seconds": 242
+    },
+    {
+     "title": "Eulogy",
+     "seconds": 223
+    }
+   ],
+   "days": [
+    "2026-12-16"
+   ]
+  },
+  {
+   "id": 9031,
+   "artist": "Boney James",
+   "title": "A Simple Man",
+   "genre": "Fusion",
+   "date": "2026-10-02",
+   "score": 6.08,
+   "appleID": "6789769477",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3f/8d/dc/3f8ddcdc-6e3f-7c60-26dd-07efd4c274a4/26CRGIM55416.rgb.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Dreams",
+     "seconds": 226
+    },
+    {
+     "title": "Morocco",
+     "seconds": 228
+    },
+    {
+     "title": "The Midnight Sun",
+     "seconds": 246
+    },
+    {
+     "title": "I Belong To You",
+     "seconds": 239
+    },
+    {
+     "title": "Things Are Looking Up",
+     "seconds": 237
+    },
+    {
+     "title": "The Wire",
+     "seconds": 246
+    },
+    {
+     "title": "Storybook",
+     "seconds": 240
+    },
+    {
+     "title": "In A Sentimental Mood",
+     "seconds": 258
+    },
+    {
+     "title": "A Simple Man",
+     "seconds": 229
+    },
+    {
+     "title": "Birdsong",
+     "seconds": 240
+    }
+   ],
+   "days": [
+    "2026-12-11"
+   ]
+  },
+  {
+   "id": 9032,
+   "artist": "Nouvelle Vague",
+   "title": "A Date with Depeche Mode",
+   "genre": "Bossa nova",
+   "date": "2026-10-30",
+   "score": 4.72,
+   "appleID": "6769391492",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e8/f5/97/e8f597a2-9fa9-2feb-58e9-0d13aab0c748/5400863212391_cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Enjoy the Silence",
+     "seconds": 205
+    },
+    {
+     "title": "Never Let Me Down Again",
+     "seconds": 234
+    },
+    {
+     "title": "Only When I Lose Myself",
+     "seconds": 266
+    },
+    {
+     "title": "Shake the Disease",
+     "seconds": 201
+    },
+    {
+     "title": "A Question of Lust",
+     "seconds": 232
+    },
+    {
+     "title": "Behind the Wheel",
+     "seconds": 178
+    },
+    {
+     "title": "Personal Jesus",
+     "seconds": 178
+    },
+    {
+     "title": "Halo",
+     "seconds": 192
+    },
+    {
+     "title": "Leave in Silence",
+     "seconds": 200
+    },
+    {
+     "title": "Any Second Now",
+     "seconds": 193
+    },
+    {
+     "title": "Just Can't Get Enough",
+     "seconds": 164
+    },
+    {
+     "title": "Stripped",
+     "seconds": 156
+    },
+    {
+     "title": "Ice Machine",
+     "seconds": 167
+    }
+   ],
+   "days": [
+    "2026-12-15"
+   ]
+  },
+  {
+   "id": 9033,
+   "artist": "Julia Jacklin",
+   "title": "The Gem",
+   "genre": "Folk",
+   "date": "2026-09-25",
+   "score": 4.63,
+   "appleID": "6771009439",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/93/40/a39340a9-676b-4099-c126-fcdd6b2f0bfe/191400094277.png/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Brand New",
+     "seconds": 195
+    },
+    {
+     "title": "God Sometimes",
+     "seconds": 222
+    },
+    {
+     "title": "If I Had The Hand Of God",
+     "seconds": 162
+    },
+    {
+     "title": "The Hardest Thing",
+     "seconds": 202
+    },
+    {
+     "title": "Angel Vision",
+     "seconds": 221
+    },
+    {
+     "title": "Real Life",
+     "seconds": 209
+    },
+    {
+     "title": "Get Away From Me (I Think I'll Love You Soon)",
+     "seconds": 169
+    },
+    {
+     "title": "You Turned On The Tap",
+     "seconds": 180
+    },
+    {
+     "title": "Walk On Me",
+     "seconds": 363
+    },
+    {
+     "title": "I Wish (feat. The Maes)",
+     "seconds": 180
+    }
+   ],
+   "days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "id": 9034,
+   "artist": "Soft Cell",
+   "title": "Danceteria",
+   "genre": "Electronic",
+   "date": "2026-09-25",
+   "score": 4.22,
+   "appleID": "6776260058",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/88/c1/17/88c117f7-5e59-e9c2-6c23-0df043295f80/5053760153603_cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Elusive",
+     "seconds": 149
+    },
+    {
+     "title": "Danceteria",
+     "seconds": 299
+    },
+    {
+     "title": "The Space Inside",
+     "seconds": 259
+    },
+    {
+     "title": "Times Square",
+     "seconds": 304
+    },
+    {
+     "title": "Two of A Kind",
+     "seconds": 224
+    },
+    {
+     "title": "The Rainbow Room",
+     "seconds": 345
+    },
+    {
+     "title": "Decadence Is Hard Work",
+     "seconds": 241
+    },
+    {
+     "title": "In Heaven (When I Dance With You)",
+     "seconds": 187
+    },
+    {
+     "title": "Crackland",
+     "seconds": 219
+    },
+    {
+     "title": "What Is Your Morality",
+     "seconds": 327
+    },
+    {
+     "title": "Losing Yourself",
+     "seconds": 307
+    },
+    {
+     "title": "After Hours",
+     "seconds": 338
+    },
+    {
+     "title": "Wave To America",
+     "seconds": 275
+    },
+    {
+     "title": "Out Come The Freaks",
+     "seconds": 305
+    }
+   ],
+   "days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "id": 9035,
+   "artist": "The Black Dog",
+   "title": "Psychick Youth",
+   "genre": "Electronic",
+   "date": "2026-09-11",
+   "score": 4.15,
+   "appleID": "6790730363",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/da/4b/aada4bb3-c181-3086-d484-5574155dedcc/4255940800265_cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Theme 1",
+     "seconds": 380
+    },
+    {
+     "title": "Three Cuts",
+     "seconds": 387
+    },
+    {
+     "title": "Thee",
+     "seconds": 373
+    },
+    {
+     "title": "Ov Powered",
+     "seconds": 257
+    },
+    {
+     "title": "Faith And Fear",
+     "seconds": 443
+    },
+    {
+     "title": "Beyond Thee Grey Book",
+     "seconds": 419
+    },
+    {
+     "title": "Theme 2",
+     "seconds": 378
+    },
+    {
+     "title": "Kali Called By",
+     "seconds": 152
+    },
+    {
+     "title": "Simon In Thee Pub",
+     "seconds": 381
+    }
+   ],
+   "days": [
+    "2026-12-15"
+   ]
+  },
+  {
+   "id": 9036,
+   "artist": "Towa Tei",
+   "title": "ZAMBIENT",
+   "genre": "Electronic",
+   "date": "2026-09-25",
+   "score": 4,
+   "appleID": "6780884628",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/94/4c/c3/944cc3c9-6981-100a-b1a7-64e2c3322821/bigup14461827.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "TOUCH",
+     "seconds": 214
+    },
+    {
+     "title": "NOTHING ELSE 2",
+     "seconds": 178
+    },
+    {
+     "title": "HEY!",
+     "seconds": 126
+    },
+    {
+     "title": "THE SOURCE",
+     "seconds": 201
+    },
+    {
+     "title": "ALA & MOANA",
+     "seconds": 225
+    },
+    {
+     "title": "DAPPLED SUN",
+     "seconds": 215
+    },
+    {
+     "title": "GANG AVOCADO TEAM",
+     "seconds": 135
+    },
+    {
+     "title": "MOSAIC",
+     "seconds": 216
+    },
+    {
+     "title": "PERSIMMON & KOMATSUNA KIMCHI",
+     "seconds": 146
+    },
+    {
+     "title": "KATABUI",
+     "seconds": 207
+    },
+    {
+     "title": "DEW MARIMBA TOUR",
+     "seconds": 104
+    },
+    {
+     "title": "THE PEARL & OYSTER",
+     "seconds": 361
+    }
+   ],
+   "days": [
+    "2026-12-16"
+   ]
+  },
+  {
+   "id": 9037,
+   "artist": "Rhye",
+   "title": "JOY II",
+   "genre": "Soul",
+   "date": "2026-10-16",
+   "score": 3.9,
+   "appleID": "6810877515",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e4/5d/a0/e45da09f-ec50-ff9e-9eea-6278b72afceb/612891237887.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Dance This Way",
+     "seconds": 194
+    },
+    {
+     "title": "Sometimes",
+     "seconds": 185
+    },
+    {
+     "title": "Summer Song",
+     "seconds": 251
+    },
+    {
+     "title": "Hands on Me",
+     "seconds": 224
+    },
+    {
+     "title": "You're My People",
+     "seconds": 256
+    },
+    {
+     "title": "Standing Here",
+     "seconds": 203
+    },
+    {
+     "title": "Hold On",
+     "seconds": 221
+    },
+    {
+     "title": "Close Your Mouth",
+     "seconds": 225
+    },
+    {
+     "title": "Fatal",
+     "seconds": 196
+    },
+    {
+     "title": "Did It My Own Way",
+     "seconds": 223
+    },
+    {
+     "title": "Merida",
+     "seconds": 233
+    },
+    {
+     "title": "Go to Sleep",
+     "seconds": 123
+    }
+   ],
+   "days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "id": 9038,
+   "artist": "Casiopea",
+   "title": "SUNSHINE & MOONLIGHT",
+   "genre": "Fusion",
+   "date": "2026-12-02",
+   "score": 3.88,
+   "appleID": "6836198616",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/a6/f4/6ea6f451-940e-34fb-89f1-03f50593b4a4/HUCD-10359.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "FANTASTIC MOMENT",
+     "seconds": 382
+    },
+    {
+     "title": "HABITABLE ZONE",
+     "seconds": 263
+    },
+    {
+     "title": "PARALLEL HISTORY",
+     "seconds": 281
+    },
+    {
+     "title": "SHADES OF AMBER",
+     "seconds": 339
+    },
+    {
+     "title": "BEAUTIFUL DREAM",
+     "seconds": 354
+    },
+    {
+     "title": "IN ZIG ZAGS",
+     "seconds": 347
+    },
+    {
+     "title": "UNDER THE SUPER MOON",
+     "seconds": 222
+    },
+    {
+     "title": "SPIRIT BREEZE",
+     "seconds": 302
+    },
+    {
+     "title": "SLOWLY & DEEPLY",
+     "seconds": 266
+    },
+    {
+     "title": "A GLORIOUS DAY",
+     "seconds": 303
+    }
+   ],
+   "days": [
+    "2026-12-12"
+   ]
+  },
+  {
+   "id": 9039,
+   "artist": "Roc Marciano",
+   "title": "Mount Marci II",
+   "genre": "Hip hop",
+   "date": "2026-12-05",
+   "score": 3.72,
+   "appleID": "6844252871",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/af/76/d4af7680-e41a-1b92-4ee3-b1ba9aab422b/8721741170778.png/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Tarred & Feathered",
+     "seconds": 194
+    },
+    {
+     "title": "Silk Le Choc",
+     "seconds": 179
+    },
+    {
+     "title": "Tom Foolery",
+     "seconds": 198
+    },
+    {
+     "title": "80’s Babies",
+     "seconds": 161
+    },
+    {
+     "title": "Taxidermy (feat. Q-Tip)",
+     "seconds": 195
+    },
+    {
+     "title": "Food Chain",
+     "seconds": 153
+    },
+    {
+     "title": "Rage Bait",
+     "seconds": 143
+    },
+    {
+     "title": "Frank Ward (feat. Action Bronson)",
+     "seconds": 179
+    },
+    {
+     "title": "MR. Coffee (feat. Errol Holden)",
+     "seconds": 206
+    },
+    {
+     "title": "Extra Ordinary",
+     "seconds": 116
+    },
+    {
+     "title": "Quiet Time",
+     "seconds": 171
+    },
+    {
+     "title": "Year to Spare",
+     "seconds": 251
+    }
+   ],
+   "days": [
+    "2026-12-11"
+   ]
+  },
+  {
+   "id": 9040,
+   "artist": "Orchestra Baobab",
+   "title": "Made in Senegal",
+   "genre": "Funk",
+   "date": "2026-10-23",
+   "score": 3.4,
+   "appleID": "6773524061",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/c5/78/abc57831-e117-6e82-7400-84572bbd2445/4062548141597.png/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Ana Maria",
+     "seconds": 334
+    },
+    {
+     "title": "Tioro Bye Samba",
+     "seconds": 272
+    },
+    {
+     "title": "Souvenir",
+     "seconds": 357
+    },
+    {
+     "title": "Togne Bakhoul",
+     "seconds": 312
+    },
+    {
+     "title": "Sibo Odia",
+     "seconds": 405
+    },
+    {
+     "title": "Wuti Xaliss",
+     "seconds": 252
+    },
+    {
+     "title": "Ndiaga Niaw",
+     "seconds": 408
+    },
+    {
+     "title": "Casamance",
+     "seconds": 211
+    },
+    {
+     "title": "Wida",
+     "seconds": 282
+    },
+    {
+     "title": "Baobab 50 Ans",
+     "seconds": 252
+    },
+    {
+     "title": "Gorgorlou",
+     "seconds": 277
+    },
+    {
+     "title": "Senegal",
+     "seconds": 255
+    }
+   ],
+   "days": [
+    "2026-12-15"
+   ]
+  },
+  {
+   "id": 9041,
+   "artist": "John Legend",
+   "title": "Muse",
+   "genre": "Hip hop",
+   "date": "2026-10-23",
+   "score": 3.35,
+   "appleID": "6808409890",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/d8/e2/e0d8e283-e48d-2245-0107-08da6aa60d68/26UM1IM12676.rgb.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Muse",
+     "seconds": 163
+    },
+    {
+     "title": "Pray For Ya",
+     "seconds": 198
+    },
+    {
+     "title": "Her Introduction",
+     "seconds": 20
+    },
+    {
+     "title": "Her",
+     "seconds": 165
+    },
+    {
+     "title": "Daylight",
+     "seconds": 198
+    },
+    {
+     "title": "Get Back",
+     "seconds": 215
+    },
+    {
+     "title": "Are You Ok?",
+     "seconds": 159
+    },
+    {
+     "title": "Under The Bridge Introduction",
+     "seconds": 29
+    },
+    {
+     "title": "Under The Bridge",
+     "seconds": 180
+    },
+    {
+     "title": "Next Time",
+     "seconds": 208
+    },
+    {
+     "title": "Bodies On The Floor - Taps Intro",
+     "seconds": 19
+    },
+    {
+     "title": "Bodies On The Floor",
+     "seconds": 229
+    },
+    {
+     "title": "Doing Me",
+     "seconds": 196
+    },
+    {
+     "title": "Fireflies",
+     "seconds": 183
+    },
+    {
+     "title": "Everything",
+     "seconds": 203
+    },
+    {
+     "title": "Sail Off",
+     "seconds": 212
+    }
+   ],
+   "days": [
+    "2026-12-10",
+    "2026-12-16"
+   ]
+  },
+  {
+   "id": 9042,
+   "artist": "Haruomi Hosono",
+   "title": "Yours Sincerely",
+   "genre": "Electronic",
+   "date": "2026-09-11",
+   "score": 3.27,
+   "appleID": "6769082566",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/59/95/68/599568ed-1b54-3254-43c1-660bf30fa4f2/66036.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Note of Mothership",
+     "seconds": 179
+    },
+    {
+     "title": "Sincerely",
+     "seconds": 113
+    },
+    {
+     "title": "Ayurveda",
+     "seconds": 122
+    },
+    {
+     "title": "M for Mandala",
+     "seconds": 122
+    },
+    {
+     "title": "Rojiura (Walking Vibration)",
+     "seconds": 247
+    },
+    {
+     "title": "Happy Holiday",
+     "seconds": 119
+    },
+    {
+     "title": "To A Wild Rose",
+     "seconds": 90
+    },
+    {
+     "title": "Humming “Dream of Love”",
+     "seconds": 170
+    },
+    {
+     "title": "Figlio Perduto",
+     "seconds": 241
+    },
+    {
+     "title": "Anemo Wheel",
+     "seconds": 170
+    }
+   ],
+   "days": [
+    "2026-12-10"
+   ]
+  },
+  {
+   "id": 9043,
+   "artist": "Skinshape",
+   "title": "Chapman's Pool",
+   "genre": "Funk",
+   "date": "2026-10-30",
+   "score": 2.95,
+   "appleID": "6789621034",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/9f/2f/619f2fa3-8bae-ecdc-3e40-866f0c5ec625/203231.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "The Blade of a Knife",
+     "seconds": 253
+    },
+    {
+     "title": "Take It As It Is",
+     "seconds": 289
+    },
+    {
+     "title": "Chapman's Pool",
+     "seconds": 193
+    },
+    {
+     "title": "Spirit",
+     "seconds": 278
+    },
+    {
+     "title": "Beyond Pluto",
+     "seconds": 260
+    },
+    {
+     "title": "Underwater",
+     "seconds": 197
+    },
+    {
+     "title": "Together We Win",
+     "seconds": 237
+    },
+    {
+     "title": "El Ultimo Hombre",
+     "seconds": 177
+    },
+    {
+     "title": "Lover",
+     "seconds": 209
+    },
+    {
+     "title": "Last Dance In London",
+     "seconds": 265
+    },
+    {
+     "title": "Bye Bye Addis",
+     "seconds": 268
+    }
+   ],
+   "days": [
+    "2026-12-16"
+   ]
+  },
+  {
+   "id": 9044,
+   "artist": "Kings of Leon",
+   "title": "O My Beloved",
+   "genre": "Rock",
+   "date": "2026-11-06",
+   "score": 2.95,
+   "appleID": "6802901441",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/84/79/c2847988-ab33-0de8-0dc3-ebf0c6cbd0b4/00823375343684_Cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Intro",
+     "seconds": 58
+    },
+    {
+     "title": "My Whole World",
+     "seconds": 248
+    },
+    {
+     "title": "Cold Blue Dawn",
+     "seconds": 275
+    },
+    {
+     "title": "The Hand",
+     "seconds": 249
+    },
+    {
+     "title": "Rose",
+     "seconds": 206
+    },
+    {
+     "title": "Make It Count",
+     "seconds": 239
+    },
+    {
+     "title": "KOYSAR",
+     "seconds": 197
+    },
+    {
+     "title": "Feel The Love",
+     "seconds": 241
+    },
+    {
+     "title": "Blue Jeans and Diamonds",
+     "seconds": 235
+    },
+    {
+     "title": "Warm Company",
+     "seconds": 217
+    },
+    {
+     "title": "Forever Endeavor",
+     "seconds": 248
+    },
+    {
+     "title": "Pretty Thing",
+     "seconds": 293
+    },
+    {
+     "title": "Get You Down",
+     "seconds": 280
+    }
+   ],
+   "days": [
+    "2026-12-10"
+   ]
+  },
+  {
+   "id": 9045,
+   "artist": "Mansur Brown",
+   "title": "Aurora",
+   "genre": "Jazz",
+   "date": "2026-10-02",
+   "score": 2.87,
+   "appleID": "6808296131",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/a3/f9/53a3f915-0b0c-7fa9-659a-911f1c238f19/881453858420_cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Birth (Intro)",
+     "seconds": 125
+    },
+    {
+     "title": "Eyes",
+     "seconds": 249
+    },
+    {
+     "title": "Moment",
+     "seconds": 304
+    },
+    {
+     "title": "Golden",
+     "seconds": 246
+    },
+    {
+     "title": "Your Heart",
+     "seconds": 165
+    },
+    {
+     "title": "For",
+     "seconds": 285
+    },
+    {
+     "title": "Mirror",
+     "seconds": 226
+    },
+    {
+     "title": "Ocean's Interlude",
+     "seconds": 137
+    },
+    {
+     "title": "Arial",
+     "seconds": 250
+    },
+    {
+     "title": "Lullaby",
+     "seconds": 133
+    },
+    {
+     "title": "Aurora",
+     "seconds": 70
+    },
+    {
+     "title": "Mayones",
+     "seconds": 274
+    },
+    {
+     "title": "So Far",
+     "seconds": 326
+    },
+    {
+     "title": "Delicate",
+     "seconds": 120
+    },
+    {
+     "title": "Backstreets",
+     "seconds": 166
+    },
+    {
+     "title": "Beautiful Soul",
+     "seconds": 264
+    },
+    {
+     "title": "Ride",
+     "seconds": 198
+    },
+    {
+     "title": "Dreams",
+     "seconds": 118
+    },
+    {
+     "title": "Highs and Lows",
+     "seconds": 371
+    },
+    {
+     "title": "Space",
+     "seconds": 128
+    }
+   ],
+   "days": [
+    "2026-12-16"
+   ]
+  },
+  {
+   "id": 9046,
+   "artist": "Us3",
+   "title": "Snap, Crackle & Bop!",
+   "genre": "Funk",
+   "date": "2026-10-02",
+   "score": 2.75,
+   "appleID": "6770812811",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/d0/6c/60d06cf6-cc34-5a22-824e-54387ded9913/824296638989_cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Cool Cat (feat. Akil Dasan)",
+     "seconds": 219
+    },
+    {
+     "title": "One Step Ahead (feat. Akil Dasan)",
+     "seconds": 286
+    },
+    {
+     "title": "Stand Up (feat. Akil Dasan)",
+     "seconds": 221
+    },
+    {
+     "title": "Have A Great Day (feat. Akil Dasan)",
+     "seconds": 253
+    },
+    {
+     "title": "Stay Longer (feat. Akil Dasan)",
+     "seconds": 155
+    },
+    {
+     "title": "Walk Away",
+     "seconds": 204
+    },
+    {
+     "title": "Catch The Vibe (feat. Akil Dasan)",
+     "seconds": 201
+    },
+    {
+     "title": "I Like To Party (feat. Akil Dasan)",
+     "seconds": 275
+    },
+    {
+     "title": "We Like That (feat. Akil Dasan)",
+     "seconds": 279
+    },
+    {
+     "title": "You Got Me Open (feat. Akil Dasan)",
+     "seconds": 229
+    },
+    {
+     "title": "Breathe (feat. Akil Dasan)",
+     "seconds": 246
+    },
+    {
+     "title": "The Garden Of Forking Paths",
+     "seconds": 277
+    }
+   ],
+   "days": [
+    "2026-12-10"
+   ]
+  },
+  {
+   "id": 9047,
+   "artist": "Frankie Rose",
+   "title": "HILA",
+   "genre": "Dream pop",
+   "date": "2026-09-18",
+   "score": 2.7,
+   "appleID": "1883756946",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/4b/ef/154bef71-e851-e379-9ada-f06177d25816/124950.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Olo",
+     "seconds": 241
+    },
+    {
+     "title": "Cant Be Wrong",
+     "seconds": 187
+    },
+    {
+     "title": "Return To Dust",
+     "seconds": 233
+    },
+    {
+     "title": "Shadow Twin",
+     "seconds": 181
+    },
+    {
+     "title": "Rainman",
+     "seconds": 200
+    },
+    {
+     "title": "Hila",
+     "seconds": 250
+    },
+    {
+     "title": "Manifest",
+     "seconds": 233
+    },
+    {
+     "title": "Best Of Times",
+     "seconds": 230
+    },
+    {
+     "title": "TV Star",
+     "seconds": 206
+    },
+    {
+     "title": "Velvet Refrain",
+     "seconds": 198
+    }
+   ],
+   "days": [
+    "2026-12-13"
+   ]
+  },
+  {
+   "id": 9048,
+   "artist": "Jacques Greene",
+   "title": "jg",
+   "genre": "Electronic",
+   "date": "2026-10-16",
+   "score": 2.7,
+   "appleID": "6789661356",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/76/79/eb7679d3-69b6-b842-0879-6da575841f08/5056818810152.png/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Closer (ft DJ BORING)",
+     "seconds": 220
+    },
+    {
+     "title": "Presence",
+     "seconds": 228
+    },
+    {
+     "title": "Seconds (ft Ouri & Jonah Yano)",
+     "seconds": 202
+    },
+    {
+     "title": "Two (ft SAM-E)",
+     "seconds": 203
+    },
+    {
+     "title": "Everyone (ft SEES00000)",
+     "seconds": 233
+    },
+    {
+     "title": "Time To Go (ft CFCF)",
+     "seconds": 260
+    },
+    {
+     "title": "What You Say (ft umru)",
+     "seconds": 220
+    },
+    {
+     "title": "Breathe (ft crushed)",
+     "seconds": 247
+    },
+    {
+     "title": "Waiting (ft Sølv)",
+     "seconds": 237
+    },
+    {
+     "title": "Halation",
+     "seconds": 232
+    },
+    {
+     "title": "Slowly",
+     "seconds": 152
+    }
+   ],
+   "days": [
+    "2026-12-11"
+   ]
+  },
+  {
+   "id": 9049,
+   "artist": "Armand Hammer, billy woods & E L U C I D",
+   "title": "Snakes & Ladders",
+   "genre": "Hip hop",
+   "date": "2026-11-11",
+   "score": 2.63,
+   "appleID": "6826321007",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d1/0a/05/d10a0553-e6a3-3b4f-ac66-f5f62f630ea1/5064158251634_cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Deadbolts (feat. clipping.)",
+     "seconds": 202
+    },
+    {
+     "title": "Send for Me (feat. Kenny Segal)",
+     "seconds": 131
+    },
+    {
+     "title": "Lock Out/Tag Out (feat. Sebb Bash)",
+     "seconds": 129
+    },
+    {
+     "title": "Jet Magazine (feat. Mekala Session & Karado)",
+     "seconds": 187
+    },
+    {
+     "title": "Nightswim (feat. Kenny Segal)",
+     "seconds": 176
+    },
+    {
+     "title": "TimesTables (feat. Jeff Markey)",
+     "seconds": 104
+    },
+    {
+     "title": "don't say it if it isn't true (feat. Sebb Bash)",
+     "seconds": 157
+    },
+    {
+     "title": "Gravity (feat. Child Actor)",
+     "seconds": 106
+    },
+    {
+     "title": "Vespers (feat. Animoss)",
+     "seconds": 165
+    },
+    {
+     "title": "Dragon Teeth (feat. Theravada)",
+     "seconds": 170
+    },
+    {
+     "title": "Incidentals (feat. Petter Eldh & Mekala Session)",
+     "seconds": 114
+    },
+    {
+     "title": "Graveside (feat. DJ Haram, Eomac & Saint Abdullah)",
+     "seconds": 210
+    },
+    {
+     "title": "Dogville (feat. Kenny Segal & Messiah Musik)",
+     "seconds": 196
+    },
+    {
+     "title": "Assembly Lines (feat. Preservation)",
+     "seconds": 168
+    },
+    {
+     "title": "Risk (feat. $ilkMoney & Steel Tipped Dove)",
+     "seconds": 195
+    },
+    {
+     "title": "if we must die (feat. Sebb Bash)",
+     "seconds": 193
+    }
+   ],
+   "days": [
+    "2026-12-11"
+   ]
+  },
+  {
+   "id": 9050,
+   "artist": "Peter Gabriel",
+   "title": "o\\i",
+   "genre": "Fusion",
+   "date": "2026-11-27",
+   "score": 2.42,
+   "appleID": "6818148729",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/df/92/58df923b-ea4e-b9d6-65d4-fcaa57013812/PG24_PeterGabriel_OI_3000pxls.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Been Undone (Bright-Side Mix)",
+     "seconds": 404
+    },
+    {
+     "title": "Put the Bucket Down (Bright-Side Mix)",
+     "seconds": 410
+    },
+    {
+     "title": "What Lies Ahead (Bright-Side Mix)",
+     "seconds": 173
+    },
+    {
+     "title": "Till Your Mind Is Shining (Bright-Side Mix)",
+     "seconds": 310
+    },
+    {
+     "title": "Won't Stand Down (Bright-Side Mix)",
+     "seconds": 370
+    },
+    {
+     "title": "Who Are We Talking To? (Bright-Side Mix)",
+     "seconds": 337
+    },
+    {
+     "title": "Yes, It Will Go (Bright-Side Mix)",
+     "seconds": 305
+    },
+    {
+     "title": "One by One (Bright-Side Mix)",
+     "seconds": 578
+    },
+    {
+     "title": "A Hard Lesson (Bright-Side Mix)",
+     "seconds": 406
+    },
+    {
+     "title": "Face the Wall (Bright-Side Mix)",
+     "seconds": 287
+    },
+    {
+     "title": "I Belong to the Sky (Bright-Side Mix)",
+     "seconds": 448
+    },
+    {
+     "title": "Looking for the Happy (Bright-Side Mix)",
+     "seconds": 515
+    },
+    {
+     "title": "Sacrament (Bright-Side Mix)",
+     "seconds": 306
+    },
+    {
+     "title": "Been Undone (Dark-Side Mix)",
+     "seconds": 463
+    },
+    {
+     "title": "Put the Bucket Down (Dark-Side Mix)",
+     "seconds": 418
+    },
+    {
+     "title": "What Lies Ahead (Dark-Side Mix)",
+     "seconds": 174
+    },
+    {
+     "title": "Till Your Mind Is Shining (Dark-Side Mix)",
+     "seconds": 309
+    },
+    {
+     "title": "Won't Stand Down (Dark-Side Mix)",
+     "seconds": 370
+    },
+    {
+     "title": "Who Are We Talking To? (Dark-Side Mix)",
+     "seconds": 334
+    },
+    {
+     "title": "Yes, It Will Go (Dark-Side Mix)",
+     "seconds": 308
+    },
+    {
+     "title": "One by One (Dark-Side Mix)",
+     "seconds": 567
+    },
+    {
+     "title": "A Hard Lesson (Dark-Side Mix)",
+     "seconds": 406
+    },
+    {
+     "title": "Face the Wall (Dark-Side Mix)",
+     "seconds": 288
+    },
+    {
+     "title": "I Belong to the Sky (Dark-Side Mix)",
+     "seconds": 448
+    },
+    {
+     "title": "Looking for the Happy (Dark-Side Mix)",
+     "seconds": 518
+    },
+    {
+     "title": "Sacrament (Dark-Side Mix)",
+     "seconds": 308
+    }
+   ],
+   "days": [
+    "2026-12-13"
+   ]
+  },
+  {
+   "id": 9051,
+   "artist": "Alaíde Costa",
+   "title": "Meu Vício na Dor de Amar Demais",
+   "genre": "Bossa nova",
+   "date": "2026-11-27",
+   "score": 2.37,
+   "appleID": "6836086882",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/f6/6f/85f66f22-4dd1-bd6c-3a28-d4bc5c4af15a/711641296119.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Meu Vício na Dor de Amar Demais",
+     "seconds": 308
+    },
+    {
+     "title": "Solar",
+     "seconds": 242
+    },
+    {
+     "title": "A Falta que Não me Faz",
+     "seconds": 241
+    },
+    {
+     "title": "Permanecer",
+     "seconds": 174
+    },
+    {
+     "title": "Distância",
+     "seconds": 201
+    },
+    {
+     "title": "Pó de Vidro",
+     "seconds": 252
+    },
+    {
+     "title": "De Repente",
+     "seconds": 153
+    },
+    {
+     "title": "Só por Isso Eu Vim",
+     "seconds": 200
+    },
+    {
+     "title": "Ilusão à Toa",
+     "seconds": 204
+    },
+    {
+     "title": "Meu Ofício",
+     "seconds": 196
+    },
+    {
+     "title": "Rugas, Calos (vinheta)",
+     "seconds": 60
+    }
+   ],
+   "days": [
+    "2026-12-16"
+   ]
+  },
+  {
+   "id": 9052,
+   "artist": "Lalah Hathaway",
+   "title": "Made In Chicago",
+   "genre": "Soul",
+   "date": "2026-10-01",
+   "score": 2.08,
+   "appleID": "6798815429",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/11/b2/1d11b228-4518-e395-9dce-10576b633f86/039911139974_Cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "47th Street (feat. J. Ivy)",
+     "seconds": 229
+    },
+    {
+     "title": "So Smart",
+     "seconds": 256
+    },
+    {
+     "title": "Follow",
+     "seconds": 206
+    },
+    {
+     "title": "Can't Let Go",
+     "seconds": 240
+    },
+    {
+     "title": "Every Little Thing",
+     "seconds": 357
+    },
+    {
+     "title": "Rainbo",
+     "seconds": 247
+    },
+    {
+     "title": "Someday",
+     "seconds": 210
+    },
+    {
+     "title": "Time",
+     "seconds": 204
+    },
+    {
+     "title": "Magic",
+     "seconds": 412
+    }
+   ],
+   "days": [
+    "2026-12-15"
+   ]
+  },
+  {
+   "id": 9053,
+   "artist": "Atlas Sound",
+   "title": "Thanatos",
+   "genre": "Dream pop",
+   "date": "2026-11-20",
+   "score": 2,
+   "appleID": "6831731444",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/2a/b5/4e2ab59b-9d81-50a7-8f61-87d825ab0a2b/191400100077.png/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Octoberland",
+     "seconds": 216
+    },
+    {
+     "title": "Arcadia",
+     "seconds": 253
+    },
+    {
+     "title": "Passing Strange",
+     "seconds": 232
+    },
+    {
+     "title": "Akron",
+     "seconds": 201
+    },
+    {
+     "title": "Day For Night",
+     "seconds": 202
+    },
+    {
+     "title": "My Ship Sank In Daylight",
+     "seconds": 261
+    },
+    {
+     "title": "This Property Is Condemned",
+     "seconds": 219
+    },
+    {
+     "title": "Come And See",
+     "seconds": 257
+    },
+    {
+     "title": "Roots Without a Tree",
+     "seconds": 245
+    },
+    {
+     "title": "Kora",
+     "seconds": 227
+    }
+   ],
+   "days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "id": 9054,
+   "artist": "Afterlife",
+   "title": "Existential",
+   "genre": "Trip hop",
+   "date": "2026-11-13",
+   "score": 1.87,
+   "appleID": "6803056408",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/7f/b7/237fb7a2-038e-00d4-7f5b-e7e4125fcdf5/885288317909.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Existential",
+     "seconds": 272
+    },
+    {
+     "title": "19 Tones",
+     "seconds": 266
+    },
+    {
+     "title": "Greek Owls",
+     "seconds": 222
+    },
+    {
+     "title": "There's A Storm Coming",
+     "seconds": 267
+    },
+    {
+     "title": "Living At The Speed Of Light",
+     "seconds": 279
+    },
+    {
+     "title": "Sweetgrass",
+     "seconds": 248
+    },
+    {
+     "title": "Absolute",
+     "seconds": 244
+    },
+    {
+     "title": "Syntropy",
+     "seconds": 249
+    },
+    {
+     "title": "Midnight Express",
+     "seconds": 299
+    },
+    {
+     "title": "Floatdownstream",
+     "seconds": 261
+    },
+    {
+     "title": "Pan",
+     "seconds": 185
+    },
+    {
+     "title": "Cybele",
+     "seconds": 242
+    },
+    {
+     "title": "Before I Sleep",
+     "seconds": 348
+    },
+    {
+     "title": "Time's Up",
+     "seconds": 178
+    },
+    {
+     "title": "Lay Me Down",
+     "seconds": 249
+    }
+   ],
+   "days": [
+    "2026-12-10"
+   ]
+  },
+  {
+   "id": 9055,
+   "artist": "Miguel Atwood-Ferguson",
+   "title": "Ananta: Spirit Of Coltrane",
+   "genre": "Soul",
+   "date": "2026-10-30",
+   "score": 1.7,
+   "appleID": "6808674592",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/36/c3/c936c33a-3e0f-c298-366c-a81d711faf83/26UM1IM13097.rgb.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Naima (feat. Brandee Younger & Joel Ross)",
+     "seconds": 296
+    },
+    {
+     "title": "Compassion (feat. Flying Lotus, Immanuel Wilkins & David Virelles)",
+     "seconds": 285
+    },
+    {
+     "title": "a force (feat. aja monet)",
+     "seconds": 186
+    },
+    {
+     "title": "Giant Steps (feat. Shabaka Hutchings & Joel Ross)",
+     "seconds": 312
+    },
+    {
+     "title": "My Favorite Things (feat. Azar Lawrence)",
+     "seconds": 461
+    },
+    {
+     "title": "After The Rain (feat. Jeff Parker & Elena Pinderhughes)",
+     "seconds": 228
+    },
+    {
+     "title": "A Love Supreme, Pt. II – Resolution (feat. Justin Brown, Devin Daniels & Javier Santiago)",
+     "seconds": 356
+    },
+    {
+     "title": "Central Park West (feat. Immanuel Wilkins, Morgan Guerin, Brandee Younger, David Virelles, Ryoma Takenaga, Marcus Gilmore & Andres Renteria)",
+     "seconds": 372
+    }
+   ],
+   "days": [
+    "2026-12-16"
+   ]
+  },
+  {
+   "id": 9056,
+   "artist": "Colin Stetson & Brìghde Chaimbeul",
+   "title": "All the light in the world",
+   "genre": "Jazz",
+   "date": "2026-09-11",
+   "score": 1.63,
+   "appleID": "6781061569",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0c/38/85/0c3885e4-ad77-e3d7-32ce-0d837ec28c72/cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "To me, my love",
+     "seconds": 439
+    },
+    {
+     "title": "Dirt dance",
+     "seconds": 382
+    },
+    {
+     "title": "Seamount",
+     "seconds": 317
+    },
+    {
+     "title": "Even though the frost is harsh",
+     "seconds": 185
+    },
+    {
+     "title": "Snowfall",
+     "seconds": 412
+    },
+    {
+     "title": "New moon of the age",
+     "seconds": 331
+    },
+    {
+     "title": "All the light in the world",
+     "seconds": 293
+    },
+    {
+     "title": "Time and absence",
+     "seconds": 331
+    }
+   ],
+   "days": [
+    "2026-12-10"
+   ]
+  },
+  {
+   "id": 9057,
+   "artist": "John Zorn",
+   "title": "Fantasias",
+   "genre": "Fusion",
+   "date": "2026-12-04",
+   "score": 1.57,
+   "appleID": "6808335714",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/26/49/6f2649ec-2879-afdc-e228-69fe5108355c/129704.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Fantasia Nr. 1",
+     "seconds": 435
+    },
+    {
+     "title": "Fantasia Nr. 2",
+     "seconds": 249
+    },
+    {
+     "title": "Fantasia Nr. 3",
+     "seconds": 251
+    },
+    {
+     "title": "Fantasia Nr. 4",
+     "seconds": 235
+    },
+    {
+     "title": "Fantasia Nr. 5",
+     "seconds": 203
+    },
+    {
+     "title": "Fantasia Nr. 6",
+     "seconds": 319
+    },
+    {
+     "title": "Fantasia Nr. 7",
+     "seconds": 540
+    },
+    {
+     "title": "Fantasia Nr. 8",
+     "seconds": 121
+    }
+   ],
+   "days": [
+    "2026-12-12"
+   ]
+  },
+  {
+   "id": 9058,
+   "artist": "Lemongrass",
+   "title": "Cinema",
+   "genre": "Trip hop",
+   "date": "2026-09-18",
+   "score": 1.55,
+   "appleID": "6777197776",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/80/b2/ed80b2d2-e73f-6b42-23d6-9d63c7ba1e09/cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Thru The Stars",
+     "seconds": 168
+    },
+    {
+     "title": "Shushan",
+     "seconds": 160
+    },
+    {
+     "title": "Okinawa Beach",
+     "seconds": 203
+    },
+    {
+     "title": "Million Miles Away",
+     "seconds": 151
+    },
+    {
+     "title": "Kohaku",
+     "seconds": 118
+    },
+    {
+     "title": "Endless Sky",
+     "seconds": 165
+    },
+    {
+     "title": "Moon Island Cafe",
+     "seconds": 178
+    },
+    {
+     "title": "Whisper On Me",
+     "seconds": 223
+    },
+    {
+     "title": "Mon Ami",
+     "seconds": 177
+    },
+    {
+     "title": "Impala",
+     "seconds": 135
+    }
+   ],
+   "days": [
+    "2026-12-11"
+   ]
+  },
+  {
+   "id": 9059,
+   "artist": "Peter Hammill",
+   "title": "Tears In Time",
+   "genre": "Fusion",
+   "date": "2026-09-25",
+   "score": 1.52,
+   "appleID": "6795414270",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/ea/37/40ea3706-f860-9ead-32a6-414973c9fa00/885890726670.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "For A Rainy Day",
+     "seconds": 378
+    },
+    {
+     "title": "The Wheels",
+     "seconds": 333
+    },
+    {
+     "title": "Heavy Weather",
+     "seconds": 264
+    },
+    {
+     "title": "Angle Of The Curve",
+     "seconds": 217
+    },
+    {
+     "title": "So Much Water",
+     "seconds": 213
+    },
+    {
+     "title": "Tabula Rasa",
+     "seconds": 225
+    },
+    {
+     "title": "Oh The End",
+     "seconds": 200
+    },
+    {
+     "title": "Red Flags (In The Sunset)",
+     "seconds": 192
+    },
+    {
+     "title": "You’ll Never Know",
+     "seconds": 252
+    },
+    {
+     "title": "The Half Of It",
+     "seconds": 317
+    },
+    {
+     "title": "And When He Ran",
+     "seconds": 155
+    }
+   ],
+   "days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "id": 9060,
+   "artist": "beabadoobee",
+   "title": "Pylon",
+   "genre": "Dream pop",
+   "date": "2026-09-16",
+   "score": 1.48,
+   "appleID": "6812904778",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/08/a5/a108a5b7-7753-69eb-e140-a785a0e185a8/198704876622_Cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Pylon",
+     "seconds": 215
+    },
+    {
+     "title": "Sun Has Set",
+     "seconds": 142
+    },
+    {
+     "title": "Estranged",
+     "seconds": 178
+    },
+    {
+     "title": "Switchblade",
+     "seconds": 182
+    },
+    {
+     "title": "Write Me A Letter",
+     "seconds": 194
+    },
+    {
+     "title": "It's Alright",
+     "seconds": 171
+    },
+    {
+     "title": "In Motion",
+     "seconds": 188
+    },
+    {
+     "title": "Memories",
+     "seconds": 169
+    },
+    {
+     "title": "Nothing To Prove",
+     "seconds": 144
+    },
+    {
+     "title": "Radio",
+     "seconds": 160
+    },
+    {
+     "title": "Powerlines",
+     "seconds": 178
+    },
+    {
+     "title": "Spark",
+     "seconds": 168
+    },
+    {
+     "title": "Despite That",
+     "seconds": 90
+    },
+    {
+     "title": "Satellite",
+     "seconds": 285
+    }
+   ],
+   "days": [
+    "2026-12-15"
+   ]
+  },
+  {
+   "id": 9061,
+   "artist": "DJ OKAWARI",
+   "title": "Fade",
+   "genre": "Hip hop",
+   "date": "2026-09-30",
+   "score": 1.48,
+   "appleID": "6809780068",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/90/4f/15/904f157c-0d74-1218-0b2b-4b46b31dd859/4582731552936.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Loving the Edge",
+     "seconds": 211
+    },
+    {
+     "title": "Another Me feat. Kaori Sawada",
+     "seconds": 229
+    },
+    {
+     "title": "Akane",
+     "seconds": 299
+    },
+    {
+     "title": "Never Leave You feat. Stephanie",
+     "seconds": 247
+    },
+    {
+     "title": "Rainy Sunday",
+     "seconds": 212
+    },
+    {
+     "title": "Elsewhere feat. Ai Ninomiya",
+     "seconds": 227
+    },
+    {
+     "title": "Silent Prayers",
+     "seconds": 250
+    },
+    {
+     "title": "Akane - Piano Reimagined by 菊池亮太",
+     "seconds": 242
+    }
+   ],
+   "days": [
+    "2026-12-12"
+   ]
+  },
+  {
+   "id": 9062,
+   "artist": "Ozric Tentacles",
+   "title": "Harmonic Mind",
+   "genre": "Fusion",
+   "date": "2026-09-18",
+   "score": 1.42,
+   "appleID": "6788680535",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/c2/c3/9dc2c34d-b65f-dd9c-7df2-b377a49c4d87/802644456065.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Guardstones",
+     "seconds": 400
+    },
+    {
+     "title": "Space Platform",
+     "seconds": 357
+    },
+    {
+     "title": "Harmonic Mind",
+     "seconds": 552
+    },
+    {
+     "title": "Malachite",
+     "seconds": 472
+    },
+    {
+     "title": "Tillamook",
+     "seconds": 551
+    },
+    {
+     "title": "Sumipad",
+     "seconds": 294
+    }
+   ],
+   "days": [
+    "2026-12-15"
+   ]
+  },
+  {
+   "id": 9063,
+   "artist": "Ane Brun",
+   "title": "I Thought We Were the Same",
+   "genre": "Folk",
+   "date": "2026-11-06",
+   "score": 1.3,
+   "appleID": "6773276555",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/86/ec/6486ec5b-4ab6-bd0b-9d58-68d753317623/4099964267051.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Hold Me (feat. ARY)",
+     "seconds": 340
+    },
+    {
+     "title": "Eat the Fruit",
+     "seconds": 294
+    },
+    {
+     "title": "Hand in the Fire",
+     "seconds": 228
+    },
+    {
+     "title": "How Can I Hold Your Hand",
+     "seconds": 228
+    },
+    {
+     "title": "Lean into the Wind",
+     "seconds": 191
+    },
+    {
+     "title": "Two in This Story",
+     "seconds": 235
+    },
+    {
+     "title": "Reevaluating You",
+     "seconds": 321
+    },
+    {
+     "title": "Can We Go Back",
+     "seconds": 280
+    },
+    {
+     "title": "Shock Treatment",
+     "seconds": 181
+    },
+    {
+     "title": "Certain Moments",
+     "seconds": 274
+    },
+    {
+     "title": "In These Waters",
+     "seconds": 241
+    }
+   ],
+   "days": [
+    "2026-12-15"
+   ]
+  },
+  {
+   "id": 9064,
+   "artist": "Nao",
+   "title": "Autumn",
+   "genre": "Trip hop",
+   "date": "2026-10-16",
+   "score": 1.28,
+   "appleID": "6810303475",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/02/d0/3302d007-3188-19f0-d6e2-383c6b9460f3/cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Equinox",
+     "seconds": 62
+    },
+    {
+     "title": "Fly Away",
+     "seconds": 192
+    },
+    {
+     "title": "Burst",
+     "seconds": 306
+    },
+    {
+     "title": "Hold Out",
+     "seconds": 245
+    },
+    {
+     "title": "Save The World",
+     "seconds": 141
+    },
+    {
+     "title": "Living Room",
+     "seconds": 296
+    },
+    {
+     "title": "U R Loved",
+     "seconds": 125
+    },
+    {
+     "title": "Equinox (return)",
+     "seconds": 36
+    },
+    {
+     "title": "Eugene",
+     "seconds": 166
+    },
+    {
+     "title": "I Believe In You",
+     "seconds": 379
+    }
+   ],
+   "days": [
+    "2026-12-12"
+   ]
+  },
+  {
+   "id": 9065,
+   "artist": "Martin Simpson",
+   "title": "Some Kind of Jubilee",
+   "genre": "Folk",
+   "date": "2026-09-25",
+   "score": 1.23,
+   "appleID": "1894230689",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/10/6d/50106dfa-dc3d-ea71-24d1-d25ba419ad6d/714822686143.png/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "The Recruited Collier",
+     "seconds": 315
+    },
+    {
+     "title": "Handsome Molly",
+     "seconds": 208
+    },
+    {
+     "title": "Mary Hamilton",
+     "seconds": 397
+    },
+    {
+     "title": "The Grey Funnel Line",
+     "seconds": 318
+    },
+    {
+     "title": "Down Where the Drunkards Roll",
+     "seconds": 237
+    },
+    {
+     "title": "Ruby Bridges",
+     "seconds": 206
+    },
+    {
+     "title": "Victor Jara",
+     "seconds": 316
+    },
+    {
+     "title": "Sometimes I Feel Like a Motherless Child (Extended Version)",
+     "seconds": 376
+    },
+    {
+     "title": "Love Never Dies",
+     "seconds": 298
+    },
+    {
+     "title": "Hide",
+     "seconds": 329
+    },
+    {
+     "title": "William",
+     "seconds": 232
+    },
+    {
+     "title": "Toy Soldiers",
+     "seconds": 248
+    },
+    {
+     "title": "Icarus",
+     "seconds": 264
+    },
+    {
+     "title": "Don't Think Twice It's Alright",
+     "seconds": 241
+    },
+    {
+     "title": "Survivor",
+     "seconds": 256
+    },
+    {
+     "title": "Sometimes I Feel Like a Motherless Child (Santa Monica Version)",
+     "seconds": 259
+    }
+   ],
+   "days": [
+    "2026-12-16"
+   ]
+  },
+  {
+   "id": 9066,
+   "artist": "Benny Sings",
+   "title": "22 Durnham Dew",
+   "genre": "Soul",
+   "date": "2026-09-25",
+   "score": 1.12,
+   "appleID": "6770667557",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/33/1e/fa331e9d-885c-0b0e-c27f-2d010c2912cf/2328.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "You Love Me",
+     "seconds": 230
+    },
+    {
+     "title": "Do No Harm",
+     "seconds": 196
+    },
+    {
+     "title": "Homerun",
+     "seconds": 208
+    },
+    {
+     "title": "22 Durnham Dew",
+     "seconds": 199
+    },
+    {
+     "title": "Pull Yourself Together",
+     "seconds": 173
+    },
+    {
+     "title": "Syllable Salad",
+     "seconds": 198
+    },
+    {
+     "title": "Be Myself (feat. Tune-Yards & Ana Tijoux)",
+     "seconds": 129
+    },
+    {
+     "title": "Parachute",
+     "seconds": 195
+    },
+    {
+     "title": "Castle",
+     "seconds": 171
+    },
+    {
+     "title": "Real Person",
+     "seconds": 144
+    },
+    {
+     "title": "Parachute (NL)",
+     "seconds": 194
+    }
+   ],
+   "days": [
+    "2026-12-10"
+   ]
+  },
+  {
+   "id": 9067,
+   "artist": "Tahiti 80",
+   "title": "Rejoice (An Inventory of Pop Maps)",
+   "genre": "Soul",
+   "date": "2026-09-25",
+   "score": 1.0,
+   "appleID": "6787066600",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6c/06/ea/6c06ea59-b14d-8bb3-1556-65ebe60d94fc/3663729454942_cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Made Up",
+     "seconds": 182
+    },
+    {
+     "title": "Reverbeo",
+     "seconds": 160
+    },
+    {
+     "title": "Dreams Of Glory",
+     "seconds": 157
+    },
+    {
+     "title": "Baby Steps",
+     "seconds": 208
+    },
+    {
+     "title": "So Long Sly",
+     "seconds": 181
+    },
+    {
+     "title": "Wild Romance",
+     "seconds": 163
+    },
+    {
+     "title": "Too Much Too Fast Too Soon",
+     "seconds": 208
+    },
+    {
+     "title": "Setting Myself Free",
+     "seconds": 228
+    },
+    {
+     "title": "All I Need Is a Rock (feat. Dent May)",
+     "seconds": 193
+    },
+    {
+     "title": "Situation",
+     "seconds": 167
+    },
+    {
+     "title": "Wop Doo Wop",
+     "seconds": 225
+    },
+    {
+     "title": "Pick It Up",
+     "seconds": 166
+    }
+   ],
+   "days": [
+    "2026-12-11"
+   ]
+  },
+  {
+   "id": 9068,
+   "artist": "Curly Castro",
+   "title": "Yaphet",
+   "genre": "Hip hop",
+   "date": "2026-09-18",
+   "score": 0.98,
+   "appleID": "6794054749",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/8b/4a/b58b4a21-f0f0-d1a1-850a-5db8e38f888a/5064021600408_cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Black Don't Crack (feat. Fatboi Sharif, Blueprint, Brian Ennals, Skech185, AJ Suede & billy woods)",
+     "seconds": 342
+    },
+    {
+     "title": "SuperDOPE",
+     "seconds": 215
+    },
+    {
+     "title": "Cheese N Bread Riddum",
+     "seconds": 153
+    },
+    {
+     "title": "Enemy-Minded (feat. Margel the Sophant)",
+     "seconds": 188
+    },
+    {
+     "title": "KOTTO",
+     "seconds": 162
+    },
+    {
+     "title": "Railroad Spikes (feat. Margel the Sophant)",
+     "seconds": 244
+    },
+    {
+     "title": "Blood in the Garden (feat. PremRock)",
+     "seconds": 224
+    },
+    {
+     "title": "Salem Baptist",
+     "seconds": 148
+    },
+    {
+     "title": "The Delectable Negro (feat. Margel the Sophant)",
+     "seconds": 99
+    },
+    {
+     "title": "Rinzler Wreck (feat. Alaska)",
+     "seconds": 210
+    },
+    {
+     "title": "I Couldn't Breathe, If I Wanted To…",
+     "seconds": 148
+    },
+    {
+     "title": "New Mutants (feat. shemar, Blackchai & Sunmundi)",
+     "seconds": 301
+    },
+    {
+     "title": "Last Good Will",
+     "seconds": 108
+    }
+   ],
+   "days": [
+    "2026-12-13"
+   ]
+  },
+  {
+   "id": 9069,
+   "artist": "FKJ",
+   "title": "Tyber",
+   "genre": "Soul",
+   "date": "2026-09-11",
+   "score": 0.93,
+   "appleID": "6771308806",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/3c/6a/003c6aa2-2433-d536-ceb1-8ca567ed98da/820233145626_Cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Journey",
+     "seconds": 196
+    },
+    {
+     "title": "Clear",
+     "seconds": 174
+    },
+    {
+     "title": "How Much Does It Take To Shift It All",
+     "seconds": 154
+    },
+    {
+     "title": "Burst",
+     "seconds": 186
+    },
+    {
+     "title": "Leaving",
+     "seconds": 109
+    },
+    {
+     "title": "Changes Rising",
+     "seconds": 197
+    },
+    {
+     "title": "Heavy Heart",
+     "seconds": 164
+    },
+    {
+     "title": "I Want U",
+     "seconds": 214
+    },
+    {
+     "title": "Soulmates",
+     "seconds": 218
+    },
+    {
+     "title": "Open",
+     "seconds": 81
+    },
+    {
+     "title": "Little Little Voice",
+     "seconds": 248
+    },
+    {
+     "title": "In Heaven",
+     "seconds": 218
+    }
+   ],
+   "days": [
+    "2026-12-12"
+   ]
+  },
+  {
+   "id": 9070,
+   "artist": "Fenne Lily",
+   "title": "Win Win",
+   "genre": "Folk",
+   "date": "2026-10-23",
+   "score": 0.87,
+   "appleID": "1895771826",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/64/e3/3a64e3bc-189e-206b-3a23-7ba978ab38a4/067003012591.png/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Uh Huh",
+     "seconds": 254
+    },
+    {
+     "title": "Room to Room",
+     "seconds": 197
+    },
+    {
+     "title": "Sleeping",
+     "seconds": 212
+    },
+    {
+     "title": "Waterslide",
+     "seconds": 237
+    },
+    {
+     "title": "Stranger Things",
+     "seconds": 163
+    },
+    {
+     "title": "Thank You Sorry",
+     "seconds": 248
+    },
+    {
+     "title": "Franz",
+     "seconds": 254
+    },
+    {
+     "title": "Two Ways",
+     "seconds": 111
+    },
+    {
+     "title": "Cupboard Song",
+     "seconds": 268
+    },
+    {
+     "title": "in Life and on Planes",
+     "seconds": 271
+    }
+   ],
+   "days": [
+    "2026-12-10"
+   ]
+  },
+  {
+   "id": 9071,
+   "artist": "Caleb Wheeler Curtis & Jason Moran",
+   "title": "Incantation",
+   "genre": "Jazz",
+   "date": "2026-10-23",
+   "score": 0.83,
+   "appleID": "6800069442",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/69/83/52698362-66dc-e38d-fd3c-adddd969d757/820233382304.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "That Which Cannot Be Replaced",
+     "seconds": 298
+    },
+    {
+     "title": "Miss Nancy",
+     "seconds": 291
+    },
+    {
+     "title": "Ain't No Storm",
+     "seconds": 380
+    },
+    {
+     "title": "Gangsterism On a River",
+     "seconds": 193
+    },
+    {
+     "title": "One Hundred Years",
+     "seconds": 261
+    },
+    {
+     "title": "Tiramisu for Two",
+     "seconds": 333
+    },
+    {
+     "title": "Restin'",
+     "seconds": 437
+    },
+    {
+     "title": "Incantation",
+     "seconds": 319
+    },
+    {
+     "title": "Archaeology",
+     "seconds": 263
+    },
+    {
+     "title": "Big Small",
+     "seconds": 350
+    },
+    {
+     "title": "Flotation Device and the Shivers",
+     "seconds": 343
+    },
+    {
+     "title": "Storm (Reprise)",
+     "seconds": 104
+    }
+   ],
+   "days": [
+    "2026-12-11"
+   ]
+  },
+  {
+   "id": 9072,
+   "artist": "syrup16g",
+   "title": "Canon Feel",
+   "genre": "Rock",
+   "date": "2026-10-21",
+   "score": 0.8,
+   "appleID": "6815949731",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/c6/2b/54c62b9c-16e6-7d2f-cbd7-248e8e33de9a/UKDZ0279.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Season Echo",
+     "seconds": 294
+    },
+    {
+     "title": "Seventeen",
+     "seconds": 290
+    },
+    {
+     "title": "In My Mind, Yeah",
+     "seconds": 308
+    },
+    {
+     "title": "Fragile Baby",
+     "seconds": 251
+    },
+    {
+     "title": "Kizukai Piero",
+     "seconds": 231
+    },
+    {
+     "title": "Need Somebody To Me",
+     "seconds": 320
+    },
+    {
+     "title": "1994",
+     "seconds": 311
+    },
+    {
+     "title": "Flowers In The Dirt",
+     "seconds": 331
+    },
+    {
+     "title": "Instant Color",
+     "seconds": 258
+    },
+    {
+     "title": "Canon Feel (Interlude)",
+     "seconds": 117
+    },
+    {
+     "title": "Feel Dead",
+     "seconds": 234
+    },
+    {
+     "title": "Please Breathe Me",
+     "seconds": 236
+    },
+    {
+     "title": "Perfect Voice",
+     "seconds": 246
+    }
+   ],
+   "days": [
+    "2026-12-11"
+   ]
+  },
+  {
+   "id": 9073,
+   "artist": "Johnny Marr",
+   "title": "The Age Of Everything",
+   "genre": "Folk",
+   "date": "2026-10-02",
+   "score": 0.78,
+   "appleID": "6769806897",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/fa/5e/ccfa5e0b-aa40-c4b3-0bb1-157049fd59ed/4099964245622.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Spin",
+     "seconds": 231
+    },
+    {
+     "title": "Beyond the Rain",
+     "seconds": 241
+    },
+    {
+     "title": "It's Time",
+     "seconds": 247
+    },
+    {
+     "title": "How Come",
+     "seconds": 240
+    },
+    {
+     "title": "Ophelia",
+     "seconds": 238
+    },
+    {
+     "title": "That Feeling",
+     "seconds": 265
+    },
+    {
+     "title": "In and Out of Love",
+     "seconds": 286
+    },
+    {
+     "title": "Just Once More",
+     "seconds": 304
+    },
+    {
+     "title": "Fire with Fire",
+     "seconds": 263
+    },
+    {
+     "title": "All in a Life",
+     "seconds": 331
+    }
+   ],
+   "days": [
+    "2026-12-11"
+   ]
+  },
+  {
+   "id": 9074,
+   "artist": "Mike Ladd",
+   "title": "Nonechosen",
+   "genre": "Jazz",
+   "date": "2026-11-06",
+   "score": 0.78,
+   "appleID": "6809904054",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/a7/d0/b7a7d087-80de-79d2-0fff-eec9e1fc0bca/5064089405847_cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Son as Berry Gordy",
+     "seconds": 71
+    },
+    {
+     "title": "Pest",
+     "seconds": 126
+    },
+    {
+     "title": "Rawbridge (feat. Mankwe Ndosi)",
+     "seconds": 126
+    },
+    {
+     "title": "Breakfast",
+     "seconds": 84
+    },
+    {
+     "title": "Afro Teninbaum",
+     "seconds": 150
+    },
+    {
+     "title": "Stop Tape (feat. No Surrender)",
+     "seconds": 182
+    },
+    {
+     "title": "Lunch",
+     "seconds": 62
+    },
+    {
+     "title": "Time Has (feat. Samuel Hirsch & Florent Berteau)",
+     "seconds": 205
+    },
+    {
+     "title": "Toodles (feat. Iron)",
+     "seconds": 183
+    },
+    {
+     "title": "Twenty Five (feat. Tom De Geeter)",
+     "seconds": 253
+    },
+    {
+     "title": "Clip Check (feat. Aristide Gonçalves & Carol Robinson)",
+     "seconds": 116
+    },
+    {
+     "title": "Dinner",
+     "seconds": 148
+    },
+    {
+     "title": "Face Eaters",
+     "seconds": 209
+    },
+    {
+     "title": "Murder Is",
+     "seconds": 137
+    },
+    {
+     "title": "Unsuicide",
+     "seconds": 259
+    },
+    {
+     "title": "Last Chopper (feat. Etenesh Wassie & Mathieu Sourisseau)",
+     "seconds": 96
+    }
+   ],
+   "days": [
+    "2026-12-12"
+   ]
+  },
+  {
+   "id": 9075,
+   "artist": "Blanco White",
+   "title": "Green Island Days",
+   "genre": "Folk",
+   "date": "2026-11-20",
+   "score": 0.7,
+   "appleID": "6804674328",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/df/23/1f/df231f63-6088-030f-4028-43e1d4624ad6/471462.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Starlight",
+     "seconds": 233
+    },
+    {
+     "title": "Green Island Days",
+     "seconds": 222
+    },
+    {
+     "title": "Estatuas",
+     "seconds": 160
+    },
+    {
+     "title": "Sun King (feat. Francisca Barreto)",
+     "seconds": 256
+    },
+    {
+     "title": "Cloud Forest",
+     "seconds": 289
+    },
+    {
+     "title": "Recuerdos de Cádiz",
+     "seconds": 231
+    },
+    {
+     "title": "So Certain (Something Reminds Me)",
+     "seconds": 318
+    },
+    {
+     "title": "Jungle Moon",
+     "seconds": 265
+    },
+    {
+     "title": "Dreamcatcher",
+     "seconds": 139
+    },
+    {
+     "title": "Costa Verde",
+     "seconds": 68
+    },
+    {
+     "title": "Firelight",
+     "seconds": 262
+    }
+   ],
+   "days": [
+    "2026-12-12"
+   ]
+  },
+  {
+   "id": 9076,
+   "artist": "Brian Bromberg",
+   "title": "Awakening",
+   "genre": "Fusion",
+   "date": "2026-10-09",
+   "score": 0.63,
+   "appleID": "6803467134",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4f/0c/9d/4f0c9dc7-46cd-7ddb-aed9-9210491b2026/016351553720_Cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Forever Friends",
+     "seconds": 259
+    },
+    {
+     "title": "California Summer (feat. Euge Groove)",
+     "seconds": 260
+    },
+    {
+     "title": "Apparently Not! (feat. Everette Harp)",
+     "seconds": 269
+    },
+    {
+     "title": "The Dance We Never Had (feat. Dave Koz)",
+     "seconds": 385
+    },
+    {
+     "title": "The Dancer",
+     "seconds": 262
+    },
+    {
+     "title": "Cherry Blossom",
+     "seconds": 236
+    },
+    {
+     "title": "Awakening",
+     "seconds": 290
+    },
+    {
+     "title": "Candlelight (feat. Michael Paulo)",
+     "seconds": 310
+    },
+    {
+     "title": "Ojai (feat. Paul Brown)",
+     "seconds": 260
+    },
+    {
+     "title": "Salutations (feat. Marion Meadows)",
+     "seconds": 361
+    },
+    {
+     "title": "What Could Have Been (feat. David Benoit)",
+     "seconds": 369
+    },
+    {
+     "title": "Just Be Boppin' Around (feat. Marion Meadows)",
+     "seconds": 321
+    },
+    {
+     "title": "So In Love, So Alone",
+     "seconds": 291
+    }
+   ],
+   "days": [
+    "2026-12-16"
+   ]
+  },
+  {
+   "id": 9077,
+   "artist": "The Big Moon",
+   "title": "Forever",
+   "genre": "Dream pop",
+   "date": "2026-10-30",
+   "score": 0.63,
+   "appleID": "6777988734",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/ca/15/c4ca1529-a8f0-eb53-bf78-801ce30a0515/823375210337_Cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Gravity",
+     "seconds": 222
+    },
+    {
+     "title": "Three Things",
+     "seconds": 198
+    },
+    {
+     "title": "Fun",
+     "seconds": 211
+    },
+    {
+     "title": "F.O.R.E.V.E.R",
+     "seconds": 250
+    },
+    {
+     "title": "Sounds",
+     "seconds": 174
+    },
+    {
+     "title": "You Remind Me That I'm Dying (and that it's good to be alive)",
+     "seconds": 228
+    },
+    {
+     "title": "Speed Bump",
+     "seconds": 209
+    },
+    {
+     "title": "Can I Get A Reading Please",
+     "seconds": 171
+    },
+    {
+     "title": "I See You, Honey",
+     "seconds": 201
+    },
+    {
+     "title": "Chill",
+     "seconds": 176
+    }
+   ],
+   "days": [
+    "2026-12-16"
+   ]
+  },
+  {
+   "id": 9078,
+   "artist": "Pardoner",
+   "title": "Target Practice",
+   "genre": "Dream pop",
+   "date": "2026-10-16",
+   "score": 0.62,
+   "appleID": "6788113291",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/78/f0/e678f0d0-b93c-40ec-5586-cf71a6e34817/67211.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Canary",
+     "seconds": 170
+    },
+    {
+     "title": "Ashes All Around",
+     "seconds": 64
+    },
+    {
+     "title": "Crazy Bass",
+     "seconds": 76
+    },
+    {
+     "title": "Don't Slouch",
+     "seconds": 117
+    },
+    {
+     "title": "Twisted",
+     "seconds": 174
+    },
+    {
+     "title": "Target Practice",
+     "seconds": 208
+    },
+    {
+     "title": "Crop Circle",
+     "seconds": 117
+    },
+    {
+     "title": "Au Contraire",
+     "seconds": 147
+    },
+    {
+     "title": "Performance",
+     "seconds": 133
+    },
+    {
+     "title": "We're Living In Violent Times",
+     "seconds": 84
+    },
+    {
+     "title": "Changing Mags",
+     "seconds": 143
+    }
+   ],
+   "days": [
+    "2026-12-10"
+   ]
+  },
+  {
+   "id": 9079,
+   "artist": "Wun Two",
+   "title": "pumpkin tales II",
+   "genre": "Hip hop",
+   "date": "2026-10-28",
+   "score": 0.52,
+   "appleID": "6814440016",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/3a/55/a13a5576-945c-3f7c-e53d-c517e5ef0043/cover_4062851356091.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "welcome to darkness",
+     "seconds": 100
+    },
+    {
+     "title": "bats in my house",
+     "seconds": 102
+    },
+    {
+     "title": "the lonely scarecrow",
+     "seconds": 122
+    },
+    {
+     "title": "halloween is coming",
+     "seconds": 120
+    },
+    {
+     "title": "ghosts know",
+     "seconds": 51
+    },
+    {
+     "title": "big pumpkin",
+     "seconds": 118
+    },
+    {
+     "title": "magic tales of terror",
+     "seconds": 51
+    },
+    {
+     "title": "aurora dark",
+     "seconds": 122
+    },
+    {
+     "title": "bat caves",
+     "seconds": 110
+    },
+    {
+     "title": "hand of glory",
+     "seconds": 112
+    },
+    {
+     "title": "around midnight",
+     "seconds": 78
+    },
+    {
+     "title": "come come come",
+     "seconds": 92
+    },
+    {
+     "title": "i don't know",
+     "seconds": 26
+    },
+    {
+     "title": "lights out",
+     "seconds": 105
+    },
+    {
+     "title": "guest ghost",
+     "seconds": 100
+    },
+    {
+     "title": "the haunted house",
+     "seconds": 141
+    },
+    {
+     "title": "cementary gate",
+     "seconds": 82
+    },
+    {
+     "title": "listen",
+     "seconds": 92
+    },
+    {
+     "title": "the goblin blues",
+     "seconds": 105
+    },
+    {
+     "title": "coffin",
+     "seconds": 77
+    },
+    {
+     "title": "graveshill",
+     "seconds": 116
+    },
+    {
+     "title": "protection against the hand of glory",
+     "seconds": 102
+    },
+    {
+     "title": "dark night",
+     "seconds": 105
+    },
+    {
+     "title": "tales end",
+     "seconds": 122
+    }
+   ],
+   "days": [
+    "2026-12-14"
+   ]
+  }
+ ]
+}

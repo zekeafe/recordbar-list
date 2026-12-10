@@ -16,14 +16,22 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+      - name: New releases (Fridays)
+        if: github.event_name == 'schedule'
+        continue-on-error: true
+        run: if [ "$(date -u +%u)" = 5 ]; then python3 releases.py; fi
       - run: python3 match.py
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      - name: Spotify links
+        continue-on-error: true
+        run: python3 spotify.py 150
       - name: Save the updated list
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add catalog.json state.json heldback.json
+          git add catalog.json state.json heldback.json new-releases.json taste.json spotify.json
           git diff --cached --quiet && exit 0
           git commit -m "Update matches"
           git pull --rebase

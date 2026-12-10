@@ -1,0 +1,205 @@
+"""Every Friday: finds new albums that sound like the shop.
+1. For each artist in the shop, asks ListenBrainz (open listening data) who its listeners also play. Kept in taste.json.
+2. Gets every full album out in the last 90 days, and scores its artist by how many of the shop's artists lead to them.
+   The album's genre is the one most of those shop artists are in.
+3. Checks each on Apple's public catalog: a real full album, new, not a reissue, live album or compilation.
+4. Plans the week, Friday to Thursday: 12 albums a day, ones that haven't been in the crate first.
+new-releases.json holds what's been found and the days each was in; "cut" are ones the shop's owner turned down."""
+import collections, datetime, json, re, sys, time, urllib.parse
+from match import GENRES, Stop, alike, apple, fetch, load, plain, save
+
+AGENT = {'User-Agent': 'record-list/1.0'}
+DAYS, KEEP, NEAR = 90, 84, 40
+MOST = 10        # albums of one genre in a week
+SIMILAR = 'session_based_days_7500_session_300_contribution_5_threshold_10_limit_100_filter_True_skip_30'
+
+
+def get(url, **q):
+    return fetch(url + '?' + urllib.parse.urlencode(q), AGENT)
+
+
+def lucene(t):
+    return re.sub(r'([+\-&|!(){}\[\]^"~*?:\\/])', r'\\\1', t)
+
+
+def learn(catalog):
+    """taste.json: {shop artist: {"id", "genres", "near": [artist ids, closest first]}}"""
+    taste, shop = load('taste.json', {}), {}
+    for r in catalog:
+        if not r.get('seasonOnly'): shop.setdefault(r['artist'], []).append(r)
+    new = [a for a in shop if a not in taste]
+    for n, artist in enumerate(new):
+        r, entry = shop[artist][0], {'id': None, 'near': []}
+        try:
+            # Looked up by album too, so "Low" or "Air" is the right one.
+            found = get('https://musicbrainz.org/ws/2/release-group', fmt='json', limit=5,
+                        query=f'releasegroup:"{lucene(r["title"])}" AND artist:"{lucene(artist)}"').get('release-groups', [])
+            time.sleep(1.1)
+            for x in found:
+                credit = x.get('artist-credit', [])
+                if credit and x.get('score', 0) >= 80 and alike(credit[0]['artist']['name'], artist):
+                    entry['id'] = credit[0]['artist']['id']
+                    break
+            if entry['id']:
+                near = get('https://labs.api.listenbrainz.org/similar-artists/json', artist_mbids=entry['id'], algorithm=SIMILAR)
+                entry['near'] = [x['artist_mbid'] for x in sorted(near, key=lambda x: -x.get('score', 0))[:NEAR]]
+        except Stop as e:
+            print('skipped for now:', artist, e)
+            time.sleep(5)
+            continue
+        taste[artist] = entry
+        if n % 25 == 24:
+            save('taste.json', taste)
+            print(n + 1, 'of', len(new), flush=True)
+    for artist, rs in shop.items():
+        if artist in taste: taste[artist]['genres'] = sorted({r['genre'] for r in rs})
+    save('taste.json', taste)
+    return taste
+
+
+def candidates(taste):
+    score, why, own = collections.defaultdict(lambda: collections.Counter()), collections.defaultdict(list), {}
+    size = collections.Counter(g for e in taste.values() for g in e.get('genres', []))
+    for artist, e in taste.items():
+        for g in e.get('genres', []):
+            if g not in GENRES: continue
+            for rank, i in enumerate(e['near']):
+                score[i][g] += (1 - rank / NEAR / 1.5) / len(e['genres'])
+            if e['id']:
+                score[e['id']][g] += 2
+                own[e['id']] = artist
+        for i in e['near']: why[i].append(artist)
+    out = []
+    for x in get('https://api.listenbrainz.org/1/explore/fresh-releases/', days=DAYS, past='true', future='false',
+                 sort='release_date')['payload']['releases']:
+        if x.get('release_group_primary_type') != 'Album' or x.get('release_group_secondary_type'): continue
+        if len(x['artist_mbids']) > 3 or not x['artist_mbids'] or re.search(BAD, x['release_name'], re.I): continue
+        best = max(x['artist_mbids'][:1], key=lambda i: sum(score[i].values()) if i in score else 0)
+        if best not in score: continue
+        s = score[best]
+        out.append(dict(artist=x['artist_credit_name'], title=x['release_name'], date=x['release_date'], score=round(sum(s.values()), 2),
+                        genre=s.most_common(1)[0][0], sure=round(s.most_common(1)[0][1] / sum(s.values()), 2),
+                        inShop=best in own, like=why[best][:4]))
+    seen = {}
+    for x in sorted(out, key=lambda x: -x['score']): seen.setdefault((plain(x['artist']), plain(x['title'])), x)
+    return list(seen.values())
+
+
+BAD = (r'\b(live|deluxe|remaster|remix|anniversary|edition|best of|greatest hits|collection|anthology|soundtrack|score|'
+       r'christmas|holiday|noel|xmas|demos?|sessions|outtakes|karaoke|tribute|instrumentals?|box set|expanded|reissue|unreleased|rarities|'
+       r'bootleg|complete|b-sides|vol(ume)?\.? ?\d+)\b')
+NOT_OURS = r'metal|country|classical|children|comedy|spoken|fitness|christian|gospel|holiday|christmas|soundtrack|karaoke|opera'
+
+
+def on_apple(x, today):
+    time.sleep(3.1)
+    for a in fetch('https://itunes.apple.com/search?' + urllib.parse.urlencode(
+            dict(term=f"{x['artist']} {x['title']}", entity='album', limit=10, country='US'))).get('results', []):
+        if not (alike(a.get('artistName'), x['artist']) and plain(a.get('collectionName', '')) == plain(x['title'])): continue
+        out = datetime.date.fromisoformat(a['releaseDate'][:10])
+        if not 0 <= (today - out).days <= DAYS + 7 or a.get('trackCount', 0) < 6: continue
+        if re.search(NOT_OURS, a.get('primaryGenreName', ''), re.I) or re.search(BAD, a['collectionName'], re.I): continue
+        return a
+
+
+# What Apple calls music that belongs in each of our genres.
+FITS = {'Jazz': 'jazz', 'Fusion': 'jazz|fusion', 'City pop': 'j-pop|pop|jazz', 'Soul': 'r&b|soul|neo', 'Funk': 'funk|soul|r&b|disco|afro',
+        'Hip hop': 'hip-hop|rap', 'Bossa nova': 'mpb|bossa|latin|brazil|samba', 'Folk': 'folk|singer|americana|alternative',
+        'Rock': 'rock|alternative|indie', 'Electronic': 'electro|dance|house|techno|ambient|downtempo', 'Dream pop': 'alternative|indie|rock|pop|shoegaze',
+        'Ambient': 'ambient|electro|new age|classical', 'Trip hop': 'electro|downtempo|trip|ambient|alternative'}
+
+
+def fits(x):
+    """Artists in the shop are in. Others need enough of the shop's artists leading to them, or Apple agreeing on the genre."""
+    if x['inShop'] or x['score'] >= 1.3: return True
+    return x['score'] >= 0.7 and bool(re.search(FITS.get(x['genre'], '$^'), x['appleGenre'] or '', re.I))
+
+
+def find(book, catalog, today):
+    """Adds new albums to the book."""
+    taste = learn(catalog)
+    ours = {(plain(r['artist']), plain(r['title'])) for r in catalog if not r.get('released')}
+    known = {(plain(a['artist']), plain(a['title'])) for a in book['albums'] + book['cut']}
+    artists = {plain(a['artist']) for a in book['albums'] if not expired(a, today)}
+    pool = [x for x in candidates(taste) if (plain(x['artist']), plain(x['title'])) not in ours | known and plain(x['artist']) not in artists]
+    print(len(taste), 'shop artists;', len(pool), 'albums to check')
+    tried, count, new = 0, collections.Counter(), []
+    for x in pool:
+        if tried >= 250: break
+        if count[x['genre']] >= MOST or plain(x['artist']) in artists: continue
+        tried += 1
+        try: a = on_apple(x, today)
+        except Stop as e:
+            print('Apple:', e)
+            time.sleep(60)
+            continue
+        if not a: continue
+        x = dict(x, artist=a['artistName'], title=a['collectionName'], date=a['releaseDate'][:10], appleID=str(a['collectionId']),
+                 appleGenre=a.get('primaryGenreName'), artwork=a['artworkUrl100'].replace('100x100', '{w}x{h}'))
+        if not fits(x) or any(b['appleID'] == x['appleID'] for b in book['albums'] + book['cut']): continue
+        count[x['genre']] += 1
+        artists.add(plain(x['artist']))
+        new.append(x)
+    add(book, new)
+
+
+def add(book, new):
+    """Gives albums their songs and ids."""
+    for i in range(0, len(new), 10):
+        _, songs = apple([x['appleID'] for x in new[i:i + 10]])
+        time.sleep(3.1)
+        for x in new[i:i + 10]:
+            if len(songs.get(x['appleID'], [])) < 5: continue
+            top = max([8999] + [a['id'] for a in book['albums']])
+            book['albums'].append(dict(id=top + 1, artist=x['artist'], title=x['title'], genre=x['genre'], date=x['date'], score=x['score'],
+                                       appleID=x['appleID'], artwork=x['artwork'], tracks=songs[x['appleID']], days=[]))
+
+
+def expired(a, today):
+    return (today - datetime.date.fromisoformat(a['date'])).days > DAYS
+
+
+def plan(book, start):
+    """Seven days from start, 12 albums each, no album twice unless there aren't enough."""
+    for a in book['albums']: a['days'] = [d for d in a['days'] if d < str(start)]
+    live = sorted((a for a in book['albums'] if not expired(a, start)), key=lambda a: (max(a['days'], default=''), -a['score']))
+    count, week, extra = collections.Counter(), [], []
+    for a in live:
+        (week if count[a['genre']] < MOST else extra).append(a)
+        count[a['genre']] += 1
+    week = (week + extra)[:KEEP]
+    fresh = [a for a in week if (start - datetime.date.fromisoformat(a['date'])).days < 7]
+    week = sorted(fresh, key=lambda a: a['date'], reverse=True) + sorted((a for a in week if a not in fresh), key=lambda a: (a['genre'], a['id']))
+    days = [str(start + datetime.timedelta(n)) for n in range(7)]
+    for n, a in enumerate(week): a['days'].append(days[n % 7])
+    for d in days:      # short of 84: bring back ones from furthest in the week
+        while (have := [a for a in week if d in a['days']]) and len(have) < 12:
+            rest = [a for a in week if d not in a['days']]
+            if not rest: break
+            far = lambda a: min(abs((datetime.date.fromisoformat(x) - datetime.date.fromisoformat(d)).days) for x in a['days'])
+            min(rest, key=lambda a: (len(a['days']), -far(a), a['id']))['days'].append(d)
+    print(len(week), 'albums this week,', len(fresh), 'out in the last 7 days')
+
+
+def publish(book, catalog, today):
+    """Into catalog.json. Past ones stay on the list, out of the crates, for people who saved them."""
+    by = {r['id']: r for r in catalog}
+    for a in book['albums']:
+        r = by.setdefault(a['id'], dict(id=a['id']))
+        r.update(artist=a['artist'], title=a['title'], year=int(a['date'][:4]), genre=a['genre'], note='', tracks=a['tracks'], appleID=a['appleID'],
+                 artwork=a['artwork'], seasonOnly=True, released=a['date'], newOn=[d for d in a['days'] if d >= str(today - datetime.timedelta(14))])
+    save('catalog.json', list(by.values()))
+
+
+def main():
+    """python3 releases.py [plan]: "plan" lays out a new week without looking for albums."""
+    today = datetime.date.today()
+    catalog, book = load('catalog.json', []), load('new-releases.json', {'cut': [], 'albums': []})
+    if 'plan' not in sys.argv: find(book, catalog, today)
+    plan(book, today)
+    save('new-releases.json', book)
+    publish(book, catalog, today)
+
+
+if __name__ == '__main__':
+    main()

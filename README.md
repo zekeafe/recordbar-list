@@ -6,6 +6,8 @@ The album list for the Little Tokyo Record Bar app.
 - `catalog-pools.json` (optional): more records to add. The nightly job gets their tracklists from Apple's public catalog.
 - `match.py`: finds each record's official videos on YouTube. Runs nightly (`.github/workflows/nightly.yml`), up to 100 searches.
 - `heldback.json`: records in `catalog-pools.json` that can't be added yet, and why.
+- `new-releases.json`: new albums found by `releases.py` each Friday; `taste.json` is the artists similar to the shop's.
+- `spotify.json`: each record's album on Spotify, found by `spotify.py`.
 - `state.json`: what has been searched so far.
 
 The YouTube key is the repository secret `YOUTUBE_API_KEY`. Never put it in a file.

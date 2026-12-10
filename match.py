@@ -150,6 +150,14 @@ def season(day):
     if md >= (12, 26) or md[0] <= 2: return 'winter'
 
 
+def new_releases(catalog, day):
+    """The records in New Releases on a day: the newest day's on the list by then, up to two weeks back."""
+    dated = [(datetime.date.fromisoformat(d), r['id']) for r in catalog for d in r.get('newOn') or []]
+    dated = [(d, i) for d, i in dated if 0 <= (day - d).days < 14]
+    last = max((d for d, _ in dated), default=None)
+    return [i for d, i in dated if d == last]
+
+
 def crates(catalog, until):
     """The app's crates, day by day: {date: [[ids], ...]} in shop order. The same picks as DailyCrate.swift."""
     def pick(n, ids, d, salt, rank):
@@ -188,6 +196,8 @@ def crates(catalog, until):
                 season_on[i] = d
                 season_times[i] = season_times.get(i, 0) + 1
             taken |= set(list_)
+        new = new_releases(catalog, day)
+        if new: today.append(by_genre(new))
         for k, g in enumerate(GENRES):
             wait = max(1, len(genre[g]) // 12 // 2)
 
@@ -208,7 +218,7 @@ def crates(catalog, until):
 
 
 def in_order(catalog):
-    """What to search first: the shop from front to back (Featured, the season, then the genres) for today,
+    """What to search first: the shop from front to back (Featured, the season, New Releases, then the genres) for today,
     then the next day and so on for two weeks, then everything else."""
     today = datetime.date.today()
     by_id = {r['id']: r for r in catalog}
