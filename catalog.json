@@ -685,7 +685,8 @@
   "seasons": [
    "winter"
   ],
-  "appleID": "268443092"
+  "appleID": "268443092",
+  "spotifyID": "1weenld61qoidwYuZ1GESA"
  },
  {
   "id": 16,
@@ -1928,7 +1929,8 @@
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/63/d3/c5/63d3c537-ac30-86e7-8e69-8a03a5346209/792.jpg/{w}x{h}bb.jpg",
   "tier": "c",
-  "appleID": "108233171"
+  "appleID": "108233171",
+  "spotifyID": "5fMlysqhFE0itGn4KezMBW"
  },
  {
   "id": 38,
@@ -2184,7 +2186,8 @@
    "ZPUDixHa4-o"
   ],
   "appleID": "207177629",
-  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/14/23/94/14239463-9e84-c9fd-2b3b-7c0feb5c930c/074646353622.jpg/{w}x{h}bb.jpg"
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/14/23/94/14239463-9e84-c9fd-2b3b-7c0feb5c930c/074646353622.jpg/{w}x{h}bb.jpg",
+  "spotifyID": "5VTlqV8lZH3YspQ1cDcjrL"
  },
  {
   "id": 43,
@@ -2484,7 +2487,8 @@
   "seasons": [
    "winter"
   ],
-  "appleID": "1440864756"
+  "appleID": "1440864756",
+  "spotifyID": "5JJ779nrbHx0KB2lBrMMa4"
  },
  {
   "id": 49,
@@ -2897,7 +2901,8 @@
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b8/cd/a2/b8cda25d-c147-6935-656f-11de2c23e762/886448401087.jpg/{w}x{h}bb.jpg",
   "tier": "c",
-  "appleID": "1507070059"
+  "appleID": "1507070059",
+  "spotifyID": "1IYeEoz9qkEJL9zYTotjEq"
  },
  {
   "id": 67,
@@ -4489,7 +4494,8 @@
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0e/48/dd/0e48dd9a-07c9-46de-a838-b4ddb4e508a7/886448814191.jpg/{w}x{h}bb.jpg",
   "tier": "c",
-  "appleID": "1536669507"
+  "appleID": "1536669507",
+  "spotifyID": "2hSdT1p785kAMR4LDIicFC"
  },
  {
   "id": 136,
@@ -5637,7 +5643,8 @@
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/6a/c1/1b6ac100-8d0e-ec9d-4639-88b11ed2cdad/603497886029.jpg/{w}x{h}bb.jpg",
   "tier": "c",
-  "appleID": "1049069472"
+  "appleID": "1049069472",
+  "spotifyID": "630o1rKTDsLeIPreOY1jqP"
  },
  {
   "id": 167,
@@ -6022,7 +6029,8 @@
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d1/f9/26/d1f926e7-e996-7166-3744-0710a82177ac/017046664455.jpg/{w}x{h}bb.jpg",
   "tier": "c",
-  "appleID": "693063670"
+  "appleID": "693063670",
+  "spotifyID": "206GTDefY2qRMQxYXmfb0a"
  },
  {
   "id": 179,
@@ -6241,7 +6249,8 @@
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/78/c7/d5/78c7d516-d9a7-0cb9-1fee-0b53dfc74d96/887830017664.png/{w}x{h}bb.jpg",
   "tier": "d",
-  "appleID": "1688995695"
+  "appleID": "1688995695",
+  "spotifyID": "0Dg1KwgmtUzeMQonDCUFhQ"
  },
  {
   "id": 182,
@@ -7233,7 +7242,8 @@
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/da/46/8a/da468ae4-2956-89d5-de70-0fce8dcfd572/00731452408921.rgb.jpg/{w}x{h}bb.jpg",
   "tier": "c",
-  "appleID": "1440918276"
+  "appleID": "1440918276",
+  "spotifyID": "7qlZpMib7D0riFPQ5JHDT8"
  },
  {
   "id": 207,
@@ -7788,7 +7798,14 @@
   ],
   "appleID": "721273864",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6c/c8/da/6cc8daf6-9882-8203-6e38-d2abfefbe363/05099972195956.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "youtubeSongs": [
+   "0zdoOyeRTCA",
+   "9wgzEIPsJDw",
+   "1CO-eIhgxuU",
+   "9XVNzU9OqMc",
+   "aQFZNm7JGqg"
+  ]
  },
  {
   "id": 1010,
@@ -8205,7 +8222,15 @@
   ],
   "appleID": "1442880775",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e7/e9/a1/e7e9a1a5-6065-ade1-3a22-377b4abdfd01/00602547869081.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "dex3Kf4AR6Y",
+   "RIDpK0qrxI4",
+   "hsoXflq0NR4",
+   "yA9_wCJXIwQ",
+   "gQmPnKQNa-Q",
+   "SH5GQuMEwv0"
+  ]
  },
  {
   "id": 1022,
@@ -8450,7 +8475,16 @@
   ],
   "appleID": "1443825067",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/31/d5/ec/31d5ec35-5cc0-088d-8725-3b97ba51434c/06UMGIM01890.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "hEDtqLRfFo4",
+   "4Q5dM0mJQVI",
+   "ZsXyVY-ARx0",
+   "Uck0oZjwn3M",
+   "ksAGPbAKMCM",
+   "HTCS1qE476Y"
+  ],
+  "spotifyID": "4Dz5vD2zfKr8OVtIgpcWOy"
  },
  {
   "id": 1028,
@@ -8532,7 +8566,19 @@
   ],
   "appleID": "1621366576",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/ef/43/08ef435a-3486-ea3e-1e9c-ce65bb64ea11/29667527385.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "17R8awHhhQQ",
+   "w89t23v3DV4",
+   "a6kR3jz5hH4",
+   "-lE9mzcG4N0",
+   "ENN0AANhG2o",
+   "u5FFopHPVUQ",
+   "H7MvlSxMcYE",
+   "apsx8YjchM4",
+   "8ed3wtQ7hXY",
+   "zqaxBIc6l5M"
+  ]
  },
  {
   "id": 1030,
@@ -8594,7 +8640,8 @@
   ],
   "appleID": "1440939244",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/81/68/27/816827bb-b53b-ad8a-7921-71a3996b9e80/17CRGIM02962.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "spotifyID": "5scM63daLyb9s6htJUk2pe"
  },
  {
   "id": 1032,
@@ -9243,7 +9290,26 @@
   ],
   "appleID": "975610456",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/ee/f3/42/eef342b0-6024-1bb3-15db-426aa5ee1eb8/kw_1400.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "youtubeSongs": [
+   "uz2nxBio2gg",
+   "eyZoGm4Cm2s",
+   "0LFtMViYUsc",
+   "TNg7lxe56T0",
+   "e1EkiBnYAm0",
+   "4Qe6tGtTifw",
+   "2uM6KkTMGik",
+   "7vohKuD5dEM",
+   "q53nDsDp01k",
+   "PL3M4uoKuPs",
+   "J0yN2JgLxx0",
+   "hO48l0JISrg",
+   "At6_6J4NZQU",
+   "VaFbI_XYadQ",
+   "v6ucUTMZLvc",
+   "kEQZqOjjGaM",
+   "m397pZdXtUM"
+  ]
  },
  {
   "id": 1049,
@@ -10441,7 +10507,14 @@
   ],
   "appleID": "1443206407",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a2/66/6f/a2666f77-0420-cfb4-c7b4-6a01e5bfeef4/00888072350854.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "PuaS295GT38",
+   "unGuwveB72E",
+   "xIqpdIhKSxY",
+   "yfgGj2q8oeo",
+   "hB08rTxyMsU"
+  ]
  },
  {
   "id": 1072,
@@ -11065,7 +11138,20 @@
   ],
   "appleID": "1790520587",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/fc/8c/e0fc8c69-1875-e0c7-5faa-b5b5817286c0/186.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "mtLMW2vraMA",
+   "9TT_oIzTT74",
+   "c8f_sJnF1Pg",
+   "rWzBL_sOvDM",
+   "5Chzcq-Vqgc",
+   "TwFmN3u6q_o",
+   "03ksAoK85J8",
+   "Y2tn3Db4Rlc",
+   "WrV24rm_4Sk",
+   "Rngf-hvyCP4"
+  ],
+  "spotifyID": "614LGcMwiEpyQ5SVg6S5Im"
  },
  {
   "id": 1093,
@@ -11261,7 +11347,18 @@
   ],
   "appleID": "1465563444",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/3d/4e/d3/3d4ed374-c6e7-3710-b172-aa1d89376957/VICJ-77050.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "HU00LA2wctw",
+   "m_T53AD3DK4",
+   "VoxpJkBjSdo",
+   "6oB0B9rGiN4",
+   "upcrwFlw3R8",
+   "lSx0G5MMcQs",
+   "rjfQsxMT-bI",
+   "Q1vF0REwMPM"
+  ],
+  "spotifyID": "7cS1kMkHB5U5O2xXethG7s"
  },
  {
   "id": 1110,
@@ -12096,7 +12193,17 @@
   ],
   "appleID": "1523943961",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/49/b1/9c/49b19ca8-9417-2708-cb35-d18d76efb7c5/20UMGIM42327.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "youtubeSongs": [
+   "cGQD_Uz_EJ4",
+   "_4GyNmXHpIc",
+   "_PSRExZlSW0",
+   "ru6EduNmsp8",
+   "cd3t4Fu53Q4",
+   "fLFdUwkrVVo",
+   "TryeNzRdkn4"
+  ],
+  "spotifyID": "1heeMC7VVWEDxdQKxesqQK"
  },
  {
   "id": 1134,
@@ -12141,7 +12248,17 @@
   ],
   "appleID": "1523943125",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fb/ce/c2/fbcec2cd-a158-c84d-f350-e1a670fad075/20UMGIM41822.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "iQANdnDFe4c",
+   "w389mKr4Ruo",
+   "OV4ivGd6ThE",
+   "d6gWjr0rQ1o",
+   "Tpmn5BwQlHM",
+   "KPGM7yKi-mM",
+   "OXF8eNVkC90",
+   "XxTwPmKIV8o"
+  ]
  },
  {
   "id": 1135,
@@ -13324,7 +13441,19 @@
   ],
   "appleID": "78970616",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m08/d17/h19/mzi.ilzyvqno.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "youtubeSongs": [
+   "G1QjyskJ9jw",
+   "j9W0g3NGSj4",
+   "0MxFcAFPY7k",
+   "LELQLEDnDvg",
+   "Jq8v7mYmS1o",
+   "e9s9OLwmjGY",
+   "p7zyYuXrhsw",
+   "v45Ho1gx5ZU",
+   "qRK1thBLVbk"
+  ],
+  "spotifyID": "1ei5QjnfB7PHINJOH8Gft5"
  },
  {
   "id": 1163,
@@ -13418,7 +13547,17 @@
   ],
   "appleID": "286660698",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/4f/f0/f84ff039-9877-bb03-3f62-aa7e736a9736/mzi.xqmbvvno.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "PeXIWyhB4F8",
+   "Er249dp3mZE",
+   "IrGfsDwcP10",
+   "wWlnRDG-BUo",
+   "gFIQjWtd2A4",
+   "pZg1ojqzgPA",
+   "NzFsbhyiibU",
+   "LejmI6lyGVI"
+  ]
  },
  {
   "id": 1165,
@@ -13888,7 +14027,22 @@
   ],
   "appleID": "1552222008",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/11/a3/70/11a37079-8d3b-a414-0319-9426b70bab2a/5054429148053.png/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "youtubeSongs": [
+   "8CUVkuNKIrY",
+   "esFJgq5MZPk",
+   "ZUoXL1BHbOM",
+   "ibWtF5LEazg",
+   "9IcJw8EteSc",
+   "UBwHcZS3aZg",
+   "XknI3m9N91s",
+   "TicoYW6YYN8",
+   "qaVrj19CltY",
+   "YT5_C5mEQS8",
+   "_xgAmLR6lyw",
+   "eBDUkstcWTk"
+  ],
+  "spotifyID": "456WeVeZk38VJuqg2sL7QG"
  },
  {
   "id": 1174,
@@ -14116,7 +14270,8 @@
   ],
   "appleID": "1561774995",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7a/65/c2/7a65c212-d5b8-2e3c-4d08-77bc4e4a65ac/3614970930488.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "spotifyID": "1MioiNBndcGhsQOFk3l6fu"
  },
  {
   "id": 1178,
@@ -14668,7 +14823,20 @@
   ],
   "appleID": "1111070965",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/5d/28/f2/5d28f2c3-f5fd-54c4-a2db-52320db9fbcb/886445705331.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "youtubeSongs": [
+   "Rizw1nKSyjQ",
+   "kC7tY85b_bE",
+   "VhG_3N9MKZU",
+   "VBjevJ4blKs",
+   "Z-MaKeKClK8",
+   "KrMM9KWZcHQ",
+   "E1DwCUVaOsU",
+   "n1ucQKSDZoc",
+   "lKA-0jwGUeM",
+   "6NUpOiqEXJU",
+   "1WQKkb-FnGk"
+  ]
  },
  {
   "id": 1189,
@@ -14906,7 +15074,15 @@
   ],
   "appleID": "1588151397",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ee/3f/77/ee3f774d-5c24-e795-b337-41d9115253d0/21UM1IM18117.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "LRltGX9szxU",
+   "qS6wHpwHlTk",
+   "_Zd_p1GMMgs",
+   "fzDgDlKIvYc",
+   "JCwU1CjiwiU",
+   "N2TIwkyb5bk"
+  ]
  },
  {
   "id": 1196,
@@ -15554,7 +15730,13 @@
   ],
   "appleID": "1440941776",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/63/08/65/630865dc-ee73-cb3e-c3b3-6e0d27d06789/00888072013339.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "youtubeSongs": [
+   "-XjOYCbyIrQ",
+   "aAGhraULjIA",
+   "0PlDapo9IyQ",
+   "wNLXEcSTy-A"
+  ]
  },
  {
   "id": 1208,
@@ -16192,7 +16374,20 @@
   ],
   "appleID": "731948386",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/ed/59/02ed5948-0a01-d402-ef2d-1b80c682af24/5099964633558_1500x1500_300dpi.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "0pISnqBZQGU",
+   "h8rnyRAku7A",
+   "laSqW2MBt7E",
+   "2EC7Uc_bQzk",
+   "ODjAbs-hwFc",
+   "2CTvhlWA0HY",
+   "ldkga9iY_Kk",
+   "2SmPm6-XxU0",
+   "aPMTXMrozQw",
+   "hiY1JjPQtB4"
+  ],
+  "spotifyID": "5FSETqzUj1EAlIVvPYmv5r"
  },
  {
   "id": 1220,
@@ -16345,7 +16540,18 @@
   ],
   "appleID": "1442915538",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d7/7d/d1/d77dd1c8-cbde-50b8-9e7d-88586f910ebb/00602547090799.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "owpteZUqPt4",
+   "PjBW6NFNnpo",
+   "uCtGlHSBwNE",
+   "guFXlP6MEuM",
+   "b8_4JLPUDLE",
+   "MU1uN4MJscc",
+   "uaeq7s1ICZw",
+   "9DYdJqiB77s"
+  ],
+  "spotifyID": "1Q1RaEfVQGwBXfklrKNFHS"
  },
  {
   "id": 1223,
@@ -16712,7 +16918,16 @@
   ],
   "appleID": "1443873812",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/57/3e/14/573e1483-d084-3fae-9fab-a1dd13a1e41c/00602537824540.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "youtubeSongs": [
+   "O2gAyKvQjlM",
+   "FuVQ88ErbDE",
+   "auJBxMy2FrY",
+   "98Aoj4Aoe6Y",
+   "yBUG9BKVgkI",
+   "1C6OtmZKPUs",
+   "zWDDvZJEoDo"
+  ]
  },
  {
   "id": 1230,
@@ -17693,7 +17908,20 @@
   ],
   "appleID": "1444020450",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2f/e6/2c/2fe62c21-8196-caba-abb6-f44f841e9366/00731452422927.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "youtubeSongs": [
+   "s9XNbCDbxEM",
+   "GIaCIv24wCI",
+   "oD2EPZ6EzwU",
+   "9kghwT0QeUU",
+   "KjZS-Lv5PYs",
+   "NymGJj650m8",
+   "lOuOIQdijj8",
+   "4VyAXt7PGY0",
+   "IeuMgRxakGc",
+   "_o_P7cAcn_o"
+  ],
+  "spotifyID": "7zHb1sg7v6f9Wue8XFbDzG"
  },
  {
   "id": 1246,
@@ -18462,7 +18690,8 @@
   ],
   "appleID": "1518680087",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/66/f1/98/66f19821-f899-77e5-4daa-32a8e877d649/859740074815_cover.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "spotifyID": "0GPmuVuCdC5hCsiuy1wXle"
  },
  {
   "id": 1257,
@@ -19758,7 +19987,19 @@
   ],
   "appleID": "203794003",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b9/34/46/b934461b-2240-ee3f-8952-2cf76c5c71eb/mzi.bhdxgror.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "oY6Hi-yt7OM",
+   "qwNx1Tk2cfY",
+   "0rvNopwCjSk",
+   "VS5-HAl1I28",
+   "qxW789jHXII",
+   "ZtwLW5W6fzw",
+   "C-ZPNE6Kh8o",
+   "EOvYXP_9TXo",
+   "AjOgxv177cs"
+  ],
+  "spotifyID": "0prtrB4HNL9tiEeAv57Bz8"
  },
  {
   "id": 1277,
@@ -20011,7 +20252,18 @@
   ],
   "appleID": "1442260895",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d2/10/d0/d210d047-796a-9498-483a-bf75754b12d0/00602537080038.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "youtubeSongs": [
+   "rZBpcgfG-_g",
+   "vBlwaOA8ZU4",
+   "MBdw2qJCdwQ",
+   "3id7v4Crqd0",
+   "snJ6Uq75g2g",
+   "uk4VAR8JLe4",
+   "0mwqIv4yNuA",
+   "oiWO8W6o0Vc",
+   "-wiChapU8Es"
+  ]
  },
  {
   "id": 1282,
@@ -20354,7 +20606,17 @@
   ],
   "appleID": "1595227414",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c4/19/49/c4194943-0b41-5987-b2e8-193b74ea70ed/artwork.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "youtubeSongs": [
+   "xby5467EbdU",
+   "yl3fIXaAXow",
+   "8wQBffjTt8c",
+   "6kWMl6wIUqU",
+   "12D0tMzxH4A",
+   "xC2bl1D-9KM",
+   "NVcEVrZBCfQ"
+  ],
+  "spotifyID": "3ywVzrwMQ3Kq43N9zBdBQm"
  },
  {
   "id": 1289,
@@ -20407,7 +20669,20 @@
   ],
   "appleID": "59401344",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m04/d19/h17/s06.mczjrois.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "dZKNlfzm2mE",
+   "x4pq1Pn45ug",
+   "Y8o0_qug_mE",
+   "0mQOrXb_la0",
+   "W_nk7D1xFgY",
+   "vL7Us7tR8-0",
+   "RMjBclvOYmY",
+   "2UKE4QlJ02c",
+   "_iYJM9T7DzI",
+   "wtEEIqh30no"
+  ],
+  "spotifyID": "32uHOn0HaFzgmW04fETOvu"
  },
  {
   "id": 1290,
@@ -22038,7 +22313,21 @@
   ],
   "appleID": "1716606619",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f2/d2/55/f2d255e2-2664-2bd7-2b1c-7aad74113e53/0859381180685.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "youtubeSongs": [
+   "Wulw5gAqRZI",
+   "P70MItt7cp4",
+   "Ht_Qnf2rR4A",
+   "t3v1F3zMjK8",
+   "J6Dqm0pzUSk",
+   "J_a1o8gGeZ0",
+   "yMR28Ws2pks",
+   "EgY-4N8IxAI",
+   "OpFRQo6G4AA",
+   "ysV1q5HDrHQ",
+   "W1qGnKohEEA",
+   "ELW2kBGxNss"
+  ]
  },
  {
   "id": 1325,
@@ -22767,7 +23056,17 @@
   ],
   "appleID": "1443756959",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/63/64/d3/6364d36d-4e35-f691-f3ee-b61dc36d3164/00602527593838.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "RvV0zu3dVpM",
+   "1BZfh3ZcaQg",
+   "syA_sfYC_Fc",
+   "4kfVrHGm4Wc",
+   "LUa5t8ESM-4",
+   "Mq00nXibkOY",
+   "P27Ds0V8uw0",
+   "kZtlHsqgxcU"
+  ]
  },
  {
   "id": 1338,
@@ -23503,7 +23802,19 @@
   ],
   "appleID": "1291831675",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ab/30/8e/ab308ef0-4297-78a8-fec3-d8a628e5d68f/886446780382.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "youtubeSongs": [
+   "tqQYQmnHU9Q",
+   "F1lHn2WOOxc",
+   "aH2OmMH_DTw",
+   "xqav6Qm8yLg",
+   "G2d37oySCfk",
+   "5T6cdnPeXyw",
+   "rGgvHUK-Wi8",
+   "YaGoC0anmFA",
+   "xWL8B7j71hg",
+   "sNWyA40pwRs"
+  ]
  },
  {
   "id": 1353,
@@ -23785,7 +24096,22 @@
   "appleID": "617154241",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e8/43/5f/e8435ffa-b6b9-b171-40ab-4ff3959ab661/886443919266.jpg/{w}x{h}bb.jpg",
   "tier": "w",
-  "spotifyID": "4m2880jivSbbyEGAKfITCa"
+  "spotifyID": "4m2880jivSbbyEGAKfITCa",
+  "youtubeSongs": [
+   "zKSsP2084nU",
+   "_vOcbrUsmjM",
+   "ZFZM6jDTWd4",
+   "iNjGNNoUjkk",
+   "khnokW3Mw24",
+   "iU7oF4OXZSE",
+   "RRMbhEdmhYw",
+   "4D7u5KF7SP8",
+   "RE_XX6jk2Lo",
+   "3x-Q-iRvib4",
+   "3rpQTqpFTF4",
+   "wmSkU6R9Zi8",
+   "UoF1dFWKsVk"
+  ]
  },
  {
   "id": 1358,
@@ -24147,7 +24473,18 @@
   ],
   "appleID": "1544294164",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a5/b3/f8/a5b3f8b0-930e-1bdb-1b4c-2706ef7bd1c4/886448914976.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "U391vYN1u_8",
+   "3wcyB9ADIAs",
+   "mGbEm9cGQhc",
+   "TX94-R9rsoQ",
+   "K-f4njO5ahY",
+   "vFmJqdksL80",
+   "rcqb9EvqXS8",
+   "-gQ-hA_vF60"
+  ],
+  "spotifyID": "27fOQ2nbqOv460RSUFW7E4"
  },
  {
   "id": 1363,
@@ -24212,7 +24549,8 @@
   ],
   "appleID": "216551517",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ba/2e/c3/ba2ec374-39ac-1bf7-f64e-63c8b215484b/828767591223.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "spotifyID": "7iwS1r6JHYJe9xpPjzmWqD"
  },
  {
   "id": 1364,
@@ -24513,7 +24851,8 @@
   ],
   "appleID": "204669415",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f8/6a/3d/f86a3db0-d518-cd49-c0c9-25e767ae0a6d/075679456861.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "spotifyID": "2HTbQ0RHwukKVXAlTmCZP2"
  },
  {
   "id": 1370,
@@ -24590,7 +24929,8 @@
   ],
   "appleID": "255342338",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/2f/97/b02f976b-be3c-8f63-491e-f6503aacde02/078636648026.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "spotifyID": "1cCAb1vN8uUsdfEylVmTLs"
  },
  {
   "id": 1371,
@@ -24898,7 +25238,26 @@
   ],
   "appleID": "1440837788",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/49/d0/9f49d09b-6842-081e-8cec-67b19a686397/06UMGIM18700.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "youtubeSongs": [
+   "UexhiKFCAAM",
+   "0xEKSdUdYek",
+   "MENy-JhbWqE",
+   "Faw6xyOEabI",
+   "YEpJVbRZar8",
+   "-BqZQSBTtDs",
+   "ZHU7ZX8rF-A",
+   "Rw2IvUgFwC4",
+   "BM7eDkh9AtI",
+   "DNdI1b70OuE",
+   "RCPSrHBNRIg",
+   "QucdHDQcCxM",
+   "2Hv2KGvBlW0",
+   "-fN5RX15Zhw",
+   "Qwk3IALtzHQ",
+   "IKV-mwpbLPs"
+  ],
+  "spotifyID": "1Rj1daFzMlYzLv7lJl14hz"
  },
  {
   "id": 1377,
@@ -25360,7 +25719,8 @@
   ],
   "appleID": "1440763821",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0e/90/3c/0e903c43-9d81-f91b-90f1-727a58f7fb2c/00602498824030.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "spotifyID": "5ll74bqtkcXlKE7wwkMq4g"
  },
  {
   "id": 1384,
@@ -25940,7 +26300,23 @@
   ],
   "appleID": "724050563",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/51/d6/9b51d651-b814-5d3e-684f-6e456f498aaf/13ULAIM49390.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "LQJkX0suR7M",
+   "HTm5zue_h94",
+   "5kBmaT6EPEI",
+   "hZJDtS_DejY",
+   "Sk-asE2cY4s",
+   "_qUiJjw8XNk",
+   "Fvg0i8CzttE",
+   "V_xRNguJsyQ",
+   "alsu4BGWTQM",
+   "xC3U3gIOR4w",
+   "PAQzfzxj8sg",
+   "pwyiwdvWwVQ",
+   "Lc0i2iDuAfE"
+  ],
+  "spotifyID": "5gvlpKnnINq8Z1YICdtiBt"
  },
  {
   "id": 1392,
@@ -26909,7 +27285,8 @@
   ],
   "appleID": "1444093548",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0d/96/1d/0d961d09-8e54-e2f5-f5ce-b08690b1e797/00602537641079.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "spotifyID": "6jRvDpOc9oi3sjQuoPK7if"
  },
  {
   "id": 1408,
@@ -28385,7 +28762,24 @@
   ],
   "appleID": "1603486325",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e0/c3/d5/e0c3d5d3-4342-e53a-04fc-8cc8bf67eeb3/194690733703_cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "KwYSq-BWyE0",
+   "3wz7qC-2SiM",
+   "cj6Yf7doklg",
+   "7-sgkjtyYLE",
+   "OIhC2CUKUgo",
+   "MLUm4dWhpJE",
+   "Yricfk9ukGI",
+   "-V-pcAI4UV8",
+   "3ozF8YFZNhI",
+   "OjY_K_cZNsQ",
+   "QeH91u7CBEI",
+   "83ib-nCfO3Y",
+   "67drcfFfFfg",
+   "Okk3dncuzo0",
+   "W75PGoAqkYI"
+  ]
  },
  {
   "id": 1435,
@@ -28915,7 +29309,8 @@
   ],
   "appleID": "288544306",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fe/c5/55/fec5554c-68db-f9fb-3092-f903f4d0ed86/mzi.ehjoardc.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "spotifyID": "04uhhcjGVCHodMgZjXOlye"
  },
  {
   "id": 1441,
@@ -30206,7 +30601,22 @@
   ],
   "appleID": "1434902213",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ad/70/03/ad7003e7-c115-c4dc-5aaf-c5af8239a03b/06UMGIM14020.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "Dorvncp9W1Q",
+   "QffjqTLUpR8",
+   "CwVIm9opqKA",
+   "j95AGP6hxnE",
+   "K_t64xkZ9v8",
+   "VdpRRavy4AY",
+   "hOcplNCIIGM",
+   "jBh4oNS31vI",
+   "A3QMkzyNvO4",
+   "tRsqXLvqMUk",
+   "-Q1yoGoP6YM",
+   "tdsDRm8N2zQ"
+  ],
+  "spotifyID": "1a6EYcDiOwkljTR4coPlNv"
  },
  {
   "id": 1462,
@@ -30361,7 +30771,8 @@
   ],
   "appleID": "1633657124",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/5f/a4/b6/5fa4b620-47cd-609f-465e-0b56f9ceb347/cover.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "spotifyID": "51fnVZZp0xvSYWMju9O04s"
  },
  {
   "id": 1465,
@@ -31027,7 +31438,8 @@
   ],
   "appleID": "713990882",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/06/9e/bb/069ebbb7-b73d-beca-3562-2a356c7254be/00724385789557.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "spotifyID": "52WarR7rVx473Mdvbu4tVF"
  },
  {
   "id": 1480,
@@ -33778,7 +34190,8 @@
   "tier": "c",
   "seasons": [
    "winter"
-  ]
+  ],
+  "spotifyID": "4pG3bKkbmReDt5QTDn3JDz"
  },
  {
   "id": 1533,
@@ -35090,7 +35503,8 @@
   ],
   "appleID": "712142976",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/91/3f/62913f9b-4676-a33d-f824-1131bf897b4d/13UABIM06340.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "spotifyID": "734AFYo34Q1zRpg9N8E2Ho"
  },
  {
   "id": 1553,
@@ -35691,7 +36105,8 @@
   ],
   "appleID": "1423937176",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/7e/02/92/7e029249-8aca-6423-7f3c-2716b209f625/00602567954699.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "spotifyID": "2X0L9mwLuMqAK8rf965Vmi"
  },
  {
   "id": 1565,
@@ -36162,7 +36577,8 @@
   ],
   "appleID": "5559908",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2004/m02/d24/h17/s02.uhqelbxu.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "spotifyID": "04TlWfr3EnQE47HyNTBnex"
  },
  {
   "id": 1574,
@@ -37763,7 +38179,8 @@
   ],
   "appleID": "6767674793",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/94/e5/fb/94e5fbb0-2c1c-836b-cf1d-9a6b56f63218/880301103125_cover.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "spotifyID": "72Hh7NaXG3r7E5sHhAnLCN"
  },
  {
   "id": 1609,
@@ -37832,7 +38249,8 @@
   ],
   "appleID": "1050415251",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/87/7d/5e/877d5e8d-8aff-717f-576c-f237ee8d7a34/603497884575.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "spotifyID": "4RMGrhJRnGiNqmKqhqpLlX"
  },
  {
   "id": 1610,
@@ -39019,7 +39437,8 @@
   ],
   "appleID": "1810776077",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/5a/a5/215aa554-bc35-193a-9d80-08247cac571c/810183320198.png/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "spotifyID": "1Rad3I77vbl5L65DjbSIzJ"
  },
  {
   "id": 1627,
@@ -39342,7 +39761,8 @@
   ],
   "appleID": "724399564",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/00/1c/8d/001c8db5-c18a-a3ac-7921-b08b7cd89ac1/13ULAIM49420.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "spotifyID": "6gKMWnGptVs6yT2MgCxw29"
  },
  {
   "id": 1634,
@@ -39802,7 +40222,8 @@
   ],
   "appleID": "7060469",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/07/72/34077276-8f67-c638-8c4f-73dd89d2dfab/5014436905025.png/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "spotifyID": "0DQyTVcDhK9wm0f6RaErWO"
  },
  {
   "id": 1642,
@@ -39951,7 +40372,8 @@
   ],
   "appleID": "520335802",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9a/55/3b/9a553bab-12a5-a385-31b7-720087fa3130/818756010958_cover.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "spotifyID": "23O4F21GDWiGd33tFN3ZgI"
  },
  {
   "id": 1643,
@@ -40081,7 +40503,8 @@
   ],
   "appleID": "515394889",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/25/3b/42/253b425d-a323-4f44-4a26-087c35d9941a/dj.vmxuycmg.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "spotifyID": "2eOu9QDLP2MoO04ZtII2Vm"
  },
  {
   "id": 1645,
@@ -40239,7 +40662,8 @@
   ],
   "appleID": "1589225331",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/de/5d/41/de5d41cf-eed8-3819-86dc-9f0a136efabe/191401156462.png/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "spotifyID": "1UMvR1rwj9EzLnbj4L6Zoy"
  },
  {
   "id": 1647,
@@ -40300,7 +40724,8 @@
   ],
   "appleID": "1589187959",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/93/27/8a/93278afe-eb09-a269-029f-fe9a68b8c30d/744861007937.png/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "spotifyID": "1XFNz6KIvLyIsLFOiLRKqP"
  },
  {
   "id": 1648,
@@ -42673,7 +43098,8 @@
   ],
   "appleID": "1440838012",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/57/00/f3/5700f331-2d06-7f5d-cb98-43970fd52874/14UMGIM00860.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "spotifyID": "6DExt1eX4lflLacVjHHbOs"
  },
  {
   "id": 1691,
@@ -43527,7 +43953,8 @@
   ],
   "appleID": "1443545779",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/8f/ae/19/8fae19cf-7589-300e-739e-2e337a0cba69/00602498631072.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "spotifyID": "6lE5ickVjJ90hRAFdNCpjv"
  },
  {
   "id": 1707,
@@ -44373,7 +44800,24 @@
   "appleID": "1540691197",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/60/70/fb60701a-9ce4-e5e2-fdb1-8d40e722a04d/634904012953.png/{w}x{h}bb.jpg",
   "tier": "d",
-  "spotifyID": "6G9fHYDCoyEErUkHrFYfs4"
+  "spotifyID": "6G9fHYDCoyEErUkHrFYfs4",
+  "youtubeSongs": [
+   "bRA2sCoUgd4",
+   "XO6xFN11Jx0",
+   "bAMNsdaDrzI",
+   "TySTci-cHPY",
+   "LjoTdcfK3vg",
+   "kKk1kScXJwU",
+   "anevbn7wJw4",
+   "MlubeEFwcGY",
+   "1_P-4AmHjck",
+   "wn2z7gQPPo0",
+   "tHHDtQBEZZU",
+   "CJoDsIoG5h0",
+   "Tds8Ljc3ybU",
+   "iINd5ywyRpg",
+   "mMVdhw2wxlU"
+  ]
  },
  {
   "id": 1719,
@@ -44476,7 +44920,8 @@
   ],
   "appleID": "271799998",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/34/08/8f/mzi.dtxcmahx.tif/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "spotifyID": "5iVsUH1RQbojywBR2SoVua"
  },
  {
   "id": 1721,
@@ -44793,7 +45238,8 @@
   ],
   "appleID": "1286229076",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a3/f1/79/a3f17926-28ca-c3a2-6487-77595e677376/5034202025450_cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "spotifyID": "6XoxeeeyZgzqUMzUBUSDG9"
  },
  {
   "id": 1729,
@@ -44948,7 +45394,8 @@
   "tier": "d",
   "seasons": [
    "winter"
-  ]
+  ],
+  "spotifyID": "3BUBgKzArn0mf9tWmmgQRG"
  },
  {
   "id": 1732,
@@ -45250,7 +45697,8 @@
   ],
   "appleID": "824700396",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5b/33/92/5b339262-9033-5152-72e3-89f66df52eeb/5099908455055.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "spotifyID": "5EHvg6pPmS7wBzcCjXZIs3"
  },
  {
   "id": 1737,
@@ -45298,7 +45746,8 @@
   "tier": "w",
   "seasons": [
    "winter"
-  ]
+  ],
+  "spotifyID": "3ey3SOpFavkQi7O4rhzTqO"
  },
  {
   "id": 1739,
@@ -47315,7 +47764,8 @@
   ],
   "appleID": "302078938",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ab/cb/24/abcb247c-178e-02be-85d0-649cef0495b2/mzi.orrtltuh.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "spotifyID": "7e0mEjhM8D2x8E5c9H1oY3"
  },
  {
   "id": 1774,
@@ -47396,7 +47846,8 @@
   ],
   "appleID": "1560355896",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2c/b7/4f/2cb74fc9-7c37-a56e-2b57-7c284f224695/190295058562.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "spotifyID": "6o86bV7TAt5x4exc2qLDqC"
  },
  {
   "id": 1775,
@@ -47522,7 +47973,8 @@
   ],
   "appleID": "1240586047",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/79/cf/44/79cf445f-4b04-7a27-54a4-cdf57cf1d6ac/5054429119084.png/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "spotifyID": "4psDRFbIlUM1KUb1omccXo"
  },
  {
   "id": 1777,
@@ -49355,7 +49807,8 @@
   "tier": "d",
   "seasons": [
    "winter"
-  ]
+  ],
+  "spotifyID": "1ZPtIPAHcNHgLuL0K6BzJN"
  },
  {
   "id": 1810,
@@ -49729,6 +50182,18 @@
   "tier": "w",
   "seasons": [
    "winter"
+  ],
+  "youtubeSongs": [
+   "d5c7z5krigg",
+   "qZXnj5XGfcQ",
+   "PJbjxhnwVs0",
+   "LlgFxa0VbFw",
+   "UJy1C0Iilz4",
+   "Mh9Rdwh2HhM",
+   "prBLu7iKh64",
+   "CsbADdcQh7Y",
+   "3NEX3lfy5JU",
+   "_GqgcJ0W3fc"
   ]
  },
  {
@@ -50005,7 +50470,8 @@
   "tier": "d",
   "seasons": [
    "winter"
-  ]
+  ],
+  "spotifyID": "2spBndYI1ujMciJOh0C2nQ"
  },
  {
   "id": 1822,
@@ -50034,7 +50500,8 @@
   ],
   "appleID": "1525250527",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4c/42/a4/4c42a44a-93e6-e2ba-d791-4cf6d1b5fbfb/5060165486342.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "spotifyID": "2sB7YlLZuBhoQjovV8bZTW"
  },
  {
   "id": 1823,
@@ -50188,7 +50655,8 @@
   "tier": "d",
   "seasons": [
    "winter"
-  ]
+  ],
+  "spotifyID": "5ROFj16TsmnCUd5YtiVDU3"
  },
  {
   "id": 1826,
@@ -51887,7 +52355,8 @@
   ],
   "appleID": "400359123",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/80/d2/0d/mzi.gxvbunkd.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "spotifyID": "5Sc59oKieHPFvruoxBgmSp"
  },
  {
   "id": 1864,
@@ -51997,7 +52466,8 @@
   ],
   "appleID": "1707465605",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/1e/92/a6/1e92a616-58a6-f2ff-4add-f5eab8c7f04f/23UMGIM61402.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "spotifyID": "6CmJJCI3lOn5XVZ68hP9kY"
  },
  {
   "id": 1866,
@@ -52527,7 +52997,22 @@
   ],
   "appleID": "282547626",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/20/b4/9f/20b49faf-2f6b-53a1-6747-9496f6841fd3/mzi.jskzhdnu.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "T7pxbkhSzmo",
+   "cm5F0HTKBtc",
+   "odoUvdlLs-Q",
+   "AyWKWcEfE-Y",
+   "nuz9AcacCLM",
+   "zNUp4UXMENw",
+   "PlFqAehrQfI",
+   "feMvuveK2Co",
+   "NeU7daTg5eA",
+   "XtGO-cXeJQc",
+   "fBHgPMdd7Sw",
+   "_CHh5unvWM8"
+  ],
+  "spotifyID": "10nM1bEq6nBmY5CvK9gDVI"
  },
  {
   "id": 1876,
@@ -53406,7 +53891,8 @@
   ],
   "appleID": "1674216738",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/c6/ed/73c6edb3-924c-27f0-28f8-1470906d6780/cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "spotifyID": "6EB14IXV5oyOiItGBv7mtG"
  },
  {
   "id": 1890,
@@ -53716,7 +54202,8 @@
   "tier": "d",
   "seasons": [
    "winter"
-  ]
+  ],
+  "spotifyID": "7JAh6mfXLsGojvj9a4fnDT"
  },
  {
   "id": 1895,
@@ -55578,7 +56065,8 @@
   ],
   "appleID": "1025321741",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/22/c8/c222c856-cb19-18fa-1c5e-1196c076376c/652637801842.png/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "spotifyID": "2nkhcLC8kyxtz7ElUcaNwz"
  },
  {
   "id": 1929,
@@ -55619,7 +56107,8 @@
   ],
   "appleID": "1484070816",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/8c/68/18/8c6818e7-df33-f282-f7fd-b4f586ab1da1/194606000967.png/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "spotifyID": "64TDaAbxgO0TmKZrIavdLg"
  },
  {
   "id": 1930,
@@ -57123,7 +57612,8 @@
   ],
   "appleID": "416348013",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/5c/10/51/mzi.anlkoqze.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "spotifyID": "2nrGsWLlvDAUoQ2NMYmU7B"
  },
  {
   "id": 1952,
@@ -57208,7 +57698,8 @@
   ],
   "appleID": "416319613",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/e5/10/dfe51059-869b-7765-5ff9-2da748e38bc1/5051083020695.png/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "spotifyID": "5HLoU4oijKdSIFOk2o7mYn"
  },
  {
   "id": 1953,
@@ -57338,7 +57829,20 @@
   ],
   "appleID": "281122084",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/61/37/64613786-b1ec-e9ab-902c-f8b929fde3ad/0801061006136.png/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "Q0FdXIYxLbE",
+   "PcHow-6w1qc",
+   "HEwymUkJiQ0",
+   "QUTeO9DYnVg",
+   "FwVsPSs5P_w",
+   "F3B2hcDunHM",
+   "0HR3CgN2Nw8",
+   "NUhmvjFtwaI",
+   "Vt9vWX2F7qU",
+   "cz6FF3p-8GM"
+  ],
+  "spotifyID": "5c3DKyqo1I7vMqozsrEImO"
  },
  {
   "id": 1955,
@@ -60460,7 +60964,8 @@
   ],
   "appleID": "1263130527",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/6d/37/296d37c9-0df3-985f-ff15-eadb68e42eaa/0801061028732.png/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "spotifyID": "4mQ6UTM71F02O1jMVi625N"
  },
  {
   "id": 2004,
@@ -60742,7 +61247,8 @@
   ],
   "appleID": "1442879908",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/83/1c/52/831c528b-caa0-dc8e-bc33-5547a9f7db4a/14UMGIM20260.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "spotifyID": "4w2umNLo8PBay3r3JO0gkC"
  },
  {
   "id": 2009,
@@ -61529,7 +62035,22 @@
   "seasons": [
    "holiday"
   ],
-  "seasonOnly": true
+  "seasonOnly": true,
+  "youtubeSongs": [
+   "eVi09c2kPlA",
+   "ZvAVb93-25o",
+   "y98G6Jd_Ou8",
+   "q9dM9LT6jNE",
+   "LpEIKzh9Tsc",
+   "i1aYVWl0NIA",
+   "sEv5lY6Li48",
+   "OwtG2PtCHkc",
+   "tjN2zhf2v3Q",
+   "XH3mjz4Zdmg",
+   "O_7SMECcuVI",
+   "6U2wbVjZgfI"
+  ],
+  "spotifyID": "2qecynSla5V5qcg8Xdqzgw"
  },
  {
   "id": 5003,
@@ -61585,7 +62106,19 @@
   "seasons": [
    "holiday"
   ],
-  "seasonOnly": true
+  "seasonOnly": true,
+  "youtubeSongs": [
+   "4YfLCKmKKSs",
+   "St1_peTF9PA",
+   "0xT8LwH0EZA",
+   "-hnuezsR3bo",
+   "H-eb6peXAvg",
+   "vwnq9XFlt10",
+   "1wqtBin6WEA",
+   "Eh0bV4Xqjw8",
+   "5EnlIRmAPW0",
+   "MQuQtbx5Xlc"
+  ]
  },
  {
   "id": 5004,
@@ -61657,7 +62190,8 @@
   "seasons": [
    "holiday"
   ],
-  "seasonOnly": true
+  "seasonOnly": true,
+  "spotifyID": "74wmf30QFStNhgwiLLNPuk"
  },
  {
   "id": 5005,
@@ -61709,7 +62243,8 @@
   "seasons": [
    "holiday"
   ],
-  "seasonOnly": true
+  "seasonOnly": true,
+  "spotifyID": "2Px6XKffVuuPx6zaTEDwlx"
  },
  {
   "id": 5006,
@@ -61765,7 +62300,19 @@
   "seasons": [
    "holiday"
   ],
-  "seasonOnly": true
+  "seasonOnly": true,
+  "youtubeSongs": [
+   "R-5L8mZtyMI",
+   "Fsj9YUmSdd0",
+   "B6IMDBIIkSw",
+   "hNmtG3LSA0w",
+   "nE2MRgPNP4Q",
+   "vH2F4PgpVNA",
+   "dWx7i5Meoww",
+   "_kCT_byZXtY",
+   "Rnz8i1LaiEA",
+   "kqqT1D5FkAk"
+  ]
  },
  {
   "id": 5007,
@@ -62191,7 +62738,17 @@
   "seasons": [
    "holiday"
   ],
-  "seasonOnly": true
+  "seasonOnly": true,
+  "youtubeSongs": [
+   "TLju5TPs9O8",
+   "Bg35rcq-lbs",
+   "GRm7MS5s3DY",
+   "sFVC1ZGIiTM",
+   "yGGLnwWIM0M",
+   "uLdWhnb1Ez0",
+   "j5Kzcf6ylF0",
+   "zbcYmw8S-zA"
+  ]
  },
  {
   "id": 5014,
@@ -62239,7 +62796,17 @@
   "seasons": [
    "holiday"
   ],
-  "seasonOnly": true
+  "seasonOnly": true,
+  "youtubeSongs": [
+   "FlG59busabA",
+   "zDnWxusbKT4",
+   "Y0300w_DX6g",
+   "5EPznIPRCRU",
+   "6NjC0JHLu2k",
+   "FhrO2zkIcAg",
+   "r0rh3MvJk3s",
+   "GbT5jAp19j8"
+  ]
  },
  {
   "id": 5016,
@@ -62499,7 +63066,8 @@
   "seasons": [
    "holiday"
   ],
-  "seasonOnly": true
+  "seasonOnly": true,
+  "spotifyID": "35UKwJSye10xPwHukR51CA"
  },
  {
   "id": 5021,
@@ -62575,7 +63143,8 @@
   "seasons": [
    "holiday"
   ],
-  "seasonOnly": true
+  "seasonOnly": true,
+  "spotifyID": "0ny6mZMBrYSO0s8HAKbcVq"
  },
  {
   "id": 5022,
@@ -62828,7 +63397,23 @@
   "seasons": [
    "holiday"
   ],
-  "seasonOnly": true
+  "seasonOnly": true,
+  "youtubeSongs": [
+   "eZ_YBr7UoNI",
+   "98Ssgg6_Wi4",
+   "h91V2av8Hyw",
+   "G9Jec8HTlGk",
+   "ZDMkwJ-8qoM",
+   "mZPdVrvFxy4",
+   "LnC_aetyJSQ",
+   "SSi_yPSwBqQ",
+   "KG0iki1ajwA",
+   "c9TFt1co92k",
+   "KUNneA36CrQ",
+   "zOZfw_f0BPI",
+   "hZL-MGpaHwY"
+  ],
+  "spotifyID": "60SJnVimx7BPaZz2nec9vO"
  },
  {
   "id": 5026,
@@ -62896,7 +63481,23 @@
   "seasons": [
    "holiday"
   ],
-  "seasonOnly": true
+  "seasonOnly": true,
+  "youtubeSongs": [
+   "q9BJIPDu8dM",
+   "h87IGPQBkSE",
+   "xWaUq2tgsRk",
+   "Cljd0ILpMRY",
+   "oH4WG1x_KR8",
+   "XK7801ZqQB4",
+   "3DatbxV5LJQ",
+   "t7GmQjHQ29M",
+   "ekFQb85OBMM",
+   "wPdcS-5kJ-w",
+   "by-6gww-DHE",
+   "rUrE65021_o",
+   "qnbKrqBgG7U"
+  ],
+  "spotifyID": "2kzkwgOFAtRsDsas5Hi0Qu"
  },
  {
   "id": 5027,
@@ -63028,7 +63629,8 @@
   "seasons": [
    "holiday"
   ],
-  "seasonOnly": true
+  "seasonOnly": true,
+  "spotifyID": "5u5N49bmeRViCYzcDq3fsA"
  },
  {
   "id": 5029,
@@ -63140,7 +63742,17 @@
   "seasons": [
    "holiday"
   ],
-  "seasonOnly": true
+  "seasonOnly": true,
+  "youtubeSongs": [
+   "Jh_Z8BJG84o",
+   "BXlTnGs9L3o",
+   "g18hl_zO-yU",
+   "AopHfR0sLhc",
+   "9nY8-0n8sMs",
+   "eu8MIoUrm88",
+   "vSa4txR83LI",
+   "Mv-N8Kwdr7Y"
+  ]
  },
  {
   "id": 5031,
@@ -64142,7 +64754,8 @@
   "seasons": [
    "holiday"
   ],
-  "seasonOnly": true
+  "seasonOnly": true,
+  "spotifyID": "2cuvGy1kWrtB3vX04Irpis"
  },
  {
   "id": 5049,
@@ -65178,7 +65791,17 @@
   ],
   "appleID": "1030451209",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b3/18/a9/b318a9b2-38f8-a01d-5c76-17f96be159be/886445446654.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "NkToB8axhBY",
+   "F2Qv6AsgA9o",
+   "5L23gCdiN18",
+   "k63xatj56Ic",
+   "AMpDSuhV9jY",
+   "60ZeFnaMh3s",
+   "PySOMhBTLzg"
+  ],
+  "spotifyID": "4SK0KqD3jJFZGpVNWlXaDv"
  },
  {
   "id": 1235,
@@ -65759,7 +66382,8 @@
   ],
   "appleID": "1442399872",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/37/76/22/377622f7-e06e-a1a3-359f-2d305aad0064/886447287286.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "spotifyID": "66at85wgO2pu5CccvqUF6i"
  },
  {
   "id": 1420,
@@ -65975,7 +66599,21 @@
   "appleID": "1463409338",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0c/06/05/0c060581-6242-6a2a-a677-20170f2cf8da/886447710180.jpg/{w}x{h}bb.jpg",
   "tier": "d",
-  "spotifyID": "5zi7WsKlIiUXv09tbGLKsE"
+  "spotifyID": "5zi7WsKlIiUXv09tbGLKsE",
+  "youtubeSongs": [
+   "6S20mJvr4vs",
+   "t-E2gm0a_N0",
+   "m91Vq-Yd3BA",
+   "dqZ8vr_Q4UI",
+   "Uyf_lImpdRw",
+   "2w8KUgIkAu8",
+   "McYy8pEniUc",
+   "OZzfUagtyPE",
+   "on7pfd91cKc",
+   "pVInBRkoKgY",
+   "ZJsJ07vk23o",
+   "Gb76TgCUqAY"
+  ]
  },
  {
   "id": 1430,
@@ -66101,7 +66739,8 @@
   ],
   "appleID": "79765126",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/e1/e3/fe/e1e3fe7a-2529-7693-875a-d2d5d6ae53a1/dj.chvgianr.tif/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "spotifyID": "55FP2ypQcghszSqylyBRbp"
  },
  {
   "id": 1617,
@@ -66282,7 +66921,8 @@
   ],
   "appleID": "220281465",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/21/8a/d8/218ad80a-d90c-c277-f5e8-fc8227d267e6/607618825263.png/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "spotifyID": "2pG7mDkQhia2OyGE6fbkmJ"
  },
  {
   "id": 1742,
@@ -66517,7 +67157,8 @@
   ],
   "appleID": "1460716901",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a5/ba/60/a5ba6018-6b5b-4801-3fcf-dd4a5b949a16/19UMGIM37596.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "spotifyID": "4g7WTSk1vwtx8rf330Wd7L"
  },
  {
   "id": 1096,
@@ -66566,7 +67207,18 @@
   ],
   "appleID": "1596709137",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c4/34/c0/c434c02b-d587-a139-0536-d9f7fbd38f50/4547366533057.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "UN48pivTYC0",
+   "U8pYvDZWdR8",
+   "LpRIzYnSEKg",
+   "4-RHGANTFXY",
+   "FL9pq_xKI_4",
+   "FJ6P-32IpVY",
+   "vLxHPQaM4rQ",
+   "cL7ySvvLLsc",
+   "laPmloZOxkQ"
+  ]
  },
  {
   "id": 1097,
@@ -66945,7 +67597,17 @@
   ],
   "appleID": "256606872",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/42/b4/b8/mzi.ynstcqwq.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "9NaPx2vMoO0",
+   "Hi_86tumn-0",
+   "OvYCUT3PkXw",
+   "OS9Q21NYzcg",
+   "ymOmh0SZKrc",
+   "9OqtylSCHKo",
+   "e5yJdVDdHEE"
+  ],
+  "spotifyID": "6qv13JLBobnFATUSxqsyVU"
  },
  {
   "id": 1453,
@@ -68929,7 +69591,24 @@
   ],
   "appleID": "1443304405",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/cd/dc/c3/cddcc3d7-da09-a677-41ac-cf8bda380ed5/09UMGIM17886.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "youtubeSongs": [
+   "pMCJ5bjXUlQ",
+   "NACkXAcuaXE",
+   "e73eTMOVLpY",
+   "T7bgTlFVB8k",
+   "PJe5-e3IJ3w",
+   "fG9Odmp_1qk",
+   "mwpWicpByng",
+   "Hh4wodSynuI",
+   "gY_yDgVCjO8",
+   "dI7vyswSBgE",
+   "jcXV11PkhiI",
+   "CjcletEWQ40",
+   "fcg_Umk9CCA",
+   "IZrRDOKp830"
+  ],
+  "spotifyID": "4ZU8Zd85xbSpve4xsqynqA"
  },
  {
   "id": 1108,
@@ -69361,7 +70040,20 @@
   ],
   "appleID": "486399800",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/ea/ff/12eaff8e-e299-6862-142d-3b82cadb9a1b/mzi.hyspgjnp.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "youtubeSongs": [
+   "kqHlVk4-TK0",
+   "QIKJS9QxbO8",
+   "p1cqfs3EbzY",
+   "U-SDYJnwLY4",
+   "jb0m8XL_7yE",
+   "ixznuRUPkgM",
+   "An9z_y3CNvs",
+   "M-9W4B7AgSI",
+   "8X80cMjfs4w",
+   "J73dbIXvpOc",
+   "IBzgiholrrw"
+  ]
  },
  {
   "id": 1451,
@@ -69430,7 +70122,24 @@
   ],
   "appleID": "1438430508",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f1/6e/0c/f16e0cca-3d7a-bd6c-6695-846b583c53b4/18UMGIM64810.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "youtubeSongs": [
+   "BnB1G63XvCQ",
+   "WZ1_wNAhukE",
+   "QfMd4qhVkYo",
+   "76Se5hxy8hQ",
+   "pNWpquMzJSY",
+   "mDVXVNm1fpo",
+   "IXObeZ8USEE",
+   "i6_dH1rOldI",
+   "hYVwJkIsj7M",
+   "dcNJTJingec",
+   "8p0pxlVqUHk",
+   "2Rvx9UPn_-g",
+   "QGPc5hOphyM",
+   "tggzkeOntCg"
+  ],
+  "spotifyID": "3SE9n6EaVOJ81KA1KPLUWS"
  },
  {
   "id": 1455,
@@ -70719,6 +71428,15 @@
   "released": "2026-09-18",
   "newOn": [
    "2026-12-12"
+  ],
+  "youtubeSongs": [
+   "AbhNTFMfLUc",
+   "DXxrVkOrb4o",
+   "f-HgB6PhND8",
+   "Du5YrXdvvuU",
+   "T5TQJ21m40o",
+   "XQqJDj8SXpo",
+   "vR2gQ7Dao7I"
   ]
  },
  {
@@ -70943,7 +71661,8 @@
   "released": "2026-09-18",
   "newOn": [
    "2026-12-13"
-  ]
+  ],
+  "spotifyID": "0dQyfJN05ICpQfK9dvKRRF"
  },
  {
   "id": 9006,
@@ -71130,7 +71849,21 @@
   "released": "2026-10-30",
   "newOn": [
    "2026-12-12"
-  ]
+  ],
+  "youtubeSongs": [
+   "XJj27J0SE2M",
+   "XdAITKH55Uc",
+   "8r5FOvgLsiE",
+   "OFAauhzZtR8",
+   "sFX-CQQvgQ8",
+   "giHooFfsPFM",
+   "Z-ig7GqXh-o",
+   "mN3CNKrPnRc",
+   "sfgrohkEWGY",
+   "05Zp9R8L3SY",
+   "w7Sjw0XLpPE"
+  ],
+  "spotifyID": "3HaXEC1Zfo0zM6OCqdpofT"
  },
  {
   "id": 9009,
@@ -71892,7 +72625,25 @@
   "newOn": [
    "2026-12-12"
   ],
-  "spotifyID": "1oooasjRIwxQRUUb0xNiN1"
+  "spotifyID": "1oooasjRIwxQRUUb0xNiN1",
+  "youtubeSongs": [
+   "Do-EacqPciI",
+   "0cf0oejJ5qU",
+   "TKWObVcjKvQ",
+   "5aYur6GDWMQ",
+   "Zg3U17TBD3Q",
+   "ZILXA9BGRuQ",
+   "yJV-gA6g2ao",
+   "-jY8qT6qX_E",
+   "Do-EacqPciI",
+   "0cf0oejJ5qU",
+   "TKWObVcjKvQ",
+   "5aYur6GDWMQ",
+   "Zg3U17TBD3Q",
+   "ZILXA9BGRuQ",
+   "mGMIfzVQZVY",
+   "-jY8qT6qX_E"
+  ]
  },
  {
   "id": 9021,
@@ -72127,7 +72878,22 @@
   "released": "2026-09-25",
   "newOn": [
    "2026-12-12"
-  ]
+  ],
+  "youtubeSongs": [
+   "P9fPYJFImEQ",
+   "AF6GLNWd1rU",
+   "VaInFWx_xUY",
+   "gUfC9vADVxg",
+   "dJyPyfcQrnY",
+   "SexVvSm1VRs",
+   "plkl0AzFuT4",
+   "DXwVJa-o2PM",
+   "_aXilM7bGvw",
+   "eT8Rwi7vGxI",
+   "VoI12qYazDE",
+   "z8lqRAxbavY"
+  ],
+  "spotifyID": "2TSVHmU9pkzCVaJk3GGXGO"
  },
  {
   "id": 9025,
@@ -72395,7 +73161,8 @@
   "released": "2026-10-23",
   "newOn": [
    "2026-12-13"
-  ]
+  ],
+  "spotifyID": "4Qy4QeE6QL941JsIyEVqF2"
  },
  {
   "id": 9029,
@@ -73049,7 +73816,20 @@
   "released": "2026-12-02",
   "newOn": [
    "2026-12-12"
-  ]
+  ],
+  "youtubeSongs": [
+   "m2ZyS_Sfz5M",
+   "HR3MYPn2uwM",
+   "0Bz-vvNtzRs",
+   "HjvjKYuYuek",
+   "p5c3AxDvxeE",
+   "q-TzqMprP7M",
+   "8TyRjE0LqWI",
+   "y5ebpm9kAgg",
+   "Tur1ME2BAsY",
+   "GATNvQctLEs"
+  ],
+  "spotifyID": "4vmFAjhpYDr3hBK09Ks2aU"
  },
  {
   "id": 9039,
@@ -73934,7 +74714,8 @@
   "released": "2026-11-27",
   "newOn": [
    "2026-12-13"
-  ]
+  ],
+  "spotifyID": "47lBD3RMqUENfes7oqNFed"
  },
  {
   "id": 9051,
@@ -74572,7 +75353,18 @@
   "released": "2026-09-30",
   "newOn": [
    "2026-12-12"
-  ]
+  ],
+  "youtubeSongs": [
+   "hyC3ryxZytQ",
+   "VFONP8rInZY",
+   "l0auBrnTjro",
+   "qf6BfC7IOTc",
+   "LGqmcQ1VZU4",
+   "4YLc4FKKS1Q",
+   "GOIRPz4bbsM",
+   "fFgANjMVO8U"
+  ],
+  "spotifyID": "3qdaEqXL3TaVC8GR9Dt21S"
  },
  {
   "id": 9062,
@@ -74731,7 +75523,20 @@
   "released": "2026-10-16",
   "newOn": [
    "2026-12-12"
-  ]
+  ],
+  "youtubeSongs": [
+   "6PaQsrqn0_0",
+   "Ufl-qCXC1rA",
+   "_3JFk73KEDU",
+   "G8B6a0wHu1A",
+   "AYi-0wttQOg",
+   "6iUaY-zrTPM",
+   "DHn8RThiJtU",
+   "6EyTDjcQTIE",
+   "f3BXPuZQlfs",
+   "yRBiqltiNVg"
+  ],
+  "spotifyID": "7jY9Dj3XultdHEzjtNFvgW"
  },
  {
   "id": 9065,
@@ -75073,7 +75878,22 @@
   "released": "2026-09-11",
   "newOn": [
    "2026-12-12"
-  ]
+  ],
+  "youtubeSongs": [
+   "SZoLtbvi5cw",
+   "MDWZ88wENyo",
+   "H_TBy3fVjZg",
+   "6-KGCUCFOkg",
+   "xeuYAwy1KA4",
+   "FixLnhjvg3U",
+   "xPjNnmAcBLI",
+   "4fkc7lzhF1M",
+   "chZdDSxfruU",
+   "0_uWKLgLJh8",
+   "UtYWP2PG0bM",
+   "yeNaLnEiDus"
+  ],
+  "spotifyID": "7u3S5uILHRjXE4m6QUpMIT"
  },
  {
   "id": 9070,
@@ -75405,7 +76225,8 @@
   "released": "2026-11-06",
   "newOn": [
    "2026-12-12"
-  ]
+  ],
+  "spotifyID": "4dPxbGP5ByNOCCDzal9CzK"
  },
  {
   "id": 9075,
@@ -75466,7 +76287,8 @@
   "released": "2026-11-20",
   "newOn": [
    "2026-12-12"
-  ]
+  ],
+  "spotifyID": "0ReiGjeUlIGaISpUKsGlT9"
  },
  {
   "id": 9076,
