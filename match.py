@@ -134,7 +134,10 @@ def add_pool(catalog):
 
 
 GENRES = ['Jazz', 'City pop', 'Fusion', 'Soul', 'Funk', 'Hip hop', 'Bossa nova',
-          'Folk', 'Rock', 'Electronic', 'Ambient', 'Dream pop', 'Trip hop']
+          'Folk', 'Rock', 'Electronic', 'Ambient', 'Dream pop', 'Trip hop',
+          # December 2026: new genres, at the end so the others keep their picks. Off in the app until someone turns them on.
+          'Reggae & dub', 'Afrobeat & highlife', 'Latin & salsa', 'Brazilian', 'Blues',
+          'Soundtracks & library', 'Psych & krautrock', 'Gospel', 'Jazz-funk & boogie']
 
 
 def mix(x):
