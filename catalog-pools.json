@@ -58333,5 +58333,1886 @@
   "appleID": "1775801764",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/60/f3/b260f333-a321-4ddf-b6ca-a2fee5194537/184923131369_cover.jpg/{w}x{h}bb.jpg",
   "tier": "d"
+ },
+ {
+  "id": 30001,
+  "artist": "Brian Eno",
+  "title": "Discreet Music",
+  "year": 1975,
+  "genre": "Ambient",
+  "note": "Eno's first ambient record, made while ill in bed.",
+  "tracks": [
+   {
+    "title": "Discreet Music",
+    "seconds": 1895
+   },
+   {
+    "title": "Fullness of Wind",
+    "seconds": 596
+   },
+   {
+    "title": "French Catalogues",
+    "seconds": 320
+   },
+   {
+    "title": "Brutal Ardour",
+    "seconds": 494
+   }
+  ],
+  "appleID": "724643909",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/03/ad/e7/03ade711-b86d-d600-f8a3-9771470e9fee/00724386649355.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 30019,
+  "artist": "Roedelius",
+  "title": "Durch die Wüste",
+  "year": 1978,
+  "genre": "Ambient",
+  "note": "Gentle, warm German ambient.",
+  "tracks": [
+   {
+    "title": "Am Rockzipfel",
+    "seconds": 284
+   },
+   {
+    "title": "Durch die Wüste",
+    "seconds": 833
+   },
+   {
+    "title": "Johanneslust",
+    "seconds": 300
+   },
+   {
+    "title": "Glaubersalz",
+    "seconds": 207
+   },
+   {
+    "title": "Mr. Livingstone I Suppose",
+    "seconds": 341
+   },
+   {
+    "title": "Regenmacher",
+    "seconds": 398
+   }
+  ],
+  "appleID": "1184942268",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/d0/1c/16/d01c165a-e287-51ea-73d4-9e42f0da921a/4050486800843_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 30020,
+  "artist": "Cluster & Eno",
+  "title": "Cluster & Eno",
+  "year": 1977,
+  "genre": "Ambient",
+  "note": "Cluster and Eno together. Soft and lovely.",
+  "tracks": [
+   {
+    "title": "Ho Renomo",
+    "seconds": 312
+   },
+   {
+    "title": "Schöne Hände",
+    "seconds": 186
+   },
+   {
+    "title": "Steinsame",
+    "seconds": 252
+   },
+   {
+    "title": "Wehrmut",
+    "seconds": 304
+   },
+   {
+    "title": "Mit Simaen",
+    "seconds": 93
+   },
+   {
+    "title": "Selange",
+    "seconds": 215
+   },
+   {
+    "title": "Die Bunge",
+    "seconds": 227
+   },
+   {
+    "title": "One",
+    "seconds": 379
+   },
+   {
+    "title": "Für Luise",
+    "seconds": 207
+   }
+  ],
+  "appleID": "1185025944",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/cf/55/45cf550c-a171-076d-dec0-29c39de4bf77/4050486801055.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 30024,
+  "artist": "Vangelis",
+  "title": "Soil Festivities",
+  "year": 1984,
+  "genre": "Ambient",
+  "note": "Vangelis' nature suite.",
+  "tracks": [
+   {
+    "title": "Soil Festivities: Movement 1 (Remastered)",
+    "seconds": 1054
+   },
+   {
+    "title": "Soil Festivities: Movement 2 (Remastered)",
+    "seconds": 379
+   },
+   {
+    "title": "Soil Festivities: Movement 3 (Remastered)",
+    "seconds": 367
+   },
+   {
+    "title": "Soil Festivities: Movement 4 (Remastered)",
+    "seconds": 594
+   },
+   {
+    "title": "Soil Festivities: Movement 5 (Remastered)",
+    "seconds": 440
+   }
+  ],
+  "appleID": "1443151820",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d3/ca/fd/d3cafde6-f5d6-afff-476e-28f5a6dc897f/00602547884565.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 30027,
+  "artist": "Pauline Oliveros",
+  "title": "Deep Listening",
+  "year": 1989,
+  "genre": "Ambient",
+  "note": "Recorded in a huge underground cistern. Echoing and still.",
+  "tracks": [
+   {
+    "title": "Lear",
+    "seconds": 1496
+   },
+   {
+    "title": "Suiren",
+    "seconds": 602
+   },
+   {
+    "title": "Ione",
+    "seconds": 1061
+   },
+   {
+    "title": "Nike",
+    "seconds": 637
+   }
+  ],
+  "appleID": "51221050",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/84/43/f1/8443f174-02c0-cec0-f37b-6578bd456937/s05.eclwxuus.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 30029,
+  "artist": "Terry Riley",
+  "title": "In C",
+  "year": 1968,
+  "genre": "Ambient",
+  "note": "Riley's piece of short phrases. Minimalism's start.",
+  "tracks": [
+   {
+    "title": "In C",
+    "seconds": 3106
+   },
+   {
+    "title": "In C (Pulse Edition)",
+    "seconds": 3106
+   }
+  ],
+  "appleID": "1496223602",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/50/28/5b/50285b53-7d6b-4a62-d922-a41ca8605658/17464137-ce2d-4054-ba2a-7227c7d081be.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 30030,
+  "artist": "Steve Reich",
+  "title": "Music for 18 Musicians",
+  "year": 1978,
+  "genre": "Ambient",
+  "note": "Steve Reich's pulsing masterpiece. Bright and hypnotic.",
+  "tracks": [
+   {
+    "title": "Music for 18 Musicians: I. Pulses",
+    "seconds": 326
+   },
+   {
+    "title": "Music for 18 Musicians: II. Section I",
+    "seconds": 239
+   },
+   {
+    "title": "Music for 18 Musicians: III. Section II",
+    "seconds": 313
+   },
+   {
+    "title": "Music for 18 Musicians: IV. Section IIIA",
+    "seconds": 235
+   },
+   {
+    "title": "Music for 18 Musicians: V. Section IIIB",
+    "seconds": 226
+   },
+   {
+    "title": "Music for 18 Musicians: VI. Section IV",
+    "seconds": 397
+   },
+   {
+    "title": "Music for 18 Musicians: VII. Section V",
+    "seconds": 409
+   },
+   {
+    "title": "Music for 18 Musicians: VIII. Section VI",
+    "seconds": 294
+   },
+   {
+    "title": "Music for 18 Musicians: IX. Section VII",
+    "seconds": 259
+   },
+   {
+    "title": "Music for 18 Musicians: X. Section VIII",
+    "seconds": 215
+   },
+   {
+    "title": "Music for 18 Musicians: XI. Section IX",
+    "seconds": 324
+   },
+   {
+    "title": "Music for 18 Musicians: XII. Section X",
+    "seconds": 111
+   },
+   {
+    "title": "Music for 18 Musicians: XIII. Section XI",
+    "seconds": 344
+   },
+   {
+    "title": "Music for 18 Musicians: XIV. Pulses",
+    "seconds": 371
+   }
+  ],
+  "appleID": "79577274",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/b6/d8/eeb6d89e-db8f-31a1-3311-cc62d51283a9/dj.ywsbbtvb.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 30031,
+  "artist": "Philip Glass",
+  "title": "Glassworks",
+  "year": 1982,
+  "genre": "Ambient",
+  "note": "Philip Glass' short, gentle pieces.",
+  "tracks": [
+   {
+    "title": "Opening",
+    "seconds": 385
+   },
+   {
+    "title": "Floe",
+    "seconds": 360
+   },
+   {
+    "title": "Islands",
+    "seconds": 460
+   },
+   {
+    "title": "Rubric",
+    "seconds": 365
+   },
+   {
+    "title": "Facades",
+    "seconds": 441
+   },
+   {
+    "title": "Closing",
+    "seconds": 358
+   },
+   {
+    "title": "In the Upper Room: Dance I",
+    "seconds": 71
+   },
+   {
+    "title": "In the Upper Room: Dance II",
+    "seconds": 342
+   },
+   {
+    "title": "In the Upper Room: Dance V",
+    "seconds": 205
+   },
+   {
+    "title": "In the Upper Room: Dance VIII",
+    "seconds": 298
+   },
+   {
+    "title": "In the Upper Room: Dance IX",
+    "seconds": 491
+   }
+  ],
+  "appleID": "203258539",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/cf/07/b3/cf07b334-2a4c-a068-1794-feacd2a253f7/dj.pvjwdybz.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 30038,
+  "artist": "Stars of the Lid",
+  "title": "The Tired Sounds of Stars of the Lid",
+  "year": 2001,
+  "genre": "Ambient",
+  "note": "Long, slow drones.",
+  "tracks": [
+   {
+    "title": "Requiem for Dying Mothers, Pt. 1",
+    "seconds": 398
+   },
+   {
+    "title": "Requiem for Dying Mothers, Pt. 2",
+    "seconds": 457
+   },
+   {
+    "title": "Down 3",
+    "seconds": 346
+   },
+   {
+    "title": "Austin Texas Mental Hospital, Pt. 1",
+    "seconds": 169
+   },
+   {
+    "title": "Austin Texas Mental Hospital, Pt. 2",
+    "seconds": 739
+   },
+   {
+    "title": "Austin Texas Mental Hospital, Pt. 3",
+    "seconds": 348
+   },
+   {
+    "title": "Broken Harbors, Pt. 1",
+    "seconds": 211
+   },
+   {
+    "title": "Broken Harbors, Pt. 2",
+    "seconds": 407
+   },
+   {
+    "title": "Broken Harbors, Pt. 3",
+    "seconds": 557
+   },
+   {
+    "title": "Mullholland",
+    "seconds": 409
+   },
+   {
+    "title": "The Lonely People (Are Getting Lonelier)",
+    "seconds": 606
+   },
+   {
+    "title": "Gasfarming",
+    "seconds": 199
+   },
+   {
+    "title": "Piano Aquieu",
+    "seconds": 656
+   },
+   {
+    "title": "Fac 21",
+    "seconds": 188
+   },
+   {
+    "title": "Ballad of Distances, Pt. 1",
+    "seconds": 216
+   },
+   {
+    "title": "Ballad of Distances, Pt. 2",
+    "seconds": 181
+   },
+   {
+    "title": "A Lovesong (For Cubs) +, Pt. 1",
+    "seconds": 406
+   },
+   {
+    "title": "A Lovesong (For Cubs) +, Pt. 2",
+    "seconds": 485
+   },
+   {
+    "title": "A Lovesong (For Cubs) +, Pt. 3",
+    "seconds": 466
+   }
+  ],
+  "appleID": "40886816",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/6e/07/20/6e0720ae-5fa3-45a4-ba49-44f412376670/dj.lepjddjz.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 30040,
+  "artist": "Gas",
+  "title": "Königsforst",
+  "year": 1999,
+  "genre": "Ambient",
+  "note": "Gas' dark forest drones.",
+  "tracks": [
+   {
+    "title": "Königsforst 1",
+    "seconds": 578
+   },
+   {
+    "title": "Königsforst 2",
+    "seconds": 836
+   },
+   {
+    "title": "Königsforst 3",
+    "seconds": 538
+   },
+   {
+    "title": "Königsforst 4",
+    "seconds": 390
+   },
+   {
+    "title": "Königsforst 5",
+    "seconds": 913
+   },
+   {
+    "title": "Königsforst 6",
+    "seconds": 619
+   },
+   {
+    "title": "Königsforst 7",
+    "seconds": 378
+   },
+   {
+    "title": "Königsforst 8",
+    "seconds": 431
+   }
+  ],
+  "appleID": "1208640408",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a8/d9/b3/a8d9b3bd-f56b-ebfe-dc8f-7177c6c302ae/880319823817_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 30046,
+  "artist": "Tim Hecker",
+  "title": "Harmony in Ultraviolet",
+  "year": 2006,
+  "genre": "Ambient",
+  "note": "Tim Hecker's noisy, beautiful drones.",
+  "tracks": [
+   {
+    "title": "Rainbow Blood",
+    "seconds": 113
+   },
+   {
+    "title": "Stags, Aircraft, Kings and Secrataries",
+    "seconds": 271
+   },
+   {
+    "title": "Palimpsest (Pt. I)",
+    "seconds": 36
+   },
+   {
+    "title": "Chimeras",
+    "seconds": 194
+   },
+   {
+    "title": "Dungeoneering",
+    "seconds": 325
+   },
+   {
+    "title": "Palimpsest (Pt. 2)",
+    "seconds": 39
+   },
+   {
+    "title": "Spring Heeled Jack Flies Tonight",
+    "seconds": 191
+   },
+   {
+    "title": "Harmony In Blue (Pt. I)",
+    "seconds": 92
+   },
+   {
+    "title": "Harmony In Blue (Pt. 2)",
+    "seconds": 113
+   },
+   {
+    "title": "Harmony In Blue (Pt. 3)",
+    "seconds": 161
+   },
+   {
+    "title": "Harmony In Blue (Pt. 4)",
+    "seconds": 123
+   },
+   {
+    "title": "Radio Spiricom",
+    "seconds": 292
+   },
+   {
+    "title": "Whitecaps of White Noise (Pt. I)",
+    "seconds": 450
+   },
+   {
+    "title": "Whitecaps of White Noise (Pt. 2)",
+    "seconds": 357
+   },
+   {
+    "title": "Blood Rainbow",
+    "seconds": 246
+   }
+  ],
+  "appleID": "189047071",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features/12/30/38/dj.afgrrogf.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 30047,
+  "artist": "Tim Hecker",
+  "title": "Virgins",
+  "year": 2013,
+  "genre": "Ambient",
+  "note": "Tim Hecker's sharp, odd drones.",
+  "tracks": [
+   {
+    "title": "Prism",
+    "seconds": 174
+   },
+   {
+    "title": "Virginal I",
+    "seconds": 377
+   },
+   {
+    "title": "Radiance",
+    "seconds": 203
+   },
+   {
+    "title": "Live Room",
+    "seconds": 422
+   },
+   {
+    "title": "Live Room Out",
+    "seconds": 157
+   },
+   {
+    "title": "Virginal II",
+    "seconds": 324
+   },
+   {
+    "title": "Black Refraction",
+    "seconds": 214
+   },
+   {
+    "title": "Incense at Abu Ghraib",
+    "seconds": 114
+   },
+   {
+    "title": "Amps, Drugs, Harmonium",
+    "seconds": 183
+   },
+   {
+    "title": "Stigmata I",
+    "seconds": 138
+   },
+   {
+    "title": "Stigmata II",
+    "seconds": 236
+   },
+   {
+    "title": "Stab Variation",
+    "seconds": 391
+   }
+  ],
+  "appleID": "699511308",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features4/v4/52/31/c3/5231c34d-8566-0e12-73fa-6be28ff4ed7e/dj.qeqrsvxx.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 30048,
+  "artist": "Fennesz",
+  "title": "Endless Summer",
+  "year": 2001,
+  "genre": "Ambient",
+  "note": "Guitar and glitch, like a sunny haze.",
+  "tracks": [
+   {
+    "title": "Made In Hong Kong",
+    "seconds": 263
+   },
+   {
+    "title": "Endless Summer",
+    "seconds": 510
+   },
+   {
+    "title": "A Year In A Minute",
+    "seconds": 360
+   },
+   {
+    "title": "Caecilia",
+    "seconds": 231
+   },
+   {
+    "title": "Got To Move On",
+    "seconds": 228
+   },
+   {
+    "title": "Shisheido",
+    "seconds": 176
+   },
+   {
+    "title": "Before I Leave",
+    "seconds": 247
+   },
+   {
+    "title": "Happy Audio",
+    "seconds": 652
+   },
+   {
+    "title": "Badminton Girl",
+    "seconds": 246
+   },
+   {
+    "title": "Endless",
+    "seconds": 122
+   }
+  ],
+  "appleID": "1799285051",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/de/c3/21/dec3219a-0595-f974-0b15-48e9be304420/880918269771.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 30049,
+  "artist": "Christian Fennesz & Ryuichi Sakamoto",
+  "title": "Cendre",
+  "year": 2007,
+  "genre": "Ambient",
+  "note": "Guitar haze and piano.",
+  "tracks": [
+   {
+    "title": "Oto",
+    "seconds": 230
+   },
+   {
+    "title": "Aware",
+    "seconds": 286
+   },
+   {
+    "title": "Haru",
+    "seconds": 280
+   },
+   {
+    "title": "Trace",
+    "seconds": 347
+   },
+   {
+    "title": "Kuni",
+    "seconds": 144
+   },
+   {
+    "title": "Mono",
+    "seconds": 254
+   },
+   {
+    "title": "Kokoro",
+    "seconds": 256
+   },
+   {
+    "title": "Cendre",
+    "seconds": 190
+   },
+   {
+    "title": "Amorph",
+    "seconds": 358
+   },
+   {
+    "title": "Glow",
+    "seconds": 433
+   },
+   {
+    "title": "Abyss",
+    "seconds": 339
+   }
+  ],
+  "appleID": "302370190",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/71/98/c8/7198c8bd-4b9a-b2ed-9c22-0d97df8102f0/5050580520776.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 30052,
+  "artist": "Julianna Barwick",
+  "title": "The Magic Place",
+  "year": 2011,
+  "genre": "Ambient",
+  "note": "Looped voices, holy and dreamy.",
+  "tracks": [
+   {
+    "title": "Envelop",
+    "seconds": 340
+   },
+   {
+    "title": "Keep Up the Good Work",
+    "seconds": 288
+   },
+   {
+    "title": "The Magic Place",
+    "seconds": 231
+   },
+   {
+    "title": "Cloak",
+    "seconds": 245
+   },
+   {
+    "title": "White Flag",
+    "seconds": 293
+   },
+   {
+    "title": "Vow",
+    "seconds": 279
+   },
+   {
+    "title": "Bob In Your Gait",
+    "seconds": 243
+   },
+   {
+    "title": "Prizewinning",
+    "seconds": 403
+   },
+   {
+    "title": "Flown",
+    "seconds": 304
+   }
+  ],
+  "appleID": "1410812654",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9d/9c/58/9d9c5841-9491-bea1-2ce1-d88772a4ec71/881626523162_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 30053,
+  "artist": "Hammock",
+  "title": "Kenotic",
+  "year": 2005,
+  "genre": "Ambient",
+  "note": "Post-rock ambient, slow and warm.",
+  "tracks": [
+   {
+    "title": "Before the Celebration",
+    "seconds": 123
+   },
+   {
+    "title": "The Air Between Us",
+    "seconds": 224
+   },
+   {
+    "title": "Through a Glass Darkly",
+    "seconds": 320
+   },
+   {
+    "title": "Blankets of Night",
+    "seconds": 480
+   },
+   {
+    "title": "Winter Light",
+    "seconds": 252
+   },
+   {
+    "title": "Miles to Go Before Sleep",
+    "seconds": 316
+   },
+   {
+    "title": "Wish",
+    "seconds": 321
+   },
+   {
+    "title": "Overcast / Sorrow",
+    "seconds": 239
+   },
+   {
+    "title": "Glacial",
+    "seconds": 106
+   },
+   {
+    "title": "Kenotic",
+    "seconds": 256
+   },
+   {
+    "title": "Stars in the Rearview Mirror",
+    "seconds": 424
+   },
+   {
+    "title": "You May Emerge From This More Dead Than Alive",
+    "seconds": 73
+   },
+   {
+    "title": "What Heaven Allows",
+    "seconds": 264
+   },
+   {
+    "title": "The Silence",
+    "seconds": 320
+   },
+   {
+    "title": "Dawn Begins to Creep",
+    "seconds": 252
+   },
+   {
+    "title": "Rising Tide",
+    "seconds": 243
+   }
+  ],
+  "appleID": "1577260044",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ef/b7/b4/efb7b409-1776-75e2-01d3-d33d8e35e6c6/24228.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 30057,
+  "artist": "Ólafur Arnalds",
+  "title": "...And They Have Escaped the Weight of Darkness",
+  "year": 2010,
+  "genre": "Ambient",
+  "note": "Piano and strings, soft and sad.",
+  "tracks": [
+   {
+    "title": "þÚ Ert Sólin",
+    "seconds": 205
+   },
+   {
+    "title": "þÚ Ert Jörðin",
+    "seconds": 274
+   },
+   {
+    "title": "Tunglið",
+    "seconds": 268
+   },
+   {
+    "title": "Loftið Verður Skyndilega Kalt",
+    "seconds": 348
+   },
+   {
+    "title": "Kjurrt",
+    "seconds": 285
+   },
+   {
+    "title": "Gleypa Okkur",
+    "seconds": 348
+   },
+   {
+    "title": "Hægt, Kemur Ljósið",
+    "seconds": 334
+   },
+   {
+    "title": "Undan Hulu",
+    "seconds": 309
+   },
+   {
+    "title": "þau Hafa Sloppið Undan þunga Myrkursins",
+    "seconds": 241
+   }
+  ],
+  "appleID": "1451167141",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ef/c3/92/efc39218-a865-d50f-4cd0-1f0c9891117f/4050486016923_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 30059,
+  "artist": "Max Richter",
+  "title": "Sleep",
+  "year": 2015,
+  "genre": "Ambient",
+  "note": "Eight hours of music to sleep to.",
+  "tracks": [
+   {
+    "title": "Dream 1 (before the wind blows it all away)",
+    "seconds": 1111
+   },
+   {
+    "title": "Cumulonimbus",
+    "seconds": 609
+   },
+   {
+    "title": "Dream 2 (entropy)",
+    "seconds": 602
+   },
+   {
+    "title": "Path 3 (7676)",
+    "seconds": 660
+   },
+   {
+    "title": "whose name is written on water",
+    "seconds": 675
+   },
+   {
+    "title": "Patterns (cypher)",
+    "seconds": 167
+   },
+   {
+    "title": "Solo",
+    "seconds": 413
+   },
+   {
+    "title": "Aria 1",
+    "seconds": 666
+   },
+   {
+    "title": "Return 2 (song)",
+    "seconds": 1006
+   },
+   {
+    "title": "nor earth, nor boundless sea",
+    "seconds": 1157
+   },
+   {
+    "title": "Dream 11 (whisper music)",
+    "seconds": 1134
+   },
+   {
+    "title": "moth-like stars",
+    "seconds": 1733
+   },
+   {
+    "title": "Path 17 (before the ending of daylight)",
+    "seconds": 1612
+   },
+   {
+    "title": "Space 26 (epicardium)",
+    "seconds": 416
+   },
+   {
+    "title": "Patterns (lux)",
+    "seconds": 1003
+   },
+   {
+    "title": "Constellation 1",
+    "seconds": 416
+   },
+   {
+    "title": "Constellation 2",
+    "seconds": 920
+   },
+   {
+    "title": "Space 2 (slow waves)",
+    "seconds": 462
+   },
+   {
+    "title": "Chorale / glow",
+    "seconds": 1529
+   },
+   {
+    "title": "Dream 19 (pulse)",
+    "seconds": 1133
+   },
+   {
+    "title": "Cassiopeia",
+    "seconds": 1176
+   },
+   {
+    "title": "Non-eternal",
+    "seconds": 1430
+   },
+   {
+    "title": "Song / echo",
+    "seconds": 299
+   },
+   {
+    "title": "Aria 2",
+    "seconds": 662
+   },
+   {
+    "title": "never fade into nothingness",
+    "seconds": 581
+   },
+   {
+    "title": "Return 16 (time capsule)",
+    "seconds": 1465
+   },
+   {
+    "title": "if you came this way",
+    "seconds": 869
+   },
+   {
+    "title": "Space 17 (chains)",
+    "seconds": 1079
+   },
+   {
+    "title": "Sublunar",
+    "seconds": 1522
+   },
+   {
+    "title": "Dream 17 (Alpha)",
+    "seconds": 1727
+   },
+   {
+    "title": "Dream 0 (till break of day)",
+    "seconds": 2027
+   }
+  ],
+  "appleID": "1440791983",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d6/1f/4a/d61f4a9a-1b9f-b0ff-b857-23d8ddf9a592/15UMGIM26134.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 30064,
+  "artist": "Mary Lattimore",
+  "title": "Hundreds of Days",
+  "year": 2018,
+  "genre": "Ambient",
+  "note": "Harp and loops, warm and calm.",
+  "tracks": [
+   {
+    "title": "It Feels Like Floating",
+    "seconds": 691
+   },
+   {
+    "title": "Never Saw Him Again",
+    "seconds": 450
+   },
+   {
+    "title": "Hello from the Edge of the Earth",
+    "seconds": 214
+   },
+   {
+    "title": "Baltic Birch",
+    "seconds": 572
+   },
+   {
+    "title": "Their Faces Streaked with Light and Filled with Pity",
+    "seconds": 164
+   },
+   {
+    "title": "On the Day You Saw the Dead Whale",
+    "seconds": 567
+   },
+   {
+    "title": "Wind Carries Seed (Bonus Track)",
+    "seconds": 223
+   }
+  ],
+  "appleID": "1353490901",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f7/f6/13/f7f61347-c77c-953b-dad7-150b28ea6edd/804297831701.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 30069,
+  "artist": "Bvdub",
+  "title": "The Art of Dying Alone",
+  "year": 2010,
+  "genre": "Ambient",
+  "note": "Long, sad ambient.",
+  "tracks": [
+   {
+    "title": "Descent to the End",
+    "seconds": 489
+   },
+   {
+    "title": "Nothing from No One",
+    "seconds": 528
+   },
+   {
+    "title": "To Finally Forget It All",
+    "seconds": 1280
+   },
+   {
+    "title": "No More Reasons Not to Fall",
+    "seconds": 680
+   },
+   {
+    "title": "No One Will Ever Find You Here",
+    "seconds": 559
+   },
+   {
+    "title": "The Art of Dying Alone",
+    "seconds": 1153
+   }
+  ],
+  "appleID": "1472395867",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/34/79/d0/3479d01f-c746-4695-e895-bff418645c40/artwork.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 30070,
+  "artist": "Steve Hauschildt",
+  "title": "Strands",
+  "year": 2016,
+  "genre": "Ambient",
+  "note": "Bright synth arpeggios.",
+  "tracks": [
+   {
+    "title": "Horizon of Appearances",
+    "seconds": 391
+   },
+   {
+    "title": "Same River Twice",
+    "seconds": 360
+   },
+   {
+    "title": "A False Seeming",
+    "seconds": 199
+   },
+   {
+    "title": "Ketracel",
+    "seconds": 275
+   },
+   {
+    "title": "Time We Have",
+    "seconds": 350
+   },
+   {
+    "title": "Strands",
+    "seconds": 318
+   },
+   {
+    "title": "Transience of Earthly Joys",
+    "seconds": 403
+   },
+   {
+    "title": "Die in Fascination",
+    "seconds": 262
+   }
+  ],
+  "appleID": "1149164956",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/14/f3/f7/14f3f73a-bce4-be8d-223b-af90903ed3fd/191018034887.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 30071,
+  "artist": "Emeralds",
+  "title": "Does It Look Like I'm Here?",
+  "year": 2010,
+  "genre": "Ambient",
+  "note": "Cosmic synth and guitar.",
+  "tracks": [
+   {
+    "title": "Candy Shoppe",
+    "seconds": 284
+   },
+   {
+    "title": "The Cycle of Abuse",
+    "seconds": 297
+   },
+   {
+    "title": "Double Helix",
+    "seconds": 181
+   },
+   {
+    "title": "Science Center",
+    "seconds": 278
+   },
+   {
+    "title": "Genetic",
+    "seconds": 726
+   },
+   {
+    "title": "Goes By",
+    "seconds": 250
+   },
+   {
+    "title": "Does It Look Like I'm Here?",
+    "seconds": 448
+   },
+   {
+    "title": "Summerdata",
+    "seconds": 287
+   },
+   {
+    "title": "Shade",
+    "seconds": 265
+   },
+   {
+    "title": "It Doesn't Arrive",
+    "seconds": 213
+   },
+   {
+    "title": "Now You See Me",
+    "seconds": 218
+   },
+   {
+    "title": "Access Granted",
+    "seconds": 244
+   }
+  ],
+  "appleID": "1588271926",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f1/4c/e7/f14ce762-fa92-de48-1ee2-b33924c01c28/27096.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 30072,
+  "artist": "Oneohtrix Point Never",
+  "title": "Rifts",
+  "year": 2009,
+  "genre": "Ambient",
+  "note": "Looped, dreamy synths.",
+  "tracks": [
+   {
+    "title": "Woe Is the Transgression I",
+    "seconds": 524
+   },
+   {
+    "title": "Behind the Bank",
+    "seconds": 142
+   },
+   {
+    "title": "Eyeballs",
+    "seconds": 179
+   },
+   {
+    "title": "Betrayed in the Octagon",
+    "seconds": 212
+   },
+   {
+    "title": "Woe Is the Transgression II",
+    "seconds": 654
+   },
+   {
+    "title": "Parallel Minds",
+    "seconds": 201
+   },
+   {
+    "title": "Laser to Laser",
+    "seconds": 200
+   },
+   {
+    "title": "Ships Without Meaning",
+    "seconds": 577
+   },
+   {
+    "title": "Terminator Lake",
+    "seconds": 341
+   },
+   {
+    "title": "Transmat Memories",
+    "seconds": 333
+   },
+   {
+    "title": "A Pact Between Strangers",
+    "seconds": 258
+   },
+   {
+    "title": "When I Get Back from New York",
+    "seconds": 1006
+   },
+   {
+    "title": "Computer Vision",
+    "seconds": 143
+   },
+   {
+    "title": "Format & Journey North",
+    "seconds": 586
+   },
+   {
+    "title": "Zones Without People",
+    "seconds": 240
+   },
+   {
+    "title": "Learning to Control Myself",
+    "seconds": 336
+   },
+   {
+    "title": "Disconnecting Entirely",
+    "seconds": 93
+   },
+   {
+    "title": "Emil Cioran",
+    "seconds": 214
+   },
+   {
+    "title": "Hyperdawn",
+    "seconds": 273
+   },
+   {
+    "title": "Lovergirls Precinct",
+    "seconds": 96
+   },
+   {
+    "title": "I Know It's Taking Pictures from Another Plane (Inside Your Sun)",
+    "seconds": 151
+   },
+   {
+    "title": "Blue Drive",
+    "seconds": 596
+   },
+   {
+    "title": "The Trouble with Being Born",
+    "seconds": 270
+   },
+   {
+    "title": "Sand Partina",
+    "seconds": 422
+   },
+   {
+    "title": "Months",
+    "seconds": 185
+   },
+   {
+    "title": "Physical Memory",
+    "seconds": 653
+   },
+   {
+    "title": "Grief and Repetition",
+    "seconds": 159
+   },
+   {
+    "title": "Russian Mind",
+    "seconds": 303
+   },
+   {
+    "title": "Time Decanted",
+    "seconds": 190
+   },
+   {
+    "title": "Immanence",
+    "seconds": 437
+   },
+   {
+    "title": "Melancholy Descriptions of Simple 3d Environments",
+    "seconds": 653
+   },
+   {
+    "title": "Memory Vague",
+    "seconds": 287
+   },
+   {
+    "title": "Kgb Nights",
+    "seconds": 368
+   }
+  ],
+  "appleID": "1714489961",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6a/5a/4e/6a5a4ef4-d1d4-5799-63a1-0815817a361a/184923202069.png/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 30076,
+  "artist": "Jon Hassell & Farafina",
+  "title": "Flash of the Spirit",
+  "year": 1988,
+  "genre": "Ambient",
+  "note": "Trumpet and West African drums.",
+  "tracks": [
+   {
+    "title": "Flash of the Spirit (Laughter)",
+    "seconds": 345
+   },
+   {
+    "title": "Night Moves (Fear)",
+    "seconds": 145
+   },
+   {
+    "title": "Air Afrique (Wind)",
+    "seconds": 240
+   },
+   {
+    "title": "Out Pours (Kongo) Blue (Prayer)",
+    "seconds": 434
+   },
+   {
+    "title": "Kaboo (Play)",
+    "seconds": 175
+   },
+   {
+    "title": "(Like) Warriors Everywhere (Courage)",
+    "seconds": 283
+   },
+   {
+    "title": "Dreamworld (Dance)",
+    "seconds": 294
+   },
+   {
+    "title": "Tales of the Near Future (Clairvoyance)",
+    "seconds": 259
+   },
+   {
+    "title": "A Vampire Dances (Symmetry)",
+    "seconds": 241
+   },
+   {
+    "title": "Masque (Strength)",
+    "seconds": 704
+   }
+  ],
+  "appleID": "274067007",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b8/e0/d5/b8e0d5d8-7beb-6da4-4ccb-a7cdfd43989b/4011687300921.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 30077,
+  "artist": "Harold Budd",
+  "title": "Abandoned Cities",
+  "year": 1984,
+  "genre": "Ambient",
+  "note": "Long, slow drone pieces.",
+  "tracks": [
+   {
+    "title": "Dark Star",
+    "seconds": 1201
+   },
+   {
+    "title": "Abandoned Cities",
+    "seconds": 1391
+   }
+  ],
+  "appleID": "761117861",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/f3/a6/c0f3a6d8-64d2-12d7-dcb7-63cbc7ff73da/0801061304003.png/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 30078,
+  "artist": "Daniel Lanois",
+  "title": "Acadie",
+  "year": 1989,
+  "genre": "Ambient",
+  "note": "Lanois' own warm songs.",
+  "tracks": [
+   {
+    "title": "Still Water (Acadie Goldtop Edition)",
+    "seconds": 269
+   },
+   {
+    "title": "The Maker (Acadie Goldtop Edition)",
+    "seconds": 254
+   },
+   {
+    "title": "O Marie (Acadie Goldtop Edition)",
+    "seconds": 193
+   },
+   {
+    "title": "Jolie Louise (Acadie Goldtop Edition)",
+    "seconds": 162
+   },
+   {
+    "title": "Fisherman's Daughter (Acadie Goldtop Edition)",
+    "seconds": 167
+   },
+   {
+    "title": "White Mustang II (Acadie Goldtop Edition)",
+    "seconds": 175
+   },
+   {
+    "title": "Under A Stormy Sky (Acadie Goldtop Edition)",
+    "seconds": 141
+   },
+   {
+    "title": "Where The Hawkwind Kills (Acadie Goldtop Edition)",
+    "seconds": 232
+   },
+   {
+    "title": "Silium's Hill (Acadie Goldtop Edition)",
+    "seconds": 181
+   },
+   {
+    "title": "Ice (Acadie Goldtop Edition)",
+    "seconds": 266
+   },
+   {
+    "title": "St. Ann's Gold (Acadie Goldtop Edition)",
+    "seconds": 211
+   },
+   {
+    "title": "Amazing Grace (Acadie Goldtop Edition)",
+    "seconds": 228
+   },
+   {
+    "title": "The Maker (early bass and lyrics) [Acadie Goldtop Edition]",
+    "seconds": 278
+   },
+   {
+    "title": "The Maker (Calypso demo) [Acadie Goldtop Edition]",
+    "seconds": 263
+   },
+   {
+    "title": "Still Water (from Eno's house) [Acadie Goldtop Edition]",
+    "seconds": 273
+   },
+   {
+    "title": "Jolie Louise (before Dublin) [Acadie Goldtop Edition]",
+    "seconds": 158
+   },
+   {
+    "title": "Early Dourado Sketch (Acadie Goldtop Edition)",
+    "seconds": 172
+   },
+   {
+    "title": "The Source Of Fisherman's Daughter (Acadie Goldtop Edition)",
+    "seconds": 269
+   }
+  ],
+  "appleID": "1469546281",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/77/10/61/77106149-b5e6-23cd-d065-7e12bb33bf32/00044003999800.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 30079,
+  "artist": "Brian Eno & David Byrne",
+  "title": "My Life in the Bush of Ghosts",
+  "year": 1981,
+  "genre": "Ambient",
+  "note": "Found voices and funk. Strange and new.",
+  "tracks": [
+   {
+    "title": "America Is Waiting",
+    "seconds": 218
+   },
+   {
+    "title": "Mea Culpa",
+    "seconds": 298
+   },
+   {
+    "title": "Regiment",
+    "seconds": 251
+   },
+   {
+    "title": "Help Me Somebody",
+    "seconds": 259
+   },
+   {
+    "title": "The Jezebel Spirit",
+    "seconds": 294
+   },
+   {
+    "title": "Very, Very Hungry",
+    "seconds": 200
+   },
+   {
+    "title": "Moonlight In Glory",
+    "seconds": 269
+   },
+   {
+    "title": "The Carrier",
+    "seconds": 260
+   },
+   {
+    "title": "A Secret Life",
+    "seconds": 151
+   },
+   {
+    "title": "Come With Us",
+    "seconds": 163
+   },
+   {
+    "title": "Mountain of Needles",
+    "seconds": 155
+   },
+   {
+    "title": "Pitch to Voltage",
+    "seconds": 159
+   },
+   {
+    "title": "Two Against Three",
+    "seconds": 115
+   },
+   {
+    "title": "Vocal Outtakes",
+    "seconds": 36
+   },
+   {
+    "title": "New Feet",
+    "seconds": 146
+   },
+   {
+    "title": "Defiant",
+    "seconds": 222
+   },
+   {
+    "title": "Number 8 Mix",
+    "seconds": 210
+   },
+   {
+    "title": "Solo Guitar With Tin Foil",
+    "seconds": 176
+   }
+  ],
+  "appleID": "140755569",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/f1/80/da/mzi.qkzmnzdc.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 30081,
+  "artist": "Robert Fripp & Brian Eno",
+  "title": "(No Pussyfooting)",
+  "year": 1973,
+  "genre": "Ambient",
+  "note": "Guitar loops and tape. Hypnotic.",
+  "tracks": [
+   {
+    "title": "The Heavenly Music Corporation I",
+    "seconds": 378
+   },
+   {
+    "title": "The Heavenly Music Corporation II",
+    "seconds": 188
+   },
+   {
+    "title": "The Heavenly Music Corporation III",
+    "seconds": 142
+   },
+   {
+    "title": "The Heavenly Music Corporation IV",
+    "seconds": 294
+   },
+   {
+    "title": "The Heavenly Music Corporation V",
+    "seconds": 255
+   },
+   {
+    "title": "Swastika Girls I",
+    "seconds": 453
+   },
+   {
+    "title": "Swastika Girls II",
+    "seconds": 687
+   }
+  ],
+  "appleID": "1478317868",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/c1/b2/df/c1b2df80-0f98-c338-c55c-691bb1101879/633367883629.png/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 30084,
+  "artist": "Labradford",
+  "title": "Mi Media Naranja",
+  "year": 1997,
+  "genre": "Ambient",
+  "note": "Slow, quiet post-rock.",
+  "tracks": [
+   {
+    "title": "S",
+    "seconds": 379
+   },
+   {
+    "title": "G",
+    "seconds": 240
+   },
+   {
+    "title": "WR",
+    "seconds": 350
+   },
+   {
+    "title": "C",
+    "seconds": 385
+   },
+   {
+    "title": "I",
+    "seconds": 299
+   },
+   {
+    "title": "V",
+    "seconds": 385
+   },
+   {
+    "title": "P",
+    "seconds": 557
+   }
+  ],
+  "appleID": "40884238",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/86/81/31/868131d3-3d79-3c20-5a4d-39d04fa31fc1/dj.wzqdhcta.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 30085,
+  "artist": "Bohren & der Club of Gore",
+  "title": "Sunset Mission",
+  "year": 2000,
+  "genre": "Ambient",
+  "note": "Slow, dark jazz.",
+  "tracks": [
+   {
+    "title": "Prowler",
+    "seconds": 304
+   },
+   {
+    "title": "On Demon Wings",
+    "seconds": 422
+   },
+   {
+    "title": "Midnight Walker",
+    "seconds": 438
+   },
+   {
+    "title": "Street Tattoo",
+    "seconds": 591
+   },
+   {
+    "title": "Painless Steel",
+    "seconds": 347
+   },
+   {
+    "title": "Darkstalker",
+    "seconds": 343
+   },
+   {
+    "title": "Nightwolf",
+    "seconds": 992
+   },
+   {
+    "title": "Black City Skyline",
+    "seconds": 351
+   },
+   {
+    "title": "Dead End Angels",
+    "seconds": 627
+   }
+  ],
+  "appleID": "1161075107",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/08/08/0a08084a-baf5-85c7-1919-1911e04f0387/5414939949548_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 30086,
+  "artist": "Mark Hollis",
+  "title": "Mark Hollis",
+  "year": 1998,
+  "genre": "Ambient",
+  "note": "Talk Talk's singer alone. Quiet and fragile.",
+  "tracks": [
+   {
+    "title": "The Colour of Spring",
+    "seconds": 233
+   },
+   {
+    "title": "The Watershed",
+    "seconds": 345
+   },
+   {
+    "title": "Inside Looking Out",
+    "seconds": 381
+   },
+   {
+    "title": "The Gift",
+    "seconds": 263
+   },
+   {
+    "title": "A Life (1895-1915)",
+    "seconds": 490
+   },
+   {
+    "title": "Westward Bound",
+    "seconds": 258
+   },
+   {
+    "title": "The Daily Planet",
+    "seconds": 440
+   },
+   {
+    "title": "A New Jerusalem",
+    "seconds": 410
+   }
+  ],
+  "appleID": "1444101871",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3f/1c/4a/3f1c4a12-e043-f745-1652-9c160d59db13/00731453768826.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 30087,
+  "artist": "Jan Jelinek",
+  "title": "Loop-Finding-Jazz-Records",
+  "year": 2001,
+  "genre": "Ambient",
+  "note": "Jazz samples looped into a soft haze.",
+  "tracks": [
+   {
+    "title": "Moiré (Piano & Organ)",
+    "seconds": 414
+   },
+   {
+    "title": "Rock In the Video Age",
+    "seconds": 484
+   },
+   {
+    "title": "They, Them",
+    "seconds": 441
+   },
+   {
+    "title": "Them, Their",
+    "seconds": 306
+   },
+   {
+    "title": "Tendency",
+    "seconds": 441
+   },
+   {
+    "title": "Moiré (Strings)",
+    "seconds": 386
+   },
+   {
+    "title": "Do Dekor",
+    "seconds": 335
+   },
+   {
+    "title": "Drift",
+    "seconds": 309
+   }
+  ],
+  "appleID": "431640579",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ba/cb/21/bacb21c4-be44-6d2c-40c1-805930bf8bd1/mzi.pznxpiae.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 30089,
+  "artist": "Yo La Tengo",
+  "title": "There's a Riot Going On",
+  "year": 2018,
+  "genre": "Ambient",
+  "note": "Soft, dreamy songs.",
+  "tracks": [
+   {
+    "title": "You Are Here",
+    "seconds": 344
+   },
+   {
+    "title": "Shades of Blue",
+    "seconds": 171
+   },
+   {
+    "title": "She May, She Might",
+    "seconds": 323
+   },
+   {
+    "title": "For You Too",
+    "seconds": 254
+   },
+   {
+    "title": "Ashes",
+    "seconds": 213
+   },
+   {
+    "title": "Polynesia #1",
+    "seconds": 146
+   },
+   {
+    "title": "Dream Dream Away",
+    "seconds": 350
+   },
+   {
+    "title": "Shortwave",
+    "seconds": 344
+   },
+   {
+    "title": "Above the Sound",
+    "seconds": 341
+   },
+   {
+    "title": "Let's Do It Wrong",
+    "seconds": 214
+   },
+   {
+    "title": "What Chance Have I Got",
+    "seconds": 186
+   },
+   {
+    "title": "Esportes Casual",
+    "seconds": 86
+   },
+   {
+    "title": "Forever",
+    "seconds": 260
+   },
+   {
+    "title": "Out of the Pool",
+    "seconds": 166
+   },
+   {
+    "title": "Here You Are",
+    "seconds": 416
+   }
+  ],
+  "appleID": "1586492836",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/51/03/a1/5103a11e-c9c2-1276-7c96-7850d09bb817/744861116653.png/{w}x{h}bb.jpg",
+  "tier": "d"
  }
 ]
