@@ -129,6 +129,10 @@ def add_pool(catalog):
             waiting += 1
             held.append(dict(id=r['id'], artist=r['artist'], title=r['title'], genre=r['genre'], appleID=r.get('appleID'),
                              reason=why.get(r['id'], 'Apple returned no songs (or was not asked yet)')))
+    # Records taken out of the shop by hand (their songs are another album's, say). They stay in catalog.json, marked
+    # "held", so a shelf or Set aside that has one keeps it; the app leaves them out of the crates. Delete the mark to bring one back.
+    held += [dict(id=r['id'], artist=r['artist'], title=r['title'], genre=r['genre'], appleID=r.get('appleID'), reason=r['held'])
+             for r in catalog if r.get('held')]
     save('heldback.json', held)
     return waiting
 

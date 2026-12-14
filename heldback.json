@@ -126,5 +126,77 @@
   "genre": "Latin & salsa",
   "appleID": "1464269389",
   "reason": "Apple has: Ruben Blades & Willie Colón - Metiendo Mano"
+ },
+ {
+  "id": 1151,
+  "artist": "Prism",
+  "title": "Prism",
+  "genre": "Fusion",
+  "appleID": "1631587044",
+  "reason": "Apple has the Canadian rock band Prism, not the Japanese fusion band"
+ },
+ {
+  "id": 1493,
+  "artist": "Toquinho & Vinicius",
+  "title": "Toquinho & Vinicius",
+  "genre": "Bossa nova",
+  "appleID": "1444079932",
+  "reason": "Apple has no right version of this album: the songs under its ID are another record's"
+ },
+ {
+  "id": 5049,
+  "artist": "John Fahey",
+  "title": "The New Possibility",
+  "genre": "Folk",
+  "appleID": "1444149515",
+  "reason": "Apple has no right version of this album: the songs under its ID are another record's"
+ },
+ {
+  "id": 1084,
+  "artist": "Junko Ohashi",
+  "title": "Magical",
+  "genre": "City pop",
+  "appleID": "1779831238",
+  "reason": "Apple has no right version of this album: the songs under its ID are another record's"
+ },
+ {
+  "id": 13108,
+  "artist": "Tim Maia",
+  "title": "Tim Maia",
+  "genre": "Brazilian",
+  "appleID": "477009460",
+  "reason": "Apple has a 2002 compilation called Tim Maia, not the 1970 album"
+ },
+ {
+  "id": 16030,
+  "artist": "Moby Grape",
+  "title": "Moby Grape",
+  "genre": "Psych & krautrock",
+  "appleID": "266203734",
+  "reason": "Apple only has 6 of the album's songs"
+ },
+ {
+  "id": 15540,
+  "artist": "John Barry",
+  "title": "The Ipcress File",
+  "genre": "Soundtracks & library",
+  "appleID": "6801494156",
+  "reason": "Apple has no right version of this album: the songs under its ID are another record's"
+ },
+ {
+  "id": 13586,
+  "artist": "Jards Macalé",
+  "title": "Jards Macalé",
+  "genre": "Brazilian",
+  "appleID": "487443324",
+  "reason": "Apple has no right version of this album: the songs under its ID are another record's"
+ },
+ {
+  "id": 21056,
+  "artist": "Shiro Sagisu",
+  "title": "Shiro's Songbook",
+  "genre": "City pop",
+  "appleID": "1658251077",
+  "reason": "Apple has no right version of this album: the songs under its ID are another record's"
  }
 ]
