@@ -1,8 +1,9 @@
 """Finds each record's English Wikipedia article, for the record page's "Read on Wikipedia", from open data only.
 A link is kept only when the album is the same one: same artist, same title (not a sequel or a "Vol. 2"), and a year
-within one of ours. First by the Apple Music album ID on Wikidata, then by the album on MusicBrainz and its Wikidata link.
+within one of ours. First by the Apple Music album ID on Wikidata, then by the album on MusicBrainz and its Wikidata link,
+then by Wikidata's own albums of that title (an album, by that artist, from that year).
 Never a title search on Wikipedia itself. wiki.json remembers what's been found and when each record was last looked up.
-Run: python3 wiki.py [how many to look up on MusicBrainz]"""
+Run: python3 wiki.py [how many to look up] [minutes at most, 40 if not given]"""
 import datetime, json, re, sys, time, unicodedata, urllib.parse
 from match import in_order, load, save
 from spotify import ask, lucene, MB
@@ -87,21 +88,58 @@ def by_musicbrainz(r):
     return True, None
 
 
+ALBUMS = {'Q482994', 'Q208569', 'Q209939', 'Q222910', 'Q169930', 'Q4176708', 'Q24672043', 'Q1242743', 'Q59191021'}
+
+
+def by_wikidata(r):
+    """(asked, article): a Wikidata item that is an album, with exactly our title, by our artist, from within a year of ours."""
+    d = ask('https://www.wikidata.org/w/api.php?' + urllib.parse.urlencode(dict(action='wbsearchentities', search=r['title'],
+            language='en', type='item', limit=12, format='json')))
+    time.sleep(0.5)
+    if d is None: return False, None
+    ids = [x['id'] for x in d.get('search', []) if same_title(x.get('label'), r['title'])
+           or any(same_title(a, r['title']) for a in x.get('aliases', []))]
+    if not ids: return True, None
+    e = ask('https://www.wikidata.org/w/api.php?' + urllib.parse.urlencode(dict(action='wbgetentities', ids='|'.join(ids[:10]),
+            props='claims|sitelinks/urls', sitefilter='enwiki', format='json')))
+    time.sleep(0.5)
+    if e is None: return False, None
+    hits = []
+    for q, x in e.get('entities', {}).items():
+        c = x.get('claims', {})
+        def values(p): return [v.get('mainsnak', {}).get('datavalue', {}).get('value') for v in c.get(p, [])]
+        kinds = {v.get('id') for v in values('P31') if isinstance(v, dict)}
+        years = [int(v['time'][1:5]) for v in values('P577') if isinstance(v, dict) and v.get('time', '')[1:5].isdigit()]
+        url = (x.get('sitelinks', {}).get('enwiki') or {}).get('url')
+        if not url or not kinds & ALBUMS or not any(close_year(y, r['year']) for y in years): continue
+        people = [v.get('id') for v in values('P175') if isinstance(v, dict)]
+        if not people: continue
+        n = ask('https://www.wikidata.org/w/api.php?' + urllib.parse.urlencode(dict(action='wbgetentities', ids='|'.join(people[:5]),
+                props='labels|aliases', languages='en', format='json')))
+        time.sleep(0.5)
+        if n is None: return False, None
+        names = [l['value'] for p in n.get('entities', {}).values() for l in [p.get('labels', {}).get('en', {})] + p.get('aliases', {}).get('en', []) if l]
+        if any(same_artist(name, r['artist']) for name in names): hits.append(url)
+    return True, (hits[0] if len(set(hits)) == 1 else None)
+
+
 def main():
     limit = int(sys.argv[1]) if len(sys.argv) > 1 else 150
     catalog, seen, today = load('catalog.json', []), load('wiki.json', {}), datetime.date.today()
     for i, a in by_apple(catalog).items():
         seen.setdefault(str(i), {}).update(url=a, by='wikidata')
-    asked, busy, stop = 0, 0, time.time() + 40 * 60
+    asked, busy, stop = 0, 0, time.time() + (int(sys.argv[2]) if len(sys.argv) > 2 else 40) * 60
     for r in in_order(catalog):
         e = seen.setdefault(str(r['id']), {})
         if e.get('url') or asked >= limit or busy >= 5 or time.time() > stop: continue
         if e.get('on') and (today - datetime.date.fromisoformat(e['on'])).days < AGAIN: continue
         ok, a = by_musicbrainz(r)
+        how = 'musicbrainz'
+        if ok and not a: (ok, a), how = by_wikidata(r), 'wikidata search'
         asked += 1
         busy = 0 if ok else busy + 1
         if ok: e['on'] = str(today)
-        if a: e.update(url=a, by='musicbrainz')
+        if a: e.update(url=a, by=how)
         if asked % 25 == 0:
             save('wiki.json', seen)
             print(asked, sum(bool(x.get('url')) for x in seen.values()), flush=True)
