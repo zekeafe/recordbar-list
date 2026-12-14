@@ -9748,10 +9748,10 @@
  {
   "id": 1055,
   "artist": "Robert Glasper",
-  "title": "Black Radio",
+  "title": "Black Radio 2",
   "year": 2013,
   "genre": "Jazz",
-  "note": "Robert Glasper's jazz meets R&B, with Erykah Badu and others. It won a Grammy.",
+  "note": "The follow-up to his Grammy-winning Black Radio, with Common, Jill Scott and Norah Jones among the voices. Jazz players, R&B songs.",
   "tracks": [
    {
     "title": "Baby Tonight (Black Radio 2 Theme / Mic Check 2)",
@@ -9804,8 +9804,7 @@
   ],
   "appleID": "1443262305",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/91/2f/9f/912f9f1d-6012-fd2b-1f49-e0fe4b6447c1/00602537433872.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d",
-  "spotifyID": "0rLSX7OMtwRHDjjCWL6tHC"
+  "tier": "d"
  },
  {
   "id": 1056,
@@ -27505,7 +27504,7 @@
  {
   "id": 1401,
   "artist": "Raekwon",
-  "title": "Only Built 4 Cuban Linx...",
+  "title": "Only Built 4 Cuban Linx... Pt. II",
   "year": 2009,
   "genre": "Hip hop",
   "note": "Raekwon's sequel to the Wu-Tang classic. Gritty and cinematic.",
@@ -27605,8 +27604,7 @@
   ],
   "appleID": "716706036",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/8e/fb/f2/8efbf20d-84d2-5b34-f617-6a026e1bacee/05099996879351.jpg/{w}x{h}bb.jpg",
-  "tier": "c",
-  "spotifyID": "7btiyhWzUfzxN3ijSiBpC8"
+  "tier": "c"
  },
  {
   "id": 1405,
@@ -28742,7 +28740,7 @@
  {
   "id": 1426,
   "artist": "Run the Jewels",
-  "title": "Run the Jewels 2",
+  "title": "Run the Jewels",
   "year": 2013,
   "genre": "Hip hop",
   "note": "Killer Mike and El-P at their loudest. Furious and fun.",
@@ -28790,8 +28788,7 @@
   ],
   "appleID": "1863305829",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7b/44/c2/7b44c2aa-12c4-4617-9fec-8942664e640f/198704918407_Cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d",
-  "spotifyID": "0KQ4z3catw8gNkJ705JEpP"
+  "tier": "d"
  },
  {
   "id": 1427,
@@ -29165,10 +29162,10 @@
  {
   "id": 1433,
   "artist": "Lupe Fiasco",
-  "title": "Food & Liquor",
+  "title": "Food & Liquor II: The Great American Rap Album, Pt. 1",
   "year": 2012,
   "genre": "Hip hop",
-  "note": "Lupe Fiasco's clever, conscious rap, with \"Kick, Push\".",
+  "note": "The sequel to Lupe Fiasco's debut: sharp, political rap, with the hit Battle Scars.",
   "tracks": [
    {
     "title": "Ayesha Says (Intro)",
@@ -29237,8 +29234,7 @@
   ],
   "appleID": "562153321",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/10/88/1b108812-f306-60f2-78c8-0ede3a3853fc/075679960597.jpg/{w}x{h}bb.jpg",
-  "tier": "d",
-  "spotifyID": "0TDJRkEr2SrhWTetdkEzED"
+  "tier": "d"
  },
  {
   "id": 1434,
@@ -42864,101 +42860,57 @@
   "id": 1671,
   "artist": "Happy End",
   "title": "Happy End",
-  "year": 2007,
+  "year": 1970,
   "genre": "Rock",
   "note": "Happy End's gentle Japanese rock. Hosono's early band.",
   "tracks": [
    {
-    "title": "Prologue",
-    "seconds": 85
+    "title": "Haru Yo Koi",
+    "seconds": 261
    },
    {
-    "title": "Bilbao Song",
-    "seconds": 306
+    "title": "Kakurenbo",
+    "seconds": 275
    },
    {
-    "title": "Lieutenants of the Lord",
-    "seconds": 152
+    "title": "Shin Shin Shin",
+    "seconds": 190
    },
    {
-    "title": "March Ahead",
-    "seconds": 61
+    "title": "Tobenai Sora",
+    "seconds": 168
    },
    {
-    "title": "Time In a Shot Glass",
-    "seconds": 20
+    "title": "Teki Tanatosu wo Souki Seyo!",
+    "seconds": 193
    },
    {
-    "title": "The Sailor's Tango",
-    "seconds": 442
+    "title": "Ayakashi no Doubutsuen",
+    "seconds": 180
    },
    {
-    "title": "Entr'Acte",
-    "seconds": 13
+    "title": "12 gatsu no Amenohi",
+    "seconds": 209
    },
    {
-    "title": "The Sailor's Tango (Reprise)",
-    "seconds": 68
+    "title": "Iraira",
+    "seconds": 156
    },
    {
-    "title": "Brother Give Yourself a Shove",
-    "seconds": 35
+    "title": "Asa",
+    "seconds": 163
    },
    {
-    "title": "Song of the Big Shot",
-    "seconds": 84
+    "title": "Happy End",
+    "seconds": 217
    },
    {
-    "title": "Don't Be Afraid",
-    "seconds": 88
-   },
-   {
-    "title": "In Our Childhood's Bright Endeavor",
-    "seconds": 48
-   },
-   {
-    "title": "The Liquor Dealor's Dream",
-    "seconds": 267
-   },
-   {
-    "title": "Mandalay Song",
-    "seconds": 160
-   },
-   {
-    "title": "Goddamn It",
-    "seconds": 21
-   },
-   {
-    "title": "Surabaya Johnny",
-    "seconds": 327
-   },
-   {
-    "title": "The Heist",
-    "seconds": 70
-   },
-   {
-    "title": "Ballad of the Lily of Hell",
-    "seconds": 255
-   },
-   {
-    "title": "Song of the Big Shot (Reprise)",
-    "seconds": 95
-   },
-   {
-    "title": "In Our Childhood's Bright Endeavor (Reprise)",
-    "seconds": 77
-   },
-   {
-    "title": "Epilogue",
-    "seconds": 273
-   },
-   {
-    "title": "The Bilbao Song (Reprise)",
-    "seconds": 92
+    "title": "Zoku Happy Iie End",
+    "seconds": 144
    }
   ],
-  "appleID": "1338945695",
-  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/9c/7c/3d/9c7c3da8-f6d7-8a77-5c8a-e12d7bd53689/791558441833.jpg/{w}x{h}bb.jpg",
+  "appleID": "1675246944",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ef/7c/e8/ef7ce86d-101f-e521-2d19-26567fae19e7/4547366604276.jpg/{w}x{h}bb.jpg",
   "tier": "d"
  },
  {
@@ -47519,7 +47471,7 @@
  {
   "id": 1753,
   "artist": "Fumiya Tanaka",
-  "title": "Unknown Possibility",
+  "title": "Unknown Possibility Vol. 1",
   "year": 1998,
   "genre": "Electronic",
   "note": "A Japanese techno DJ's driving, tough sound.",
@@ -51576,7 +51528,7 @@
  {
   "id": 1824,
   "artist": "Emily A. Sprague",
-  "title": "Water Memory / Mount Vision",
+  "title": "Mount Vision",
   "year": 2018,
   "genre": "Ambient",
   "note": "Gentle modular synths, recorded in nature. Calm and playful at once.",
@@ -61136,7 +61088,7 @@
  {
   "id": 1985,
   "artist": "Parov Stelar",
-  "title": "Coco",
+  "title": "Coco, Pt. 2",
   "year": 2009,
   "genre": "Trip hop",
   "note": "Parov Stelar's electro-swing, bright and fun.",
@@ -160412,84 +160364,56 @@
   "note": "Tangerine Dream's tense synth score.",
   "tracks": [
    {
+    "title": "Main Title",
+    "seconds": 331
+   },
+   {
     "title": "Search",
-    "seconds": 257
+    "seconds": 175
    },
    {
     "title": "The Call",
-    "seconds": 292
+    "seconds": 120
    },
    {
     "title": "Creation",
-    "seconds": 483
+    "seconds": 301
    },
    {
     "title": "Vengeance",
-    "seconds": 365
+    "seconds": 335
    },
    {
     "title": "The Journey",
-    "seconds": 285
+    "seconds": 118
    },
    {
     "title": "Grind",
-    "seconds": 398
+    "seconds": 170
+   },
+   {
+    "title": "Rain Forest",
+    "seconds": 156
    },
    {
     "title": "Abyss",
-    "seconds": 469
+    "seconds": 431
    },
    {
-    "title": "Mountain Road",
-    "seconds": 344
+    "title": "The Mountain Road",
+    "seconds": 114
    },
    {
-    "title": "Impression of Sorcerer",
-    "seconds": 414
+    "title": "Impressions of Sorcerer",
+    "seconds": 174
    },
    {
-    "title": "Sorcerer Theme",
-    "seconds": 229
-   },
-   {
-    "title": "Approaching the Danger",
-    "seconds": 344
-   },
-   {
-    "title": "Servant of Misery",
-    "seconds": 288
-   },
-   {
-    "title": "Rain and Thunder",
-    "seconds": 464
-   },
-   {
-    "title": "In the Mist of the Night",
-    "seconds": 350
-   },
-   {
-    "title": "Nebulous Jungle Path",
-    "seconds": 440
-   },
-   {
-    "title": "Distance and Hope",
-    "seconds": 423
-   },
-   {
-    "title": "Jungle On Fire",
-    "seconds": 512
-   },
-   {
-    "title": "Crash at Dawn",
-    "seconds": 368
-   },
-   {
-    "title": "Fast Ride to Disaster",
-    "seconds": 409
+    "title": "Betrayal (Sorcerer Theme)",
+    "seconds": 224
    }
   ],
-  "appleID": "1517934639",
-  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/92/de/c4/92dec4d1-f04c-7875-9d0b-532d82803e6b/192641512698_Cover.jpg/{w}x{h}bb.jpg",
+  "appleID": "1444085103",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a9/cc/b6/a9ccb68d-f2e9-3193-a26b-22152dfe4087/00008811084226.rgb.jpg/{w}x{h}bb.jpg",
   "tier": "w"
  },
  {
@@ -162078,64 +162002,64 @@
   "note": "Gil's Tropicália debut, with Os Mutantes.",
   "tracks": [
    {
-    "title": "Cérebro Eletrônico",
-    "seconds": 212
+    "title": "Frevo Rasgado",
+    "seconds": 114
    },
    {
-    "title": "Volks Volkswagen Blues",
-    "seconds": 220
+    "title": "Coragem Pra Suportar",
+    "seconds": 175
    },
    {
-    "title": "Aquele Abraço",
-    "seconds": 324
+    "title": "Domingou",
+    "seconds": 175
    },
    {
-    "title": "17 Léguas e Meia",
-    "seconds": 254
+    "title": "Marginália II",
+    "seconds": 160
    },
    {
-    "title": "A Voz do Vivo",
-    "seconds": 226
+    "title": "Pega a Voga, Cabeludo",
+    "seconds": 284
    },
    {
-    "title": "Vitrines",
-    "seconds": 215
+    "title": "Ele Falava Nisso Todo Dia",
+    "seconds": 153
    },
    {
-    "title": "2001",
-    "seconds": 273
+    "title": "Procissão",
+    "seconds": 176
    },
    {
-    "title": "Futurível",
-    "seconds": 345
+    "title": "Luzia Luluza",
+    "seconds": 244
    },
    {
-    "title": "Objeto Semi-Identificado",
-    "seconds": 315
+    "title": "Pé da Roseira",
+    "seconds": 183
    },
    {
-    "title": "Omã Iaõ (Bonus Track)",
-    "seconds": 267
+    "title": "Domingo no Parque",
+    "seconds": 222
    },
    {
-    "title": "Aquele Abraço (Bonus Track)",
-    "seconds": 418
+    "title": "Barca Grande (Bonus Track)",
+    "seconds": 161
    },
    {
-    "title": "Com Medo, Com Pedro (Bonus Track)",
-    "seconds": 263
+    "title": "A Coisa Mais Linda Que Existe (Bonus Track)",
+    "seconds": 239
    },
    {
-    "title": "Cultura e Civilização (Bonus Track)",
-    "seconds": 982
+    "title": "Questão de Ordem (Bonus Track)",
+    "seconds": 332
    },
    {
-    "title": "Queremos Guerra (Bonus Track)",
-    "seconds": 199
+    "title": "A Luta Contra a Lata ou a Falência do Café (Bonus Track)",
+    "seconds": 170
    }
   ],
-  "appleID": "1576817998",
-  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/36/50/bb3650ff-29ae-187a-0815-439b154747a9/08429006189557_Cover.jpg/{w}x{h}bb.jpg",
+  "appleID": "1576811183",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/58/11/a7/5811a72c-4064-5c51-cc7c-ea1855604748/00191018262471_Cover.jpg/{w}x{h}bb.jpg",
   "tier": "w"
  },
  {
@@ -174897,8 +174821,8 @@
  {
   "id": 26087,
   "artist": "Elis Regina & Jair Rodrigues",
-  "title": "Dois na Bossa",
-  "year": 1965,
+  "title": "Dois na Bossa No. 3",
+  "year": 1967,
   "genre": "Bossa nova",
   "note": "Live bossa duets.",
   "tracks": [
