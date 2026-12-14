@@ -162068,5 +162068,811 @@
   "appleID": "1458295705",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e1/b8/a5/e1b8a541-70a3-b0eb-0ac2-86fa702e8240/cover.jpg/{w}x{h}bb.jpg",
   "tier": "d"
+ },
+ {
+  "id": 13504,
+  "artist": "Gilberto Gil",
+  "title": "Gilberto Gil",
+  "year": 1968,
+  "genre": "Brazilian",
+  "note": "Gil's Tropicália debut, with Os Mutantes.",
+  "tracks": [
+   {
+    "title": "Cérebro Eletrônico",
+    "seconds": 212
+   },
+   {
+    "title": "Volks Volkswagen Blues",
+    "seconds": 220
+   },
+   {
+    "title": "Aquele Abraço",
+    "seconds": 324
+   },
+   {
+    "title": "17 Léguas e Meia",
+    "seconds": 254
+   },
+   {
+    "title": "A Voz do Vivo",
+    "seconds": 226
+   },
+   {
+    "title": "Vitrines",
+    "seconds": 215
+   },
+   {
+    "title": "2001",
+    "seconds": 273
+   },
+   {
+    "title": "Futurível",
+    "seconds": 345
+   },
+   {
+    "title": "Objeto Semi-Identificado",
+    "seconds": 315
+   },
+   {
+    "title": "Omã Iaõ (Bonus Track)",
+    "seconds": 267
+   },
+   {
+    "title": "Aquele Abraço (Bonus Track)",
+    "seconds": 418
+   },
+   {
+    "title": "Com Medo, Com Pedro (Bonus Track)",
+    "seconds": 263
+   },
+   {
+    "title": "Cultura e Civilização (Bonus Track)",
+    "seconds": 982
+   },
+   {
+    "title": "Queremos Guerra (Bonus Track)",
+    "seconds": 199
+   }
+  ],
+  "appleID": "1576817998",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/36/50/bb3650ff-29ae-187a-0815-439b154747a9/08429006189557_Cover.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 13525,
+  "artist": "Chico Buarque",
+  "title": "Chico Buarque de Hollanda",
+  "year": 1966,
+  "genre": "Brazilian",
+  "note": "Chico's gentle debut.",
+  "tracks": [
+   {
+    "title": "A Banda",
+    "seconds": 131
+   },
+   {
+    "title": "Tem Mais Samba",
+    "seconds": 105
+   },
+   {
+    "title": "A Rita",
+    "seconds": 121
+   },
+   {
+    "title": "Ela e Sua Janela",
+    "seconds": 130
+   },
+   {
+    "title": "Madalena Foi Pro Mar",
+    "seconds": 101
+   },
+   {
+    "title": "Pedro Pedreiro",
+    "seconds": 156
+   },
+   {
+    "title": "Amanhã, Ninguém Sabe",
+    "seconds": 120
+   },
+   {
+    "title": "Você Não Ouviu",
+    "seconds": 160
+   },
+   {
+    "title": "Juca",
+    "seconds": 107
+   },
+   {
+    "title": "Olê, Olá",
+    "seconds": 183
+   },
+   {
+    "title": "Meu Refrão",
+    "seconds": 160
+   },
+   {
+    "title": "Sonho de Um Carnaval",
+    "seconds": 133
+   }
+  ],
+  "appleID": "349769419",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b6/08/46/b60846e5-0d34-fac1-5fbb-0de2db0984ea/dj.ufgtxxzl.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 13539,
+  "artist": "Ivan Lins",
+  "title": "Modo Livre",
+  "year": 1974,
+  "genre": "Brazilian",
+  "note": "Ivan Lins' soulful songs.",
+  "tracks": [
+   {
+    "title": "Rei Do Carnaval",
+    "seconds": 150
+   },
+   {
+    "title": "Deixa Eu Dizer",
+    "seconds": 192
+   },
+   {
+    "title": "Avarandado",
+    "seconds": 192
+   },
+   {
+    "title": "Tens (Calmaria)",
+    "seconds": 170
+   },
+   {
+    "title": "Não Tem Perdão",
+    "seconds": 223
+   },
+   {
+    "title": "Abre Alas",
+    "seconds": 190
+   },
+   {
+    "title": "Chega",
+    "seconds": 198
+   },
+   {
+    "title": "Espero",
+    "seconds": 143
+   },
+   {
+    "title": "Essa Maré",
+    "seconds": 134
+   },
+   {
+    "title": "Desejo",
+    "seconds": 138
+   },
+   {
+    "title": "General Da Banda/A Fonte Secou/Recordar É Viver (Recordar)",
+    "seconds": 153
+   }
+  ],
+  "appleID": "321803974",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bb/bf/59/bbbf5995-23c8-0383-2742-c76d006808bc/mzi.bvwiawpc.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 13545,
+  "artist": "Baden Powell",
+  "title": "Tempo Feliz",
+  "year": 1966,
+  "genre": "Brazilian",
+  "note": "Baden Powell's guitar, joyful.",
+  "tracks": [
+   {
+    "title": "Vou Por Aí",
+    "seconds": 391
+   },
+   {
+    "title": "Apelo",
+    "seconds": 258
+   },
+   {
+    "title": "A Chuva",
+    "seconds": 282
+   },
+   {
+    "title": "Deixa",
+    "seconds": 234
+   },
+   {
+    "title": "Consolação",
+    "seconds": 465
+   },
+   {
+    "title": "Sem Saber",
+    "seconds": 198
+   },
+   {
+    "title": "Pro Forma",
+    "seconds": 269
+   },
+   {
+    "title": "Tempo Feliz",
+    "seconds": 259
+   }
+  ],
+  "appleID": "1443540848",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/dc/c2/0d/dcc20daa-c869-3196-8cc7-087c8329933e/00042284885225.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 13555,
+  "artist": "Itamar Assumpção",
+  "title": "Beleléu",
+  "year": 1980,
+  "genre": "Brazilian",
+  "note": "São Paulo's odd, funky vanguard.",
+  "tracks": [
+   {
+    "title": "Vinheta, Pt. 1",
+    "seconds": 33
+   },
+   {
+    "title": "Luzia",
+    "seconds": 261
+   },
+   {
+    "title": "Fon Fin Fan Fin Fun",
+    "seconds": 142
+   },
+   {
+    "title": "Fico Louco",
+    "seconds": 317
+   },
+   {
+    "title": "Aranha",
+    "seconds": 75
+   },
+   {
+    "title": "Se Eu Fiz Tudo",
+    "seconds": 233
+   },
+   {
+    "title": "Vinheta, Pt. 2",
+    "seconds": 39
+   },
+   {
+    "title": "Baby",
+    "seconds": 226
+   },
+   {
+    "title": "Embalos",
+    "seconds": 207
+   },
+   {
+    "title": "Nega Música (feat. Mari Souto)",
+    "seconds": 130
+   },
+   {
+    "title": "Beijo Na Boca",
+    "seconds": 144
+   },
+   {
+    "title": "Vinheta Radiofônica",
+    "seconds": 83
+   },
+   {
+    "title": "Nego Dito",
+    "seconds": 271
+   }
+  ],
+  "appleID": "662641635",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/a5/93/28/a5932806-fe38-eed6-fc58-fc175567239a/888002636386.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 13559,
+  "artist": "Naná Vasconcelos",
+  "title": "Saudades",
+  "year": 1980,
+  "genre": "Brazilian",
+  "note": "Berimbau and orchestra.",
+  "tracks": [
+   {
+    "title": "O Berimbau",
+    "seconds": 1141
+   },
+   {
+    "title": "Vozes (Saudades)",
+    "seconds": 197
+   },
+   {
+    "title": "Ondas (Na Óhlos De Petronila)",
+    "seconds": 474
+   },
+   {
+    "title": "Cego Aderaldo",
+    "seconds": 633
+   },
+   {
+    "title": "Dado",
+    "seconds": 220
+   }
+  ],
+  "appleID": "1863144453",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/fc/15/0efc15ea-c2da-926d-fa3f-074007dc4578/25UM1IM98153.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 13567,
+  "artist": "Ednardo",
+  "title": "O Romance do Pavão Mysteriozo",
+  "year": 1974,
+  "genre": "Brazilian",
+  "note": "Northeastern folk-rock.",
+  "tracks": [
+   {
+    "title": "Carneiro",
+    "seconds": 151
+   },
+   {
+    "title": "Avião de Papel",
+    "seconds": 206
+   },
+   {
+    "title": "Mais Um Frevinho Danado",
+    "seconds": 123
+   },
+   {
+    "title": "Ausência",
+    "seconds": 204
+   },
+   {
+    "title": "Varal",
+    "seconds": 239
+   },
+   {
+    "title": "Dorothy Lamour",
+    "seconds": 244
+   },
+   {
+    "title": "Desembarque",
+    "seconds": 164
+   },
+   {
+    "title": "Trem do Interior",
+    "seconds": 191
+   },
+   {
+    "title": "Alazão (Clarões)",
+    "seconds": 255
+   },
+   {
+    "title": "A Palo Seco",
+    "seconds": 235
+   },
+   {
+    "title": "Água Grande",
+    "seconds": 248
+   },
+   {
+    "title": "Pavão Mysteriozo",
+    "seconds": 260
+   }
+  ],
+  "appleID": "402160746",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/6a/2b/93/mzi.repwvukq.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 13571,
+  "artist": "Djavan",
+  "title": "A Voz e o Violão",
+  "year": 1976,
+  "genre": "Brazilian",
+  "note": "Djavan's debut.",
+  "tracks": [
+   {
+    "title": "Flor de Lis",
+    "seconds": 225
+   },
+   {
+    "title": "Na Boca Do Beco",
+    "seconds": 124
+   },
+   {
+    "title": "Maçã Do Rosto",
+    "seconds": 195
+   },
+   {
+    "title": "Para-Raio",
+    "seconds": 148
+   },
+   {
+    "title": "E Que Deus Ajude",
+    "seconds": 182
+   },
+   {
+    "title": "Quantas Voltas Dá Meu Mundo",
+    "seconds": 214
+   },
+   {
+    "title": "Maria Das Mercedes",
+    "seconds": 173
+   },
+   {
+    "title": "Muito Obrigado",
+    "seconds": 187
+   },
+   {
+    "title": "Embola a Bola (Cateretê)",
+    "seconds": 151
+   },
+   {
+    "title": "Fato Consumado",
+    "seconds": 153
+   },
+   {
+    "title": "Magia",
+    "seconds": 178
+   },
+   {
+    "title": "Ventos Do Norte",
+    "seconds": 198
+   }
+  ],
+  "appleID": "379515256",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/fd/23/3d/fd233dfa-51de-4111-a063-25e3fe51c56b/dj.vzveqtxn.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 13576,
+  "artist": "Antonio Carlos & Jocáfi",
+  "title": "Mudei de Idéia",
+  "year": 1971,
+  "genre": "Brazilian",
+  "note": "Brazilian soul-samba duo.",
+  "tracks": [
+   {
+    "title": "Você Abusou",
+    "seconds": 220
+   },
+   {
+    "title": "Se Quiser Valer",
+    "seconds": 148
+   },
+   {
+    "title": "Kabaluere",
+    "seconds": 142
+   },
+   {
+    "title": "Conceição da Praia",
+    "seconds": 169
+   },
+   {
+    "title": "Hipnose",
+    "seconds": 188
+   },
+   {
+    "title": "Mudei de Idéia",
+    "seconds": 151
+   },
+   {
+    "title": "Desacato",
+    "seconds": 219
+   },
+   {
+    "title": "Quem Vem Lá",
+    "seconds": 167
+   },
+   {
+    "title": "Nord West",
+    "seconds": 230
+   },
+   {
+    "title": "Morte do Amor",
+    "seconds": 160
+   },
+   {
+    "title": "Deus o Salve",
+    "seconds": 139
+   },
+   {
+    "title": "Bonita",
+    "seconds": 139
+   }
+  ],
+  "appleID": "1460076082",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b0/26/6a/b0266a9b-e344-eb84-9992-c89fa357f691/886446860879.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 13582,
+  "artist": "Tulipa Ruiz",
+  "title": "Efêmera",
+  "year": 2010,
+  "genre": "Brazilian",
+  "note": "Bright, odd São Paulo pop.",
+  "tracks": [
+   {
+    "title": "Efêmera",
+    "seconds": 225
+   },
+   {
+    "title": "Pontual",
+    "seconds": 179
+   },
+   {
+    "title": "Do Amor",
+    "seconds": 271
+   },
+   {
+    "title": "Pedrinho",
+    "seconds": 242
+   },
+   {
+    "title": "A Ordem das Árvores",
+    "seconds": 199
+   },
+   {
+    "title": "Sushi",
+    "seconds": 251
+   },
+   {
+    "title": "Brocal Dourado",
+    "seconds": 207
+   },
+   {
+    "title": "Aqui",
+    "seconds": 263
+   },
+   {
+    "title": "Às Vezes",
+    "seconds": 246
+   },
+   {
+    "title": "Da Menina",
+    "seconds": 220
+   },
+   {
+    "title": "Só Sei Dançar Com Você (feat. Zé Pi)",
+    "seconds": 221
+   }
+  ],
+  "appleID": "1621722255",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/4d/27/f3/4d27f38b-ff6a-7d48-aa32-f2c1fa0b97b2/8445162658805.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 13583,
+  "artist": "Caetano Veloso & Gilberto Gil",
+  "title": "Tropicália 2",
+  "year": 1993,
+  "genre": "Brazilian",
+  "note": "Caetano and Gil together again.",
+  "tracks": [
+   {
+    "title": "Haiti",
+    "seconds": 259
+   },
+   {
+    "title": "Cinema Novo",
+    "seconds": 256
+   },
+   {
+    "title": "Tradicão",
+    "seconds": 354
+   },
+   {
+    "title": "As Coisas",
+    "seconds": 158
+   },
+   {
+    "title": "Aboio",
+    "seconds": 92
+   },
+   {
+    "title": "Da Da",
+    "seconds": 180
+   },
+   {
+    "title": "Cada Macaco No Seu Galho (Cho Chuã)",
+    "seconds": 201
+   },
+   {
+    "title": "Baião Atemporal",
+    "seconds": 220
+   },
+   {
+    "title": "Nossa Gente",
+    "seconds": 174
+   },
+   {
+    "title": "Rap Popcreto",
+    "seconds": 118
+   },
+   {
+    "title": "Wait Until Tomorrow",
+    "seconds": 205
+   },
+   {
+    "title": "Desde Que o Samba e Samba",
+    "seconds": 311
+   }
+  ],
+  "appleID": "455712693",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/dc/de/d4/mzi.cecrmanj.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 13586,
+  "artist": "Jards Macalé",
+  "title": "Jards Macalé",
+  "year": 1972,
+  "genre": "Brazilian",
+  "note": "Jards Macalé's raw, odd songs.",
+  "tracks": [
+   {
+    "title": "Juízo Final",
+    "seconds": 191
+   },
+   {
+    "title": "Revendo Amigos (Volto Pra Curtir)",
+    "seconds": 257
+   },
+   {
+    "title": "Dona de Castelo",
+    "seconds": 177
+   },
+   {
+    "title": "Hotel das Estrelas",
+    "seconds": 257
+   },
+   {
+    "title": "Black and Blue",
+    "seconds": 188
+   },
+   {
+    "title": "Negra Melodia",
+    "seconds": 275
+   },
+   {
+    "title": "Soluços",
+    "seconds": 232
+   },
+   {
+    "title": "Só Morto (Burning Night)",
+    "seconds": 271
+   },
+   {
+    "title": "Movimento dos Barcos",
+    "seconds": 309
+   },
+   {
+    "title": "Mal Secreto",
+    "seconds": 231
+   },
+   {
+    "title": "Unicornio",
+    "seconds": 256
+   },
+   {
+    "title": "Berceuse Crioulle",
+    "seconds": 261
+   },
+   {
+    "title": "Mulheres",
+    "seconds": 138
+   }
+  ],
+  "appleID": "487443324",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/c7/85/1c/mzi.jcspzvdx.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 13591,
+  "artist": "Wagner Tiso",
+  "title": "Wagner Tiso",
+  "year": 1978,
+  "genre": "Brazilian",
+  "note": "Clube da Esquina's keyboardist.",
+  "tracks": [
+   {
+    "title": "A Igreja Majestosa",
+    "seconds": 304
+   },
+   {
+    "title": "Os Cafezais Sem Fim",
+    "seconds": 171
+   },
+   {
+    "title": "Choro De Mae",
+    "seconds": 300
+   },
+   {
+    "title": "Seis Horas Da Tarde / Mineiro Pau",
+    "seconds": 287
+   },
+   {
+    "title": "Rapsodia Trespontana",
+    "seconds": 294
+   },
+   {
+    "title": "Indinha Do Bichinho",
+    "seconds": 103
+   },
+   {
+    "title": "Monasterak",
+    "seconds": 146
+   },
+   {
+    "title": "Zagreb",
+    "seconds": 160
+   },
+   {
+    "title": "Desfeixo",
+    "seconds": 304
+   }
+  ],
+  "appleID": "723329110",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/f8/34/fa/f834faea-5f54-cea9-2669-dea56e420dd7/00724358120059.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 13594,
+  "artist": "Sessa",
+  "title": "Estrela Acesa",
+  "year": 2022,
+  "genre": "Brazilian",
+  "note": "Soft, modern Brazilian songs.",
+  "tracks": [
+   {
+    "title": "Gostar do Mundo",
+    "seconds": 141
+   },
+   {
+    "title": "Canção da Cura",
+    "seconds": 156
+   },
+   {
+    "title": "Sereia Sentimental",
+    "seconds": 192
+   },
+   {
+    "title": "Música",
+    "seconds": 161
+   },
+   {
+    "title": "Helena",
+    "seconds": 246
+   },
+   {
+    "title": "Pele da Esfera",
+    "seconds": 168
+   },
+   {
+    "title": "Dor Fodida",
+    "seconds": 281
+   },
+   {
+    "title": "Irmão de Nuvem",
+    "seconds": 198
+   },
+   {
+    "title": "Que Lado Você Dorme?",
+    "seconds": 247
+   },
+   {
+    "title": "Ponta de Faca",
+    "seconds": 174
+   },
+   {
+    "title": "Você é a Música",
+    "seconds": 91
+   },
+   {
+    "title": "Estrela Acesa",
+    "seconds": 259
+   }
+  ],
+  "appleID": "1775801764",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/60/f3/b260f333-a321-4ddf-b6ca-a2fee5194537/184923131369_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
  }
 ]
