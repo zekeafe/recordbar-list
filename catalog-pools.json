@@ -51863,5 +51863,1625 @@
   "appleID": "1396661982",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e5/a4/3e/e5a43e1d-47a6-8026-af93-babda3772989/00602567743996.rgb.jpg/{w}x{h}bb.jpg",
   "tier": "d"
+ },
+ {
+  "id": 14507,
+  "artist": "Mississippi John Hurt",
+  "title": "1928 Sessions",
+  "year": 1990,
+  "genre": "Blues",
+  "note": "Gentle, rolling guitar and soft voice.",
+  "tracks": [
+   {
+    "title": "Ain't No Tellin'",
+    "seconds": 176
+   },
+   {
+    "title": "Stack O' Lee Blues",
+    "seconds": 178
+   },
+   {
+    "title": "Candy Man Blues",
+    "seconds": 166
+   },
+   {
+    "title": "Spike Driver Blues",
+    "seconds": 195
+   },
+   {
+    "title": "Avalon Blues",
+    "seconds": 184
+   },
+   {
+    "title": "Louis Collins",
+    "seconds": 180
+   },
+   {
+    "title": "Frankie",
+    "seconds": 202
+   },
+   {
+    "title": "Big Leg Blues",
+    "seconds": 172
+   },
+   {
+    "title": "Nobody's Dirty Business",
+    "seconds": 173
+   },
+   {
+    "title": "Got the Blues, Can't Be Satisfied",
+    "seconds": 172
+   },
+   {
+    "title": "Blessed Be the Name",
+    "seconds": 167
+   },
+   {
+    "title": "Blue Harvest Blues",
+    "seconds": 174
+   },
+   {
+    "title": "Praying On the Old Camp Ground",
+    "seconds": 156
+   }
+  ],
+  "appleID": "1568816172",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0b/ea/66/0bea6614-3b6e-cbbf-f9fc-972b89caa20e/00016351016522_Cover.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 14508,
+  "artist": "Lead Belly",
+  "title": "Lead Belly's Last Sessions",
+  "year": 1953,
+  "genre": "Blues",
+  "note": "Lead Belly's last songs, recorded at home.",
+  "tracks": [
+   {
+    "title": "Yes, I Was Standing In the Bottom",
+    "seconds": 101
+   },
+   {
+    "title": "Yes, I'm Going Down In Louisiana",
+    "seconds": 44
+   },
+   {
+    "title": "Ain't Going Down to the Well No More",
+    "seconds": 83
+   },
+   {
+    "title": "Dick Ligger's Holler",
+    "seconds": 43
+   },
+   {
+    "title": "Liza Jane",
+    "seconds": 129
+   },
+   {
+    "title": "Dog Latin Song",
+    "seconds": 53
+   },
+   {
+    "title": "Leaving Blues",
+    "seconds": 32
+   },
+   {
+    "title": "Go Down, Old Hannah",
+    "seconds": 299
+   },
+   {
+    "title": "The Blue Tailed Fly (Jimmie Crack Corn)",
+    "seconds": 140
+   },
+   {
+    "title": "Nobody In This World Is Better Than Us",
+    "seconds": 87
+   },
+   {
+    "title": "We're In the Same Boat, Brother",
+    "seconds": 138
+   },
+   {
+    "title": "Looky Looky Yonder",
+    "seconds": 93
+   },
+   {
+    "title": "Jolly O the Ransom",
+    "seconds": 58
+   },
+   {
+    "title": "Old Ship of Zion",
+    "seconds": 111
+   },
+   {
+    "title": "Bring Me a Little Water, Silvy",
+    "seconds": 88
+   },
+   {
+    "title": "Mistreatin' Mama",
+    "seconds": 85
+   },
+   {
+    "title": "Black Betty",
+    "seconds": 113
+   },
+   {
+    "title": "Ain't Going Down to the Well No More",
+    "seconds": 166
+   },
+   {
+    "title": "Yes, I'm Going Down In Louisiana",
+    "seconds": 30
+   },
+   {
+    "title": "I Don't Know You, What Have I Done?",
+    "seconds": 190
+   },
+   {
+    "title": "Rock Island Line",
+    "seconds": 62
+   },
+   {
+    "title": "Old Man, Will Your Dog Catch a Rabbit?",
+    "seconds": 90
+   },
+   {
+    "title": "Shorty George",
+    "seconds": 46
+   },
+   {
+    "title": "Stewball",
+    "seconds": 154
+   },
+   {
+    "title": "Bottle Up and Go",
+    "seconds": 85
+   },
+   {
+    "title": "You Know I Got to Do It",
+    "seconds": 52
+   },
+   {
+    "title": "Ain't It a Shame to Go Fishin' On Sunday",
+    "seconds": 82
+   },
+   {
+    "title": "DeKalb Blues (Ain't Gonna Drink No More)",
+    "seconds": 158
+   },
+   {
+    "title": "Winnsboro Cotton Mill Blues",
+    "seconds": 138
+   },
+   {
+    "title": "My Lindy Lou",
+    "seconds": 68
+   },
+   {
+    "title": "I'm Thinking of a Friend",
+    "seconds": 203
+   },
+   {
+    "title": "He Never Said a Mumbling Word",
+    "seconds": 147
+   },
+   {
+    "title": "Gee, But I Want to Go Home (Army Life)",
+    "seconds": 240
+   },
+   {
+    "title": "In the World",
+    "seconds": 121
+   },
+   {
+    "title": "I Want to Go Home",
+    "seconds": 88
+   },
+   {
+    "title": "New Iberia",
+    "seconds": 189
+   },
+   {
+    "title": "Dancing With Tears In My Eyes",
+    "seconds": 192
+   },
+   {
+    "title": "John Henry",
+    "seconds": 300
+   },
+   {
+    "title": "Salty Dog",
+    "seconds": 209
+   },
+   {
+    "title": "National Defense Blues",
+    "seconds": 209
+   },
+   {
+    "title": "Easy, Mr. Tom",
+    "seconds": 129
+   },
+   {
+    "title": "Relax Your Mind",
+    "seconds": 250
+   },
+   {
+    "title": "Bottle Up and Go",
+    "seconds": 217
+   },
+   {
+    "title": "Polly Wolly Wee",
+    "seconds": 105
+   },
+   {
+    "title": "Pig Latin Song",
+    "seconds": 131
+   },
+   {
+    "title": "Hawaiian Song",
+    "seconds": 136
+   },
+   {
+    "title": "Drinkin' Lum y a Alla",
+    "seconds": 110
+   },
+   {
+    "title": "The Gray Goose",
+    "seconds": 138
+   },
+   {
+    "title": "Silver City Bound",
+    "seconds": 361
+   },
+   {
+    "title": "The Titanic",
+    "seconds": 314
+   },
+   {
+    "title": "Death Letter Blues",
+    "seconds": 210
+   },
+   {
+    "title": "Oh, Mary Don't You Weep",
+    "seconds": 208
+   },
+   {
+    "title": "He Never Said a Mumbling Word",
+    "seconds": 171
+   },
+   {
+    "title": "The Midnight Special",
+    "seconds": 131
+   },
+   {
+    "title": "Boll Weevil",
+    "seconds": 187
+   },
+   {
+    "title": "Careless Love",
+    "seconds": 389
+   },
+   {
+    "title": "Easy Rider",
+    "seconds": 180
+   },
+   {
+    "title": "Fannin Street (Mr. Tom Hughes' Town)(Cry to Me)",
+    "seconds": 212
+   },
+   {
+    "title": "DeKalb Blues (Ain't Going to Drink No More)",
+    "seconds": 234
+   },
+   {
+    "title": "Birmingham Jail",
+    "seconds": 177
+   },
+   {
+    "title": "Old Riley",
+    "seconds": 107
+   },
+   {
+    "title": "Julie Ann Johnson",
+    "seconds": 72
+   },
+   {
+    "title": "It's Tight Like That",
+    "seconds": 193
+   },
+   {
+    "title": "4, 5 and 9",
+    "seconds": 293
+   },
+   {
+    "title": "Good Morning Babe, How Do You Do?",
+    "seconds": 42
+   },
+   {
+    "title": "Jail House Blues",
+    "seconds": 271
+   },
+   {
+    "title": "Well, You Know I Had to Do It",
+    "seconds": 177
+   },
+   {
+    "title": "Irene (Goodnight Irene)",
+    "seconds": 82
+   },
+   {
+    "title": "Story of the 25 Cent Dude",
+    "seconds": 140
+   },
+   {
+    "title": "How Come You Do Me Like You Do?",
+    "seconds": 205
+   },
+   {
+    "title": "Hello Central, Give Me Long Distance Phone",
+    "seconds": 329
+   },
+   {
+    "title": "Hesitation Blues",
+    "seconds": 137
+   },
+   {
+    "title": "I'll Be Down On the Last Bread Wagon",
+    "seconds": 215
+   },
+   {
+    "title": "Digging My Potatoes",
+    "seconds": 240
+   },
+   {
+    "title": "Springtime In the Rockies",
+    "seconds": 182
+   },
+   {
+    "title": "Chinatown",
+    "seconds": 72
+   },
+   {
+    "title": "Rock Island Line",
+    "seconds": 118
+   },
+   {
+    "title": "Backwater Blues",
+    "seconds": 207
+   },
+   {
+    "title": "Governor Pat Neff (Sweet Mary)",
+    "seconds": 193
+   },
+   {
+    "title": "Irene (Goodnight Irene)",
+    "seconds": 164
+   },
+   {
+    "title": "Easy, Mr. Tom",
+    "seconds": 136
+   },
+   {
+    "title": "In the Evening When the Sun Goes Down",
+    "seconds": 174
+   },
+   {
+    "title": "I'm Alone Because I Love You",
+    "seconds": 175
+   },
+   {
+    "title": "House of the Rising Sun",
+    "seconds": 144
+   },
+   {
+    "title": "Oh, Mary Don't You Weep",
+    "seconds": 118
+   },
+   {
+    "title": "Talk About Fannin Street",
+    "seconds": 221
+   },
+   {
+    "title": "Fannin Street (Mr. Tom Hughes' Town)",
+    "seconds": 217
+   },
+   {
+    "title": "Sugar'd Beer",
+    "seconds": 100
+   },
+   {
+    "title": "Didn't Old John Cross the Water?",
+    "seconds": 121
+   },
+   {
+    "title": "Nobody Knows You When You're Down and Out",
+    "seconds": 199
+   },
+   {
+    "title": "Bully of the Town",
+    "seconds": 128
+   },
+   {
+    "title": "Sweet Jenny Lee",
+    "seconds": 115
+   },
+   {
+    "title": "Yellow Gal",
+    "seconds": 124
+   },
+   {
+    "title": "He Was the Man",
+    "seconds": 228
+   },
+   {
+    "title": "We're In the Same Boat, Brother",
+    "seconds": 257
+   },
+   {
+    "title": "Leaving Blues",
+    "seconds": 157
+   }
+  ],
+  "appleID": "263588750",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/4b/b9/fc/mzi.coejwhpc.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 14509,
+  "artist": "Big Bill Broonzy",
+  "title": "Trouble in Mind",
+  "year": 2000,
+  "genre": "Blues",
+  "note": "Big Bill's folk blues, warm and wise.",
+  "tracks": [
+   {
+    "title": "Hey, Hey Baby",
+    "seconds": 175
+   },
+   {
+    "title": "Frankie and Johnny",
+    "seconds": 130
+   },
+   {
+    "title": "Trouble In Mind",
+    "seconds": 200
+   },
+   {
+    "title": "Joe Turner, No. 2 (Blues of 1890)",
+    "seconds": 317
+   },
+   {
+    "title": "Mule-Ridin' Blues",
+    "seconds": 226
+   },
+   {
+    "title": "When Will I Get to Be Called a Man?",
+    "seconds": 141
+   },
+   {
+    "title": "Poor Bill Blues",
+    "seconds": 196
+   },
+   {
+    "title": "Key to the Highway",
+    "seconds": 155
+   },
+   {
+    "title": "Plough-Hand Blues",
+    "seconds": 207
+   },
+   {
+    "title": "Digging My Potatoes",
+    "seconds": 181
+   },
+   {
+    "title": "When Things Go Wrong (It Hurts Me Too)",
+    "seconds": 181
+   },
+   {
+    "title": "C.C. Rider",
+    "seconds": 155
+   },
+   {
+    "title": "Saturday Evening Blues",
+    "seconds": 216
+   },
+   {
+    "title": "Shuffle Rag",
+    "seconds": 127
+   },
+   {
+    "title": "Southbound Train",
+    "seconds": 292
+   },
+   {
+    "title": "Hush, Somebody's Calling Me",
+    "seconds": 242
+   },
+   {
+    "title": "Louise",
+    "seconds": 241
+   },
+   {
+    "title": "Black, Brown and White (Intro)",
+    "seconds": 85
+   },
+   {
+    "title": "Black, Brown and White",
+    "seconds": 165
+   },
+   {
+    "title": "Willie Mae Blues",
+    "seconds": 211
+   },
+   {
+    "title": "This Train (Intro)",
+    "seconds": 81
+   },
+   {
+    "title": "This Train (Bound for Glory)",
+    "seconds": 182
+   },
+   {
+    "title": "In the Evening (When the Sun Goes Down) [Intro]",
+    "seconds": 65
+   },
+   {
+    "title": "In the Evening (When the Sun Goes Down)",
+    "seconds": 263
+   }
+  ],
+  "appleID": "94598760",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/91/59/c3/mzi.hgfqvzsn.tif/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 14545,
+  "artist": "Dinah Washington",
+  "title": "Dinah Jams",
+  "year": 1955,
+  "genre": "Blues",
+  "note": "Dinah Washington with a jazz jam band.",
+  "tracks": [
+   {
+    "title": "Lover Come Back to Me (feat. Clifford Brown) [Live In Los Angeles, 1954]",
+    "seconds": 595
+   },
+   {
+    "title": "Alone Together (feat. Clifford Brown) [Live In Los Angeles, 1954]",
+    "seconds": 145
+   },
+   {
+    "title": "Summertime (feat. Clifford Brown) [Live In Los Angeles, 1954]",
+    "seconds": 147
+   },
+   {
+    "title": "Come Rain or Come Shine (feat. Clifford Brown) [Live In Los Angeles, 1954]",
+    "seconds": 149
+   },
+   {
+    "title": "No More (feat. Clifford Brown) [Live In Los Angeles, 1954]",
+    "seconds": 202
+   },
+   {
+    "title": "I've Got You Under My Skin (feat. Clifford Brown) [Live In Los Angeles, 1954]",
+    "seconds": 326
+   },
+   {
+    "title": "There Is No Greater Love (feat. Clifford Brown) [Live In Los Angeles, 1954]",
+    "seconds": 135
+   },
+   {
+    "title": "You Go To My Head (feat. Clifford Brown) [Live In Los Angeles, 1954]",
+    "seconds": 668
+   },
+   {
+    "title": "Darn That Dream (Live In Los Angeles, 1954)",
+    "seconds": 314
+   },
+   {
+    "title": "Crazy He Calls Me (feat. Clifford Brown) [Live In Los Angeles, 1954]",
+    "seconds": 287
+   },
+   {
+    "title": "I'll Remember April (Live In Los Angeles, 1954)",
+    "seconds": 706
+   }
+  ],
+  "appleID": "1423291207",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/40/e3/d1/40e3d1b6-b2e9-aa55-496e-ef9b46835eb8/00602567828907.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 14546,
+  "artist": "Ray Charles",
+  "title": "The Genius Sings the Blues",
+  "year": 1961,
+  "genre": "Blues",
+  "note": "Ray Charles' bluesy best.",
+  "tracks": [
+   {
+    "title": "Early In the Mornin'",
+    "seconds": 168
+   },
+   {
+    "title": "Hard Times (No One Knows Better Than I)",
+    "seconds": 178
+   },
+   {
+    "title": "The Midnight Hour",
+    "seconds": 182
+   },
+   {
+    "title": "(Night Time Is) The Right Time",
+    "seconds": 200
+   },
+   {
+    "title": "Feelin' Sad",
+    "seconds": 170
+   },
+   {
+    "title": "Ray's Blues",
+    "seconds": 175
+   },
+   {
+    "title": "I'm Movin' On (Stereo Version)",
+    "seconds": 133
+   },
+   {
+    "title": "I Believe to My Soul",
+    "seconds": 181
+   },
+   {
+    "title": "Nobody Cares",
+    "seconds": 161
+   },
+   {
+    "title": "Mr. Charles' Blues",
+    "seconds": 168
+   },
+   {
+    "title": "Some Day Baby (LP Version)",
+    "seconds": 181
+   },
+   {
+    "title": "I Wonder Who",
+    "seconds": 166
+   }
+  ],
+  "appleID": "46586485",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ce/fe/35/cefe35f5-be87-0d3b-a9d4-ad6e1d0fa58a/dj.buborpbo.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 14548,
+  "artist": "Jimmy Witherspoon",
+  "title": "Evenin' Blues",
+  "year": 1963,
+  "genre": "Blues",
+  "note": "Jimmy Witherspoon's smooth blues voice.",
+  "tracks": [
+   {
+    "title": "Money's Gettin' Cheaper",
+    "seconds": 167
+   },
+   {
+    "title": "Grab Me a Freight",
+    "seconds": 223
+   },
+   {
+    "title": "Don't Let Go",
+    "seconds": 167
+   },
+   {
+    "title": "I've Been Treated Wrong",
+    "seconds": 205
+   },
+   {
+    "title": "Evenin'",
+    "seconds": 160
+   },
+   {
+    "title": "Cane River",
+    "seconds": 150
+   },
+   {
+    "title": "How Long Blues",
+    "seconds": 166
+   },
+   {
+    "title": "Good Rockin' Tonight",
+    "seconds": 161
+   },
+   {
+    "title": "Kansas City",
+    "seconds": 183
+   },
+   {
+    "title": "Drinking Beer",
+    "seconds": 133
+   },
+   {
+    "title": "Don't Let Go (Alternate)",
+    "seconds": 158
+   },
+   {
+    "title": "I've Been Treated Wrong (Alternate)",
+    "seconds": 195
+   },
+   {
+    "title": "Evenin' (Alternate)",
+    "seconds": 161
+   },
+   {
+    "title": "Cane River (Alternate)",
+    "seconds": 152
+   }
+  ],
+  "appleID": "1443123529",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4f/d4/8d/4fd48d98-d2fd-3425-1140-10d1643af3d8/00025218051125.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 14550,
+  "artist": "Johnny \"Guitar\" Watson",
+  "title": "Gangster of Love",
+  "year": 1958,
+  "genre": "Blues",
+  "note": "Flashy, funny blues guitar.",
+  "tracks": [
+   {
+    "title": "Cuttin' In",
+    "seconds": 196
+   },
+   {
+    "title": "Those Lonely, Lonely Nights",
+    "seconds": 169
+   },
+   {
+    "title": "Gangster Of Love",
+    "seconds": 174
+   },
+   {
+    "title": "I Just Wants Me Some Love",
+    "seconds": 167
+   },
+   {
+    "title": "Broke And Lonely",
+    "seconds": 179
+   },
+   {
+    "title": "Sweet Lovin' Mama",
+    "seconds": 182
+   },
+   {
+    "title": "In The Evenin'",
+    "seconds": 179
+   },
+   {
+    "title": "What You Do To Me",
+    "seconds": 152
+   },
+   {
+    "title": "Cold, Cold Heart",
+    "seconds": 149
+   },
+   {
+    "title": "I Say I Love You",
+    "seconds": 179
+   }
+  ],
+  "appleID": "6833671416",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/84/b4/ef84b4a7-31cc-c786-373f-fb56dd5f5cca/193.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 14553,
+  "artist": "Lonnie Johnson",
+  "title": "Blues by Lonnie Johnson",
+  "year": 1960,
+  "genre": "Blues",
+  "note": "Blues guitar pioneer, smooth and jazzy.",
+  "tracks": [
+   {
+    "title": "Don't Ever Love (Remastered 1991)",
+    "seconds": 214
+   },
+   {
+    "title": "No Love For Sale (Remastered 1991)",
+    "seconds": 182
+   },
+   {
+    "title": "There's No Love (Remastered 1991)",
+    "seconds": 145
+   },
+   {
+    "title": "I Don't Hurt Anymore (Remastered 1991)",
+    "seconds": 234
+   },
+   {
+    "title": "She Devil (Remastered 1991)",
+    "seconds": 175
+   },
+   {
+    "title": "One Sided Love Affair (Remastered 1991)",
+    "seconds": 194
+   },
+   {
+    "title": "Big Leg Woman (Remastered 1991)",
+    "seconds": 193
+   },
+   {
+    "title": "There Must Be A Way (Remastered 1991)",
+    "seconds": 203
+   },
+   {
+    "title": "She's Drunk Again (Remastered 1991)",
+    "seconds": 202
+   },
+   {
+    "title": "Blues 'Round My Door (Remastered 1991)",
+    "seconds": 215
+   },
+   {
+    "title": "You Don't Move Me (Remastered 1991)",
+    "seconds": 134
+   },
+   {
+    "title": "You Will Need Me (Remastered 1991)",
+    "seconds": 206
+   }
+  ],
+  "appleID": "1773157482",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/74/c2/af74c2fd-6e21-db85-7650-039cef2629a2/24CRGIM43449.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 14556,
+  "artist": "Sleepy John Estes",
+  "title": "The Legend of Sleepy John Estes",
+  "year": 1962,
+  "genre": "Blues",
+  "note": "Sleepy John's crying blues.",
+  "tracks": [
+   {
+    "title": "Rats in My Kitchen",
+    "seconds": 218
+   },
+   {
+    "title": "Someday Baby",
+    "seconds": 144
+   },
+   {
+    "title": "Stop That Thing",
+    "seconds": 113
+   },
+   {
+    "title": "Diving Duck Blues",
+    "seconds": 230
+   },
+   {
+    "title": "Death Valley Blues",
+    "seconds": 143
+   },
+   {
+    "title": "Married Woman Blues",
+    "seconds": 264
+   },
+   {
+    "title": "Down South Blues",
+    "seconds": 151
+   },
+   {
+    "title": "Who's Been Telling You, Buddy Brown",
+    "seconds": 176
+   },
+   {
+    "title": "Drop Down Mama",
+    "seconds": 243
+   },
+   {
+    "title": "You Got to Go",
+    "seconds": 175
+   },
+   {
+    "title": "Milk Cow Blues",
+    "seconds": 136
+   },
+   {
+    "title": "I'd Been Well Warned",
+    "seconds": 157
+   }
+  ],
+  "appleID": "1502643312",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/44/23/d2/4423d229-deb4-9469-74d9-02a37a9562bf/38153060381.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 14557,
+  "artist": "Furry Lewis",
+  "title": "Shake 'Em on Down",
+  "year": 1972,
+  "genre": "Blues",
+  "note": "Memphis blues, funny and warm.",
+  "tracks": [
+   {
+    "title": "John Henry",
+    "seconds": 349
+   },
+   {
+    "title": "When My Baby Left Me",
+    "seconds": 203
+   },
+   {
+    "title": "Shake 'Em On Down",
+    "seconds": 170
+   },
+   {
+    "title": "Big Chief Blues",
+    "seconds": 212
+   },
+   {
+    "title": "Old Blue",
+    "seconds": 181
+   },
+   {
+    "title": "I'm Going to Brownsville",
+    "seconds": 212
+   },
+   {
+    "title": "Back On My Feet Again",
+    "seconds": 234
+   },
+   {
+    "title": "White Lightinin'",
+    "seconds": 206
+   },
+   {
+    "title": "Roberta",
+    "seconds": 154
+   },
+   {
+    "title": "St. Louis Blues",
+    "seconds": 283
+   },
+   {
+    "title": "Baby You Don't Want Me",
+    "seconds": 244
+   },
+   {
+    "title": "Done Changed My Mind",
+    "seconds": 180
+   },
+   {
+    "title": "Goin' to Kansas City",
+    "seconds": 173
+   },
+   {
+    "title": "Judge Boushay Blues",
+    "seconds": 216
+   },
+   {
+    "title": "Casey Jones",
+    "seconds": 211
+   },
+   {
+    "title": "This Time Tomorrow",
+    "seconds": 265
+   },
+   {
+    "title": "I Will Turn Your Money Green",
+    "seconds": 185
+   },
+   {
+    "title": "Frankie and Johnnie",
+    "seconds": 147
+   },
+   {
+    "title": "Longing Blues",
+    "seconds": 226
+   },
+   {
+    "title": "Long Tall Gal Blues",
+    "seconds": 188
+   }
+  ],
+  "appleID": "1442435220",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d7/97/57/d79757e5-1e84-53cb-3705-ca270dbf7303/00025218240321.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 14561,
+  "artist": "T-Model Ford",
+  "title": "Pee-Wee Get My Gun",
+  "year": 1997,
+  "genre": "Blues",
+  "note": "Raw, rough Mississippi blues.",
+  "tracks": [
+   {
+    "title": "Cut You Loose",
+    "seconds": 206
+   },
+   {
+    "title": "T-Model Theme Song",
+    "seconds": 223
+   },
+   {
+    "title": "Been a Long Time",
+    "seconds": 179
+   },
+   {
+    "title": "Turkey and the Rabbit",
+    "seconds": 256
+   },
+   {
+    "title": "Can't Be Touched",
+    "seconds": 145
+   },
+   {
+    "title": "Nobody Gets Me Down",
+    "seconds": 198
+   },
+   {
+    "title": "I'm Insane",
+    "seconds": 168
+   },
+   {
+    "title": "Where You Been",
+    "seconds": 253
+   },
+   {
+    "title": "Feels so Bad",
+    "seconds": 337
+   },
+   {
+    "title": "Sugar Farm",
+    "seconds": 268
+   },
+   {
+    "title": "Let Me In",
+    "seconds": 298
+   }
+  ],
+  "appleID": "1182155617",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fd/c6/20/fdc6207c-4d30-e46b-1c45-3977b319a8f4/886445691757.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 14563,
+  "artist": "Otis Taylor",
+  "title": "White African",
+  "year": 2001,
+  "genre": "Blues",
+  "note": "Trance blues, dark and modern.",
+  "tracks": [
+   {
+    "title": "My Soul's In Louisiana",
+    "seconds": 215
+   },
+   {
+    "title": "Resurrection Blues",
+    "seconds": 359
+   },
+   {
+    "title": "Momma Don't You Do It",
+    "seconds": 144
+   },
+   {
+    "title": "3 Days and 3 Nights",
+    "seconds": 261
+   },
+   {
+    "title": "Round and Round",
+    "seconds": 108
+   },
+   {
+    "title": "Stick On You",
+    "seconds": 211
+   },
+   {
+    "title": "Rain So Hard",
+    "seconds": 232
+   },
+   {
+    "title": "Lost My Horse",
+    "seconds": 191
+   },
+   {
+    "title": "Saint Martha Blues",
+    "seconds": 256
+   },
+   {
+    "title": "Ain't No Cowgirl",
+    "seconds": 135
+   },
+   {
+    "title": "Hungry People",
+    "seconds": 302
+   }
+  ],
+  "appleID": "274232290",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/c6/1a/30/mzi.jdqiwfnm.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 14572,
+  "artist": "Rory Gallagher",
+  "title": "Irish Tour '74",
+  "year": 1974,
+  "genre": "Blues",
+  "note": "Rory Gallagher live. Fierce and joyful.",
+  "tracks": [
+   {
+    "title": "Cradle Rock (Live)",
+    "seconds": 456
+   },
+   {
+    "title": "I Wonder Who (Live)",
+    "seconds": 474
+   },
+   {
+    "title": "Tattoo'd Lady (Live)",
+    "seconds": 301
+   },
+   {
+    "title": "Too Much Alcohol (Live)",
+    "seconds": 512
+   },
+   {
+    "title": "As the Crow Flies (Live)",
+    "seconds": 350
+   },
+   {
+    "title": "A Million Miles Away (Live)",
+    "seconds": 572
+   },
+   {
+    "title": "Walk On Hot Coals (Live)",
+    "seconds": 687
+   },
+   {
+    "title": "Who's That Coming? (Live)",
+    "seconds": 606
+   },
+   {
+    "title": "Back On My Stompin' Ground (After Hours) [Live]",
+    "seconds": 318
+   },
+   {
+    "title": "Just a Little Bit (Live)",
+    "seconds": 519
+   }
+  ],
+  "appleID": "1354786433",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/14/6e/11/146e1153-3819-162b-b16d-a108a8a3b008/00602567368311.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 14576,
+  "artist": "J.J. Cale",
+  "title": "Troubadour",
+  "year": 1976,
+  "genre": "Blues",
+  "note": "J.J. Cale's easy, relaxed groove.",
+  "tracks": [
+   {
+    "title": "Hey Baby",
+    "seconds": 192
+   },
+   {
+    "title": "Travelin' Light",
+    "seconds": 171
+   },
+   {
+    "title": "You Got Something",
+    "seconds": 241
+   },
+   {
+    "title": "Ride Me High",
+    "seconds": 215
+   },
+   {
+    "title": "Hold On",
+    "seconds": 119
+   },
+   {
+    "title": "Cocaine (Grass/Soundtrack Version)",
+    "seconds": 169
+   },
+   {
+    "title": "I'm a Gypsy Man",
+    "seconds": 162
+   },
+   {
+    "title": "The Woman That Got Away",
+    "seconds": 173
+   },
+   {
+    "title": "Super Blue",
+    "seconds": 161
+   },
+   {
+    "title": "Let Me Do It to You",
+    "seconds": 179
+   },
+   {
+    "title": "Cherry",
+    "seconds": 202
+   },
+   {
+    "title": "You Got Me on So Bad",
+    "seconds": 198
+   }
+  ],
+  "appleID": "1440650452",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fe/6c/20/fe6c20d8-ec75-591d-1c48-731eb664c5a7/00042281000126.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 14578,
+  "artist": "Ry Cooder",
+  "title": "Into the Purple Valley",
+  "year": 1972,
+  "genre": "Blues",
+  "note": "Ry Cooder's slide and old songs.",
+  "tracks": [
+   {
+    "title": "How Can You Keep Moving (Unless You Migrate Too)",
+    "seconds": 148
+   },
+   {
+    "title": "Billy the Kid",
+    "seconds": 228
+   },
+   {
+    "title": "Money Honey",
+    "seconds": 209
+   },
+   {
+    "title": "F.D.R. In Trinidad",
+    "seconds": 186
+   },
+   {
+    "title": "Teardrops Will Fall",
+    "seconds": 186
+   },
+   {
+    "title": "Denomination Blues",
+    "seconds": 240
+   },
+   {
+    "title": "On a Monday",
+    "seconds": 178
+   },
+   {
+    "title": "Hey Porter",
+    "seconds": 283
+   },
+   {
+    "title": "Great Dream from Heaven",
+    "seconds": 116
+   },
+   {
+    "title": "Taxes On the Farmer Feeds Us All",
+    "seconds": 236
+   },
+   {
+    "title": "Vigilante Man",
+    "seconds": 256
+   }
+  ],
+  "appleID": "336768782",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/52/c0/17/mzi.vkvcvpsl.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 14579,
+  "artist": "Bonnie Raitt",
+  "title": "Give It Up",
+  "year": 1972,
+  "genre": "Blues",
+  "note": "Bonnie Raitt's warm blues and soul.",
+  "tracks": [
+   {
+    "title": "Give It Up or Let Me Go",
+    "seconds": 271
+   },
+   {
+    "title": "Nothing Seems to Matter",
+    "seconds": 245
+   },
+   {
+    "title": "I Know",
+    "seconds": 228
+   },
+   {
+    "title": "If You Gotta Make a Fool of Somebody",
+    "seconds": 181
+   },
+   {
+    "title": "Love Me Like a Man",
+    "seconds": 192
+   },
+   {
+    "title": "Too Long at the Fair",
+    "seconds": 179
+   },
+   {
+    "title": "Under the Falling Sky",
+    "seconds": 226
+   },
+   {
+    "title": "You Got to Know How",
+    "seconds": 216
+   },
+   {
+    "title": "You Told Me Baby",
+    "seconds": 252
+   },
+   {
+    "title": "Love Has No Pride",
+    "seconds": 228
+   }
+  ],
+  "appleID": "287368476",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/b0/46/f2/mzi.yihgmkhb.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 14580,
+  "artist": "Tom Waits",
+  "title": "Rain Dogs",
+  "year": 1985,
+  "genre": "Blues",
+  "note": "Tom Waits' odd, junkyard blues.",
+  "tracks": [
+   {
+    "title": "Singapore (2023 Remaster)",
+    "seconds": 165
+   },
+   {
+    "title": "Clap Hands (2023 Remaster)",
+    "seconds": 228
+   },
+   {
+    "title": "Cemetery Polka (2023 Remaster)",
+    "seconds": 106
+   },
+   {
+    "title": "Jockey Full Of Bourbon (2023 Remaster)",
+    "seconds": 167
+   },
+   {
+    "title": "Tango Till They're Sore (2023 Remaster)",
+    "seconds": 171
+   },
+   {
+    "title": "Big Black Mariah (2023 Remaster)",
+    "seconds": 163
+   },
+   {
+    "title": "Diamonds And Gold (2023 Remaster)",
+    "seconds": 152
+   },
+   {
+    "title": "Hang Down Your Head (2023 Remaster)",
+    "seconds": 153
+   },
+   {
+    "title": "Time (2023 Remaster)",
+    "seconds": 235
+   },
+   {
+    "title": "Rain Dogs (2023 Remaster)",
+    "seconds": 177
+   },
+   {
+    "title": "Midtown (2023 Remaster)",
+    "seconds": 63
+   },
+   {
+    "title": "9th & Hennepin (2023 Remaster)",
+    "seconds": 117
+   },
+   {
+    "title": "Gun Street Girl (2023 Remaster)",
+    "seconds": 277
+   },
+   {
+    "title": "Union Square (2023 Remaster)",
+    "seconds": 144
+   },
+   {
+    "title": "Blind Love (2023 Remaster)",
+    "seconds": 259
+   },
+   {
+    "title": "Walking Spanish (2023 Remaster)",
+    "seconds": 186
+   },
+   {
+    "title": "Downtown Train (2023 Remaster)",
+    "seconds": 232
+   },
+   {
+    "title": "Bride Of Rain Dog (2023 Remaster)",
+    "seconds": 69
+   },
+   {
+    "title": "Anywhere I Lay My Head (2023 Remaster)",
+    "seconds": 169
+   }
+  ],
+  "appleID": "1695046955",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f7/6f/43/f76f4343-8432-d507-26d9-ba136541085b/23UMGIM74399.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 14585,
+  "artist": "Ali Farka Touré",
+  "title": "The River",
+  "year": 1990,
+  "genre": "Blues",
+  "note": "Desert blues from Mali, hypnotic and warm.",
+  "tracks": [
+   {
+    "title": "Heygana",
+    "seconds": 359
+   },
+   {
+    "title": "Goydiotodam",
+    "seconds": 385
+   },
+   {
+    "title": "Ai Bine",
+    "seconds": 381
+   },
+   {
+    "title": "Tangambara",
+    "seconds": 322
+   },
+   {
+    "title": "Toungere",
+    "seconds": 452
+   },
+   {
+    "title": "Jungou",
+    "seconds": 443
+   },
+   {
+    "title": "Kenouna",
+    "seconds": 302
+   },
+   {
+    "title": "Boyrei",
+    "seconds": 323
+   },
+   {
+    "title": "Tamala",
+    "seconds": 486
+   },
+   {
+    "title": "Lobo",
+    "seconds": 404
+   },
+   {
+    "title": "Instrumental",
+    "seconds": 179
+   }
+  ],
+  "appleID": "1766685408",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/0d/66/c50d6632-25cb-1dde-1c6e-63e18dd9937b/0859381180388.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 14590,
+  "artist": "Boubacar Traoré",
+  "title": "Kar Kar",
+  "year": 1992,
+  "genre": "Blues",
+  "note": "Malian guitar, gentle and deep.",
+  "tracks": [
+   {
+    "title": "Adieu Pierrette",
+    "seconds": 315
+   },
+   {
+    "title": "Secheresse",
+    "seconds": 296
+   },
+   {
+    "title": "Santa Mariya",
+    "seconds": 335
+   },
+   {
+    "title": "Kavana",
+    "seconds": 367
+   },
+   {
+    "title": "Kevalle",
+    "seconds": 369
+   },
+   {
+    "title": "Kar Kar",
+    "seconds": 313
+   },
+   {
+    "title": "Badialo",
+    "seconds": 261
+   },
+   {
+    "title": "Narena",
+    "seconds": 295
+   },
+   {
+    "title": "Farafina",
+    "seconds": 317
+   },
+   {
+    "title": "Sougourouny",
+    "seconds": 442
+   }
+  ],
+  "appleID": "174779740",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/5b/cb/85/mzi.ycugerjk.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 14595,
+  "artist": "Hubert Sumlin",
+  "title": "Hubert Sumlin's Blues Party",
+  "year": 1987,
+  "genre": "Blues",
+  "note": "Howlin' Wolf's guitarist, playing for fun.",
+  "tracks": [
+   {
+    "title": "Love You, Woman",
+    "seconds": 194
+   },
+   {
+    "title": "When I Feel Better",
+    "seconds": 230
+   },
+   {
+    "title": "I Love",
+    "seconds": 191
+   },
+   {
+    "title": "Hubert's Blues",
+    "seconds": 230
+   },
+   {
+    "title": "Blues On Blues",
+    "seconds": 225
+   },
+   {
+    "title": "My Baby Is Gone",
+    "seconds": 279
+   },
+   {
+    "title": "Lonesome Blues",
+    "seconds": 253
+   },
+   {
+    "title": "Blues In My Heart",
+    "seconds": 326
+   },
+   {
+    "title": "Blues for Chester",
+    "seconds": 213
+   },
+   {
+    "title": "Jammin' the Blues",
+    "seconds": 209
+   },
+   {
+    "title": "Gamblin' Woman",
+    "seconds": 367
+   }
+  ],
+  "appleID": "157107767",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/1f/00/a2/mzi.iuewsapc.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
  }
 ]
