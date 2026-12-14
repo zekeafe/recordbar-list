@@ -53483,5 +53483,4049 @@
   "appleID": "157107767",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/1f/00/a2/mzi.iuewsapc.jpg/{w}x{h}bb.jpg",
   "tier": "d"
+ },
+ {
+  "id": 15501,
+  "artist": "Ennio Morricone",
+  "title": "Il Grande Silenzio",
+  "year": 1968,
+  "genre": "Soundtracks & library",
+  "note": "A snowy western score, sad and spare.",
+  "tracks": [
+   {
+    "title": "Il Grande Silenzio (Restless) [Original Motion Picture Soundtrack]",
+    "seconds": 149
+   },
+   {
+    "title": "Passaggi Nel Tempo (Original Motion Picture Soundtrack)",
+    "seconds": 146
+   },
+   {
+    "title": "E L'Amore Verra' (Original Motion Picture Soundtrack)",
+    "seconds": 120
+   },
+   {
+    "title": "Barbara E Tagliente (Original Motion Picture Soundtrack)",
+    "seconds": 122
+   },
+   {
+    "title": "Prima Che Volino I Corvi (Original Motion Picture Soundtrack)",
+    "seconds": 150
+   },
+   {
+    "title": "Immobile (Original Motion Picture Soundtrack)",
+    "seconds": 79
+   },
+   {
+    "title": "Viaggio (Original Motion Picture Soundtrack)",
+    "seconds": 125
+   },
+   {
+    "title": "Voci Nel Vento (Original Motion Picture Soundtrack)",
+    "seconds": 115
+   },
+   {
+    "title": "Gli Assassini E La Madre (Original Motion Picture Soundtrack)",
+    "seconds": 205
+   },
+   {
+    "title": "Gli Assassini E La Madre 2 (Original Motion Picture Soundtrack)",
+    "seconds": 162
+   },
+   {
+    "title": "Invito All' Amore (Silent Love) [Original Motion Picture Soundtrack]",
+    "seconds": 85
+   },
+   {
+    "title": "Invito All' Amore 2 (Original Motion Picture Soundtrack)",
+    "seconds": 117
+   },
+   {
+    "title": "L' Ultimo Gesto (Original Motion Picture Soundtrack)",
+    "seconds": 242
+   },
+   {
+    "title": "Nel Vecchio Saloon / L' Ultimo Gesto 2 / Dopo Il Martirio (Original Motion Picture Soundtrack)",
+    "seconds": 448
+   }
+  ],
+  "appleID": "1888142280",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/ee/6e/d5ee6eae-590b-d2d5-3002-cba386f08857/823375080626_Cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 15502,
+  "artist": "Ennio Morricone",
+  "title": "Le Clan des Siciliens",
+  "year": 1969,
+  "genre": "Soundtracks & library",
+  "note": "Morricone's swaggering gangster theme.",
+  "tracks": [
+   {
+    "title": "Tema italiano",
+    "seconds": 218
+   },
+   {
+    "title": "Snack bar",
+    "seconds": 145
+   },
+   {
+    "title": "Mostra dei gioielli",
+    "seconds": 172
+   },
+   {
+    "title": "Dialogo No. 1",
+    "seconds": 199
+   },
+   {
+    "title": "Jeanne e la spiaggia",
+    "seconds": 197
+   },
+   {
+    "title": "Dialogo No. 2",
+    "seconds": 203
+   },
+   {
+    "title": "Tema per Le Goff",
+    "seconds": 191
+   },
+   {
+    "title": "Tema per Nazzari e Delon",
+    "seconds": 144
+   },
+   {
+    "title": "Tema italiano No. 2",
+    "seconds": 93
+   },
+   {
+    "title": "I francobolli",
+    "seconds": 146
+   },
+   {
+    "title": "Il clan dei siciliani (Finale)",
+    "seconds": 143
+   }
+  ],
+  "appleID": "1488312197",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/f5/28/91/f5289128-8886-9dee-92db-8237c9b09738/19UM1IM03792.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 15503,
+  "artist": "Ennio Morricone",
+  "title": "Giù la Testa",
+  "year": 1971,
+  "genre": "Soundtracks & library",
+  "note": "Morricone's \"Sean Sean\" theme, sweet and sad.",
+  "tracks": [
+   {
+    "title": "Giu la testa",
+    "seconds": 257
+   },
+   {
+    "title": "Amore",
+    "seconds": 103
+   },
+   {
+    "title": "Mesa verde",
+    "seconds": 102
+   },
+   {
+    "title": "Marcia degli accattoni",
+    "seconds": 296
+   },
+   {
+    "title": "I figli morti",
+    "seconds": 366
+   },
+   {
+    "title": "Addio messico",
+    "seconds": 55
+   },
+   {
+    "title": "Scherzi a parte",
+    "seconds": 148
+   },
+   {
+    "title": "Messico e Irlanda",
+    "seconds": 300
+   },
+   {
+    "title": "Invenzione per John",
+    "seconds": 547
+   },
+   {
+    "title": "Rivoluzione contro",
+    "seconds": 405
+   },
+   {
+    "title": "Dopo l'esplosione",
+    "seconds": 203
+   },
+   {
+    "title": "Mesa verde (Version 2)",
+    "seconds": 165
+   },
+   {
+    "title": "Giu la testa (Version 2)",
+    "seconds": 187
+   },
+   {
+    "title": "Marcia degli accattoni (Version 2)",
+    "seconds": 159
+   },
+   {
+    "title": "Mesa verde (Version 3)",
+    "seconds": 104
+   },
+   {
+    "title": "Rivoluzione contro (Version 2)",
+    "seconds": 336
+   },
+   {
+    "title": "Giu la testa (Version 3)",
+    "seconds": 201
+   },
+   {
+    "title": "Dopo l'esplosione (Version 2)",
+    "seconds": 184
+   },
+   {
+    "title": "Scherzi a parte (Version 2)",
+    "seconds": 167
+   },
+   {
+    "title": "Messico e Irlanda (Version 2)",
+    "seconds": 273
+   },
+   {
+    "title": "Invenzione per John (Version 2)",
+    "seconds": 473
+   },
+   {
+    "title": "Giu la testa (Version 4)",
+    "seconds": 104
+   },
+   {
+    "title": "Rivoluzione contro (Version 3)",
+    "seconds": 292
+   },
+   {
+    "title": "Giu la testa (Version 5)",
+    "seconds": 182
+   },
+   {
+    "title": "Dopo l'esplosione (Version 3)",
+    "seconds": 261
+   },
+   {
+    "title": "Giu la testa (Version 6)",
+    "seconds": 281
+   }
+  ],
+  "appleID": "386514772",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/15/8a/65158a7c-e289-987f-f555-6fa46215280c/cover.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15505,
+  "artist": "Ennio Morricone",
+  "title": "Il Deserto dei Tartari",
+  "year": 1976,
+  "genre": "Soundtracks & library",
+  "note": "Morricone's grand, slow score.",
+  "tracks": [
+   {
+    "title": "Il deserto come estasi",
+    "seconds": 252
+   },
+   {
+    "title": "Proposta",
+    "seconds": 103
+   },
+   {
+    "title": "Minaccia continua",
+    "seconds": 180
+   },
+   {
+    "title": "Il deserto come minaccia",
+    "seconds": 212
+   },
+   {
+    "title": "Un cavaliere all'orizzonte",
+    "seconds": 68
+   },
+   {
+    "title": "La casa e la giovinezza",
+    "seconds": 208
+   },
+   {
+    "title": "Una fortezza su una frontiera morta",
+    "seconds": 190
+   },
+   {
+    "title": "Stillicidio",
+    "seconds": 250
+   },
+   {
+    "title": "Caccia al cinghiale",
+    "seconds": 64
+   },
+   {
+    "title": "Le stagioni, gli anni.....",
+    "seconds": 294
+   },
+   {
+    "title": "Il deserto come poesia della fine",
+    "seconds": 214
+   },
+   {
+    "title": "Il cavallo bianco dei tartari",
+    "seconds": 90
+   },
+   {
+    "title": "La cena degli ufficiali",
+    "seconds": 234
+   },
+   {
+    "title": "Marcia nella tormenta",
+    "seconds": 166
+   },
+   {
+    "title": "La vestizione e l'addio",
+    "seconds": 428
+   }
+  ],
+  "appleID": "275133144",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/c4/a4/47/mzi.gjqjikcg.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 15506,
+  "artist": "Ennio Morricone",
+  "title": "Le Casse",
+  "year": 1971,
+  "genre": "Soundtracks & library",
+  "note": "Morricone's jazzy heist score.",
+  "tracks": [
+   {
+    "title": "Le Casse ( Générique )",
+    "seconds": 201
+   },
+   {
+    "title": "Thème d'amour",
+    "seconds": 190
+   },
+   {
+    "title": "Marinella",
+    "seconds": 195
+   },
+   {
+    "title": "La fille à la frange",
+    "seconds": 148
+   },
+   {
+    "title": "Ciao Mantovani",
+    "seconds": 186
+   },
+   {
+    "title": "Rodéo",
+    "seconds": 264
+   },
+   {
+    "title": "Virage dangereux",
+    "seconds": 203
+   },
+   {
+    "title": "A Carlo S.",
+    "seconds": 208
+   },
+   {
+    "title": "Ma non troppo erotico",
+    "seconds": 226
+   },
+   {
+    "title": "A Melachrino",
+    "seconds": 195
+   },
+   {
+    "title": "Irène",
+    "seconds": 251
+   },
+   {
+    "title": "Pour Zacharia",
+    "seconds": 176
+   },
+   {
+    "title": "Le Casse (Version alternative)",
+    "seconds": 162
+   },
+   {
+    "title": "Rodéo (Version alternative)",
+    "seconds": 212
+   },
+   {
+    "title": "Una donna che ti ama (Vocal Astrud Gilberto)",
+    "seconds": 178
+   },
+   {
+    "title": "Argomenti (vocal Astrud Gilberto)",
+    "seconds": 218
+   }
+  ],
+  "appleID": "6789686523",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/92/ee/1a92ee9e-6ff5-ccc4-893b-0b991eff7fd0/1200214530679.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 15507,
+  "artist": "Ennio Morricone",
+  "title": "Veruschka",
+  "year": 1971,
+  "genre": "Soundtracks & library",
+  "note": "Morricone's psychedelic, dreamy score.",
+  "tracks": [
+   {
+    "title": "Veruschka",
+    "seconds": 410
+   },
+   {
+    "title": "Intervallo I",
+    "seconds": 233
+   },
+   {
+    "title": "La Bambola",
+    "seconds": 137
+   },
+   {
+    "title": "Astratto I",
+    "seconds": 223
+   },
+   {
+    "title": "La Spiaggia",
+    "seconds": 500
+   },
+   {
+    "title": "Dopo L'intervista",
+    "seconds": 152
+   },
+   {
+    "title": "Poesia Di una Donna",
+    "seconds": 303
+   },
+   {
+    "title": "Le Fotografie",
+    "seconds": 63
+   },
+   {
+    "title": "La bambola",
+    "seconds": 196
+   },
+   {
+    "title": "Intervallo II",
+    "seconds": 238
+   },
+   {
+    "title": "Magia",
+    "seconds": 167
+   },
+   {
+    "title": "Astratto III",
+    "seconds": 109
+   },
+   {
+    "title": "Veruschka",
+    "seconds": 116
+   },
+   {
+    "title": "Astratto II",
+    "seconds": 74
+   }
+  ],
+  "appleID": "210940306",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/1c/f1/e8/mzi.blraclad.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 15508,
+  "artist": "Nino Rota",
+  "title": "La Dolce Vita",
+  "year": 1960,
+  "genre": "Soundtracks & library",
+  "note": "Nino Rota's swinging, sad score for Fellini.",
+  "tracks": [
+   {
+    "title": "Amore, Amore, Amore [film excerpt]",
+    "seconds": 47
+   },
+   {
+    "title": "Cadillac",
+    "seconds": 113
+   },
+   {
+    "title": "Caracalla’s / La Bersagliera",
+    "seconds": 158
+   },
+   {
+    "title": "Ready Teddy",
+    "seconds": 155
+   },
+   {
+    "title": "Marcello, Come Here! [Film Excerpt]",
+    "seconds": 76
+   },
+   {
+    "title": "Patricia",
+    "seconds": 66
+   },
+   {
+    "title": "Entrata dei Gladiatori / Parlami di Me (Valzer)",
+    "seconds": 98
+   },
+   {
+    "title": "Via Veneto e i Nobili",
+    "seconds": 82
+   },
+   {
+    "title": "La Dolce Vita Nella Villa di Fregene",
+    "seconds": 43
+   },
+   {
+    "title": "La Dolce Vita / Why Wait",
+    "seconds": 131
+   },
+   {
+    "title": "Finale [Film Excerpt]",
+    "seconds": 115
+   },
+   {
+    "title": "La Dolce Vita (Finale)",
+    "seconds": 177
+   }
+  ],
+  "appleID": "424050492",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/b7/c5/0e/mzi.dmgvqsuk.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15510,
+  "artist": "Nino Rota",
+  "title": "Romeo and Juliet",
+  "year": 1968,
+  "genre": "Soundtracks & library",
+  "note": "Rota's tender score for Zeffirelli.",
+  "tracks": [
+   {
+    "title": "Prologue",
+    "seconds": 170
+   },
+   {
+    "title": "Romeo's Foreboding and the Feast at the House of Capulet (Meeting of Romeo & Juliet)",
+    "seconds": 448
+   },
+   {
+    "title": "The Balcony Scene",
+    "seconds": 569
+   },
+   {
+    "title": "Romeo & Juliet Are Wed",
+    "seconds": 184
+   },
+   {
+    "title": "The Death of Mercutio and Tybalt",
+    "seconds": 213
+   },
+   {
+    "title": "Farewell Love Scene (Juliet's Bedchamber)",
+    "seconds": 264
+   },
+   {
+    "title": "The Likeness of Death",
+    "seconds": 157
+   },
+   {
+    "title": "In Capulet's Tomb (Death of Romeo & Juliet)",
+    "seconds": 472
+   },
+   {
+    "title": "All Are Punished",
+    "seconds": 128
+   }
+  ],
+  "appleID": "716314739",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/c9/a4/f4/c9a4f4f5-402b-886d-b36a-9a2d2870f975/05099923463257.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15512,
+  "artist": "Piero Piccioni",
+  "title": "Fumo di Londra",
+  "year": 1966,
+  "genre": "Soundtracks & library",
+  "note": "Piero Piccioni's swinging London score.",
+  "tracks": [
+   {
+    "title": "You Never Told Me (titoli - Versione Album)",
+    "seconds": 156
+   },
+   {
+    "title": "Mr. Dante Fontana (versione Album)",
+    "seconds": 222
+   },
+   {
+    "title": "If Dreams Come True",
+    "seconds": 115
+   },
+   {
+    "title": "Richmond Bridge (vocale)",
+    "seconds": 151
+   },
+   {
+    "title": "Magic Castle",
+    "seconds": 280
+   },
+   {
+    "title": "Tango Walk",
+    "seconds": 140
+   },
+   {
+    "title": "Richmond Bridge (strumentale)",
+    "seconds": 177
+   },
+   {
+    "title": "Babylon I'm Comin'",
+    "seconds": 156
+   },
+   {
+    "title": "Drag Beat",
+    "seconds": 150
+   },
+   {
+    "title": "This Is Life",
+    "seconds": 133
+   },
+   {
+    "title": "Palace Parade March",
+    "seconds": 135
+   },
+   {
+    "title": "Ascot Dream",
+    "seconds": 198
+   },
+   {
+    "title": "You Never Told Me (finale - Versione Album)",
+    "seconds": 106
+   },
+   {
+    "title": "You Never Told Me (titoli - Versione Film)",
+    "seconds": 161
+   },
+   {
+    "title": "Mr. Dante Fontana (shopping Montage - Versione Film)",
+    "seconds": 437
+   },
+   {
+    "title": "Richmond Bridge (piano Bar)",
+    "seconds": 135
+   },
+   {
+    "title": "Ascot Dream (versione Alternativa)",
+    "seconds": 249
+   },
+   {
+    "title": "You Never Told Me (versione Alternativa)",
+    "seconds": 122
+   },
+   {
+    "title": "Richmond Bridge (Lounge Version)",
+    "seconds": 126
+   },
+   {
+    "title": "You Never Told Me (valzerino al castello)",
+    "seconds": 164
+   },
+   {
+    "title": "Fumo di Londra (sequenza della caccia alla volpe)",
+    "seconds": 163
+   },
+   {
+    "title": "Drag Beat (seconda Versione)",
+    "seconds": 139
+   },
+   {
+    "title": "This Is Life",
+    "seconds": 232
+   },
+   {
+    "title": "You Never Told Me (Ciao Alberto!)",
+    "seconds": 36
+   }
+  ],
+  "appleID": "187718195",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/3c/ac/e9/mzi.dckgyxwi.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 15513,
+  "artist": "Armando Trovajoli",
+  "title": "Dramma della Gelosia",
+  "year": 1970,
+  "genre": "Soundtracks & library",
+  "note": "Italian comedy score, sweet and playful.",
+  "tracks": [
+   {
+    "title": "Dramma della gelosia (feat. I Cantori Moderni di Alessandroni) [Titoli]",
+    "seconds": 240
+   },
+   {
+    "title": "Se tu mi lasceresti (Instrumental)",
+    "seconds": 180
+   },
+   {
+    "title": "Adelaide",
+    "seconds": 190
+   },
+   {
+    "title": "Dramma della gelosia (Version 2)",
+    "seconds": 90
+   },
+   {
+    "title": "Per motivi di gelosia",
+    "seconds": 60
+   },
+   {
+    "title": "Vedo un'ombra sul tuo volto (feat. Marcello Mastroianni & Monica Vitti)",
+    "seconds": 222
+   },
+   {
+    "title": "Paglia nei capelli (feat. I Cantori Moderni di Alessandroni)",
+    "seconds": 144
+   },
+   {
+    "title": "Tema di Oreste",
+    "seconds": 153
+   },
+   {
+    "title": "Dramma della gelosia (Version 3)",
+    "seconds": 99
+   },
+   {
+    "title": "Adelaide e Nello",
+    "seconds": 190
+   },
+   {
+    "title": "Se tu mi lasceresti (feat. Marcello Mastroianni & Monica Vitti)",
+    "seconds": 180
+   },
+   {
+    "title": "Sei mesi di felicità (feat. I Cantori Moderni di Alessandroni)",
+    "seconds": 190
+   },
+   {
+    "title": "Vedo un'ombra sul tuo volto (Instrumental)",
+    "seconds": 134
+   },
+   {
+    "title": "Incontro alla Balera",
+    "seconds": 141
+   },
+   {
+    "title": "Dramma della gelosia (Version 4)",
+    "seconds": 142
+   },
+   {
+    "title": "Incontro alla Balera (Version 2)",
+    "seconds": 292
+   },
+   {
+    "title": "Dramma della gelosia (feat. I Cantori Moderni di Alessandroni) [Finale]",
+    "seconds": 96
+   }
+  ],
+  "appleID": "1741317156",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/41/37/bf413731-27a6-3403-ba8d-bef596387ff7/5056493220185.png/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 15515,
+  "artist": "Stelvio Cipriani",
+  "title": "Anonimo Veneziano",
+  "year": 1970,
+  "genre": "Soundtracks & library",
+  "note": "Cipriani's tender, aching love theme.",
+  "tracks": [
+   {
+    "title": "Anonimo Veneziano",
+    "seconds": 119
+   },
+   {
+    "title": "Tempo al Tempo",
+    "seconds": 76
+   },
+   {
+    "title": "Maquillage",
+    "seconds": 75
+   },
+   {
+    "title": "Laguna Incantata",
+    "seconds": 164
+   },
+   {
+    "title": "Noi, un Tempo Fa",
+    "seconds": 80
+   },
+   {
+    "title": "Spruzzi d'Acqua",
+    "seconds": 90
+   },
+   {
+    "title": "Fine di una Storia",
+    "seconds": 96
+   },
+   {
+    "title": "Amore con Pietà",
+    "seconds": 131
+   },
+   {
+    "title": "Ricordi Intorno a Noi",
+    "seconds": 142
+   },
+   {
+    "title": "Dignità",
+    "seconds": 144
+   },
+   {
+    "title": "Un Tempo Bello",
+    "seconds": 102
+   },
+   {
+    "title": "Adagio (From Concerto per Oboe e Orchestra d'Archi in Do Minore)",
+    "seconds": 291
+   },
+   {
+    "title": "Incontro d'Autunno",
+    "seconds": 77
+   },
+   {
+    "title": "Come una Volta",
+    "seconds": 162
+   },
+   {
+    "title": "Pensieri del Passato",
+    "seconds": 83
+   },
+   {
+    "title": "Vicino a Te",
+    "seconds": 69
+   },
+   {
+    "title": "Broccati Veneziani",
+    "seconds": 172
+   },
+   {
+    "title": "Un Giorno Insieme",
+    "seconds": 66
+   },
+   {
+    "title": "Vento Caldo",
+    "seconds": 91
+   }
+  ],
+  "appleID": "624229458",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/1e/de/98/1ede986c-8b71-561e-0a54-e4831abf634e/887396435766.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15519,
+  "artist": "Goblin",
+  "title": "Tenebre",
+  "year": 1982,
+  "genre": "Soundtracks & library",
+  "note": "Goblin's synth horror theme.",
+  "tracks": [
+   {
+    "title": "Tenebre",
+    "seconds": 268
+   },
+   {
+    "title": "Gemini",
+    "seconds": 190
+   },
+   {
+    "title": "Slow Circus",
+    "seconds": 151
+   },
+   {
+    "title": "Lesbo",
+    "seconds": 231
+   },
+   {
+    "title": "Flashing",
+    "seconds": 379
+   },
+   {
+    "title": "Tenebre (Reprise)",
+    "seconds": 253
+   },
+   {
+    "title": "Waiting The Death",
+    "seconds": 256
+   },
+   {
+    "title": "Jane Mirror Theme",
+    "seconds": 120
+   },
+   {
+    "title": "Flashing (Remix by TIBIA)",
+    "seconds": 260
+   },
+   {
+    "title": "Waiting The Death (Cover by SIMULAKRUM LAB)",
+    "seconds": 232
+   }
+  ],
+  "appleID": "6806527964",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/fc/7b/e5fc7b43-99e5-ab84-ce56-3fef81c67da3/artwork.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15522,
+  "artist": "Claudio Simonetti",
+  "title": "Phenomena",
+  "year": 1985,
+  "genre": "Soundtracks & library",
+  "note": "Italian horror synth.",
+  "tracks": [
+   {
+    "title": "Blade runner/End Title",
+    "seconds": 249
+   },
+   {
+    "title": "I'll take the night",
+    "seconds": 311
+   },
+   {
+    "title": "Albinoni in rock",
+    "seconds": 283
+   },
+   {
+    "title": "Searching",
+    "seconds": 272
+   },
+   {
+    "title": "Profondo rosso",
+    "seconds": 307
+   },
+   {
+    "title": "Days of confusion",
+    "seconds": 233
+   },
+   {
+    "title": "Planet Isabel/Sigla del programma \"Sotto le stelle\"",
+    "seconds": 219
+   },
+   {
+    "title": "Elucubration",
+    "seconds": 262
+   },
+   {
+    "title": "Era of acquario",
+    "seconds": 364
+   },
+   {
+    "title": "Suspiria",
+    "seconds": 216
+   },
+   {
+    "title": "Luxor",
+    "seconds": 382
+   },
+   {
+    "title": "Ozone free",
+    "seconds": 282
+   },
+   {
+    "title": "Renaissance",
+    "seconds": 320
+   },
+   {
+    "title": "The end of millenium",
+    "seconds": 305
+   },
+   {
+    "title": "Phenomena",
+    "seconds": 269
+   },
+   {
+    "title": "To Federica",
+    "seconds": 190
+   }
+  ],
+  "appleID": "331415233",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/c4/5d/7fc45dc4-74b6-c7c5-7e38-499cb5414dc6/884385624286.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 15528,
+  "artist": "Francis Lai",
+  "title": "Un Homme et une Femme",
+  "year": 1966,
+  "genre": "Soundtracks & library",
+  "note": "\"Chabadabada\". Romantic and sweet.",
+  "tracks": [
+   {
+    "title": "Vingt ans déjà (Version orchestrale)",
+    "seconds": 327
+   },
+   {
+    "title": "Plus fort que nous",
+    "seconds": 305
+   },
+   {
+    "title": "Vingt ans déjà (Hors film)",
+    "seconds": 198
+   },
+   {
+    "title": "Un homme et une femme",
+    "seconds": 289
+   },
+   {
+    "title": "Cent ans déjà",
+    "seconds": 261
+   },
+   {
+    "title": "Aujourd'hui c'est toi (Version orchestrale)",
+    "seconds": 252
+   },
+   {
+    "title": "À l'ombre de nous",
+    "seconds": 261
+   },
+   {
+    "title": "Un homme et une femme (Version orchestrale)",
+    "seconds": 274
+   }
+  ],
+  "appleID": "1739396554",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7b/38/ef/7b38ef61-f896-9cec-4624-7b49360831c2/3700403520354_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15533,
+  "artist": "Lalo Schifrin",
+  "title": "Cool Hand Luke",
+  "year": 1967,
+  "genre": "Soundtracks & library",
+  "note": "Schifrin's Southern score.",
+  "tracks": [
+   {
+    "title": "Main Title",
+    "seconds": 127
+   },
+   {
+    "title": "Tar Sequence",
+    "seconds": 192
+   },
+   {
+    "title": "Just a Closer Walk with Thee",
+    "seconds": 174
+   },
+   {
+    "title": "The Chase",
+    "seconds": 197
+   },
+   {
+    "title": "Lucille",
+    "seconds": 165
+   },
+   {
+    "title": "Egg Eating Contest",
+    "seconds": 178
+   },
+   {
+    "title": "Eye - Ballin Glasses",
+    "seconds": 145
+   },
+   {
+    "title": "Arletta Blues",
+    "seconds": 174
+   },
+   {
+    "title": "Criss - Crossing the Fence",
+    "seconds": 140
+   },
+   {
+    "title": "Plastic Jesus",
+    "seconds": 117
+   },
+   {
+    "title": "Got My Mind Back",
+    "seconds": 189
+   },
+   {
+    "title": "Ballad of Cool Hand Luke",
+    "seconds": 154
+   },
+   {
+    "title": "First Morning",
+    "seconds": 110
+   },
+   {
+    "title": "Bean Time",
+    "seconds": 71
+   },
+   {
+    "title": "Road Gang",
+    "seconds": 108
+   },
+   {
+    "title": "Radio in Barracks",
+    "seconds": 108
+   },
+   {
+    "title": "Dog Boy",
+    "seconds": 190
+   },
+   {
+    "title": "End Title",
+    "seconds": 133
+   },
+   {
+    "title": "Symphonic Sketches of Cool Hand Luke",
+    "seconds": 417
+   },
+   {
+    "title": "Down Here on the Ground (Symphonic Version)",
+    "seconds": 359
+   }
+  ],
+  "appleID": "1551872848",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ab/78/62/ab786238-3db2-942b-07ff-61db8d75ff8b/651702634323.png/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 15534,
+  "artist": "Quincy Jones",
+  "title": "The Italian Job",
+  "year": 1969,
+  "genre": "Soundtracks & library",
+  "note": "Quincy's swinging heist score.",
+  "tracks": [
+   {
+    "title": "On Days Like These (feat. Matt Monro)",
+    "seconds": 220
+   },
+   {
+    "title": "Something's Cookin'",
+    "seconds": 150
+   },
+   {
+    "title": "Hello Mrs. Beckerman!",
+    "seconds": 62
+   },
+   {
+    "title": "Britannia and Mr. Bridger / If You Please",
+    "seconds": 120
+   },
+   {
+    "title": "Trouble for Charlie",
+    "seconds": 107
+   },
+   {
+    "title": "On Days Like These (feat. Peter King)",
+    "seconds": 189
+   },
+   {
+    "title": "It's Caper Time (The Self Preservation Society)",
+    "seconds": 193
+   },
+   {
+    "title": "Meanwhile, Back In the Mafia",
+    "seconds": 83
+   },
+   {
+    "title": "Smell That Gold!",
+    "seconds": 92
+   },
+   {
+    "title": "Greensleeves and All That Jazz",
+    "seconds": 126
+   },
+   {
+    "title": "On Days Like These",
+    "seconds": 74
+   },
+   {
+    "title": "Getta Bloomin' Move On! (The Self Preservation Society)",
+    "seconds": 236
+   }
+  ],
+  "appleID": "1443280326",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/bd/9a/0a/bd9a0a08-9c2e-ebdf-f4cf-4a7c0d8cc97f/00602547250971.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15537,
+  "artist": "Henry Mancini",
+  "title": "Hatari!",
+  "year": 1962,
+  "genre": "Soundtracks & library",
+  "note": "With \"Baby Elephant Walk\". Fun and bright.",
+  "tracks": [
+   {
+    "title": "Theme from \"Hatari!\"",
+    "seconds": 179
+   },
+   {
+    "title": "Baby Elephant Walk",
+    "seconds": 166
+   },
+   {
+    "title": "Just for Tonight",
+    "seconds": 126
+   },
+   {
+    "title": "Your Father's Feathers",
+    "seconds": 214
+   },
+   {
+    "title": "Night Side",
+    "seconds": 207
+   },
+   {
+    "title": "Big Band Bwana",
+    "seconds": 187
+   },
+   {
+    "title": "The Sounds of Hatari",
+    "seconds": 407
+   },
+   {
+    "title": "The Soft Touch",
+    "seconds": 167
+   },
+   {
+    "title": "Crocodile, Go Home",
+    "seconds": 180
+   },
+   {
+    "title": "Just for Tonight (Vocal)",
+    "seconds": 128
+   }
+  ],
+  "appleID": "255993095",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/d3/5e/f6/d35ef62c-ba9d-ccb3-9bc9-6012b3dbe6c0/dj.pbydkakf.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15538,
+  "artist": "John Barry",
+  "title": "From Russia with Love",
+  "year": 1963,
+  "genre": "Soundtracks & library",
+  "note": "John Barry's second Bond. Lush and tense.",
+  "tracks": [
+   {
+    "title": "Opening Titles Medley: James Bond Is Back/From Russia With Love/James Bond Theme",
+    "seconds": 148
+   },
+   {
+    "title": "Tania Meets Klebb (\"From Russia with Love\" Soundtrack)",
+    "seconds": 89
+   },
+   {
+    "title": "Meeting In St. Sophia (\"From Russia with Love\" Soundtrack)",
+    "seconds": 68
+   },
+   {
+    "title": "The Golden Horn (\"From Russia with Love\" Soundtrack)",
+    "seconds": 146
+   },
+   {
+    "title": "Girl Trouble (\"From Russia with Love\" Soundtrack)",
+    "seconds": 146
+   },
+   {
+    "title": "Bond Meets Tania (\"From Russia with Love\" Soundtrack)",
+    "seconds": 80
+   },
+   {
+    "title": "007 (\"From Russia with Love\" Soundtrack)",
+    "seconds": 168
+   },
+   {
+    "title": "Gypsy Camp (\"From Russia with Love\" Soundtrack)",
+    "seconds": 78
+   },
+   {
+    "title": "Death of Grant (\"From Russia with Love\" Soundtrack)",
+    "seconds": 121
+   },
+   {
+    "title": "From Russia with Love",
+    "seconds": 154
+   },
+   {
+    "title": "Spectre Island (\"From Russia with Love\" Soundtrack)",
+    "seconds": 76
+   },
+   {
+    "title": "Guitar Lament (\"From Russia with Love\" Soundtrack)",
+    "seconds": 71
+   },
+   {
+    "title": "Man Overboard - Smersh in Action (\"From Russia with Love\" Soundtrack)",
+    "seconds": 139
+   },
+   {
+    "title": "James Bond with Bongos (\"From Russia with Love\" Soundtrack)",
+    "seconds": 152
+   },
+   {
+    "title": "Stalking (\"From Russia with Love\" Soundtrack)",
+    "seconds": 125
+   },
+   {
+    "title": "Leila Dances (\"From Russia with Love\" Soundtrack)",
+    "seconds": 117
+   },
+   {
+    "title": "Death of Kerin (\"From Russia with Love\" Soundtrack)",
+    "seconds": 151
+   },
+   {
+    "title": "007 Takes the Lektor (\"From Russia with Love\" Soundtrack)",
+    "seconds": 182
+   }
+  ],
+  "appleID": "1452598926",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/57/92/a15792c6-fbc2-2a6b-51db-b0368c08ac89/00602547587947.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15539,
+  "artist": "John Barry",
+  "title": "Thunderball",
+  "year": 1965,
+  "genre": "Soundtracks & library",
+  "note": "Barry's brassy Bond.",
+  "tracks": [
+   {
+    "title": "Thunderball (Main Title)",
+    "seconds": 184
+   },
+   {
+    "title": "Chateau Flight",
+    "seconds": 151
+   },
+   {
+    "title": "The Spa",
+    "seconds": 163
+   },
+   {
+    "title": "Switching the Body",
+    "seconds": 168
+   },
+   {
+    "title": "The Bomb",
+    "seconds": 345
+   },
+   {
+    "title": "Cafe Martinique",
+    "seconds": 226
+   },
+   {
+    "title": "Thunderball",
+    "seconds": 237
+   },
+   {
+    "title": "Death of Fiona",
+    "seconds": 151
+   },
+   {
+    "title": "Bond Below Disco Volante",
+    "seconds": 245
+   },
+   {
+    "title": "Search for the Vulcan",
+    "seconds": 145
+   },
+   {
+    "title": "007",
+    "seconds": 147
+   },
+   {
+    "title": "Mr. Kiss Kiss Bang Bang (Version 1)",
+    "seconds": 198
+   },
+   {
+    "title": "Gunbarrel / Traction Table / Gassing the Plane / Car Chase",
+    "seconds": 283
+   },
+   {
+    "title": "Bond Meets Domino / Shark Tank / Lights Out for Paula / For King and Country",
+    "seconds": 498
+   },
+   {
+    "title": "Street Chase",
+    "seconds": 203
+   },
+   {
+    "title": "Finding the Plane / Underwater Ballet / Bond With Spectre Frogmen / Leiter to the Rescue / Bond Joins Underwater Battle",
+    "seconds": 616
+   },
+   {
+    "title": "Underwater Mayhem / Death of Largo / End Titles",
+    "seconds": 621
+   },
+   {
+    "title": "Mr. Kiss Kiss Bang Bang (Version 2)",
+    "seconds": 162
+   }
+  ],
+  "appleID": "716627570",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/84/49/ab/8449ab52-0e45-b099-5bac-64b6c3a69282/05099969736056.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15540,
+  "artist": "John Barry",
+  "title": "The Ipcress File",
+  "year": 1965,
+  "genre": "Soundtracks & library",
+  "note": "Barry's cool, cimbalom-led spy score.",
+  "tracks": [
+   {
+    "title": "The Station / The Body (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 64
+   },
+   {
+    "title": "Main Title (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 255
+   },
+   {
+    "title": "The MOD (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 60
+   },
+   {
+    "title": "The Bureau (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 78
+   },
+   {
+    "title": "The Replacement (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 52
+   },
+   {
+    "title": "The Workshop (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 97
+   },
+   {
+    "title": "Scotland Yard (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 70
+   },
+   {
+    "title": "Meeting with Grandby (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 140
+   },
+   {
+    "title": "Fights on the Steps (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 83
+   },
+   {
+    "title": "Break-In (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 117
+   },
+   {
+    "title": "Condename: Housemartin (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 72
+   },
+   {
+    "title": "Factory Raid / Ipcress (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 138
+   },
+   {
+    "title": "Do You Always Wear Your Glasses? (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 125
+   },
+   {
+    "title": "Friendly Fire (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 94
+   },
+   {
+    "title": "The Symposium (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 82
+   },
+   {
+    "title": "Redcliffe Triggered (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 113
+   },
+   {
+    "title": "The Book (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 73
+   },
+   {
+    "title": "The Death of Carswell (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 234
+   },
+   {
+    "title": "Too Hot (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 84
+   },
+   {
+    "title": "Palmer Captured (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 67
+   },
+   {
+    "title": "Servitude (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 158
+   },
+   {
+    "title": "The Treatment (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 76
+   },
+   {
+    "title": "The Treatment Continues (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 106
+   },
+   {
+    "title": "Injured Hand (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 44
+   },
+   {
+    "title": "Palmer Escapes (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 95
+   },
+   {
+    "title": "Palmer Chooses (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 44
+   },
+   {
+    "title": "End Credits (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 77
+   },
+   {
+    "title": "Main Title (feat. The City of Prague Philharmonic Orchestra) [Alternate]",
+    "seconds": 278
+   },
+   {
+    "title": "Meeting with Grandby and Fight (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 214
+   },
+   {
+    "title": "The Death of Carswell (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 225
+   },
+   {
+    "title": "If You're Not Clean, I'll Kill You (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 148
+   },
+   {
+    "title": "Goodbye Harry (feat. The City of Prague Philharmonic Orchestra)",
+    "seconds": 191
+   },
+   {
+    "title": "A Man Alone (feat. The City of Prague Philharmonic Orchestra) [Theme From The Ipcress File]",
+    "seconds": 150
+   },
+   {
+    "title": "Theme From Vendetta (feat. The City of Prague Philharmonic Orchestra) [Bonus Track]",
+    "seconds": 131
+   },
+   {
+    "title": "Theme From The Persuaders! (feat. The City of Prague Philharmonic Orchestra) [Bonus Track]",
+    "seconds": 135
+   }
+  ],
+  "appleID": "6801494156",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/66/6b/36666b7e-9e3a-05ad-c5f4-b831c498131f/3663729465603_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15542,
+  "artist": "John Barry",
+  "title": "Out of Africa",
+  "year": 1985,
+  "genre": "Soundtracks & library",
+  "note": "Barry's sweeping, romantic score.",
+  "tracks": [
+   {
+    "title": "I Had a Farm (Main Title)",
+    "seconds": 196
+   },
+   {
+    "title": "Alone On the Farm",
+    "seconds": 64
+   },
+   {
+    "title": "Karen and Denys",
+    "seconds": 52
+   },
+   {
+    "title": "Have You Got a Story For Me",
+    "seconds": 84
+   },
+   {
+    "title": "I'm Better At Hello",
+    "seconds": 87
+   },
+   {
+    "title": "Mozart:Clarinet Concerto In A Major, K 622 (Adagio)",
+    "seconds": 463
+   },
+   {
+    "title": "Karen's Journey Starts",
+    "seconds": 224
+   },
+   {
+    "title": "Karen's Journey Ends",
+    "seconds": 64
+   },
+   {
+    "title": "Karen's Return From Border",
+    "seconds": 96
+   },
+   {
+    "title": "Karen Builds a School",
+    "seconds": 83
+   },
+   {
+    "title": "Harvest",
+    "seconds": 125
+   },
+   {
+    "title": "Safari",
+    "seconds": 158
+   },
+   {
+    "title": "Flight Over Africa",
+    "seconds": 164
+   },
+   {
+    "title": "Beach At Night",
+    "seconds": 61
+   },
+   {
+    "title": "You'll Keep Me Then",
+    "seconds": 61
+   },
+   {
+    "title": "If I Knew a Song of Africa",
+    "seconds": 147
+   },
+   {
+    "title": "You Are Karen M'Sabu",
+    "seconds": 81
+   },
+   {
+    "title": "Out of Africa (End Credits)",
+    "seconds": 169
+   }
+  ],
+  "appleID": "1440799789",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/dd/e2/64/dde26430-e76e-e941-a0b4-8c1fbcbc4a3b/00030206581621.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15543,
+  "artist": "Jerry Goldsmith",
+  "title": "Alien",
+  "year": 1979,
+  "genre": "Soundtracks & library",
+  "note": "Goldsmith's eerie, quiet score.",
+  "tracks": [
+   {
+    "title": "Alien: Main Title (From \"Alien\")",
+    "seconds": 201
+   },
+   {
+    "title": "Alien: Hyper Sleep (From \"Alien\")",
+    "seconds": 175
+   },
+   {
+    "title": "Alien: The Landing (From \"Alien\")",
+    "seconds": 271
+   },
+   {
+    "title": "Alien: Breakaway (From \"Alien\")",
+    "seconds": 201
+   },
+   {
+    "title": "Alien: The Droid (From \"Alien\")",
+    "seconds": 228
+   },
+   {
+    "title": "Alien: The Door (From \"Alien\")",
+    "seconds": 91
+   },
+   {
+    "title": "Alien: End Title (From \"Alien\")",
+    "seconds": 212
+   },
+   {
+    "title": "Aliens: Main Title (From \"Aliens\")",
+    "seconds": 385
+   },
+   {
+    "title": "Futile Escape (From \"Aliens\")",
+    "seconds": 351
+   },
+   {
+    "title": "Aliens: Bishop's Countdown (From \"Aliens\")",
+    "seconds": 211
+   },
+   {
+    "title": "Alien 3: Lento (From \"Alien 3\")",
+    "seconds": 378
+   },
+   {
+    "title": "Alien 3: Candles In The Wind (From \"Alien 3\")",
+    "seconds": 257
+   },
+   {
+    "title": "Alien 3: Adagio (From \"Alien 3\")",
+    "seconds": 261
+   }
+  ],
+  "appleID": "1443785693",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/de/69/dc/de69dc48-511c-f4a6-b92f-223b27640153/00030206575392.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15544,
+  "artist": "Jerry Goldsmith",
+  "title": "Logan's Run",
+  "year": 1976,
+  "genre": "Soundtracks & library",
+  "note": "Goldsmith's synth sci-fi.",
+  "tracks": [
+   {
+    "title": "The Dome",
+    "seconds": 131
+   },
+   {
+    "title": "On The Circuit",
+    "seconds": 231
+   },
+   {
+    "title": "The Sun",
+    "seconds": 134
+   },
+   {
+    "title": "Flameout",
+    "seconds": 210
+   },
+   {
+    "title": "The Monument",
+    "seconds": 496
+   },
+   {
+    "title": "You're Renewed",
+    "seconds": 173
+   },
+   {
+    "title": "Ice Sculpture",
+    "seconds": 219
+   },
+   {
+    "title": "Love Shop",
+    "seconds": 228
+   },
+   {
+    "title": "The Truth",
+    "seconds": 131
+   },
+   {
+    "title": "Intensive Care",
+    "seconds": 243
+   },
+   {
+    "title": "End Of The City",
+    "seconds": 150
+   },
+   {
+    "title": "Love Theme From \"Logan's Run\"",
+    "seconds": 147
+   }
+  ],
+  "appleID": "1455249308",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/cd/7a/77/cd7a77fa-e426-d771-8f7c-4c77bd114015/794043188015.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 15546,
+  "artist": "John Williams",
+  "title": "E.T. the Extra-Terrestrial",
+  "year": 1982,
+  "genre": "Soundtracks & library",
+  "note": "Williams' soaring, tender score.",
+  "tracks": [
+   {
+    "title": "Main Titles",
+    "seconds": 67
+   },
+   {
+    "title": "Far from Home / E.T. Alone",
+    "seconds": 407
+   },
+   {
+    "title": "Bait for E.T.",
+    "seconds": 104
+   },
+   {
+    "title": "Meeting E.T.",
+    "seconds": 126
+   },
+   {
+    "title": "E.T.'s New Home",
+    "seconds": 99
+   },
+   {
+    "title": "The Beginning of a Friendship",
+    "seconds": 183
+   },
+   {
+    "title": "Toys",
+    "seconds": 164
+   },
+   {
+    "title": "I'm Keeping Him",
+    "seconds": 138
+   },
+   {
+    "title": "E.T.'s Powers",
+    "seconds": 163
+   },
+   {
+    "title": "E.T. and Elliott Get Drunk",
+    "seconds": 174
+   },
+   {
+    "title": "Frogs",
+    "seconds": 130
+   },
+   {
+    "title": "At Home",
+    "seconds": 338
+   },
+   {
+    "title": "The Magic of Halloween",
+    "seconds": 172
+   },
+   {
+    "title": "Sending the Signal",
+    "seconds": 236
+   },
+   {
+    "title": "Searching for E.T.",
+    "seconds": 256
+   },
+   {
+    "title": "Invading Elliott's House",
+    "seconds": 142
+   },
+   {
+    "title": "E.T. Is Dying",
+    "seconds": 140
+   },
+   {
+    "title": "Losing E.T.",
+    "seconds": 123
+   },
+   {
+    "title": "E.T. Is Alive!",
+    "seconds": 246
+   },
+   {
+    "title": "Escape / Chase / Saying Goodbye",
+    "seconds": 902
+   },
+   {
+    "title": "End Credits",
+    "seconds": 229
+   }
+  ],
+  "appleID": "1440497170",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/86/da/95/86da952e-f2ed-a9f5-a471-9d84243c6dec/00008811281922.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15547,
+  "artist": "Bernard Herrmann",
+  "title": "The Day the Earth Stood Still",
+  "year": 1951,
+  "genre": "Soundtracks & library",
+  "note": "Theremins and sci-fi. A classic.",
+  "tracks": [
+   {
+    "title": "Prelude and Outer Space",
+    "seconds": 103
+   },
+   {
+    "title": "Radar",
+    "seconds": 126
+   },
+   {
+    "title": "Danger",
+    "seconds": 25
+   },
+   {
+    "title": "Klaatu",
+    "seconds": 129
+   },
+   {
+    "title": "Gort",
+    "seconds": 46
+   },
+   {
+    "title": "The Visor",
+    "seconds": 70
+   },
+   {
+    "title": "The Telescope",
+    "seconds": 43
+   },
+   {
+    "title": "Escape",
+    "seconds": 57
+   },
+   {
+    "title": "Solar Diamonds",
+    "seconds": 61
+   },
+   {
+    "title": "Arlington",
+    "seconds": 82
+   },
+   {
+    "title": "Lincoln Memorial",
+    "seconds": 130
+   },
+   {
+    "title": "Nocturne",
+    "seconds": 168
+   },
+   {
+    "title": "The Flashlight",
+    "seconds": 54
+   },
+   {
+    "title": "The Robot",
+    "seconds": 128
+   },
+   {
+    "title": "Space Control",
+    "seconds": 72
+   },
+   {
+    "title": "The Elevator",
+    "seconds": 30
+   },
+   {
+    "title": "The Magnetic Pull",
+    "seconds": 96
+   },
+   {
+    "title": "The Study",
+    "seconds": 46
+   },
+   {
+    "title": "The Conference",
+    "seconds": 31
+   },
+   {
+    "title": "The Jeweler",
+    "seconds": 47
+   },
+   {
+    "title": "12:30",
+    "seconds": 31
+   },
+   {
+    "title": "Panic",
+    "seconds": 46
+   },
+   {
+    "title": "The Glowing",
+    "seconds": 62
+   },
+   {
+    "title": "Alone",
+    "seconds": 64
+   },
+   {
+    "title": "Gort's Rage",
+    "seconds": 43
+   },
+   {
+    "title": "Nikto",
+    "seconds": 36
+   },
+   {
+    "title": "Captive",
+    "seconds": 33
+   },
+   {
+    "title": "Terror",
+    "seconds": 109
+   },
+   {
+    "title": "The Prison",
+    "seconds": 104
+   },
+   {
+    "title": "Rebirth",
+    "seconds": 124
+   },
+   {
+    "title": "Departure",
+    "seconds": 56
+   },
+   {
+    "title": "Farewell",
+    "seconds": 36
+   },
+   {
+    "title": "Finale",
+    "seconds": 38
+   }
+  ],
+  "appleID": "1444004129",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/fe/55/28/fe552876-aecc-df6e-9a4d-2b86c492f9d3/00030206631494.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15549,
+  "artist": "Elmer Bernstein",
+  "title": "The Man with the Golden Arm",
+  "year": 1955,
+  "genre": "Soundtracks & library",
+  "note": "Jazz noir, tense and brassy.",
+  "tracks": [
+   {
+    "title": "Clark Street: The Top / Homecoming / Antek's",
+    "seconds": 301
+   },
+   {
+    "title": "Zosh",
+    "seconds": 271
+   },
+   {
+    "title": "Frankie Machine",
+    "seconds": 300
+   },
+   {
+    "title": "The Fix",
+    "seconds": 212
+   },
+   {
+    "title": "Molly",
+    "seconds": 295
+   },
+   {
+    "title": "Breakup: Flight / Louie's / Burlesque",
+    "seconds": 226
+   },
+   {
+    "title": "Sunday Morning",
+    "seconds": 172
+   },
+   {
+    "title": "Desperation",
+    "seconds": 171
+   },
+   {
+    "title": "Audition",
+    "seconds": 166
+   },
+   {
+    "title": "The Cure: Withdraw / Cold / Morning",
+    "seconds": 360
+   },
+   {
+    "title": "Finale",
+    "seconds": 251
+   }
+  ],
+  "appleID": "1443825962",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c7/de/17/c7de1764-022d-eca6-66ac-94a75f0b788e/00602537686360.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15550,
+  "artist": "Alex North",
+  "title": "A Streetcar Named Desire",
+  "year": 1951,
+  "genre": "Soundtracks & library",
+  "note": "Jazz in a film score, sultry and tense.",
+  "tracks": [
+   {
+    "title": "Main Title",
+    "seconds": 85
+   },
+   {
+    "title": "New Orleans Street",
+    "seconds": 91
+   },
+   {
+    "title": "Belle Reve Reflections",
+    "seconds": 137
+   },
+   {
+    "title": "Stan Meets Blanche",
+    "seconds": 185
+   },
+   {
+    "title": "Blanche and Mitch",
+    "seconds": 225
+   },
+   {
+    "title": "Stan and Stella",
+    "seconds": 183
+   },
+   {
+    "title": "Blanche",
+    "seconds": 165
+   },
+   {
+    "title": "Belle Reve",
+    "seconds": 172
+   },
+   {
+    "title": "Birthday Party",
+    "seconds": 191
+   },
+   {
+    "title": "Revelation",
+    "seconds": 312
+   },
+   {
+    "title": "Mania",
+    "seconds": 123
+   },
+   {
+    "title": "Soliloquy",
+    "seconds": 231
+   },
+   {
+    "title": "Seduction",
+    "seconds": 274
+   },
+   {
+    "title": "Della Robia Blue",
+    "seconds": 174
+   },
+   {
+    "title": "The Doctor / Affirmation",
+    "seconds": 257
+   }
+  ],
+  "appleID": "1443750340",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/1b/ca/85/1bca85e2-858e-f35a-8940-59d2d6ca3d75/00030206550092.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 15551,
+  "artist": "Maurice Jarre",
+  "title": "Lawrence of Arabia",
+  "year": 1962,
+  "genre": "Soundtracks & library",
+  "note": "Maurice Jarre's grand desert score.",
+  "tracks": [
+   {
+    "title": "Overture (From \"Lawrence of Arabia\")",
+    "seconds": 264
+   },
+   {
+    "title": "Main Titles (From \"Lawrence of Arabia\")",
+    "seconds": 135
+   },
+   {
+    "title": "First Entrance To The Desert / Night And Star / Lawerence And Tafas (From \"Lawrence of Arabia\")",
+    "seconds": 579
+   },
+   {
+    "title": "The Miracle (From \"Lawrence of Arabia\")",
+    "seconds": 150
+   },
+   {
+    "title": "That Is The Desert (From \"Lawrence of Arabia\")",
+    "seconds": 172
+   },
+   {
+    "title": "Nefud Mirage / The Sun's Anvil (From \"Lawrence of Arabia\")",
+    "seconds": 326
+   },
+   {
+    "title": "The Rescue Of Gasim/ Bringing Gasim Into Camp (From \"Lawrence of Arabia\")",
+    "seconds": 250
+   },
+   {
+    "title": "Arrival At Auda's Camp (From \"Lawrence of Arabia\")",
+    "seconds": 132
+   },
+   {
+    "title": "On To Akaba/ The Beach At Night (From \"Lawrence of Arabia\")",
+    "seconds": 283
+   },
+   {
+    "title": "Sinai Dessert (From \"Lawrence of Arabia\")",
+    "seconds": 69
+   },
+   {
+    "title": "The Voice Of Guns (From \"Lawrence of Arabia\")",
+    "seconds": 122
+   },
+   {
+    "title": "Horse Stampede / All Rescues Lawrence / Lawrence And His Bodyguard (From \"Lawrence of Arabia\")",
+    "seconds": 317
+   },
+   {
+    "title": "The End/ Playoff Music (From \"Lawrence of Arabia\")",
+    "seconds": 270
+   }
+  ],
+  "appleID": "1657237717",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8b/72/ca/8b72ca75-7587-572f-e9ef-8062ddd155a9/13UADIM45592.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15553,
+  "artist": "Max Steiner",
+  "title": "Gone with the Wind",
+  "year": 1939,
+  "genre": "Soundtracks & library",
+  "note": "Hollywood's grand romance.",
+  "tracks": [
+   {
+    "title": "Main Title (Gone With the Wind)",
+    "seconds": 247
+   },
+   {
+    "title": "Tara",
+    "seconds": 135
+   },
+   {
+    "title": "The O'Hara Family",
+    "seconds": 378
+   },
+   {
+    "title": "Scarlett Prepares for the Barbecue",
+    "seconds": 141
+   },
+   {
+    "title": "Twelve Oaks",
+    "seconds": 77
+   },
+   {
+    "title": "The Barbecue",
+    "seconds": 344
+   },
+   {
+    "title": "In the Library",
+    "seconds": 152
+   },
+   {
+    "title": "War Is Declared / The Death of Charles",
+    "seconds": 245
+   },
+   {
+    "title": "At the Bazaar",
+    "seconds": 65
+   },
+   {
+    "title": "Escape from Atlanta",
+    "seconds": 168
+   },
+   {
+    "title": "Twelve Oaks in Ruin / Scarlett Comes Home",
+    "seconds": 282
+   },
+   {
+    "title": "I'll Never Be Hungry Again!",
+    "seconds": 368
+   },
+   {
+    "title": "Battle Montage",
+    "seconds": 178
+   },
+   {
+    "title": "Frank Kennedy Asks for Suellen's Hand (Extended Version)",
+    "seconds": 188
+   },
+   {
+    "title": "Paddock Scene",
+    "seconds": 327
+   },
+   {
+    "title": "The New Store",
+    "seconds": 53
+   },
+   {
+    "title": "Scarlett in Shantytown",
+    "seconds": 152
+   },
+   {
+    "title": "Belle Watling and Melanie",
+    "seconds": 164
+   },
+   {
+    "title": "Twenty Inches!",
+    "seconds": 286
+   },
+   {
+    "title": "Melanie and Mammy",
+    "seconds": 231
+   },
+   {
+    "title": "Scarlett in the Mist / Rhett Leaves",
+    "seconds": 355
+   },
+   {
+    "title": "Flashback / Finale (Gone With the Wind)",
+    "seconds": 81
+   }
+  ],
+  "appleID": "1454324875",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/4b/b8/124bb88e-69f7-5f18-459c-c76c37682503/794043166815.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 15554,
+  "artist": "Vangelis",
+  "title": "Chariots of Fire",
+  "year": 1981,
+  "genre": "Soundtracks & library",
+  "note": "Vangelis' famous, soaring synth theme.",
+  "tracks": [
+   {
+    "title": "Chariots of Fire",
+    "seconds": 209
+   },
+   {
+    "title": "Physical Energy",
+    "seconds": 193
+   },
+   {
+    "title": "Home In the Glen",
+    "seconds": 233
+   },
+   {
+    "title": "Eric's Theme",
+    "seconds": 246
+   },
+   {
+    "title": "Abraham's Theme",
+    "seconds": 183
+   },
+   {
+    "title": "Harold's Despair",
+    "seconds": 145
+   },
+   {
+    "title": "Belief",
+    "seconds": 252
+   },
+   {
+    "title": "Ballard",
+    "seconds": 191
+   },
+   {
+    "title": "Aspiration",
+    "seconds": 489
+   },
+   {
+    "title": "Eric's Pleasure",
+    "seconds": 307
+   },
+   {
+    "title": "Lord Lindsay",
+    "seconds": 97
+   },
+   {
+    "title": "At the Starting Blocks",
+    "seconds": 237
+   },
+   {
+    "title": "Epilogue",
+    "seconds": 266
+   },
+   {
+    "title": "After the Race",
+    "seconds": 277
+   },
+   {
+    "title": "Jerusalem",
+    "seconds": 185
+   }
+  ],
+  "appleID": "1444080785",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/45/d5/3245d5d2-3646-04b7-a8d2-2cc50f0fdbb6/00602537102853.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15555,
+  "artist": "Tangerine Dream",
+  "title": "Sorcerer",
+  "year": 1977,
+  "genre": "Soundtracks & library",
+  "note": "Tangerine Dream's tense synth score.",
+  "tracks": [
+   {
+    "title": "Search",
+    "seconds": 257
+   },
+   {
+    "title": "The Call",
+    "seconds": 292
+   },
+   {
+    "title": "Creation",
+    "seconds": 483
+   },
+   {
+    "title": "Vengeance",
+    "seconds": 365
+   },
+   {
+    "title": "The Journey",
+    "seconds": 285
+   },
+   {
+    "title": "Grind",
+    "seconds": 398
+   },
+   {
+    "title": "Abyss",
+    "seconds": 469
+   },
+   {
+    "title": "Mountain Road",
+    "seconds": 344
+   },
+   {
+    "title": "Impression of Sorcerer",
+    "seconds": 414
+   },
+   {
+    "title": "Sorcerer Theme",
+    "seconds": 229
+   },
+   {
+    "title": "Approaching the Danger",
+    "seconds": 344
+   },
+   {
+    "title": "Servant of Misery",
+    "seconds": 288
+   },
+   {
+    "title": "Rain and Thunder",
+    "seconds": 464
+   },
+   {
+    "title": "In the Mist of the Night",
+    "seconds": 350
+   },
+   {
+    "title": "Nebulous Jungle Path",
+    "seconds": 440
+   },
+   {
+    "title": "Distance and Hope",
+    "seconds": 423
+   },
+   {
+    "title": "Jungle On Fire",
+    "seconds": 512
+   },
+   {
+    "title": "Crash at Dawn",
+    "seconds": 368
+   },
+   {
+    "title": "Fast Ride to Disaster",
+    "seconds": 409
+   }
+  ],
+  "appleID": "1517934639",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/92/de/c4/92dec4d1-f04c-7875-9d0b-532d82803e6b/192641512698_Cover.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15557,
+  "artist": "John Carpenter",
+  "title": "Halloween",
+  "year": 1978,
+  "genre": "Soundtracks & library",
+  "note": "Carpenter's own piano theme, simple and terrifying.",
+  "tracks": [
+   {
+    "title": "Intro",
+    "seconds": 75
+   },
+   {
+    "title": "Halloween Theme",
+    "seconds": 182
+   },
+   {
+    "title": "Laurie’s Theme",
+    "seconds": 45
+   },
+   {
+    "title": "Prison Montage",
+    "seconds": 167
+   },
+   {
+    "title": "Michael Kills",
+    "seconds": 34
+   },
+   {
+    "title": "Michael Kills Again",
+    "seconds": 225
+   },
+   {
+    "title": "The Shape Returns",
+    "seconds": 213
+   },
+   {
+    "title": "The Bogeyman",
+    "seconds": 66
+   },
+   {
+    "title": "The Shape Kills",
+    "seconds": 50
+   },
+   {
+    "title": "Laurie Sees the Shape",
+    "seconds": 73
+   },
+   {
+    "title": "Wrought Iron Fence",
+    "seconds": 47
+   },
+   {
+    "title": "The Shape Hunts Allyson",
+    "seconds": 58
+   },
+   {
+    "title": "Allyson Discovered",
+    "seconds": 86
+   },
+   {
+    "title": "Say Something",
+    "seconds": 182
+   },
+   {
+    "title": "Ray's Goodbye",
+    "seconds": 99
+   },
+   {
+    "title": "The Shape Is Monumental",
+    "seconds": 118
+   },
+   {
+    "title": "The Shape and Laurie Fight",
+    "seconds": 114
+   },
+   {
+    "title": "The Grind",
+    "seconds": 112
+   },
+   {
+    "title": "Trap the Shape",
+    "seconds": 130
+   },
+   {
+    "title": "The Shape Burns",
+    "seconds": 91
+   },
+   {
+    "title": "Halloween Triumphant",
+    "seconds": 449
+   }
+  ],
+  "appleID": "1426558682",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/83/28/f0/8328f03c-30eb-b8fe-523a-c5a8aa4c7850/843563106761.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 15562,
+  "artist": "Harry Manfredini",
+  "title": "Friday the 13th",
+  "year": 1980,
+  "genre": "Soundtracks & library",
+  "note": "Ki-ki-ki, ma-ma-ma.",
+  "tracks": [
+   {
+    "title": "Welcome to Crystal Lake",
+    "seconds": 164
+   },
+   {
+    "title": "Mrs. Vorhees Loses Her Head",
+    "seconds": 86
+   },
+   {
+    "title": "Safe, In a Boat...",
+    "seconds": 146
+   },
+   {
+    "title": "We Meet At Chez Jason",
+    "seconds": 360
+   },
+   {
+    "title": "Opening Titles - F13, Pt. III",
+    "seconds": 218
+   },
+   {
+    "title": "Final Scenes",
+    "seconds": 210
+   },
+   {
+    "title": "Slashing, Shaving & Slicing",
+    "seconds": 428
+   },
+   {
+    "title": "The Rampage Continues",
+    "seconds": 328
+   },
+   {
+    "title": "Dies Irae",
+    "seconds": 60
+   },
+   {
+    "title": "A Watery Grave",
+    "seconds": 234
+   },
+   {
+    "title": "Sail Away Tiny Sparrow",
+    "seconds": 196
+   }
+  ],
+  "appleID": "475821258",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ac/2e/c0/ac2ec0da-1f3c-d295-a57c-0f8d2462c7d7/mzi.mchsvjwh.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 15563,
+  "artist": "Brad Fiedel",
+  "title": "The Terminator",
+  "year": 1984,
+  "genre": "Soundtracks & library",
+  "note": "Metallic synth beat.",
+  "tracks": [
+   {
+    "title": "Main Title - The Terminator",
+    "seconds": 161
+   },
+   {
+    "title": "Terminator Arrival / Reese Chased / Sarah on Motorbike",
+    "seconds": 429
+   },
+   {
+    "title": "Terminator Gets Guns / Search for Sarah",
+    "seconds": 74
+   },
+   {
+    "title": "Reese Dreams of Future War",
+    "seconds": 111
+   },
+   {
+    "title": "Sarah Watches News / Enters Tech Noir",
+    "seconds": 84
+   },
+   {
+    "title": "Matt & Ginger Killed / Sarah Calls Detectives",
+    "seconds": 475
+   },
+   {
+    "title": "Reese & Sarah in Garage",
+    "seconds": 275
+   },
+   {
+    "title": "Arm & Eye Surgery",
+    "seconds": 226
+   },
+   {
+    "title": "I'll Be Back / Police Station & Escape",
+    "seconds": 226
+   },
+   {
+    "title": "Future Flashback",
+    "seconds": 228
+   },
+   {
+    "title": "F**k You A*****e",
+    "seconds": 69
+   },
+   {
+    "title": "Love Scene",
+    "seconds": 150
+   },
+   {
+    "title": "Tunnel Chase",
+    "seconds": 314
+   },
+   {
+    "title": "Death By Fire / Terminator Gets Up",
+    "seconds": 157
+   },
+   {
+    "title": "Factory Chase",
+    "seconds": 238
+   },
+   {
+    "title": "End Credits: Final Suite - The Terminator",
+    "seconds": 633
+   },
+   {
+    "title": "The Terminator Theme (Extended Version)",
+    "seconds": 261
+   }
+  ],
+  "appleID": "1500818927",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d0/83/af/d083af0a-323b-ab8b-5ee2-78ee2755af69/886448177876.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 15569,
+  "artist": "Joe Hisaishi",
+  "title": "Nausicaä of the Valley of the Wind",
+  "year": 1984,
+  "genre": "Soundtracks & library",
+  "note": "Hisaishi's first Miyazaki score.",
+  "tracks": [
+   {
+    "title": "The Legend of the Wind",
+    "seconds": 234
+   },
+   {
+    "title": "Battle",
+    "seconds": 289
+   },
+   {
+    "title": "To the Land of Faraway…",
+    "seconds": 256
+   },
+   {
+    "title": "The Sea of Corruption",
+    "seconds": 314
+   },
+   {
+    "title": "Mehve",
+    "seconds": 254
+   },
+   {
+    "title": "The Giant Warrior - The Tolmekian Army - Her Highness Kushana",
+    "seconds": 356
+   },
+   {
+    "title": "Nausicaä of the Valley of the Wind",
+    "seconds": 289
+   },
+   {
+    "title": "The Distant Days",
+    "seconds": 225
+   },
+   {
+    "title": "The Road to the Valley",
+    "seconds": 184
+   }
+  ],
+  "appleID": "1263825776",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e0/4f/39/e04f393b-d28b-8a33-826b-bd91a1fa59b6/asset.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15570,
+  "artist": "Joe Hisaishi",
+  "title": "Castle in the Sky",
+  "year": 1986,
+  "genre": "Soundtracks & library",
+  "note": "Hisaishi's soaring adventure score.",
+  "tracks": [
+   {
+    "title": "Prologue - The Encounter",
+    "seconds": 338
+   },
+   {
+    "title": "Gran'ma Dola",
+    "seconds": 251
+   },
+   {
+    "title": "A Walk in the Sky",
+    "seconds": 296
+   },
+   {
+    "title": "Gondoa (In Mother's Arms)",
+    "seconds": 257
+   },
+   {
+    "title": "The Legend",
+    "seconds": 393
+   },
+   {
+    "title": "A Mining Town",
+    "seconds": 259
+   },
+   {
+    "title": "The Castle of Time",
+    "seconds": 251
+   },
+   {
+    "title": "A Big Adventure",
+    "seconds": 207
+   }
+  ],
+  "appleID": "1263828548",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e5/04/2b/e5042bba-81d1-b22d-ac57-73d232bbc188/asset.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15572,
+  "artist": "Joe Hisaishi",
+  "title": "Howl's Moving Castle",
+  "year": 2004,
+  "genre": "Soundtracks & library",
+  "note": "Hisaishi's waltzing, grand score.",
+  "tracks": [
+   {
+    "title": "Opening Song - Merry-Go-Round of Life",
+    "seconds": 154
+   },
+   {
+    "title": "The Merry Light Cavalrymen",
+    "seconds": 51
+   },
+   {
+    "title": "A Walk in the Skies",
+    "seconds": 135
+   },
+   {
+    "title": "Heartbeat",
+    "seconds": 21
+   },
+   {
+    "title": "Witch of the Waste",
+    "seconds": 59
+   },
+   {
+    "title": "Sophie in Exile",
+    "seconds": 260
+   },
+   {
+    "title": "The Magic Door",
+    "seconds": 327
+   },
+   {
+    "title": "Irremovable Spell",
+    "seconds": 45
+   },
+   {
+    "title": "Cleaning House",
+    "seconds": 83
+   },
+   {
+    "title": "To Star Lake",
+    "seconds": 253
+   },
+   {
+    "title": "Unspoken Love",
+    "seconds": 28
+   },
+   {
+    "title": "In the Rain",
+    "seconds": 88
+   },
+   {
+    "title": "Vanity and Friendship",
+    "seconds": 238
+   },
+   {
+    "title": "A Ninety-Year-Old Girl",
+    "seconds": 61
+   },
+   {
+    "title": "Saliman's Spell - Return to the Castle",
+    "seconds": 323
+   },
+   {
+    "title": "The Secret Cave",
+    "seconds": 154
+   },
+   {
+    "title": "Moving to a New House",
+    "seconds": 186
+   },
+   {
+    "title": "The Flower Garden",
+    "seconds": 178
+   },
+   {
+    "title": "Run!",
+    "seconds": 57
+   },
+   {
+    "title": "You're in Love",
+    "seconds": 72
+   },
+   {
+    "title": "Family",
+    "seconds": 85
+   },
+   {
+    "title": "Love Under Fire",
+    "seconds": 177
+   },
+   {
+    "title": "Escape",
+    "seconds": 93
+   },
+   {
+    "title": "Sophie's Castle",
+    "seconds": 159
+   },
+   {
+    "title": "The Boy Who Swallowed a Star",
+    "seconds": 450
+   },
+   {
+    "title": "Ending Song - The Promise of the World - Merry-Go-Round of Life",
+    "seconds": 410
+   }
+  ],
+  "appleID": "883513360",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4b/af/f0/4baff0ae-1795-7807-128c-4259ad2fd970/TKCA-72775.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15573,
+  "artist": "Joe Hisaishi",
+  "title": "Kikujiro",
+  "year": 1999,
+  "genre": "Soundtracks & library",
+  "note": "Hisaishi's playful \"Summer\" theme.",
+  "tracks": [
+   {
+    "title": "Summer",
+    "seconds": 386
+   },
+   {
+    "title": "Going Out",
+    "seconds": 78
+   },
+   {
+    "title": "Mad Summer",
+    "seconds": 175
+   },
+   {
+    "title": "Night Mare",
+    "seconds": 111
+   },
+   {
+    "title": "Kindness",
+    "seconds": 118
+   },
+   {
+    "title": "The Rain",
+    "seconds": 339
+   },
+   {
+    "title": "Real Eyes",
+    "seconds": 197
+   },
+   {
+    "title": "Angel Bell",
+    "seconds": 193
+   },
+   {
+    "title": "Two Hearts",
+    "seconds": 122
+   },
+   {
+    "title": "Mother",
+    "seconds": 134
+   },
+   {
+    "title": "River Side",
+    "seconds": 375
+   },
+   {
+    "title": "Summer Road",
+    "seconds": 189
+   }
+  ],
+  "appleID": "1498700467",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/53/3c/79/533c7931-cf83-b3d5-515d-935e770568ba/20UMGIM02999.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 15574,
+  "artist": "Yoko Kanno",
+  "title": "Cowboy Bebop",
+  "year": 1998,
+  "genre": "Soundtracks & library",
+  "note": "Yoko Kanno's jazz for the anime. \"Tank!\" is a classic.",
+  "tracks": [
+   {
+    "title": "Tank! (TV Stretch)",
+    "seconds": 207
+   },
+   {
+    "title": "What Planet Is This.",
+    "seconds": 165
+   },
+   {
+    "title": "Cosmic Dare (Pretty with a Pistol)",
+    "seconds": 249
+   },
+   {
+    "title": "Diamonds",
+    "seconds": 242
+   },
+   {
+    "title": "Don't Bother None (TV Edit)",
+    "seconds": 176
+   },
+   {
+    "title": "Piano Black",
+    "seconds": 168
+   },
+   {
+    "title": "Mushroom Hunting",
+    "seconds": 199
+   },
+   {
+    "title": "No Reply",
+    "seconds": 360
+   },
+   {
+    "title": "Blue",
+    "seconds": 304
+   },
+   {
+    "title": "Einstein Groovin'",
+    "seconds": 380
+   },
+   {
+    "title": "Pearls",
+    "seconds": 285
+   },
+   {
+    "title": "Gotta Knock a Little Harder",
+    "seconds": 320
+   }
+  ],
+  "appleID": "1522249883",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6f/89/9d/6f899dc7-2569-e991-5c16-a04eb2573b17/VICL-61543.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 15581,
+  "artist": "Ry Cooder",
+  "title": "Paris, Texas",
+  "year": 1984,
+  "genre": "Soundtracks & library",
+  "note": "Ry Cooder's slide guitar, lonely and vast.",
+  "tracks": [
+   {
+    "title": "Paris, Texas",
+    "seconds": 173
+   },
+   {
+    "title": "Brothers",
+    "seconds": 125
+   },
+   {
+    "title": "Nothing Out There",
+    "seconds": 93
+   },
+   {
+    "title": "Cancion Mixteca",
+    "seconds": 256
+   },
+   {
+    "title": "No Safety Zone",
+    "seconds": 115
+   },
+   {
+    "title": "Houston In Two Seconds (Soundtrack Version)",
+    "seconds": 124
+   },
+   {
+    "title": "She's Leaving the Bank",
+    "seconds": 358
+   },
+   {
+    "title": "On the Couch",
+    "seconds": 90
+   },
+   {
+    "title": "I Knew These People",
+    "seconds": 521
+   },
+   {
+    "title": "Dark Was the Night",
+    "seconds": 173
+   }
+  ],
+  "appleID": "358238100",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/ef/98/11/mzi.mpfkuppu.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 15586,
+  "artist": "Cliff Martinez",
+  "title": "Solaris",
+  "year": 2002,
+  "genre": "Soundtracks & library",
+  "note": "Cliff Martinez's floating, eerie score.",
+  "tracks": [
+   {
+    "title": "Is That What Everybody Wants",
+    "seconds": 169
+   },
+   {
+    "title": "First Sleep",
+    "seconds": 173
+   },
+   {
+    "title": "Can I Sit Next to You",
+    "seconds": 105
+   },
+   {
+    "title": "Will She Come Back",
+    "seconds": 301
+   },
+   {
+    "title": "Death Shall Have No Dominion",
+    "seconds": 130
+   },
+   {
+    "title": "Maybe You're My Puppet",
+    "seconds": 230
+   },
+   {
+    "title": "Don't Blow It",
+    "seconds": 214
+   },
+   {
+    "title": "Hi Energy Proton Accelerator",
+    "seconds": 651
+   },
+   {
+    "title": "Wear Your Seat Belt",
+    "seconds": 190
+   },
+   {
+    "title": "Wormhole",
+    "seconds": 273
+   },
+   {
+    "title": "We Don't Have to Think Like That Anymore",
+    "seconds": 179
+   }
+  ],
+  "appleID": "1509086230",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/14/d0/df/14d0dfb2-c247-ccca-35b6-059e34b8402e/20UMGIM28647.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 15587,
+  "artist": "Trent Reznor & Atticus Ross",
+  "title": "Gone Girl",
+  "year": 2014,
+  "genre": "Soundtracks & library",
+  "note": "Cold, eerie synths.",
+  "tracks": [
+   {
+    "title": "What Have We Done to Each Other?",
+    "seconds": 150
+   },
+   {
+    "title": "Sugar Storm",
+    "seconds": 174
+   },
+   {
+    "title": "Empty Places",
+    "seconds": 166
+   },
+   {
+    "title": "With Suspicion",
+    "seconds": 197
+   },
+   {
+    "title": "Just Like You",
+    "seconds": 252
+   },
+   {
+    "title": "Appearances",
+    "seconds": 172
+   },
+   {
+    "title": "Clue One",
+    "seconds": 91
+   },
+   {
+    "title": "Clue Two",
+    "seconds": 310
+   },
+   {
+    "title": "Background Noise",
+    "seconds": 190
+   },
+   {
+    "title": "Procedural",
+    "seconds": 270
+   },
+   {
+    "title": "Something Disposable",
+    "seconds": 269
+   },
+   {
+    "title": "Like Home",
+    "seconds": 220
+   },
+   {
+    "title": "Empty Places (Reprise)",
+    "seconds": 140
+   },
+   {
+    "title": "The Way He Looks at Me",
+    "seconds": 208
+   },
+   {
+    "title": "Technically, Missing",
+    "seconds": 404
+   },
+   {
+    "title": "Secrets",
+    "seconds": 189
+   },
+   {
+    "title": "Perpetual",
+    "seconds": 241
+   },
+   {
+    "title": "Strange Activities",
+    "seconds": 157
+   },
+   {
+    "title": "Still Gone",
+    "seconds": 168
+   },
+   {
+    "title": "A Reflection",
+    "seconds": 106
+   },
+   {
+    "title": "Consummation",
+    "seconds": 250
+   },
+   {
+    "title": "Sugar Storm (Reprise)",
+    "seconds": 42
+   },
+   {
+    "title": "What Will We Do?",
+    "seconds": 185
+   },
+   {
+    "title": "At Risk",
+    "seconds": 668
+   }
+  ],
+  "appleID": "921323581",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7f/b8/40/7fb84084-aa4b-7105-0e5b-1b00006b65dd/886444825665.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 15588,
+  "artist": "Jonny Greenwood",
+  "title": "Inherent Vice",
+  "year": 2014,
+  "genre": "Soundtracks & library",
+  "note": "Greenwood's warm, odd score.",
+  "tracks": [
+   {
+    "title": "Shasta",
+    "seconds": 159
+   },
+   {
+    "title": "Vitamin C",
+    "seconds": 212
+   },
+   {
+    "title": "Meeting Crocker Fenway",
+    "seconds": 86
+   },
+   {
+    "title": "Here Comes the Ho-Dads",
+    "seconds": 130
+   },
+   {
+    "title": "Spooks",
+    "seconds": 155
+   },
+   {
+    "title": "Shasta Fay",
+    "seconds": 422
+   },
+   {
+    "title": "Les Fleurs",
+    "seconds": 196
+   },
+   {
+    "title": "The Chryskylodon Institute",
+    "seconds": 185
+   },
+   {
+    "title": "Sukiyaki",
+    "seconds": 188
+   },
+   {
+    "title": "Adrian Prussia",
+    "seconds": 172
+   },
+   {
+    "title": "Journey Through the Past",
+    "seconds": 142
+   },
+   {
+    "title": "Simba",
+    "seconds": 162
+   },
+   {
+    "title": "Under the Paving-Stones, the Beach!",
+    "seconds": 116
+   },
+   {
+    "title": "The Golden Fang",
+    "seconds": 291
+   },
+   {
+    "title": "Amethyst",
+    "seconds": 126
+   },
+   {
+    "title": "Shasta Fay Hepworth",
+    "seconds": 345
+   },
+   {
+    "title": "Any Day Now",
+    "seconds": 204
+   }
+  ],
+  "appleID": "948498056",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/c4/6b/fb/c46bfbef-6c76-f524-c6c5-b88c8a7a05ab/075597952438.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 15589,
+  "artist": "Mica Levi",
+  "title": "Monos",
+  "year": 2019,
+  "genre": "Soundtracks & library",
+  "note": "Strange, wild score.",
+  "tracks": [
+   {
+    "title": "Guerreros",
+    "seconds": 99
+   },
+   {
+    "title": "Mensajero",
+    "seconds": 41
+   },
+   {
+    "title": "Lobo Y Lady",
+    "seconds": 142
+   },
+   {
+    "title": "Aullido",
+    "seconds": 96
+   },
+   {
+    "title": "Solos",
+    "seconds": 187
+   },
+   {
+    "title": "Funeral",
+    "seconds": 67
+   },
+   {
+    "title": "Honguitos",
+    "seconds": 127
+   },
+   {
+    "title": "A La Selva",
+    "seconds": 77
+   },
+   {
+    "title": "Sin Radio",
+    "seconds": 207
+   },
+   {
+    "title": "Castigo",
+    "seconds": 67
+   },
+   {
+    "title": "El Regreso De Patagrande",
+    "seconds": 72
+   },
+   {
+    "title": "Pisa Suave",
+    "seconds": 200
+   },
+   {
+    "title": "Corre",
+    "seconds": 87
+   },
+   {
+    "title": "Helicóptero",
+    "seconds": 72
+   },
+   {
+    "title": "Monos",
+    "seconds": 240
+   }
+  ],
+  "appleID": "1468968055",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/61/ab/72/61ab7236-273c-ddde-2e50-41f478580acd/780163547122.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 15591,
+  "artist": "Nicholas Britell",
+  "title": "If Beale Street Could Talk",
+  "year": 2018,
+  "genre": "Soundtracks & library",
+  "note": "Britell's lush, sad score.",
+  "tracks": [
+   {
+    "title": "Eden (Harlem)",
+    "seconds": 174
+   },
+   {
+    "title": "The Children of Our Age",
+    "seconds": 92
+   },
+   {
+    "title": "Agape",
+    "seconds": 176
+   },
+   {
+    "title": "Encomium",
+    "seconds": 147
+   },
+   {
+    "title": "Eros",
+    "seconds": 195
+   },
+   {
+    "title": "Mrs. Victoria Rogers",
+    "seconds": 104
+   },
+   {
+    "title": "Call Him Fonny / The Tombs / PTSD",
+    "seconds": 276
+   },
+   {
+    "title": "Jezebel",
+    "seconds": 128
+   },
+   {
+    "title": "Eden (LES)",
+    "seconds": 150
+   },
+   {
+    "title": "Keepers of the Keys and Seals",
+    "seconds": 125
+   },
+   {
+    "title": "Hypertension",
+    "seconds": 139
+   },
+   {
+    "title": "P.B.A.",
+    "seconds": 111
+   },
+   {
+    "title": "Storge",
+    "seconds": 129
+   },
+   {
+    "title": "Mama Gets to Puerto Rico",
+    "seconds": 177
+   },
+   {
+    "title": "Ye Who Enter Here",
+    "seconds": 173
+   },
+   {
+    "title": "Requiem",
+    "seconds": 115
+   },
+   {
+    "title": "Philia",
+    "seconds": 137
+   },
+   {
+    "title": "If Beale Street Could Talk (End Credits)",
+    "seconds": 103
+   },
+   {
+    "title": "Harlem Aria (Bonus Track)",
+    "seconds": 88
+   },
+   {
+    "title": "This Is Where My Life Is (Bonus Track)",
+    "seconds": 138
+   },
+   {
+    "title": "New Life (Bonus Track)",
+    "seconds": 82
+   },
+   {
+    "title": "What Have They Done? (Bonus Track)",
+    "seconds": 76
+   },
+   {
+    "title": "A Rose in Spanish Harlem (Bonus Track)",
+    "seconds": 176
+   }
+  ],
+  "appleID": "1440307473",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/85/10/d9/8510d9fb-b003-b310-859f-6b7e68d0cc5a/780163532326.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 15592,
+  "artist": "Hildur Guðnadóttir",
+  "title": "Chernobyl",
+  "year": 2019,
+  "genre": "Soundtracks & library",
+  "note": "Score made from sounds of a power plant. Eerie.",
+  "tracks": [
+   {
+    "title": "The Door",
+    "seconds": 163
+   },
+   {
+    "title": "Bridge of Death",
+    "seconds": 284
+   },
+   {
+    "title": "Turbine Hall",
+    "seconds": 157
+   },
+   {
+    "title": "Vichnaya Pamyat",
+    "seconds": 247
+   },
+   {
+    "title": "Pump Room",
+    "seconds": 224
+   },
+   {
+    "title": "Clean Up",
+    "seconds": 101
+   },
+   {
+    "title": "Dealing With Destruction",
+    "seconds": 115
+   },
+   {
+    "title": "Waiting for the Engineer",
+    "seconds": 92
+   },
+   {
+    "title": "Gallery",
+    "seconds": 144
+   },
+   {
+    "title": "12 Hours Before",
+    "seconds": 152
+   },
+   {
+    "title": "Corridors",
+    "seconds": 193
+   },
+   {
+    "title": "Líður (Chernobyl Version)",
+    "seconds": 168
+   },
+   {
+    "title": "Evacuation",
+    "seconds": 284
+   }
+  ],
+  "appleID": "1464507422",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/4f/f5/19/4ff51935-0d60-92d2-09f9-07bc62e62eb9/18UMGIM57652.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 15593,
+  "artist": "Ludwig Göransson",
+  "title": "Oppenheimer",
+  "year": 2023,
+  "genre": "Soundtracks & library",
+  "note": "Göransson's tense, grand violin score.",
+  "tracks": [
+   {
+    "title": "Fission",
+    "seconds": 279
+   },
+   {
+    "title": "Can You Hear the Music",
+    "seconds": 110
+   },
+   {
+    "title": "A Lowly Shoe Salesman",
+    "seconds": 214
+   },
+   {
+    "title": "Quantum Mechanics",
+    "seconds": 180
+   },
+   {
+    "title": "Gravity Swallows Light",
+    "seconds": 211
+   },
+   {
+    "title": "Meeting Kitty",
+    "seconds": 348
+   },
+   {
+    "title": "Groves",
+    "seconds": 183
+   },
+   {
+    "title": "Manhattan Project",
+    "seconds": 181
+   },
+   {
+    "title": "American Prometheus",
+    "seconds": 157
+   },
+   {
+    "title": "Atmospheric Ignition",
+    "seconds": 209
+   },
+   {
+    "title": "Los Alamos",
+    "seconds": 159
+   },
+   {
+    "title": "Fusion",
+    "seconds": 235
+   },
+   {
+    "title": "Colonel Pash",
+    "seconds": 297
+   },
+   {
+    "title": "Theorists",
+    "seconds": 194
+   },
+   {
+    "title": "Ground Zero",
+    "seconds": 261
+   },
+   {
+    "title": "Trinity",
+    "seconds": 473
+   },
+   {
+    "title": "What We Have Done",
+    "seconds": 346
+   },
+   {
+    "title": "Power Stays In the Shadows",
+    "seconds": 251
+   },
+   {
+    "title": "The Trial",
+    "seconds": 333
+   },
+   {
+    "title": "Dr. Hill",
+    "seconds": 263
+   },
+   {
+    "title": "Kitty Comes To Testify",
+    "seconds": 293
+   },
+   {
+    "title": "Something More Important",
+    "seconds": 206
+   },
+   {
+    "title": "Destroyer of Worlds",
+    "seconds": 175
+   },
+   {
+    "title": "Oppenheimer",
+    "seconds": 137
+   }
+  ],
+  "appleID": "1697599270",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/27/fa/ca/27faca2e-7f7a-cf17-ae3e-647294d52713/697.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 15594,
+  "artist": "Justin Hurwitz",
+  "title": "La La Land",
+  "year": 2016,
+  "genre": "Soundtracks & library",
+  "note": "Jazzy musical, bright and sad.",
+  "tracks": [
+   {
+    "title": "Mia Gets Home",
+    "seconds": 26
+   },
+   {
+    "title": "Bathroom Mirror / You're Coming Right?",
+    "seconds": 83
+   },
+   {
+    "title": "Classic Rope-a-Dope",
+    "seconds": 45
+   },
+   {
+    "title": "Mia & Sebastian’s Theme",
+    "seconds": 97
+   },
+   {
+    "title": "Stroll up the Hill",
+    "seconds": 49
+   },
+   {
+    "title": "There the Whole Time / Twirl",
+    "seconds": 44
+   },
+   {
+    "title": "Bogart & Bergman",
+    "seconds": 131
+   },
+   {
+    "title": "Mia Hates Jazz",
+    "seconds": 70
+   },
+   {
+    "title": "Herman’s Habit",
+    "seconds": 112
+   },
+   {
+    "title": "Rialto at Ten",
+    "seconds": 99
+   },
+   {
+    "title": "Rialto",
+    "seconds": 28
+   },
+   {
+    "title": "Mia & Sebastian’s Theme (Late for the Date)",
+    "seconds": 90
+   },
+   {
+    "title": "Planetarium",
+    "seconds": 260
+   },
+   {
+    "title": "Holy Hell",
+    "seconds": 42
+   },
+   {
+    "title": "Summer Montage / Madeline",
+    "seconds": 124
+   },
+   {
+    "title": "It Pays",
+    "seconds": 132
+   },
+   {
+    "title": "Chicken on a Stick",
+    "seconds": 100
+   },
+   {
+    "title": "City of Stars / May Finally Come True (feat. Ryan Gosling & Emma Stone)",
+    "seconds": 258
+   },
+   {
+    "title": "Chinatown",
+    "seconds": 83
+   },
+   {
+    "title": "Surprise",
+    "seconds": 90
+   },
+   {
+    "title": "Boise",
+    "seconds": 74
+   },
+   {
+    "title": "Missed the Play",
+    "seconds": 37
+   },
+   {
+    "title": "It’s Over / Engagement Party",
+    "seconds": 95
+   },
+   {
+    "title": "The House in Front of the Library",
+    "seconds": 31
+   },
+   {
+    "title": "You Love Jazz Now",
+    "seconds": 51
+   },
+   {
+    "title": "Cincinnati",
+    "seconds": 126
+   },
+   {
+    "title": "Epilogue",
+    "seconds": 459
+   },
+   {
+    "title": "The End",
+    "seconds": 46
+   },
+   {
+    "title": "Credits",
+    "seconds": 220
+   },
+   {
+    "title": "Mia & Sebastian’s Theme (Celesta)",
+    "seconds": 86
+   }
+  ],
+  "appleID": "1440885386",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/09/07/2a/09072ac4-fbf9-d98b-5f36-a69249266343/00602557307870.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15597,
+  "artist": "Simon & Garfunkel",
+  "title": "The Graduate",
+  "year": 1968,
+  "genre": "Soundtracks & library",
+  "note": "With \"Mrs. Robinson\" and \"The Sound of Silence\".",
+  "tracks": [
+   {
+    "title": "The Sound of Silence (Electric Version)",
+    "seconds": 187
+   },
+   {
+    "title": "The Singleman Party Foxtrot",
+    "seconds": 174
+   },
+   {
+    "title": "Mrs. Robinson (Version 1)",
+    "seconds": 76
+   },
+   {
+    "title": "Sunporch Cha-Cha-Cha",
+    "seconds": 174
+   },
+   {
+    "title": "Scarborough Fair / Canticle (Interlude)",
+    "seconds": 104
+   },
+   {
+    "title": "On the Strip",
+    "seconds": 122
+   },
+   {
+    "title": "April Come She Will",
+    "seconds": 112
+   },
+   {
+    "title": "The Folks",
+    "seconds": 148
+   },
+   {
+    "title": "Scarborough Fair / Canticle (Extended Version)",
+    "seconds": 383
+   },
+   {
+    "title": "A Great Effect",
+    "seconds": 248
+   },
+   {
+    "title": "The Big Bright Green Pleasure Machine (Alternate Version)",
+    "seconds": 106
+   },
+   {
+    "title": "Whew",
+    "seconds": 133
+   },
+   {
+    "title": "Mrs. Robinson (Version 2)",
+    "seconds": 74
+   },
+   {
+    "title": "The Sound of Silence (Reprise)",
+    "seconds": 187
+   }
+  ],
+  "appleID": "1463652542",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/38/4b/c8/384bc80c-0617-cf55-b6f4-34cf4e30c11e/886447698648.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15602,
+  "artist": "Gene Page",
+  "title": "Blacula",
+  "year": 1972,
+  "genre": "Soundtracks & library",
+  "note": "Funky horror score.",
+  "tracks": [
+   {
+    "title": "Blacula (The Stalkwalk)",
+    "seconds": 159
+   },
+   {
+    "title": "Heavy Changes",
+    "seconds": 172
+   },
+   {
+    "title": "Run, Tina, Run!",
+    "seconds": 91
+   },
+   {
+    "title": "There He Is Again",
+    "seconds": 167
+   },
+   {
+    "title": "Movin'",
+    "seconds": 91
+   },
+   {
+    "title": "Main Chance",
+    "seconds": 189
+   },
+   {
+    "title": "Good to the Last Drop",
+    "seconds": 140
+   },
+   {
+    "title": "Blacula Strikes!",
+    "seconds": 85
+   },
+   {
+    "title": "What the World Knows",
+    "seconds": 226
+   },
+   {
+    "title": "I'm Gonna Catch You",
+    "seconds": 191
+   },
+   {
+    "title": "The Call",
+    "seconds": 189
+   },
+   {
+    "title": "Firebombs",
+    "seconds": 89
+   },
+   {
+    "title": "Finding Love, Losing Love",
+    "seconds": 42
+   },
+   {
+    "title": "Wakeeli (Swahili Farewell)",
+    "seconds": 148
+   }
+  ],
+  "appleID": "410014456",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/1d/e7/4f/mzi.kitlkign.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 15603,
+  "artist": "Marvin Hamlisch",
+  "title": "The Sting",
+  "year": 1973,
+  "genre": "Soundtracks & library",
+  "note": "Scott Joplin's ragtime, revived.",
+  "tracks": [
+   {
+    "title": "Solace (The Sting Soundtrack Version - Orchestra Version)",
+    "seconds": 215
+   },
+   {
+    "title": "The Entertainer (The Sting Soundtrack Version - Orchestra Version)",
+    "seconds": 183
+   },
+   {
+    "title": "Easy Winners (The Sting Soundtrack Version)",
+    "seconds": 165
+   },
+   {
+    "title": "Hooker's Hooker (The Sting Soundtrack Version)",
+    "seconds": 169
+   },
+   {
+    "title": "Luther (The Sting Soundtrack Version)",
+    "seconds": 190
+   },
+   {
+    "title": "Pineapple Rag / Gladiolus Rag (The Sting Soundtrack Version)",
+    "seconds": 153
+   },
+   {
+    "title": "The Entertainer (The Sting Soundtrack Version) [Piano Version]",
+    "seconds": 154
+   },
+   {
+    "title": "The Glove (The Sting Soundtrack Version)",
+    "seconds": 110
+   },
+   {
+    "title": "Little Girl (feat. Bobby Bruce) [The Sting Soundtrack Version]",
+    "seconds": 122
+   },
+   {
+    "title": "Pineapple Rag (The Sting Soundtrack Version)",
+    "seconds": 157
+   },
+   {
+    "title": "Merry Go Round Music: (Listen to the Mockingbird / Darling Nellie Gray / Turkey In the Straw)",
+    "seconds": 166
+   },
+   {
+    "title": "Solace (The Sting Soundtrack Version) [Piano Version]",
+    "seconds": 214
+   },
+   {
+    "title": "The Entertainer / Rag Time Dance (The Sting Soundtrack Version)",
+    "seconds": 221
+   }
+  ],
+  "appleID": "1440495310",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/52/79/15/52791571-e98d-c48c-621a-6f3680acbac1/00008811183622.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 15609,
+  "artist": "Basil Kirchin",
+  "title": "Worlds Within Worlds",
+  "year": 1971,
+  "genre": "Soundtracks & library",
+  "note": "Strange, slow sound collage.",
+  "tracks": [
+   {
+    "title": "Part I: Integration (Non-Racial)",
+    "seconds": 1259
+   },
+   {
+    "title": "Part II: The Human Element",
+    "seconds": 1095
+   }
+  ],
+  "appleID": "1458295705",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e1/b8/a5/e1b8a541-70a3-b0eb-0ac2-86fa702e8240/cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
  }
 ]
