@@ -66305,5 +66305,1013 @@
   "appleID": "1589192189",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/27/89/dd278973-a48a-c7d7-363f-79af3926e930/744861036166.png/{w}x{h}bb.jpg",
   "tier": "w"
+ },
+ {
+  "id": 11510,
+  "artist": "Tony Allen",
+  "title": "Black Voices",
+  "year": 1999,
+  "genre": "Afrobeat & highlife",
+  "note": "Tony Allen with electronic touches.",
+  "tracks": [
+   {
+    "title": "Asiko",
+    "seconds": 476
+   },
+   {
+    "title": "Get Together",
+    "seconds": 355
+   },
+   {
+    "title": "Black Voices",
+    "seconds": 455
+   },
+   {
+    "title": "The Same Blood",
+    "seconds": 492
+   },
+   {
+    "title": "Asiko",
+    "seconds": 569
+   },
+   {
+    "title": "Black Voices",
+    "seconds": 349
+   },
+   {
+    "title": "Ariya",
+    "seconds": 422
+   }
+  ],
+  "appleID": "78954255",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m08/d17/h14/mzi.gplcvygn.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 11520,
+  "artist": "Hedzoleh Soundz",
+  "title": "Hedzole",
+  "year": 1973,
+  "genre": "Afrobeat & highlife",
+  "note": "Ghanaian Afro-rock, with Hugh Masekela.",
+  "tracks": [
+   {
+    "title": "Rekpete",
+    "seconds": 213
+   },
+   {
+    "title": "Mee Bee (When)",
+    "seconds": 215
+   },
+   {
+    "title": "Yei Baa Gbe Wo",
+    "seconds": 309
+   },
+   {
+    "title": "Kaa Ye Oyai (Don't Be in a Hurry)",
+    "seconds": 223
+   },
+   {
+    "title": "Omusu Da Fe M'musu",
+    "seconds": 298
+   },
+   {
+    "title": "Hedzoleh!",
+    "seconds": 423
+   },
+   {
+    "title": "Hearts Ne Kotoko",
+    "seconds": 282
+   },
+   {
+    "title": "Mo Oso Obu Naa",
+    "seconds": 197
+   }
+  ],
+  "appleID": "1611911740",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ef/61/8a/ef618a36-9330-1a63-3cc0-3b2441eb2fb3/893775001767.png/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 11528,
+  "artist": "Ebenezer Obey",
+  "title": "Juju Jubilee",
+  "year": 1985,
+  "genre": "Afrobeat & highlife",
+  "note": "Juju, gentle and long.",
+  "tracks": [
+   {
+    "title": "A Fi Eni Oluwa Koyo (He Who God Delivers)",
+    "seconds": 242
+   },
+   {
+    "title": "Asiko Mi Ti To",
+    "seconds": 316
+   },
+   {
+    "title": "Awa Ewe Iwoyi",
+    "seconds": 263
+   },
+   {
+    "title": "E Ma Se Lo",
+    "seconds": 265
+   },
+   {
+    "title": "Ko Easy Lati Je Omo Okunrin",
+    "seconds": 303
+   },
+   {
+    "title": "Ohun Oju Ri Laiye",
+    "seconds": 263
+   },
+   {
+    "title": "Oro Alafia",
+    "seconds": 263
+   },
+   {
+    "title": "Oro Mi Ti Davo",
+    "seconds": 234
+   }
+  ],
+  "appleID": "6812117169",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/79/05/b8/7905b801-3b46-33a9-3066-d354c422e710/016351433121.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 11529,
+  "artist": "Prince Nico Mbarga",
+  "title": "Sweet Mother",
+  "year": 1976,
+  "genre": "Afrobeat & highlife",
+  "note": "The most played African song. Sweet and joyful.",
+  "tracks": [
+   {
+    "title": "Sweet Mother",
+    "seconds": 598
+   },
+   {
+    "title": "Rocafill Jazz",
+    "seconds": 382
+   },
+   {
+    "title": "Christiana",
+    "seconds": 555
+   },
+   {
+    "title": "Family Movement",
+    "seconds": 635
+   }
+  ],
+  "appleID": "1176368644",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/59/92/29/599229b0-ffb2-2078-0f57-7927400b91e6/859718636427_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 11530,
+  "artist": "Oliver de Coque",
+  "title": "Identity",
+  "year": 1977,
+  "genre": "Afrobeat & highlife",
+  "note": "Igbo highlife guitar.",
+  "tracks": [
+   {
+    "title": "Uwa Bu Aja",
+    "seconds": 417
+   },
+   {
+    "title": "Iji Ewele",
+    "seconds": 436
+   },
+   {
+    "title": "Kano Gombe Special",
+    "seconds": 347
+   },
+   {
+    "title": "Identity",
+    "seconds": 590
+   },
+   {
+    "title": "Nwa Bu Ife Ukwu",
+    "seconds": 543
+   }
+  ],
+  "appleID": "1516664444",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/21/66/3b/21663b88-a7e2-207e-a8c9-58380aa7bb13/195081373737.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 11534,
+  "artist": "Papa Wemba",
+  "title": "Emotion",
+  "year": 1995,
+  "genre": "Afrobeat & highlife",
+  "note": "Congolese rumba's star.",
+  "tracks": [
+   {
+    "title": "Yolele",
+    "seconds": 204
+   },
+   {
+    "title": "Mandola",
+    "seconds": 230
+   },
+   {
+    "title": "Show Me the Way",
+    "seconds": 242
+   },
+   {
+    "title": "Fa Fa Fa Fa Fa (Sad Song)",
+    "seconds": 194
+   },
+   {
+    "title": "Rail On",
+    "seconds": 146
+   },
+   {
+    "title": "Shofele",
+    "seconds": 190
+   },
+   {
+    "title": "Image",
+    "seconds": 261
+   },
+   {
+    "title": "Sala Keba",
+    "seconds": 221
+   },
+   {
+    "title": "Awa Y'okeyi",
+    "seconds": 116
+   },
+   {
+    "title": "Epelo",
+    "seconds": 243
+   },
+   {
+    "title": "Ah Ouais",
+    "seconds": 261
+   },
+   {
+    "title": "Bakwetu (Live)",
+    "seconds": 304
+   },
+   {
+    "title": "Maria Valencia (Live)",
+    "seconds": 289
+   },
+   {
+    "title": "Le Voyageur (Live)",
+    "seconds": 310
+   }
+  ],
+  "appleID": "1653308261",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/5a/e4/58/5ae4583f-0326-2518-823d-31e805c9b582/0884108008775_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 11537,
+  "artist": "Mbongwana Star",
+  "title": "From Kinshasa",
+  "year": 2015,
+  "genre": "Afrobeat & highlife",
+  "note": "Kinshasa's wild, modern sound.",
+  "tracks": [
+   {
+    "title": "From Kinshasa to the Moon",
+    "seconds": 145
+   },
+   {
+    "title": "Shégué",
+    "seconds": 317
+   },
+   {
+    "title": "Nganshé",
+    "seconds": 375
+   },
+   {
+    "title": "Masobélé",
+    "seconds": 233
+   },
+   {
+    "title": "Coco Blues",
+    "seconds": 341
+   },
+   {
+    "title": "Malukayi (feat. Konono Nº1)",
+    "seconds": 362
+   },
+   {
+    "title": "Suzanna",
+    "seconds": 274
+   },
+   {
+    "title": "Kimpala",
+    "seconds": 270
+   },
+   {
+    "title": "Kala",
+    "seconds": 246
+   },
+   {
+    "title": "1 Million c'est Quoi?",
+    "seconds": 305
+   }
+  ],
+  "appleID": "1474828882",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/09/50/cd/0950cd11-c18d-f5f0-d426-5324fd57892d/3614591568503.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 11542,
+  "artist": "Youssou N'Dour",
+  "title": "Set",
+  "year": 1990,
+  "genre": "Afrobeat & highlife",
+  "note": "Youssou's sharp mbalax.",
+  "tracks": [
+   {
+    "title": "Set",
+    "seconds": 227
+   },
+   {
+    "title": "Alboury",
+    "seconds": 257
+   },
+   {
+    "title": "Sabar",
+    "seconds": 154
+   },
+   {
+    "title": "Toxiques",
+    "seconds": 210
+   },
+   {
+    "title": "Sinebar",
+    "seconds": 258
+   },
+   {
+    "title": "Medina",
+    "seconds": 202
+   },
+   {
+    "title": "Miyoko",
+    "seconds": 221
+   },
+   {
+    "title": "Xale",
+    "seconds": 254
+   },
+   {
+    "title": "Feenene",
+    "seconds": 315
+   },
+   {
+    "title": "Fakastalu",
+    "seconds": 232
+   },
+   {
+    "title": "Hey You!",
+    "seconds": 220
+   },
+   {
+    "title": "One Day",
+    "seconds": 207
+   },
+   {
+    "title": "Ay Chono La",
+    "seconds": 193
+   }
+  ],
+  "appleID": "724912194",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/2c/82/9f/2c829fab-4fdb-42c4-4304-f162013ad2fe/00077778619550.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 11543,
+  "artist": "Baaba Maal",
+  "title": "Djam Leelii",
+  "year": 1989,
+  "genre": "Afrobeat & highlife",
+  "note": "Senegalese acoustic, with Mansour Seck.",
+  "tracks": [
+   {
+    "title": "Lam Tooro",
+    "seconds": 401
+   },
+   {
+    "title": "Loodo",
+    "seconds": 371
+   },
+   {
+    "title": "Muudo Hormo",
+    "seconds": 374
+   },
+   {
+    "title": "Salminanam",
+    "seconds": 269
+   },
+   {
+    "title": "Maacina Tooro",
+    "seconds": 350
+   },
+   {
+    "title": "Djam Leelii",
+    "seconds": 363
+   },
+   {
+    "title": "Bibbe Leydy",
+    "seconds": 388
+   },
+   {
+    "title": "Sehilam",
+    "seconds": 385
+   },
+   {
+    "title": "Kettojee",
+    "seconds": 295
+   },
+   {
+    "title": "Ko Wone Mayo",
+    "seconds": 569
+   },
+   {
+    "title": "Daane Lenol",
+    "seconds": 274
+   },
+   {
+    "title": "Taara",
+    "seconds": 323
+   }
+  ],
+  "appleID": "2902612",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2003/m10/d02/h15/s03.urgjbign.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 11544,
+  "artist": "Super Rail Band",
+  "title": "Super Rail Band of the Buffet Hotel de la Gare de Bamako",
+  "year": 1985,
+  "genre": "Afrobeat & highlife",
+  "note": "Mali's railway station band.",
+  "tracks": [
+   {
+    "title": "Foliba",
+    "seconds": 470
+   },
+   {
+    "title": "Bediana Mogo",
+    "seconds": 532
+   },
+   {
+    "title": "Tallassa",
+    "seconds": 440
+   },
+   {
+    "title": "Konowale",
+    "seconds": 378
+   },
+   {
+    "title": "Mali Yo",
+    "seconds": 399
+   }
+  ],
+  "appleID": "1621362741",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/81/b3/47/81b3472f-e0c9-0a6a-7f2e-0b18bd733c0d/196626723857.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 11550,
+  "artist": "Toumani Diabaté & Ballaké Sissoko",
+  "title": "New Ancient Strings",
+  "year": 1999,
+  "genre": "Afrobeat & highlife",
+  "note": "Two koras, gentle and bright.",
+  "tracks": [
+   {
+    "title": "Bi Lamban",
+    "seconds": 300
+   },
+   {
+    "title": "Salaman",
+    "seconds": 374
+   },
+   {
+    "title": "Kita Kaira",
+    "seconds": 543
+   },
+   {
+    "title": "Bafoulabe",
+    "seconds": 387
+   },
+   {
+    "title": "Cheikhna Demba",
+    "seconds": 271
+   },
+   {
+    "title": "Korobali",
+    "seconds": 547
+   },
+   {
+    "title": "Kadiatou",
+    "seconds": 470
+   },
+   {
+    "title": "Yamfa",
+    "seconds": 311
+   }
+  ],
+  "appleID": "1629188794",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9e/13/08/9e130864-87c8-bb61-dc09-d01aa2c4eff7/0031257142861.png/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 11554,
+  "artist": "Bassekou Kouyaté",
+  "title": "Segu Blue",
+  "year": 2007,
+  "genre": "Afrobeat & highlife",
+  "note": "Ngoni lute, fast and bright.",
+  "tracks": [
+   {
+    "title": "Tabali te",
+    "seconds": 107
+   },
+   {
+    "title": "Bassekou",
+    "seconds": 202
+   },
+   {
+    "title": "Jonkoloni",
+    "seconds": 306
+   },
+   {
+    "title": "Juru nani",
+    "seconds": 342
+   },
+   {
+    "title": "Mbowdi",
+    "seconds": 320
+   },
+   {
+    "title": "The River Tune (instr.)",
+    "seconds": 195
+   },
+   {
+    "title": "Andra's Song",
+    "seconds": 260
+   },
+   {
+    "title": "Ngoni fola",
+    "seconds": 256
+   },
+   {
+    "title": "Banani",
+    "seconds": 220
+   },
+   {
+    "title": "Bala",
+    "seconds": 356
+   },
+   {
+    "title": "Segu tonjon",
+    "seconds": 236
+   },
+   {
+    "title": "Sinsani",
+    "seconds": 358
+   },
+   {
+    "title": "Lament for Ali Farka",
+    "seconds": 352
+   },
+   {
+    "title": "Segu Blue (Poyi)",
+    "seconds": 257
+   },
+   {
+    "title": "Bassekou (Bonus Track)",
+    "seconds": 394
+   }
+  ],
+  "appleID": "288291310",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f4/f1/4c/f4f14c1b-5693-a5c7-7f36-0207bdb7e441/mzi.zrnqlqed.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 11569,
+  "artist": "Johnny Clegg & Savuka",
+  "title": "Third World Child",
+  "year": 1987,
+  "genre": "Afrobeat & highlife",
+  "note": "Zulu-pop.",
+  "tracks": [
+   {
+    "title": "Are You Ready",
+    "seconds": 243
+   },
+   {
+    "title": "Asimbonanga (Mandela)",
+    "seconds": 291
+   },
+   {
+    "title": "Giyana",
+    "seconds": 273
+   },
+   {
+    "title": "Scatterlings of Africa",
+    "seconds": 232
+   },
+   {
+    "title": "Great Heart",
+    "seconds": 264
+   },
+   {
+    "title": "Missing",
+    "seconds": 261
+   },
+   {
+    "title": "Ring On Her Finger",
+    "seconds": 248
+   },
+   {
+    "title": "Third World Child",
+    "seconds": 256
+   },
+   {
+    "title": "Berlin Wall",
+    "seconds": 268
+   },
+   {
+    "title": "Don't Walk Away",
+    "seconds": 264
+   }
+  ],
+  "appleID": "695479471",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/4b/fe/f4/4bfef447-2bf2-d723-376e-c186763e82ae/0077774677851_1401x1401_300dpi.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 11570,
+  "artist": "Ladysmith Black Mambazo",
+  "title": "Shaka Zulu",
+  "year": 1987,
+  "genre": "Afrobeat & highlife",
+  "note": "Zulu harmony, deep and warm.",
+  "tracks": [
+   {
+    "title": "Unomathemba",
+    "seconds": 251
+   },
+   {
+    "title": "Hello My Baby",
+    "seconds": 285
+   },
+   {
+    "title": "Golgotha",
+    "seconds": 293
+   },
+   {
+    "title": "King of Kings",
+    "seconds": 220
+   },
+   {
+    "title": "Lomhlaba Kawunoni",
+    "seconds": 217
+   },
+   {
+    "title": "How Long",
+    "seconds": 231
+   },
+   {
+    "title": "Ikhaya Lamaqhawe",
+    "seconds": 240
+   },
+   {
+    "title": "Yibo Labo",
+    "seconds": 321
+   },
+   {
+    "title": "Rain, Rain, Beautiful Rain",
+    "seconds": 177
+   },
+   {
+    "title": "Wawusho Kubani",
+    "seconds": 303
+   },
+   {
+    "title": "This Little Light of Mine (Bonus Track)",
+    "seconds": 222
+   }
+  ],
+  "appleID": "1194280511",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/39/1e/a9/391ea919-8182-a9e3-7d53-8725fe49dd2b/888295543651.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 11572,
+  "artist": "Oliver Mtukudzi",
+  "title": "Tuku Music",
+  "year": 1999,
+  "genre": "Afrobeat & highlife",
+  "note": "Zimbabwean guitar, warm and gentle.",
+  "tracks": [
+   {
+    "title": "Rirongere",
+    "seconds": 357
+   },
+   {
+    "title": "Todii",
+    "seconds": 413
+   },
+   {
+    "title": "Mabasa",
+    "seconds": 438
+   },
+   {
+    "title": "Dzoka Uyamwe",
+    "seconds": 364
+   },
+   {
+    "title": "Mai Varamba",
+    "seconds": 387
+   },
+   {
+    "title": "Tsika Dzedu",
+    "seconds": 390
+   },
+   {
+    "title": "Tapinwa Nei",
+    "seconds": 396
+   },
+   {
+    "title": "Wake Up",
+    "seconds": 372
+   },
+   {
+    "title": "Ndima Ndapedza",
+    "seconds": 388
+   }
+  ],
+  "appleID": "680043819",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/39/df/82/39df82c4-b3ba-341e-22bb-c916ecee62db/6001208808133_Cover.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 11574,
+  "artist": "Tinariwen",
+  "title": "Emmaar",
+  "year": 2014,
+  "genre": "Afrobeat & highlife",
+  "note": "Tuareg desert guitar.",
+  "tracks": [
+   {
+    "title": "Toumast Tincha",
+    "seconds": 260
+   },
+   {
+    "title": "Chaghaybou",
+    "seconds": 294
+   },
+   {
+    "title": "Arhegh Danagh",
+    "seconds": 243
+   },
+   {
+    "title": "Timadrit In Sahara",
+    "seconds": 231
+   },
+   {
+    "title": "Imidiwan Ahi Sigdim",
+    "seconds": 291
+   },
+   {
+    "title": "Tahalamot",
+    "seconds": 304
+   },
+   {
+    "title": "Sendad Eghlalan",
+    "seconds": 295
+   },
+   {
+    "title": "Imdiwanin ahi Tifhamam",
+    "seconds": 277
+   },
+   {
+    "title": "Koud Edhaz Emin",
+    "seconds": 273
+   },
+   {
+    "title": "Emajer",
+    "seconds": 217
+   },
+   {
+    "title": "Aghregh Medin (Hassan’s Song)",
+    "seconds": 260
+   },
+   {
+    "title": "Adounia Ti Chidjret",
+    "seconds": 258
+   },
+   {
+    "title": "Islegh Taghram Tifhamam",
+    "seconds": 261
+   },
+   {
+    "title": "Tin Ihlan",
+    "seconds": 246
+   }
+  ],
+  "appleID": "1821326196",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/04/d2/3a04d2c4-3809-4c1b-8b68-2a223ba770e2/0045778728138.png/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 11575,
+  "artist": "Bombino",
+  "title": "Nomad",
+  "year": 2013,
+  "genre": "Afrobeat & highlife",
+  "note": "Tuareg rock, with Dan Auerbach.",
+  "tracks": [
+   {
+    "title": "Amidinine",
+    "seconds": 269
+   },
+   {
+    "title": "Ahulakamine Hulan",
+    "seconds": 182
+   },
+   {
+    "title": "Azamane Tiliade",
+    "seconds": 247
+   },
+   {
+    "title": "Imuhar",
+    "seconds": 229
+   },
+   {
+    "title": "Niamey Jam",
+    "seconds": 158
+   },
+   {
+    "title": "Adinat",
+    "seconds": 151
+   },
+   {
+    "title": "Her Tenere",
+    "seconds": 257
+   },
+   {
+    "title": "Imidiwan",
+    "seconds": 178
+   },
+   {
+    "title": "Aman",
+    "seconds": 239
+   },
+   {
+    "title": "Zigzan",
+    "seconds": 235
+   },
+   {
+    "title": "Tamiditine",
+    "seconds": 281
+   }
+  ],
+  "appleID": "604342553",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5c/56/42/5c564232-0497-f217-7574-a12fbe9e6144/075597959901.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 11576,
+  "artist": "Group Doueh",
+  "title": "Guitar Music from the Western Sahara",
+  "year": 2007,
+  "genre": "Afrobeat & highlife",
+  "note": "Wild Saharan guitar.",
+  "tracks": [
+   {
+    "title": "Eid For Dakhla",
+    "seconds": 225
+   },
+   {
+    "title": "Eid El Arsh",
+    "seconds": 324
+   },
+   {
+    "title": "Tirara",
+    "seconds": 301
+   },
+   {
+    "title": "Fagu",
+    "seconds": 371
+   },
+   {
+    "title": "Dun Dan",
+    "seconds": 349
+   },
+   {
+    "title": "Wazan Samat",
+    "seconds": 202
+   },
+   {
+    "title": "Sabah Lala",
+    "seconds": 329
+   },
+   {
+    "title": "Cheyla ya Haiuune",
+    "seconds": 307
+   }
+  ],
+  "appleID": "1884114197",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/47/9b/25479b2e-ec4f-11c8-3a83-cbf7be81b474/769791902138_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 11577,
+  "artist": "Mamman Sani",
+  "title": "La Musique Electronique du Niger",
+  "year": 2013,
+  "genre": "Afrobeat & highlife",
+  "note": "Gentle Nigerien synth.",
+  "tracks": [
+   {
+    "title": "Lamru",
+    "seconds": 498
+   },
+   {
+    "title": "Salamatu",
+    "seconds": 292
+   },
+   {
+    "title": "Kobon Lerai",
+    "seconds": 319
+   },
+   {
+    "title": "Lidda",
+    "seconds": 337
+   },
+   {
+    "title": "Bodo",
+    "seconds": 261
+   },
+   {
+    "title": "Tunan",
+    "seconds": 202
+   }
+  ],
+  "appleID": "1462976627",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e4/96/c4/e496c43d-4580-4240-0d07-9a14a3a33b32/cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 11583,
+  "artist": "Asha Puthli",
+  "title": "Asha Puthli",
+  "year": 1973,
+  "genre": "Afrobeat & highlife",
+  "note": "Indian soul, sultry and odd.",
+  "tracks": [
+   {
+    "title": "Right Down Here",
+    "seconds": 246
+   },
+   {
+    "title": "Neither One of Us Wants to Be the First To Say Goodbye",
+    "seconds": 280
+   },
+   {
+    "title": "I Dig Love",
+    "seconds": 250
+   },
+   {
+    "title": "This Is Your Life",
+    "seconds": 293
+   },
+   {
+    "title": "Love",
+    "seconds": 254
+   },
+   {
+    "title": "Lies",
+    "seconds": 228
+   },
+   {
+    "title": "Let Me In Your Life",
+    "seconds": 189
+   },
+   {
+    "title": "I Am Song (Sing Me)",
+    "seconds": 202
+   },
+   {
+    "title": "Truth",
+    "seconds": 231
+   }
+  ],
+  "appleID": "1525352938",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/25/c2/22/25c22256-174a-29e5-70b8-1b5c80a14f05/cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
  }
 ]
