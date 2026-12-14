@@ -174946,5 +174946,1904 @@
   "appleID": "1443728630",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e5/f8/1e/e5f81e72-61d3-d940-d5f1-feba120ec869/00731452266323.rgb.jpg/{w}x{h}bb.jpg",
   "tier": "w"
+ },
+ {
+  "id": 17514,
+  "artist": "The Caravans",
+  "title": "The Best of The Caravans",
+  "year": 1977,
+  "genre": "Gospel",
+  "note": "Shirley Caesar and Albertina Walker.",
+  "tracks": [
+   {
+    "title": "I Won't Be Back",
+    "seconds": 148
+   },
+   {
+    "title": "The Blood (It Will Never Lose Its Power)",
+    "seconds": 174
+   },
+   {
+    "title": "Remember Me",
+    "seconds": 209
+   },
+   {
+    "title": "Your Friend",
+    "seconds": 128
+   },
+   {
+    "title": "The Lord Will Provide",
+    "seconds": 232
+   },
+   {
+    "title": "Lord Keep Me Day By Day",
+    "seconds": 193
+   },
+   {
+    "title": "Mary Don't You Weep",
+    "seconds": 393
+   },
+   {
+    "title": "Choose Ye This Day",
+    "seconds": 282
+   },
+   {
+    "title": "He Won't Deny Me",
+    "seconds": 142
+   },
+   {
+    "title": "You Can't Beat God Giving",
+    "seconds": 245
+   },
+   {
+    "title": "No Coward Soldier",
+    "seconds": 142
+   },
+   {
+    "title": "Seek Ye the Lord",
+    "seconds": 197
+   },
+   {
+    "title": "I'm Not Tired Yet",
+    "seconds": 164
+   },
+   {
+    "title": "One of These Old Days",
+    "seconds": 143
+   },
+   {
+    "title": "What Will Tomorrow Bring",
+    "seconds": 238
+   },
+   {
+    "title": "Must Jesus Bear the Cross Alone",
+    "seconds": 200
+   },
+   {
+    "title": "I'm Willing",
+    "seconds": 228
+   },
+   {
+    "title": "Come On Jesus",
+    "seconds": 158
+   },
+   {
+    "title": "To Whom Shall I Turn",
+    "seconds": 152
+   },
+   {
+    "title": "Hallelujah It's Done",
+    "seconds": 251
+   },
+   {
+    "title": "The Lord Will Make a Way",
+    "seconds": 185
+   },
+   {
+    "title": "Make It In",
+    "seconds": 159
+   },
+   {
+    "title": "Show Me Some Sign",
+    "seconds": 162
+   }
+  ],
+  "appleID": "299209802",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/d4/08/3b/mzi.ocquvflc.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 17515,
+  "artist": "Shirley Caesar",
+  "title": "Go",
+  "year": 1987,
+  "genre": "Gospel",
+  "note": "Gospel's fierce voice.",
+  "tracks": [
+   {
+    "title": "Go",
+    "seconds": 229
+   },
+   {
+    "title": "I Am Determined",
+    "seconds": 249
+   },
+   {
+    "title": "He's Gonna Listen",
+    "seconds": 181
+   },
+   {
+    "title": "Glad You Came My Way",
+    "seconds": 215
+   },
+   {
+    "title": "I'm Going Through",
+    "seconds": 237
+   },
+   {
+    "title": "Lost",
+    "seconds": 287
+   },
+   {
+    "title": "You Are All I Need",
+    "seconds": 210
+   },
+   {
+    "title": "Didn't We Papa",
+    "seconds": 215
+   },
+   {
+    "title": "Give Me a Clean Heart",
+    "seconds": 294
+   },
+   {
+    "title": "We Can Change the World",
+    "seconds": 267
+   }
+  ],
+  "appleID": "1849686739",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/4c/7f/c94c7f27-e8de-84a3-b096-13b1ec532ecd/194646553966.png/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 17516,
+  "artist": "Clara Ward",
+  "title": "Meetin' Tonight",
+  "year": 1961,
+  "genre": "Gospel",
+  "note": "Gospel singer, bold.",
+  "tracks": [
+   {
+    "title": "Come In the Room",
+    "seconds": 160
+   },
+   {
+    "title": "Honor, Honor",
+    "seconds": 112
+   },
+   {
+    "title": "If I Had My Way",
+    "seconds": 151
+   },
+   {
+    "title": "Twelve Gates to the City",
+    "seconds": 154
+   },
+   {
+    "title": "The Storm Is Passing Over",
+    "seconds": 144
+   },
+   {
+    "title": "We Shall Talk Through the Valley In Peace",
+    "seconds": 144
+   },
+   {
+    "title": "Come By Here",
+    "seconds": 115
+   },
+   {
+    "title": "Jacob's Ladder",
+    "seconds": 171
+   },
+   {
+    "title": "Hold On",
+    "seconds": 111
+   },
+   {
+    "title": "You've Got to Stand Your Test In Judgement",
+    "seconds": 161
+   },
+   {
+    "title": "Just a Closer Walk With Thee",
+    "seconds": 181
+   },
+   {
+    "title": "How I Got Over",
+    "seconds": 171
+   },
+   {
+    "title": "I'm Gonna Walk and Talk With Jesus",
+    "seconds": 174
+   },
+   {
+    "title": "Meetin' Tonight / This Little Light of Mine",
+    "seconds": 200
+   },
+   {
+    "title": "He's Got the Whole World In His Hands",
+    "seconds": 226
+   },
+   {
+    "title": "Something Got a Hold of Me",
+    "seconds": 204
+   },
+   {
+    "title": "Come On In the House",
+    "seconds": 181
+   },
+   {
+    "title": "I Trust In God",
+    "seconds": 225
+   },
+   {
+    "title": "Great Day",
+    "seconds": 214
+   },
+   {
+    "title": "Traveling Shoes",
+    "seconds": 257
+   },
+   {
+    "title": "Somebody, Sometime",
+    "seconds": 200
+   },
+   {
+    "title": "I Have Heard of a Land",
+    "seconds": 250
+   },
+   {
+    "title": "I'm Gettin' Nearer",
+    "seconds": 264
+   },
+   {
+    "title": "I Open My Mouth to the Lord",
+    "seconds": 169
+   },
+   {
+    "title": "Let Us All Go Back",
+    "seconds": 216
+   }
+  ],
+  "appleID": "712110314",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b6/b7/67/b6b76785-6e1b-a2a4-3f2c-d2ad3436dfb4/00015707004657.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 17519,
+  "artist": "James Cleveland & The Southern California Community Choir",
+  "title": "Down Memory Lane",
+  "year": 1978,
+  "genre": "Gospel",
+  "note": "Choir gospel.",
+  "tracks": [
+   {
+    "title": "Let It Breathe On Me",
+    "seconds": 283
+   },
+   {
+    "title": "Even Me",
+    "seconds": 195
+   },
+   {
+    "title": "He'll Understand and Say Well Done",
+    "seconds": 313
+   },
+   {
+    "title": "Search Me Lord",
+    "seconds": 150
+   },
+   {
+    "title": "Dig a Little Deeper",
+    "seconds": 53
+   },
+   {
+    "title": "Don't Wonder 'Bout Him",
+    "seconds": 28
+   },
+   {
+    "title": "Lift Him Up",
+    "seconds": 425
+   },
+   {
+    "title": "Lift Your Heads",
+    "seconds": 249
+   },
+   {
+    "title": "Sermonette \"How We Praise Him\"",
+    "seconds": 691
+   }
+  ],
+  "appleID": "1501269570",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/66/a3/3f/66a33f8b-99c5-f8ef-ad89-c5cdfcec1d26/2434.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 17523,
+  "artist": "The Clark Sisters",
+  "title": "You Brought the Sunshine",
+  "year": 1981,
+  "genre": "Gospel",
+  "note": "Gospel funk.",
+  "tracks": [
+   {
+    "title": "You Brought the Sunshine",
+    "seconds": 320
+   },
+   {
+    "title": "Center Thy Will",
+    "seconds": 254
+   },
+   {
+    "title": "Overdose of the Holy Ghost",
+    "seconds": 250
+   },
+   {
+    "title": "Endow Me",
+    "seconds": 360
+   },
+   {
+    "title": "He Keeps Me Company",
+    "seconds": 341
+   },
+   {
+    "title": "Walking In the Spirit",
+    "seconds": 291
+   },
+   {
+    "title": "Crown Him Lord of All",
+    "seconds": 290
+   },
+   {
+    "title": "Psalms 31",
+    "seconds": 258
+   },
+   {
+    "title": "Jesus Loves You",
+    "seconds": 248
+   },
+   {
+    "title": "I Can Do All Things Through Christ",
+    "seconds": 266
+   },
+   {
+    "title": "I'm Going To Have Just What I Want",
+    "seconds": 211
+   },
+   {
+    "title": "Unworthy",
+    "seconds": 262
+   },
+   {
+    "title": "My Mind Is Made Up",
+    "seconds": 201
+   },
+   {
+    "title": "Keep On Looking Up",
+    "seconds": 266
+   },
+   {
+    "title": "Never Turn Back",
+    "seconds": 158
+   }
+  ],
+  "appleID": "1595227481",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c6/0a/db/c60adb94-b78f-fb3b-4811-4544bc3a6aea/artwork.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 17536,
+  "artist": "Bob Dylan",
+  "title": "Trouble No More: The Bootleg Series Vol. 13",
+  "year": 2017,
+  "genre": "Gospel",
+  "note": "Dylan's gospel years live.",
+  "tracks": [
+   {
+    "title": "Slow Train (Live Nov. 16, 1979)",
+    "seconds": 380
+   },
+   {
+    "title": "Gotta Serve Somebody (Live Nov. 15, 1979)",
+    "seconds": 389
+   },
+   {
+    "title": "I Believe in You (Live May 16, 1980)",
+    "seconds": 291
+   },
+   {
+    "title": "When You Gonna Wake Up? (Live July 9, 1981)",
+    "seconds": 328
+   },
+   {
+    "title": "When He Returns (Live Dec. 5, 1979)",
+    "seconds": 300
+   },
+   {
+    "title": "Man Gave Names to All the Animals (Live Jan. 16, 1980)",
+    "seconds": 345
+   },
+   {
+    "title": "Precious Angel (Live Nov. 16, 1979)",
+    "seconds": 340
+   },
+   {
+    "title": "Covenant Woman (Live Nov. 20, 1979)",
+    "seconds": 351
+   },
+   {
+    "title": "Gonna Change My Way of Thinking (Live Jan. 31, 1980)",
+    "seconds": 287
+   },
+   {
+    "title": "Do Right to Me Baby (Do Unto Others) [Live Jan. 28, 1980]",
+    "seconds": 308
+   },
+   {
+    "title": "Solid Rock (Live Nov. 27, 1979)",
+    "seconds": 282
+   },
+   {
+    "title": "What Can I Do for You? (Live Nov. 27, 1979)",
+    "seconds": 353
+   },
+   {
+    "title": "Saved (Live Jan. 12, 1980)",
+    "seconds": 288
+   },
+   {
+    "title": "In the Garden (Live Jan. 27, 1980)",
+    "seconds": 393
+   },
+   {
+    "title": "Slow Train (Live June 29, 1981)",
+    "seconds": 275
+   },
+   {
+    "title": "Ain't Gonna Go to Hell for Anybody (Live Apr. 24, 1980)",
+    "seconds": 270
+   },
+   {
+    "title": "Gotta Serve Somebody (Live June 27, 1981)",
+    "seconds": 237
+   },
+   {
+    "title": "Ain't No Man Righteous, No Not One (Live Nov. 16, 1979)",
+    "seconds": 275
+   },
+   {
+    "title": "Saving Grace (Live Nov. 6, 1979)",
+    "seconds": 265
+   },
+   {
+    "title": "Blessed Is the Name (Live Nov. 20, 1979)",
+    "seconds": 258
+   },
+   {
+    "title": "Solid Rock (Live Oct. 23, 1981)",
+    "seconds": 260
+   },
+   {
+    "title": "Are You Ready? (Live Apr. 30, 1980)",
+    "seconds": 378
+   },
+   {
+    "title": "Pressing on (Live Nov. 6,  1979)",
+    "seconds": 412
+   },
+   {
+    "title": "Shot of Love (Live July 25, 1981)",
+    "seconds": 285
+   },
+   {
+    "title": "Dead Man, Dead Man (Live June 21, 1981)",
+    "seconds": 262
+   },
+   {
+    "title": "Watered-Down Love (Live June 12, 1981)",
+    "seconds": 284
+   },
+   {
+    "title": "In the Summertime (Live Oct. 21, 1981)",
+    "seconds": 195
+   },
+   {
+    "title": "The Groom's Still Waiting at the Altar (Live Nov. 13, 1980)",
+    "seconds": 361
+   },
+   {
+    "title": "Caribbean Wind (Live Nov. 12, 1980)",
+    "seconds": 323
+   },
+   {
+    "title": "Every Grain of Sand (Live Nov. 21, 1981)",
+    "seconds": 221
+   },
+   {
+    "title": "Slow Train (Soundcheck)",
+    "seconds": 183
+   },
+   {
+    "title": "Do Right to Me Baby (Do Unto Others) [Soundcheck]",
+    "seconds": 218
+   },
+   {
+    "title": "Help Me Understand (Soundcheck)",
+    "seconds": 161
+   },
+   {
+    "title": "Gonna Change My Way of Thinking (Rehearsal with horns)",
+    "seconds": 298
+   },
+   {
+    "title": "Gotta Serve Somebody (Take 1)",
+    "seconds": 340
+   },
+   {
+    "title": "When He Returns (Take 2)",
+    "seconds": 263
+   },
+   {
+    "title": "Ain't No Man Righteous, No Not One (Take 6)",
+    "seconds": 299
+   },
+   {
+    "title": "Trouble in Mind (Take 1)",
+    "seconds": 290
+   },
+   {
+    "title": "Ye Shall Be Changed (Outtake)",
+    "seconds": 248
+   },
+   {
+    "title": "Covenant Woman (Take 3)",
+    "seconds": 305
+   },
+   {
+    "title": "Stand by Faith (Rehearsal)",
+    "seconds": 155
+   },
+   {
+    "title": "I Will Love Him (Live Apr. 19, 1980)",
+    "seconds": 319
+   },
+   {
+    "title": "Jesus Is the One (Live July 17, 1981)",
+    "seconds": 166
+   },
+   {
+    "title": "City of Gold (Live Nov. 22, 1980)",
+    "seconds": 168
+   },
+   {
+    "title": "Thief on the Cross (Live Nov. 10, 1981)",
+    "seconds": 245
+   },
+   {
+    "title": "Pressing on (Take 1)",
+    "seconds": 350
+   },
+   {
+    "title": "Slow Train (Rehearsal with horns)",
+    "seconds": 337
+   },
+   {
+    "title": "Gotta Serve Somebody (Rehearsal with horns)",
+    "seconds": 275
+   },
+   {
+    "title": "Making a Liar out of Me (Rehearsal)",
+    "seconds": 344
+   },
+   {
+    "title": "Yonder Comes Sin (Rehearsal)",
+    "seconds": 251
+   },
+   {
+    "title": "Radio Spot for January 1980, Portland, OR show",
+    "seconds": 60
+   },
+   {
+    "title": "Cover Down, Pray Through (Live May 1, 1980)",
+    "seconds": 260
+   },
+   {
+    "title": "Rise Again (Rehearsal)",
+    "seconds": 183
+   },
+   {
+    "title": "Ain't Gonna Go to Hell for Anybody (Live Dec. 2, 1980)",
+    "seconds": 231
+   },
+   {
+    "title": "The Groom's Still Waiting at the Altar (Take 2)",
+    "seconds": 326
+   },
+   {
+    "title": "Caribbean Wind (Rehearsal with pedal steel)",
+    "seconds": 358
+   },
+   {
+    "title": "You Changed My Life (Take 4)",
+    "seconds": 271
+   },
+   {
+    "title": "Shot of Love (Outtake)",
+    "seconds": 264
+   },
+   {
+    "title": "Watered-Down Love (Outtake)",
+    "seconds": 256
+   },
+   {
+    "title": "Dead Man, Dead Man (Outtake)",
+    "seconds": 442
+   },
+   {
+    "title": "Every Grain of Sand (Rehearsal)",
+    "seconds": 288
+   },
+   {
+    "title": "Gotta Serve Somebody (Live in Toronto)",
+    "seconds": 413
+   },
+   {
+    "title": "I Believe in You (Live in Toronto)",
+    "seconds": 284
+   },
+   {
+    "title": "Covenant Woman (Live in Toronto)",
+    "seconds": 368
+   },
+   {
+    "title": "When You Gonna Wake Up? (Live in Toronto)",
+    "seconds": 341
+   },
+   {
+    "title": "When He Returns (Live in Toronto)",
+    "seconds": 325
+   },
+   {
+    "title": "Ain't Gonna Go to Hell for Anybody (Live in Toronto)",
+    "seconds": 255
+   },
+   {
+    "title": "Cover Down, Pray Through (Live in Toronto)",
+    "seconds": 273
+   },
+   {
+    "title": "Man Gave Names to All the Animals (Live in Toronto)",
+    "seconds": 340
+   },
+   {
+    "title": "Precious Angel (Live in Toronto)",
+    "seconds": 323
+   },
+   {
+    "title": "Slow Train (Live in Toronto)",
+    "seconds": 409
+   },
+   {
+    "title": "Do Right to Me Baby (Do Unto Others) [Live in Toronto]",
+    "seconds": 282
+   },
+   {
+    "title": "Solid Rock (Live in Toronto)",
+    "seconds": 290
+   },
+   {
+    "title": "Saving Grace (Live in Toronto)",
+    "seconds": 282
+   },
+   {
+    "title": "What Can I Do for You? (Live in Toronto)",
+    "seconds": 393
+   },
+   {
+    "title": "In the Garden (Live in Toronto)",
+    "seconds": 377
+   },
+   {
+    "title": "Band Introductions (Live in Toronto)",
+    "seconds": 126
+   },
+   {
+    "title": "Are You Ready? (Live in Toronto)",
+    "seconds": 269
+   },
+   {
+    "title": "Pressing On (Live in Toronto)",
+    "seconds": 326
+   },
+   {
+    "title": "Gotta Serve Somebody (Live in London)",
+    "seconds": 270
+   },
+   {
+    "title": "I Believe in You (Live in London)",
+    "seconds": 297
+   },
+   {
+    "title": "Like a Rolling Stone (Live in London)",
+    "seconds": 385
+   },
+   {
+    "title": "Man Gave Names to All the Animals (Live in London)",
+    "seconds": 288
+   },
+   {
+    "title": "Maggie's Farm (Live in London)",
+    "seconds": 247
+   },
+   {
+    "title": "I Don't Believe You (She Acts Like We Never Have Met) [Live in London]",
+    "seconds": 226
+   },
+   {
+    "title": "Dead Man, Dead Man (Live in London)",
+    "seconds": 294
+   },
+   {
+    "title": "Girl from the North Country (Live in London)",
+    "seconds": 310
+   },
+   {
+    "title": "Ballad of a Thin Man (Live in London)",
+    "seconds": 206
+   },
+   {
+    "title": "Slow Train (Live in London)",
+    "seconds": 292
+   },
+   {
+    "title": "Let's Begin (Live in London)",
+    "seconds": 206
+   },
+   {
+    "title": "Lenny Bruce (Live in London)",
+    "seconds": 270
+   },
+   {
+    "title": "Mr. Tambourine Man (Live in London)",
+    "seconds": 315
+   },
+   {
+    "title": "Solid Rock (Live in London)",
+    "seconds": 272
+   },
+   {
+    "title": "Just Like a Woman (Live in London)",
+    "seconds": 230
+   },
+   {
+    "title": "Watered-Down Love (Live in London)",
+    "seconds": 291
+   },
+   {
+    "title": "Forever Young (Live in London)",
+    "seconds": 255
+   },
+   {
+    "title": "When You Gonna Wake Up? (Live in London)",
+    "seconds": 289
+   },
+   {
+    "title": "In the Garden (Live in London)",
+    "seconds": 348
+   },
+   {
+    "title": "Band Introductions (Live in London)",
+    "seconds": 245
+   },
+   {
+    "title": "Blowin' in the Wind (Live in London)",
+    "seconds": 300
+   },
+   {
+    "title": "It's All Over Now, Baby Blue (Live in London)",
+    "seconds": 300
+   },
+   {
+    "title": "Knockin' on Heaven's Door (Live in London)",
+    "seconds": 301
+   }
+  ],
+  "appleID": "1285636369",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/eb/77/6a/eb776ab9-07cf-a3ec-1b54-1b6a57a27e91/886446677248.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 17537,
+  "artist": "Sister Rosetta Tharpe & Marie Knight",
+  "title": "Precious Memories",
+  "year": 1960,
+  "genre": "Gospel",
+  "note": "Gospel duets.",
+  "tracks": [
+   {
+    "title": "Precious Memories",
+    "seconds": 311
+   },
+   {
+    "title": "Come By Here",
+    "seconds": 223
+   },
+   {
+    "title": "No Room In the Church for Liars",
+    "seconds": 266
+   },
+   {
+    "title": "Last Mile of the Way",
+    "seconds": 220
+   },
+   {
+    "title": "Peace In the Valley",
+    "seconds": 261
+   },
+   {
+    "title": "Precious Lord",
+    "seconds": 304
+   },
+   {
+    "title": "Walking Up the King's Highway",
+    "seconds": 233
+   },
+   {
+    "title": "What Are They Doing",
+    "seconds": 246
+   },
+   {
+    "title": "Savior Don't Pass Me By",
+    "seconds": 248
+   },
+   {
+    "title": "This Train",
+    "seconds": 309
+   }
+  ],
+  "appleID": "98410654",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/3c/44/86/mzi.dolmstug.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 17542,
+  "artist": "Bessie Jones",
+  "title": "Get In Union",
+  "year": 2014,
+  "genre": "Gospel",
+  "note": "Georgia Sea Island songs.",
+  "tracks": [
+   {
+    "title": "Sheep Don't You Know the Road",
+    "seconds": 139
+   },
+   {
+    "title": "You Better Mind",
+    "seconds": 131
+   },
+   {
+    "title": "Plumb the Line",
+    "seconds": 157
+   },
+   {
+    "title": "O Day",
+    "seconds": 271
+   },
+   {
+    "title": "Moses Don't Get Lost",
+    "seconds": 145
+   },
+   {
+    "title": "Blow Gabriel",
+    "seconds": 146
+   },
+   {
+    "title": "Got to Lie Down",
+    "seconds": 147
+   },
+   {
+    "title": "Sometimes",
+    "seconds": 58
+   },
+   {
+    "title": "Shoo Turkey",
+    "seconds": 65
+   },
+   {
+    "title": "Gator",
+    "seconds": 35
+   },
+   {
+    "title": "Adam in the Garden",
+    "seconds": 107
+   },
+   {
+    "title": "Daniel in the Lion's Den",
+    "seconds": 140
+   },
+   {
+    "title": "Little David",
+    "seconds": 135
+   },
+   {
+    "title": "You Got to Reap Just What You Sow/Just a Little Talk with Jesus",
+    "seconds": 277
+   },
+   {
+    "title": "Go Wash in the Beautiful Stream",
+    "seconds": 87
+   },
+   {
+    "title": "How Much I Owe",
+    "seconds": 152
+   },
+   {
+    "title": "O Mary Don't You Weep",
+    "seconds": 96
+   },
+   {
+    "title": "Throw Me Overboard",
+    "seconds": 239
+   },
+   {
+    "title": "Going to Chattanooga",
+    "seconds": 116
+   },
+   {
+    "title": "See Aunt Dinah",
+    "seconds": 186
+   },
+   {
+    "title": "John Henry",
+    "seconds": 95
+   },
+   {
+    "title": "Sink 'Em Low",
+    "seconds": 161
+   },
+   {
+    "title": "Diamond Joe",
+    "seconds": 79
+   },
+   {
+    "title": "Live Humble",
+    "seconds": 227
+   },
+   {
+    "title": "Get in Union",
+    "seconds": 149
+   },
+   {
+    "title": "Elephant Fair",
+    "seconds": 71
+   },
+   {
+    "title": "Uncle Ned",
+    "seconds": 107
+   },
+   {
+    "title": "That Suits Me",
+    "seconds": 420
+   },
+   {
+    "title": "Got on My Traveling Shoes",
+    "seconds": 190
+   },
+   {
+    "title": "No Hiding Place Down Here",
+    "seconds": 148
+   },
+   {
+    "title": "O Death",
+    "seconds": 227
+   },
+   {
+    "title": "Dead and Gone",
+    "seconds": 138
+   },
+   {
+    "title": "Prayer",
+    "seconds": 115
+   },
+   {
+    "title": "Sign of the Judgment",
+    "seconds": 135
+   },
+   {
+    "title": "This Train is a Clean Train",
+    "seconds": 161
+   },
+   {
+    "title": "Devil Been to My House Today",
+    "seconds": 146
+   },
+   {
+    "title": "Turkle Dove",
+    "seconds": 103
+   },
+   {
+    "title": "Beulah Land",
+    "seconds": 260
+   },
+   {
+    "title": "Let Me Fly",
+    "seconds": 260
+   },
+   {
+    "title": "Walk Daniel",
+    "seconds": 131
+   },
+   {
+    "title": "I'm Gonna Lay Down My Life for My Lord",
+    "seconds": 148
+   },
+   {
+    "title": "Sandy Ree (Sangaree)",
+    "seconds": 81
+   },
+   {
+    "title": "Way Down Yonder in the Brickyard",
+    "seconds": 79
+   },
+   {
+    "title": "Bob Young's Raisin' up Song and Whoop",
+    "seconds": 231
+   },
+   {
+    "title": "Read 'Em, John",
+    "seconds": 123
+   },
+   {
+    "title": "Before This Time Another Year",
+    "seconds": 217
+   },
+   {
+    "title": "Once There Was No Sun (I)",
+    "seconds": 250
+   },
+   {
+    "title": "There Was an Old Lady from Brewster",
+    "seconds": 67
+   },
+   {
+    "title": "Little Johnny Brown",
+    "seconds": 207
+   },
+   {
+    "title": "Prodigal Son",
+    "seconds": 243
+   },
+   {
+    "title": "Down to the Mire",
+    "seconds": 243
+   },
+   {
+    "title": "Take Me to the Water",
+    "seconds": 125
+   },
+   {
+    "title": "Drinking That Wine",
+    "seconds": 104
+   },
+   {
+    "title": "Once There Was No Sun (Ii)",
+    "seconds": 95
+   },
+   {
+    "title": "One Morning Soon",
+    "seconds": 139
+   },
+   {
+    "title": "There is More Love Somewhere",
+    "seconds": 183
+   },
+   {
+    "title": "Buzzard Lope",
+    "seconds": 123
+   },
+   {
+    "title": "One of These Days",
+    "seconds": 135
+   },
+   {
+    "title": "One of These Days (Solo)",
+    "seconds": 84
+   },
+   {
+    "title": "Goodbye Everybody",
+    "seconds": 100
+   }
+  ],
+  "appleID": "1518261543",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b1/f0/fe/b1f0fee4-b5fc-6970-a87a-ad1c8d3980f3/847108079640.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 17545,
+  "artist": "Dorothy Love Coates",
+  "title": "The Best of Dorothy Love Coates",
+  "year": 1995,
+  "genre": "Gospel",
+  "note": "Fiery gospel.",
+  "tracks": [
+   {
+    "title": "Heaven, I've Heard So Much About It",
+    "seconds": 179
+   },
+   {
+    "title": "I Won't Let Go",
+    "seconds": 269
+   },
+   {
+    "title": "I'm On My Way",
+    "seconds": 193
+   },
+   {
+    "title": "He's Got Everything You Need",
+    "seconds": 235
+   },
+   {
+    "title": "Till My Change Comes",
+    "seconds": 160
+   },
+   {
+    "title": "Everyday Will Be Sunday",
+    "seconds": 98
+   },
+   {
+    "title": "You Don't Know (How Good God's Been To Me)",
+    "seconds": 294
+   },
+   {
+    "title": "The Seperation Line",
+    "seconds": 170
+   },
+   {
+    "title": "So Many Falling By the Wayside",
+    "seconds": 253
+   },
+   {
+    "title": "The Chariot",
+    "seconds": 128
+   },
+   {
+    "title": "Dark Day In Jerusalem",
+    "seconds": 115
+   },
+   {
+    "title": "God Shall Wipe Away All Tears",
+    "seconds": 254
+   },
+   {
+    "title": "Come & Go With Me",
+    "seconds": 235
+   },
+   {
+    "title": "Lord Tell Me When",
+    "seconds": 209
+   }
+  ],
+  "appleID": "1444212106",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/91/85/dd/9185dd86-241b-5efc-0aac-4553989d648a/00602537763030.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 17550,
+  "artist": "Rance Allen Group",
+  "title": "Truth Is Where It's At",
+  "year": 1972,
+  "genre": "Gospel",
+  "note": "Gospel funk.",
+  "tracks": [
+   {
+    "title": "There's Gonna Be a Showdown",
+    "seconds": 167
+   },
+   {
+    "title": "That Will Be Good Enough for Me",
+    "seconds": 273
+   },
+   {
+    "title": "God Is Wonderful",
+    "seconds": 245
+   },
+   {
+    "title": "See What You Done Done",
+    "seconds": 386
+   },
+   {
+    "title": "Look Around",
+    "seconds": 165
+   },
+   {
+    "title": "God Is Where It's At",
+    "seconds": 136
+   },
+   {
+    "title": "If I Could Make the World Better",
+    "seconds": 152
+   },
+   {
+    "title": "Mama",
+    "seconds": 242
+   },
+   {
+    "title": "To the Other Man",
+    "seconds": 234
+   },
+   {
+    "title": "Heartaches",
+    "seconds": 383
+   }
+  ],
+  "appleID": "1509379433",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/f2/35/c4/f235c407-cb93-a6db-1096-96833c4a08ee/20CRGIM20527.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 17559,
+  "artist": "Marian Anderson",
+  "title": "He's Got the Whole World in His Hands",
+  "year": 1962,
+  "genre": "Gospel",
+  "note": "Spirituals sung grand.",
+  "tracks": [
+   {
+    "title": "He's Got the Whole World in His Hands",
+    "seconds": 143
+   },
+   {
+    "title": "Dere's No Hidin' Place",
+    "seconds": 61
+   },
+   {
+    "title": "I Want Jesus to Walk With Me",
+    "seconds": 144
+   },
+   {
+    "title": "Oh, Didn't It Rain",
+    "seconds": 93
+   },
+   {
+    "title": "I Am Bound for de Kingdom",
+    "seconds": 158
+   },
+   {
+    "title": "Oh, Wasn't Dat a Wide Ribber",
+    "seconds": 140
+   },
+   {
+    "title": "My Soul's Been Anchored in de Lord",
+    "seconds": 112
+   },
+   {
+    "title": "Lord, I Can't Stand Away",
+    "seconds": 137
+   },
+   {
+    "title": "Sometimes I Feel Like a Motherless Child",
+    "seconds": 190
+   },
+   {
+    "title": "Hold On!",
+    "seconds": 163
+   },
+   {
+    "title": "Scandalize My Name",
+    "seconds": 129
+   },
+   {
+    "title": "Great Gittin' Up Mornin'",
+    "seconds": 88
+   },
+   {
+    "title": "Done Foun' My Los' Sheep",
+    "seconds": 191
+   },
+   {
+    "title": "I Stood On de Ribber Ob Jerdon",
+    "seconds": 157
+   },
+   {
+    "title": "Behold That Star",
+    "seconds": 135
+   },
+   {
+    "title": "Heav'n, Heav'n",
+    "seconds": 122
+   },
+   {
+    "title": "Oh, Peter, Go Ring Dem Bells",
+    "seconds": 80
+   },
+   {
+    "title": "Trampin'",
+    "seconds": 194
+   },
+   {
+    "title": "Hard Trials",
+    "seconds": 135
+   },
+   {
+    "title": "Introduction",
+    "seconds": 130
+   },
+   {
+    "title": "Oh, Heaven Is One Beautiful Place, I Know",
+    "seconds": 182
+   },
+   {
+    "title": "Lord, How Come Me Here?",
+    "seconds": 132
+   },
+   {
+    "title": "Prayer Is de Key",
+    "seconds": 125
+   },
+   {
+    "title": "He'll Bring It to Pass",
+    "seconds": 179
+   },
+   {
+    "title": "You Go!",
+    "seconds": 64
+   },
+   {
+    "title": "Jus' Keep On Singin'",
+    "seconds": 95
+   },
+   {
+    "title": "Ain't Got Time to Die",
+    "seconds": 161
+   },
+   {
+    "title": "I Been in de Storm So Long",
+    "seconds": 190
+   },
+   {
+    "title": "I've Been 'Buked",
+    "seconds": 149
+   },
+   {
+    "title": "Le's Have a Union",
+    "seconds": 199
+   },
+   {
+    "title": "Jus' Keep On Singin' - Ride On, King Jesus!",
+    "seconds": 185
+   }
+  ],
+  "appleID": "268462979",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/0b/d0/a7/0bd0a707-9f08-ffcd-3c01-a5a0ea5a00ae/090266196029.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 17560,
+  "artist": "Jessye Norman",
+  "title": "Spirituals",
+  "year": 1979,
+  "genre": "Gospel",
+  "note": "Opera voice sings spirituals.",
+  "tracks": [
+   {
+    "title": "In That Great Getting Up Morning",
+    "seconds": 249
+   },
+   {
+    "title": "Sinner, Please Don't Let This Harvest Pass",
+    "seconds": 245
+   },
+   {
+    "title": "Over My Head / Lil' David",
+    "seconds": 408
+   },
+   {
+    "title": "Oh, What a Beautiful City",
+    "seconds": 165
+   },
+   {
+    "title": "Lord, How Come Me Here",
+    "seconds": 279
+   },
+   {
+    "title": "I Believe I'll Go Back Home / Lordy, Won't You Help Me",
+    "seconds": 276
+   },
+   {
+    "title": "Ride On, King Jesus",
+    "seconds": 167
+   },
+   {
+    "title": "Swing Low, Sweet Chariot / Ride Up in the Chariot",
+    "seconds": 294
+   },
+   {
+    "title": "You Can Tell the World",
+    "seconds": 130
+   },
+   {
+    "title": "Scandalize My Name",
+    "seconds": 210
+   },
+   {
+    "title": "Great day",
+    "seconds": 156
+   },
+   {
+    "title": "Oh, Glory",
+    "seconds": 259
+   },
+   {
+    "title": "Calvary / They Crucified My Lord",
+    "seconds": 299
+   },
+   {
+    "title": "Talk About a Child",
+    "seconds": 145
+   },
+   {
+    "title": "Gospel train",
+    "seconds": 155
+   },
+   {
+    "title": "My God Is So High",
+    "seconds": 130
+   },
+   {
+    "title": "There Is a Balm in Gilead",
+    "seconds": 277
+   },
+   {
+    "title": "He's Got the Whole World in His Hands",
+    "seconds": 215
+   }
+  ],
+  "appleID": "1452245093",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/eb/9c/24eb9c7b-a0f7-8591-0470-615e805f25c4/00028942979024.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 17562,
+  "artist": "Alice Coltrane",
+  "title": "Transfiguration",
+  "year": 1978,
+  "genre": "Gospel",
+  "note": "Alice Coltrane live.",
+  "tracks": [
+   {
+    "title": "Transfiguration",
+    "seconds": 702
+   },
+   {
+    "title": "Spoken Introduction and One for the Father",
+    "seconds": 463
+   },
+   {
+    "title": "Prema",
+    "seconds": 591
+   },
+   {
+    "title": "Affinity",
+    "seconds": 669
+   },
+   {
+    "title": "Krishnaya",
+    "seconds": 225
+   },
+   {
+    "title": "Leo, Pt. 1",
+    "seconds": 1014
+   },
+   {
+    "title": "Leo, Pt. 2",
+    "seconds": 1237
+   }
+  ],
+  "appleID": "68073837",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m06/d01/h23/s05.xmvzbrtp.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 17565,
+  "artist": "Mary Lou Williams",
+  "title": "Mary Lou's Mass",
+  "year": 1975,
+  "genre": "Gospel",
+  "note": "Jazz mass.",
+  "tracks": [
+   {
+    "title": "Willis",
+    "seconds": 221
+   },
+   {
+    "title": "O.W.",
+    "seconds": 140
+   },
+   {
+    "title": "Praise the Lord",
+    "seconds": 133
+   },
+   {
+    "title": "Old Time Spiritual",
+    "seconds": 74
+   },
+   {
+    "title": "The Lord Says",
+    "seconds": 115
+   },
+   {
+    "title": "Act of Contrition",
+    "seconds": 91
+   },
+   {
+    "title": "Kyrie Eleison (Lord, Have Mercy)",
+    "seconds": 108
+   },
+   {
+    "title": "Gloria",
+    "seconds": 116
+   },
+   {
+    "title": "Medi I and Medi II",
+    "seconds": 244
+   },
+   {
+    "title": "In His Day / Peace I Leave With You / Alleluia",
+    "seconds": 57
+   },
+   {
+    "title": "Lazarus",
+    "seconds": 281
+   },
+   {
+    "title": "Credo",
+    "seconds": 143
+   },
+   {
+    "title": "Credo (Instrumental)",
+    "seconds": 352
+   },
+   {
+    "title": "Holy, Holy, Holy",
+    "seconds": 148
+   },
+   {
+    "title": "Amen",
+    "seconds": 21
+   },
+   {
+    "title": "Our Father",
+    "seconds": 135
+   },
+   {
+    "title": "Lamb of God",
+    "seconds": 207
+   },
+   {
+    "title": "It Is Always Spring",
+    "seconds": 158
+   },
+   {
+    "title": "People In Trouble",
+    "seconds": 211
+   },
+   {
+    "title": "One",
+    "seconds": 87
+   },
+   {
+    "title": "Praise the Lord (Come Holy Spirit)",
+    "seconds": 239
+   },
+   {
+    "title": "Jesus Is the Best",
+    "seconds": 178
+   },
+   {
+    "title": "Tell Him Not to Talk Too Long",
+    "seconds": 157
+   },
+   {
+    "title": "I Have a Dream",
+    "seconds": 119
+   }
+  ],
+  "appleID": "160593555",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/34/33/da/mzi.wjpxqihc.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 17566,
+  "artist": "Duke Ellington",
+  "title": "Concert of Sacred Music",
+  "year": 1966,
+  "genre": "Gospel",
+  "note": "Ellington's holy music.",
+  "tracks": [
+   {
+    "title": "In the Beginning God",
+    "seconds": 951
+   },
+   {
+    "title": "Tell Me It's the Truth",
+    "seconds": 169
+   },
+   {
+    "title": "Come Sunday (Vocal)",
+    "seconds": 233
+   },
+   {
+    "title": "The Lord's Prayer",
+    "seconds": 163
+   },
+   {
+    "title": "Come Sunday (Instrumental)",
+    "seconds": 365
+   },
+   {
+    "title": "Will You Be There? / Ain't But the One",
+    "seconds": 282
+   },
+   {
+    "title": "New World a-Comin'",
+    "seconds": 511
+   },
+   {
+    "title": "David Danced (Before the Lord With All His Might)",
+    "seconds": 386
+   }
+  ],
+  "appleID": "1177100250",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/ec/cc/f6/ecccf6ba-5c7d-8482-4ddf-ba9fa2e40657/886446175706.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 17575,
+  "artist": "Lizz Wright",
+  "title": "Salt",
+  "year": 2003,
+  "genre": "Gospel",
+  "note": "Soft, gospel-tinged jazz.",
+  "tracks": [
+   {
+    "title": "Open Your Eyes, You Can Fly",
+    "seconds": 307
+   },
+   {
+    "title": "Salt",
+    "seconds": 206
+   },
+   {
+    "title": "Afro-Blue",
+    "seconds": 351
+   },
+   {
+    "title": "Soon As I Get Home",
+    "seconds": 266
+   },
+   {
+    "title": "Walk with Me, Lord",
+    "seconds": 246
+   },
+   {
+    "title": "Eternity",
+    "seconds": 214
+   },
+   {
+    "title": "Goodbye",
+    "seconds": 236
+   },
+   {
+    "title": "Vocalise / End of the Line",
+    "seconds": 272
+   },
+   {
+    "title": "Fire",
+    "seconds": 254
+   },
+   {
+    "title": "Blue Rose",
+    "seconds": 245
+   },
+   {
+    "title": "Lead the Way",
+    "seconds": 262
+   },
+   {
+    "title": "Silence",
+    "seconds": 163
+   }
+  ],
+  "appleID": "1452790617",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e0/1b/29/e01b2988-1ae3-f768-e272-b0ef8264676e/00731458993322.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 17576,
+  "artist": "The Como Mamas",
+  "title": "Get an Understanding",
+  "year": 2014,
+  "genre": "Gospel",
+  "note": "A cappella Mississippi gospel.",
+  "tracks": [
+   {
+    "title": "Old Landmark",
+    "seconds": 195
+   },
+   {
+    "title": "God Is Able",
+    "seconds": 160
+   },
+   {
+    "title": "God Is Good to Me",
+    "seconds": 175
+   },
+   {
+    "title": "Thank Him Enough",
+    "seconds": 229
+   },
+   {
+    "title": "Peace of Mind",
+    "seconds": 223
+   },
+   {
+    "title": "I Know It Was the Blood",
+    "seconds": 222
+   },
+   {
+    "title": "Meet Me at the River Jordan",
+    "seconds": 200
+   },
+   {
+    "title": "Ninety Nine and a Half Won't Do",
+    "seconds": 299
+   },
+   {
+    "title": "Soon I Will Be Done",
+    "seconds": 137
+   },
+   {
+    "title": "One More River to Cross",
+    "seconds": 243
+   },
+   {
+    "title": "I'm Going Home to Jesus",
+    "seconds": 161
+   },
+   {
+    "title": "Hold Me Jesus",
+    "seconds": 197
+   },
+   {
+    "title": "Nobody's Fault But Mine",
+    "seconds": 335
+   }
+  ],
+  "appleID": "1485042866",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/48/20/0d/48200db9-bacd-0035-f271-84a0d531428b/823134002722.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 17577,
+  "artist": "The Relatives",
+  "title": "The Electric Word",
+  "year": 2013,
+  "genre": "Gospel",
+  "note": "Gospel funk revival.",
+  "tracks": [
+   {
+    "title": "Things Are Changing",
+    "seconds": 232
+   },
+   {
+    "title": "Let Your Light Shine",
+    "seconds": 290
+   },
+   {
+    "title": "Speak to Me (What's Wrong With America?)",
+    "seconds": 280
+   },
+   {
+    "title": "Bad Trip",
+    "seconds": 287
+   },
+   {
+    "title": "Trouble in My Way",
+    "seconds": 59
+   },
+   {
+    "title": "We Need Love",
+    "seconds": 250
+   },
+   {
+    "title": "Revelations",
+    "seconds": 206
+   },
+   {
+    "title": "Your Love Is Real",
+    "seconds": 224
+   },
+   {
+    "title": "It's Coming Up Again",
+    "seconds": 199
+   },
+   {
+    "title": "I Will Trust in the Lord",
+    "seconds": 206
+   }
+  ],
+  "appleID": "591144810",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/25/74/37/25743732-fe25-0440-eab7-4675bd72ab1a/634457230927.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 17578,
+  "artist": "Naomi Shelton & The Gospel Queens",
+  "title": "What Have You Done, My Brother?",
+  "year": 2009,
+  "genre": "Gospel",
+  "note": "Gospel soul revival.",
+  "tracks": [
+   {
+    "title": "What Is This",
+    "seconds": 193
+   },
+   {
+    "title": "What More Can I Do?",
+    "seconds": 263
+   },
+   {
+    "title": "I'll Take the Long Road",
+    "seconds": 176
+   },
+   {
+    "title": "What Have You Done",
+    "seconds": 226
+   },
+   {
+    "title": "I Need You to Hold My Hand",
+    "seconds": 201
+   },
+   {
+    "title": "Trouble in My Way",
+    "seconds": 174
+   },
+   {
+    "title": "Jordan River",
+    "seconds": 151
+   },
+   {
+    "title": "He Knows My Heart",
+    "seconds": 158
+   },
+   {
+    "title": "Am I Asking Too Much?",
+    "seconds": 242
+   },
+   {
+    "title": "By Your Side",
+    "seconds": 172
+   },
+   {
+    "title": "Lift My Burdens",
+    "seconds": 185
+   },
+   {
+    "title": "A Change Is Gonna Come",
+    "seconds": 228
+   }
+  ],
+  "appleID": "1485065290",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d4/a4/98/d4a498fd-90f6-5aed-8c2a-c319ada3c161/884385588687.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
  }
 ]
