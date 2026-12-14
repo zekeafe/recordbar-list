@@ -8,6 +8,7 @@ The album list for the Little Tokyo Record Bar app.
 - `heldback.json`: records in `catalog-pools.json` that can't be added yet, and why.
 - `new-releases.json`: new albums found by `releases.py` each Friday; `taste.json` is the artists similar to the shop's.
 - `spotify.json`: each record's album on Spotify, found by `spotify.py`.
+- `wiki.json`: each record's English Wikipedia article, found by `wiki.py` (Wikidata by Apple Music ID, then MusicBrainz), only when artist, title and year agree.
 - `state.json`: what has been searched so far.
 
 The YouTube key is the repository secret `YOUTUBE_API_KEY`. Never put it in a file.
