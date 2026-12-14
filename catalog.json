@@ -164755,5 +164755,1867 @@
   "appleID": "1586492836",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/51/03/a1/5103a11e-c9c2-1276-7c96-7850d09bb817/744861116653.png/{w}x{h}bb.jpg",
   "tier": "d"
+ },
+ {
+  "id": 22000,
+  "artist": "Miles Davis",
+  "title": "In a Silent Way",
+  "year": 1969,
+  "genre": "Fusion",
+  "note": "Miles goes electric and calm. Quiet, floating and new.",
+  "tracks": [
+   {
+    "title": "Shhh / Peaceful (LP Mix)",
+    "seconds": 1098
+   },
+   {
+    "title": "In a Silent Way (LP Mix)",
+    "seconds": 1193
+   }
+  ],
+  "appleID": "193603857",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/6c/db/4a6cdbee-444e-9416-93da-c448f5ad5ea1/696998655621.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 22002,
+  "artist": "Miles Davis",
+  "title": "A Tribute to Jack Johnson",
+  "year": 1971,
+  "genre": "Fusion",
+  "note": "Miles' rock album, with John McLaughlin's fierce guitar.",
+  "tracks": [
+   {
+    "title": "Right Off (feat. Steve Grossman, John McLaughlin, Herbie Hancock, Michael Henderson & Billy Cobham)",
+    "seconds": 1613
+   },
+   {
+    "title": "Yesternow (feat. Bennie Maupin, John McLaughlin, Sonny Sharrock, Chick Corea, Dave Holland & Jack DeJohnette)",
+    "seconds": 1534
+   }
+  ],
+  "appleID": "394930066",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/77/4d/80/774d8081-4746-d370-ade9-98497a8ae734/884977751857.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 22003,
+  "artist": "Miles Davis",
+  "title": "On the Corner",
+  "year": 1972,
+  "genre": "Fusion",
+  "note": "Miles' funky, dense experiment. Ahead of its time.",
+  "tracks": [
+   {
+    "title": "On the Corner / New York Girl / Thinkin' of One Thing and Doin' Another / Vote for Miles",
+    "seconds": 1199
+   },
+   {
+    "title": "Black Satin",
+    "seconds": 320
+   },
+   {
+    "title": "One and One",
+    "seconds": 369
+   },
+   {
+    "title": "Helen Butte / Mr. Freedom X",
+    "seconds": 1398
+   }
+  ],
+  "appleID": "202539950",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/a9/94/a1/a994a1ff-9425-1f31-134d-407297457e8e/dj.gzlmjpzj.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 22004,
+  "artist": "Miles Davis",
+  "title": "Agharta",
+  "year": 1975,
+  "genre": "Fusion",
+  "note": "Miles live in Osaka, loud and wild.",
+  "tracks": [
+   {
+    "title": "Prelude, Pt. 1",
+    "seconds": 1561
+   },
+   {
+    "title": "Prelude, Pt. 2",
+    "seconds": 394
+   },
+   {
+    "title": "Maiysha",
+    "seconds": 740
+   },
+   {
+    "title": "Interlude",
+    "seconds": 1580
+   },
+   {
+    "title": "Theme from Jack Johnson",
+    "seconds": 1531
+   }
+  ],
+  "appleID": "207340921",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/7c/02/8a/7c028ae6-8e60-c13d-c5a9-7cd9c37a067d/dj.ckbmfcsh.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22006,
+  "artist": "Weather Report",
+  "title": "Mysterious Traveller",
+  "year": 1974,
+  "genre": "Fusion",
+  "note": "Weather Report's funky, global jazz.",
+  "tracks": [
+   {
+    "title": "Nubian Sundance",
+    "seconds": 639
+   },
+   {
+    "title": "American Tango",
+    "seconds": 219
+   },
+   {
+    "title": "Cucumber Slumber",
+    "seconds": 501
+   },
+   {
+    "title": "Mysterious Traveller",
+    "seconds": 439
+   },
+   {
+    "title": "Blackthorn Rose",
+    "seconds": 300
+   },
+   {
+    "title": "Scarlet Woman",
+    "seconds": 344
+   },
+   {
+    "title": "Jungle Book",
+    "seconds": 443
+   }
+  ],
+  "appleID": "188263606",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/72/31/8f/mzi.geuudljz.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 22007,
+  "artist": "Weather Report",
+  "title": "Weather Report",
+  "year": 1971,
+  "genre": "Fusion",
+  "note": "Weather Report's quiet, odd debut.",
+  "tracks": [
+   {
+    "title": "Milky Way",
+    "seconds": 151
+   },
+   {
+    "title": "Umbrellas",
+    "seconds": 205
+   },
+   {
+    "title": "Seventh Arrow",
+    "seconds": 321
+   },
+   {
+    "title": "Orange Lady",
+    "seconds": 521
+   },
+   {
+    "title": "Morning Lake",
+    "seconds": 264
+   },
+   {
+    "title": "Waterfall",
+    "seconds": 378
+   },
+   {
+    "title": "Tears",
+    "seconds": 204
+   },
+   {
+    "title": "Eurydice",
+    "seconds": 344
+   }
+  ],
+  "appleID": "193524961",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/7a/23/c2/mzi.pmhnubnn.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22009,
+  "artist": "Mahavishnu Orchestra",
+  "title": "Birds of Fire",
+  "year": 1973,
+  "genre": "Fusion",
+  "note": "Mahavishnu's second, bright and wild.",
+  "tracks": [
+   {
+    "title": "Birds of Fire",
+    "seconds": 343
+   },
+   {
+    "title": "Miles Beyond (Miles Davis)",
+    "seconds": 280
+   },
+   {
+    "title": "Celestial Terrestrial Commuters",
+    "seconds": 175
+   },
+   {
+    "title": "Sapphire Bullets of Pure Love",
+    "seconds": 21
+   },
+   {
+    "title": "Thousand Island Park",
+    "seconds": 200
+   },
+   {
+    "title": "Hope",
+    "seconds": 115
+   },
+   {
+    "title": "One Word",
+    "seconds": 595
+   },
+   {
+    "title": "Sanctuary",
+    "seconds": 302
+   },
+   {
+    "title": "Open Country Joy",
+    "seconds": 233
+   },
+   {
+    "title": "Resolution",
+    "seconds": 129
+   }
+  ],
+  "appleID": "298144082",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/84/95/3a/84953a2d-9f08-0a48-04ea-e40ca397be18/mzi.reptbohi.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 22012,
+  "artist": "Chick Corea",
+  "title": "Return to Forever",
+  "year": 1972,
+  "genre": "Fusion",
+  "note": "Chick Corea's airy, Brazilian-tinged jazz. Flora Purim sings.",
+  "tracks": [
+   {
+    "title": "Return To Forever",
+    "seconds": 734
+   },
+   {
+    "title": "Crystal Silence",
+    "seconds": 419
+   },
+   {
+    "title": "What Game Shall We Play Today",
+    "seconds": 271
+   },
+   {
+    "title": "Sometime Ago - La Fiesta",
+    "seconds": 1394
+   }
+  ],
+  "appleID": "1445876621",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/32/f7/2e/32f72eab-d932-8ff0-e81b-d3c46e513976/00602537765348.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 22013,
+  "artist": "Herbie Hancock",
+  "title": "Mwandishi",
+  "year": 1971,
+  "genre": "Fusion",
+  "note": "Herbie's spacey, long jazz.",
+  "tracks": [
+   {
+    "title": "Ostinato (Suite for Angela)",
+    "seconds": 792
+   },
+   {
+    "title": "You'll Know When You Get There",
+    "seconds": 624
+   },
+   {
+    "title": "Wandering Spirit Song",
+    "seconds": 1289
+   }
+  ],
+  "appleID": "818619053",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/e9/81/82/e98182a5-8771-c081-4ea0-1bd84fa10ae4/093624754121.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 22015,
+  "artist": "Herbie Hancock",
+  "title": "Sextant",
+  "year": 1973,
+  "genre": "Fusion",
+  "note": "Herbie's wild synth jazz.",
+  "tracks": [
+   {
+    "title": "Rain Dance",
+    "seconds": 559
+   },
+   {
+    "title": "Hidden Shadows",
+    "seconds": 615
+   },
+   {
+    "title": "Hornets",
+    "seconds": 1176
+   }
+  ],
+  "appleID": "206559103",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/b8/66/f8/b866f864-5f40-db1a-0bd3-b0df9e53e30e/dj.lctbrylw.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22017,
+  "artist": "John McLaughlin",
+  "title": "Extrapolation",
+  "year": 1969,
+  "genre": "Fusion",
+  "note": "John McLaughlin's debut, sharp and fast.",
+  "tracks": [
+   {
+    "title": "Extrapolation",
+    "seconds": 233
+   },
+   {
+    "title": "It's Funny",
+    "seconds": 263
+   },
+   {
+    "title": "Arjen's Bag",
+    "seconds": 251
+   },
+   {
+    "title": "Pete the Poet",
+    "seconds": 288
+   },
+   {
+    "title": "This Is for Us to Share",
+    "seconds": 216
+   },
+   {
+    "title": "Spectrum",
+    "seconds": 165
+   },
+   {
+    "title": "Binky's Beam",
+    "seconds": 425
+   },
+   {
+    "title": "Really You Know",
+    "seconds": 265
+   },
+   {
+    "title": "Two for Two",
+    "seconds": 223
+   },
+   {
+    "title": "Peace Piece",
+    "seconds": 109
+   }
+  ],
+  "appleID": "1443236965",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d3/df/79/d3df792f-6140-6ffe-d658-d3b3b2586799/00042284159821.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22019,
+  "artist": "Jean-Luc Ponty",
+  "title": "Aurora",
+  "year": 1976,
+  "genre": "Fusion",
+  "note": "Jazz violin, bright and fast.",
+  "tracks": [
+   {
+    "title": "Is Once Enough?",
+    "seconds": 299
+   },
+   {
+    "title": "Renaissance",
+    "seconds": 350
+   },
+   {
+    "title": "Aurora, Part I",
+    "seconds": 166
+   },
+   {
+    "title": "Aurora, Part II",
+    "seconds": 377
+   },
+   {
+    "title": "Passenger of the Dark",
+    "seconds": 259
+   },
+   {
+    "title": "Lost Forest",
+    "seconds": 327
+   },
+   {
+    "title": "Between You and Me",
+    "seconds": 360
+   },
+   {
+    "title": "Waking Dream",
+    "seconds": 145
+   }
+  ],
+  "appleID": "300979053",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/dc/32/9a/dc329a5f-0cf7-d9c5-8500-75bf9b2295c2/dj.zdoffhnm.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22022,
+  "artist": "George Duke",
+  "title": "Faces in Reflection",
+  "year": 1974,
+  "genre": "Fusion",
+  "note": "George Duke's jazzy keys.",
+  "tracks": [
+   {
+    "title": "The Opening",
+    "seconds": 199
+   },
+   {
+    "title": "Capricorn",
+    "seconds": 306
+   },
+   {
+    "title": "Piano Solo No.1 + 2",
+    "seconds": 142
+   },
+   {
+    "title": "Psychocomatic Dung",
+    "seconds": 303
+   },
+   {
+    "title": "Faces in Reflection No.1",
+    "seconds": 221
+   },
+   {
+    "title": "Maria Tres Filhos",
+    "seconds": 309
+   },
+   {
+    "title": "North Beach",
+    "seconds": 379
+   },
+   {
+    "title": "Da Somba",
+    "seconds": 378
+   },
+   {
+    "title": "Faces in Reflection No.2",
+    "seconds": 142
+   }
+  ],
+  "appleID": "960336222",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0d/c6/45/0dc64565-3133-a565-28ee-ecf1f3834d54/cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22026,
+  "artist": "Soft Machine",
+  "title": "Bundles",
+  "year": 1975,
+  "genre": "Fusion",
+  "note": "Soft Machine with Allan Holdsworth.",
+  "tracks": [
+   {
+    "title": "Hazard Profile, Pt.1",
+    "seconds": 560
+   },
+   {
+    "title": "Hazard Profile, Pt. 2 (Toccatina)",
+    "seconds": 135
+   },
+   {
+    "title": "Hazard Profile, Pt. 3",
+    "seconds": 33
+   },
+   {
+    "title": "Hazard Profile, Pt. 4",
+    "seconds": 86
+   },
+   {
+    "title": "Hazard Profile, Pt. 5",
+    "seconds": 330
+   },
+   {
+    "title": "Gone Sailing",
+    "seconds": 59
+   },
+   {
+    "title": "Bundles",
+    "seconds": 194
+   },
+   {
+    "title": "Land of the Bag Snake",
+    "seconds": 215
+   },
+   {
+    "title": "The Man Who Waved at Trains",
+    "seconds": 111
+   },
+   {
+    "title": "Peff",
+    "seconds": 217
+   },
+   {
+    "title": "Four Gongs Two Drums",
+    "seconds": 151
+   },
+   {
+    "title": "The Floating World",
+    "seconds": 428
+   }
+  ],
+  "appleID": "1614507298",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/35/22/dc/3522dc19-9c7e-878c-510a-196dcea53de3/190295012304.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22027,
+  "artist": "Nucleus",
+  "title": "Elastic Rock",
+  "year": 1970,
+  "genre": "Fusion",
+  "note": "British jazz-rock, bold and bright.",
+  "tracks": [
+   {
+    "title": "1916",
+    "seconds": 71
+   },
+   {
+    "title": "Elastic Rock",
+    "seconds": 245
+   },
+   {
+    "title": "Striaton",
+    "seconds": 136
+   },
+   {
+    "title": "Taranaki",
+    "seconds": 96
+   },
+   {
+    "title": "Twisted Track",
+    "seconds": 319
+   },
+   {
+    "title": "Crude Blues (Pt.1)",
+    "seconds": 55
+   },
+   {
+    "title": "Crude Blues (Pt.2)",
+    "seconds": 154
+   },
+   {
+    "title": "1916 - The Battle Of Boogaloo",
+    "seconds": 186
+   },
+   {
+    "title": "Torrid Zone",
+    "seconds": 521
+   },
+   {
+    "title": "Stonescape",
+    "seconds": 159
+   },
+   {
+    "title": "Earth Mother",
+    "seconds": 315
+   },
+   {
+    "title": "Speaking For Myself, Personally, In My Own Opinion, I Think...",
+    "seconds": 91
+   },
+   {
+    "title": "Persephone's Jive",
+    "seconds": 135
+   }
+  ],
+  "appleID": "1459145869",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/95/fa/27/95fa27f0-8cd0-72be-050c-f211db0c6421/00602577651779.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 22028,
+  "artist": "Gong",
+  "title": "Shamal",
+  "year": 1976,
+  "genre": "Fusion",
+  "note": "Gong's jazzy, warm album.",
+  "tracks": [
+   {
+    "title": "Wingful Of Eyes (Remastered 2018)",
+    "seconds": 376
+   },
+   {
+    "title": "Chandra (Remastered 2018)",
+    "seconds": 446
+   },
+   {
+    "title": "Bambooji (Remastered 2018)",
+    "seconds": 316
+   },
+   {
+    "title": "Cat In Clark's Shoes (Remastered 2018)",
+    "seconds": 465
+   },
+   {
+    "title": "Mandrake (Remastered 2018)",
+    "seconds": 305
+   },
+   {
+    "title": "Shamal (Remastered 2018)",
+    "seconds": 545
+   },
+   {
+    "title": "Bambooji (Out-Takes Edit)",
+    "seconds": 295
+   },
+   {
+    "title": "Chandra (Alternate Mix)",
+    "seconds": 481
+   },
+   {
+    "title": "Wingful Of Eyes (Out-Takes Edit)",
+    "seconds": 303
+   },
+   {
+    "title": "Bambooji (Live At The Marquee, London, UK / 1975)",
+    "seconds": 214
+   },
+   {
+    "title": "The Isle Of Everywhere (Live At The Marquee, London, UK / 1975)",
+    "seconds": 921
+   },
+   {
+    "title": "Wingful Of Eyes (Live At The Marquee, London, UK / 1975)",
+    "seconds": 415
+   },
+   {
+    "title": "Master Builder (Live At The Marquee, London, UK / 1975)",
+    "seconds": 387
+   },
+   {
+    "title": "Drum Solo (Live At The Marquee, London, UK / 1975)",
+    "seconds": 294
+   },
+   {
+    "title": "Flying Teapot (Live At The Marquee, London, UK / 1975)",
+    "seconds": 213
+   },
+   {
+    "title": "I Never Glid Before (Live At The Marquee, London, UK / 1975)",
+    "seconds": 737
+   }
+  ],
+  "appleID": "1473133400",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/f1/59/2e/f1592e7b-1c66-9dc3-6d81-1c7ba42847aa/19UMGIM62578.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22030,
+  "artist": "National Health",
+  "title": "Of Queues and Cures",
+  "year": 1978,
+  "genre": "Fusion",
+  "note": "Canterbury jazz-rock, intricate and fun.",
+  "tracks": [
+   {
+    "title": "The Bryden 2-Step (For Amphibians) [Part 1]",
+    "seconds": 529
+   },
+   {
+    "title": "The Collapso",
+    "seconds": 379
+   },
+   {
+    "title": "Squarer for Maud",
+    "seconds": 708
+   },
+   {
+    "title": "Dreams Wide Awake",
+    "seconds": 531
+   },
+   {
+    "title": "Binoculars",
+    "seconds": 705
+   },
+   {
+    "title": "Phlakaton",
+    "seconds": 9
+   },
+   {
+    "title": "The Bryden 2-Step (For Amphibians) [Part 2]",
+    "seconds": 331
+   }
+  ],
+  "appleID": "1463050450",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/d8/47/15/d847155c-8f64-7fb2-a5d1-753706dac1ee/LM00202257.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22031,
+  "artist": "Gilgamesh",
+  "title": "Gilgamesh",
+  "year": 1975,
+  "genre": "Fusion",
+  "note": "Canterbury jazz-rock, light and fast.",
+  "tracks": [
+   {
+    "title": "Medley: One End More / Phil's Little Dance / Worlds of Zin",
+    "seconds": 622
+   },
+   {
+    "title": "Lady and Friend",
+    "seconds": 225
+   },
+   {
+    "title": "Notwithstanding",
+    "seconds": 287
+   },
+   {
+    "title": "Arriving Twice",
+    "seconds": 97
+   },
+   {
+    "title": "Medley: Island of Rhodes / Paper Boat / As If Your Eyes Were Open",
+    "seconds": 402
+   },
+   {
+    "title": "For Absent Friends",
+    "seconds": 73
+   },
+   {
+    "title": "Medley: We Are All / Someone Else's Food / Jamo and Other Boating Disasters",
+    "seconds": 470
+   },
+   {
+    "title": "Just C",
+    "seconds": 46
+   }
+  ],
+  "appleID": "714406872",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/fd/29/5d/fd295d83-28ae-aced-47c5-f17a131bcb86/05099968873950.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22037,
+  "artist": "Jeff Beck",
+  "title": "Blow by Blow",
+  "year": 1975,
+  "genre": "Fusion",
+  "note": "Jeff Beck's jazz-rock guitar. \"Cause We've Ended as Lovers\".",
+  "tracks": [
+   {
+    "title": "You Know What I Mean",
+    "seconds": 245
+   },
+   {
+    "title": "She's a Woman",
+    "seconds": 271
+   },
+   {
+    "title": "Constipated Duck",
+    "seconds": 168
+   },
+   {
+    "title": "Air Blower",
+    "seconds": 309
+   },
+   {
+    "title": "Scatterbrain",
+    "seconds": 340
+   },
+   {
+    "title": "Cause We've Ended As Lovers",
+    "seconds": 342
+   },
+   {
+    "title": "Thelonius",
+    "seconds": 199
+   },
+   {
+    "title": "Freeway Jam",
+    "seconds": 295
+   },
+   {
+    "title": "Diamond Dust",
+    "seconds": 504
+   }
+  ],
+  "appleID": "158639291",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/89/d4/5889d461-9c28-5926-11ae-f7ea7dca6382/074643340922.jpg/{w}x{h}bb.jpg",
+  "tier": "c"
+ },
+ {
+  "id": 22038,
+  "artist": "Jeff Beck",
+  "title": "Wired",
+  "year": 1976,
+  "genre": "Fusion",
+  "note": "Jeff Beck with Jan Hammer. Funky and fast.",
+  "tracks": [
+   {
+    "title": "Led Boots",
+    "seconds": 243
+   },
+   {
+    "title": "Come Dancing",
+    "seconds": 354
+   },
+   {
+    "title": "Goodbye Pork Pie Hat",
+    "seconds": 330
+   },
+   {
+    "title": "Head for Backstage Pass",
+    "seconds": 164
+   },
+   {
+    "title": "Blue Wind",
+    "seconds": 354
+   },
+   {
+    "title": "Sophie",
+    "seconds": 390
+   },
+   {
+    "title": "Play with Me",
+    "seconds": 250
+   },
+   {
+    "title": "Love Is Green",
+    "seconds": 149
+   }
+  ],
+  "appleID": "171216188",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d9/66/ab/d966abcb-6f21-f9e7-6efa-40acdff089c9/696998543928.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 22039,
+  "artist": "Santana",
+  "title": "Caravanserai",
+  "year": 1972,
+  "genre": "Fusion",
+  "note": "Santana's jazzy, spiritual turn.",
+  "tracks": [
+   {
+    "title": "Eternal Caravan of Reincarnation",
+    "seconds": 271
+   },
+   {
+    "title": "Waves Within",
+    "seconds": 234
+   },
+   {
+    "title": "Look Up (To See What's Coming Down)",
+    "seconds": 177
+   },
+   {
+    "title": "Just In Time to See the Sun",
+    "seconds": 133
+   },
+   {
+    "title": "Song of the Wind",
+    "seconds": 369
+   },
+   {
+    "title": "All the Love of the Universe",
+    "seconds": 457
+   },
+   {
+    "title": "Future Primitive",
+    "seconds": 253
+   },
+   {
+    "title": "Stone Flower",
+    "seconds": 373
+   },
+   {
+    "title": "La Fuente del Ritmo",
+    "seconds": 271
+   },
+   {
+    "title": "Every Step of the Way",
+    "seconds": 542
+   }
+  ],
+  "appleID": "192657648",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/92/7c/4b/927c4be9-605c-3f32-110d-fa654ca7b872/dj.ihdspklf.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 22041,
+  "artist": "John McLaughlin & Carlos Santana",
+  "title": "Love Devotion Surrender",
+  "year": 1973,
+  "genre": "Fusion",
+  "note": "Spiritual guitar duets.",
+  "tracks": [
+   {
+    "title": "A Love Supreme (with Mahavishnu Orchestra)",
+    "seconds": 471
+   },
+   {
+    "title": "Naima (with Mahavishnu Orchestra)",
+    "seconds": 192
+   },
+   {
+    "title": "The Life Divine (with Mahavishnu Orchestra)",
+    "seconds": 569
+   },
+   {
+    "title": "Let Us Go Into the House of the Lord (with Mahavishnu Orchestra)",
+    "seconds": 945
+   },
+   {
+    "title": "Meditation (with Mahavishnu Orchestra)",
+    "seconds": 165
+   },
+   {
+    "title": "A Love Supreme (with Mahavishnu Orchestra) [Alternate - Take 2]",
+    "seconds": 446
+   },
+   {
+    "title": "Naima (with Mahavishnu Orchestra) [Alternate - Take 4]",
+    "seconds": 172
+   }
+  ],
+  "appleID": "394946246",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/c8/03/11/c8031159-3fce-3755-91dc-74bc55834adb/884977753332.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22042,
+  "artist": "Shakti",
+  "title": "Shakti with John McLaughlin",
+  "year": 1976,
+  "genre": "Fusion",
+  "note": "McLaughlin with Indian musicians. Fast and joyful.",
+  "tracks": [
+   {
+    "title": "Joy",
+    "seconds": 1093
+   },
+   {
+    "title": "Lotus Feet",
+    "seconds": 283
+   },
+   {
+    "title": "What Need Have I For This / What Need Have I For That / I Am Dancing At the Feet of My Lord / All Is Bliss-All Is Bliss",
+    "seconds": 1743
+   }
+  ],
+  "appleID": "157298107",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/a4/55/d8/mzi.qufyhohy.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22044,
+  "artist": "Eddie Harris",
+  "title": "Swiss Movement",
+  "year": 1969,
+  "genre": "Fusion",
+  "note": "Les McCann and Eddie Harris live. Soulful and fun.",
+  "tracks": [
+   {
+    "title": "Compared to What (Live at The Montreux Jazz Festival, Switzerland, June 1969)",
+    "seconds": 516
+   },
+   {
+    "title": "Cold Duck Time (Live at The Montreux Jazz Festival, Switzerland, June 1969)",
+    "seconds": 429
+   },
+   {
+    "title": "Kathleen's Theme (Live at The Montreux Jazz Festival, Switzerland, June 1969)",
+    "seconds": 373
+   },
+   {
+    "title": "You Got It In Your Soulness (Live at The Montreux Jazz Festival, Switzerland, June 1969)",
+    "seconds": 454
+   },
+   {
+    "title": "The Generation Gap (Live at The Montreux Jazz Festival, Switzerland, June 1969)",
+    "seconds": 550
+   },
+   {
+    "title": "Kaftan (Previously Unreleased) [Live at The Montreux Jazz Festival, Switzerland, June 1969]",
+    "seconds": 523
+   }
+  ],
+  "appleID": "50234801",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/19/43/52/19435294-b288-7c71-f722-c347f694a8f3/s06.baqlnvdv.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 22045,
+  "artist": "Joe Zawinul",
+  "title": "Zawinul",
+  "year": 1971,
+  "genre": "Fusion",
+  "note": "Joe Zawinul's dreamy keys.",
+  "tracks": [
+   {
+    "title": "Doctor Honoris Causa",
+    "seconds": 827
+   },
+   {
+    "title": "In a Silent Way",
+    "seconds": 286
+   },
+   {
+    "title": "His Last Journey",
+    "seconds": 276
+   },
+   {
+    "title": "Double Image",
+    "seconds": 633
+   },
+   {
+    "title": "Arrival In New York",
+    "seconds": 118
+   }
+  ],
+  "appleID": "298800308",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/51/cf/7a/51cf7a64-289a-3905-10b2-f94d23f2f988/mzi.ctsxixge.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22047,
+  "artist": "Wayne Shorter",
+  "title": "Super Nova",
+  "year": 1969,
+  "genre": "Fusion",
+  "note": "Wayne Shorter's wild, odd jazz.",
+  "tracks": [
+   {
+    "title": "Super Nova",
+    "seconds": 289
+   },
+   {
+    "title": "Sweet Pea",
+    "seconds": 275
+   },
+   {
+    "title": "Dindi",
+    "seconds": 575
+   },
+   {
+    "title": "Water Babies",
+    "seconds": 293
+   },
+   {
+    "title": "Capricorn",
+    "seconds": 467
+   },
+   {
+    "title": "More Than Human",
+    "seconds": 374
+   }
+  ],
+  "appleID": "1444090419",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/03/1d/7c/031d7cbb-5b4a-001d-ae0e-2f82dccbbf46/00602537483570.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22050,
+  "artist": "George Benson",
+  "title": "White Rabbit",
+  "year": 1972,
+  "genre": "Fusion",
+  "note": "George Benson's jazzy, Spanish-tinged guitar.",
+  "tracks": [
+   {
+    "title": "White Rabbit",
+    "seconds": 422
+   },
+   {
+    "title": "Theme from \"Summer of '42\"",
+    "seconds": 309
+   },
+   {
+    "title": "Little Train (From Bachianas Brasileiras #2)",
+    "seconds": 348
+   },
+   {
+    "title": "California Dreamin'",
+    "seconds": 443
+   },
+   {
+    "title": "El Mar",
+    "seconds": 648
+   }
+  ],
+  "appleID": "401710773",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/df/98/cf/mzi.fibnqwus.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22053,
+  "artist": "Deodato",
+  "title": "Prelude",
+  "year": 1973,
+  "genre": "Fusion",
+  "note": "Deodato's funky \"Also Sprach Zarathustra\".",
+  "tracks": [
+   {
+    "title": "Also Sprach Zarathustra",
+    "seconds": 541
+   },
+   {
+    "title": "Spirit of Summer",
+    "seconds": 254
+   },
+   {
+    "title": "Carly & Carole",
+    "seconds": 221
+   },
+   {
+    "title": "Baubles, Bangles and Beads",
+    "seconds": 320
+   },
+   {
+    "title": "Prelude to the Afternoon of a Faun",
+    "seconds": 313
+   },
+   {
+    "title": "September 13",
+    "seconds": 356
+   }
+  ],
+  "appleID": "171090015",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/76/b6/af/76b6afdc-ed9f-9612-0567-4a30118ba7a5/074646512920.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 22058,
+  "artist": "Chick Corea Elektric Band",
+  "title": "Chick Corea Elektric Band",
+  "year": 1986,
+  "genre": "Fusion",
+  "note": "Chick Corea's slick 80s jazz.",
+  "tracks": [
+   {
+    "title": "City Gate (feat. Dave Weckl, John Patitucci & Scott Henderson)",
+    "seconds": 54
+   },
+   {
+    "title": "Rumble (feat. Dave Weckl)",
+    "seconds": 244
+   },
+   {
+    "title": "Side Walk (feat. Dave Weckl)",
+    "seconds": 230
+   },
+   {
+    "title": "Cool Weasel Boogie (feat. Dave Weckl & John Patitucci)",
+    "seconds": 406
+   },
+   {
+    "title": "Got A Match? (feat. Dave Weckl & John Patitucci)",
+    "seconds": 340
+   },
+   {
+    "title": "Elektric City (feat. Dave Weckl & John Patitucci)",
+    "seconds": 249
+   },
+   {
+    "title": "No Zone (feat. Dave Weckl & John Patitucci)",
+    "seconds": 333
+   },
+   {
+    "title": "King Cockroach (feat. Dave Weckl, John Patitucci & Scott Henderson)",
+    "seconds": 416
+   },
+   {
+    "title": "India Town (feat. Dave Weckl & John Patitucci)",
+    "seconds": 306
+   },
+   {
+    "title": "All Love (feat. Dave Weckl & John Patitucci)",
+    "seconds": 346
+   },
+   {
+    "title": "Silver Temple (feat. Dave Weckl, John Patitucci & Scott Henderson)",
+    "seconds": 516
+   }
+  ],
+  "appleID": "1881315887",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0c/cd/fa/0ccdfa59-4cee-4548-3269-a2fd076135a0/111593.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22072,
+  "artist": "GoGo Penguin",
+  "title": "Man Made Object",
+  "year": 2016,
+  "genre": "Fusion",
+  "note": "Piano trio with electronic edges.",
+  "tracks": [
+   {
+    "title": "All Res",
+    "seconds": 316
+   },
+   {
+    "title": "Unspeakable World",
+    "seconds": 284
+   },
+   {
+    "title": "Branches Break",
+    "seconds": 263
+   },
+   {
+    "title": "Weird Cat",
+    "seconds": 339
+   },
+   {
+    "title": "Quiet Mind",
+    "seconds": 264
+   },
+   {
+    "title": "Smarra",
+    "seconds": 391
+   },
+   {
+    "title": "Initiate",
+    "seconds": 287
+   },
+   {
+    "title": "Gbfisysih",
+    "seconds": 202
+   },
+   {
+    "title": "Surrender to Mountain",
+    "seconds": 239
+   },
+   {
+    "title": "Protest",
+    "seconds": 285
+   }
+  ],
+  "appleID": "1445884105",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/f2/e4/52/f2e452e9-06b9-dda4-2fcf-fe4bb4057d16/00602547683793.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22073,
+  "artist": "The Comet Is Coming",
+  "title": "Trust in the Lifeforce of the Deep Mystery",
+  "year": 2019,
+  "genre": "Fusion",
+  "note": "Space jazz, loud and wild.",
+  "tracks": [
+   {
+    "title": "Because the End Is Really the Beginning",
+    "seconds": 289
+   },
+   {
+    "title": "Birth of Creation",
+    "seconds": 304
+   },
+   {
+    "title": "Summon the Fire",
+    "seconds": 235
+   },
+   {
+    "title": "Blood of the Past (feat. Kae Tempest)",
+    "seconds": 495
+   },
+   {
+    "title": "Super Zodiac",
+    "seconds": 242
+   },
+   {
+    "title": "Astral Flying",
+    "seconds": 284
+   },
+   {
+    "title": "Timewave Zero",
+    "seconds": 321
+   },
+   {
+    "title": "Unity",
+    "seconds": 254
+   },
+   {
+    "title": "The Universe Wakes Up",
+    "seconds": 325
+   }
+  ],
+  "appleID": "1449207816",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3d/9d/36/3d9d36ec-d86c-98ee-e0ea-601fc6e32504/00602577388385.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22078,
+  "artist": "Thundercat",
+  "title": "The Golden Age of Apocalypse",
+  "year": 2011,
+  "genre": "Fusion",
+  "note": "Thundercat's jazzy debut.",
+  "tracks": [
+   {
+    "title": "Hooooooo",
+    "seconds": 23
+   },
+   {
+    "title": "Daylight",
+    "seconds": 177
+   },
+   {
+    "title": "Fleer Ultra",
+    "seconds": 135
+   },
+   {
+    "title": "Is It Love?",
+    "seconds": 337
+   },
+   {
+    "title": "For Love (I Come Your Friend)",
+    "seconds": 215
+   },
+   {
+    "title": "It Really Doesn't Matter to You",
+    "seconds": 214
+   },
+   {
+    "title": "Jamboree",
+    "seconds": 225
+   },
+   {
+    "title": "Boat Cruise",
+    "seconds": 225
+   },
+   {
+    "title": "Seasons",
+    "seconds": 139
+   },
+   {
+    "title": "Goldenboy",
+    "seconds": 184
+   },
+   {
+    "title": "Walkin'",
+    "seconds": 127
+   },
+   {
+    "title": "Mystery Machine (The Golden Age of Apocalypse)",
+    "seconds": 125
+   },
+   {
+    "title": "Return to the Journey",
+    "seconds": 124
+   }
+  ],
+  "appleID": "453767128",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/f2/e3/71f2e3e0-b799-3315-9f91-ea9bfebb58db/mzi.isjazqfb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22080,
+  "artist": "Mammal Hands",
+  "title": "Shadow Work",
+  "year": 2017,
+  "genre": "Fusion",
+  "note": "Gentle, flowing jazz.",
+  "tracks": [
+   {
+    "title": "Black Sails",
+    "seconds": 286
+   },
+   {
+    "title": "Wringer",
+    "seconds": 192
+   },
+   {
+    "title": "Boreal Forest",
+    "seconds": 308
+   },
+   {
+    "title": "Solitary Bee",
+    "seconds": 289
+   },
+   {
+    "title": "Three Good Things",
+    "seconds": 351
+   },
+   {
+    "title": "Living Frost",
+    "seconds": 388
+   },
+   {
+    "title": "Near/Far",
+    "seconds": 104
+   },
+   {
+    "title": "Straight up Raining",
+    "seconds": 333
+   },
+   {
+    "title": "Transfixed",
+    "seconds": 463
+   },
+   {
+    "title": "Being Here",
+    "seconds": 87
+   }
+  ],
+  "appleID": "1577505862",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ae/b7/b1/aeb7b120-8b71-7a5b-77c9-14c0da14d4eb/5050580678392_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22081,
+  "artist": "Portico Quartet",
+  "title": "Knee-Deep in the North Sea",
+  "year": 2007,
+  "genre": "Fusion",
+  "note": "Hang drum jazz, calm and lovely.",
+  "tracks": [
+   {
+    "title": "News from Verona",
+    "seconds": 262
+   },
+   {
+    "title": "Zavodovski Island",
+    "seconds": 266
+   },
+   {
+    "title": "Knee-Deep in the North Sea",
+    "seconds": 287
+   },
+   {
+    "title": "Too Many Cooks",
+    "seconds": 334
+   },
+   {
+    "title": "Steps in the Wrong Direction",
+    "seconds": 374
+   },
+   {
+    "title": "Monsoon: Top to Bottom",
+    "seconds": 252
+   },
+   {
+    "title": "The Kon Tiki Expedition",
+    "seconds": 270
+   },
+   {
+    "title": "Cittàgazze",
+    "seconds": 287
+   },
+   {
+    "title": "Pompidou",
+    "seconds": 193
+   },
+   {
+    "title": "Prickly Pear",
+    "seconds": 342
+   },
+   {
+    "title": "All the Pieces Matter (BBC Madia Vale Session)",
+    "seconds": 318
+   },
+   {
+    "title": "Knee-Deep in the North Sea (Live in Copenhagen)",
+    "seconds": 370
+   },
+   {
+    "title": "Steps in the Wrong Direction (Live in Copenhagen)",
+    "seconds": 487
+   }
+  ],
+  "appleID": "1653412708",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ed/be/d6/edbed691-a6d9-a904-0d6d-a48332a5b590/0884108000113_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22083,
+  "artist": "Jan Garbarek",
+  "title": "Officium",
+  "year": 1994,
+  "genre": "Fusion",
+  "note": "Saxophone and choir, holy and calm.",
+  "tracks": [
+   {
+    "title": "Parce Mihi Domine",
+    "seconds": 402
+   },
+   {
+    "title": "Primo tempore",
+    "seconds": 484
+   },
+   {
+    "title": "Sanctus",
+    "seconds": 285
+   },
+   {
+    "title": "Regnantem sempiterna",
+    "seconds": 336
+   },
+   {
+    "title": "De la Rue: O Salutaris Hostia",
+    "seconds": 275
+   },
+   {
+    "title": "Procedentem sponsum",
+    "seconds": 170
+   },
+   {
+    "title": "Pulcherrima rosa",
+    "seconds": 416
+   },
+   {
+    "title": "Parce Mihi Domine",
+    "seconds": 336
+   },
+   {
+    "title": "Beata viscera",
+    "seconds": 394
+   },
+   {
+    "title": "De Spineto Nata Rosa",
+    "seconds": 151
+   },
+   {
+    "title": "Credo",
+    "seconds": 127
+   },
+   {
+    "title": "Ave Maris Stella",
+    "seconds": 254
+   },
+   {
+    "title": "Virgo flagellatur",
+    "seconds": 320
+   },
+   {
+    "title": "Oratio Ieremiae",
+    "seconds": 301
+   },
+   {
+    "title": "Parce Mihi Domine",
+    "seconds": 413
+   }
+  ],
+  "appleID": "1440773539",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/80/ab/53/80ab5346-0502-2c25-9f20-62898e771607/00028944536928.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 22085,
+  "artist": "Ralph Towner",
+  "title": "Solstice",
+  "year": 1975,
+  "genre": "Fusion",
+  "note": "ECM jazz, cool and quiet.",
+  "tracks": [
+   {
+    "title": "Oceanus",
+    "seconds": 666
+   },
+   {
+    "title": "Visitation",
+    "seconds": 157
+   },
+   {
+    "title": "Drifting Petals",
+    "seconds": 419
+   },
+   {
+    "title": "Nimbus",
+    "seconds": 390
+   },
+   {
+    "title": "Winter Solstice",
+    "seconds": 242
+   },
+   {
+    "title": "Piscean Dance",
+    "seconds": 255
+   },
+   {
+    "title": "Red and Black",
+    "seconds": 78
+   },
+   {
+    "title": "Sand",
+    "seconds": 258
+   }
+  ],
+  "appleID": "1444078504",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/99/88/be/9988be0a-88b0-f99f-afca-eb81698f4c2b/00602547809179.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22086,
+  "artist": "Eberhard Weber",
+  "title": "The Colours of Chloë",
+  "year": 1974,
+  "genre": "Fusion",
+  "note": "ECM bass and strings, dreamy.",
+  "tracks": [
+   {
+    "title": "More Colours",
+    "seconds": 410
+   },
+   {
+    "title": "The Colours Of Chloë",
+    "seconds": 470
+   },
+   {
+    "title": "An Evening With Vincent Van Ritz",
+    "seconds": 352
+   },
+   {
+    "title": "No Motion Picture",
+    "seconds": 1175
+   }
+  ],
+  "appleID": "1696074362",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6b/b9/73/6bb97365-eb77-1cbe-b41d-8f53a2c63675/23UMGIM75131.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "w"
+ },
+ {
+  "id": 22087,
+  "artist": "Terje Rypdal",
+  "title": "Odyssey",
+  "year": 1975,
+  "genre": "Fusion",
+  "note": "Norwegian guitar, slow and dark.",
+  "tracks": [
+   {
+    "title": "Darkness Falls",
+    "seconds": 211
+   },
+   {
+    "title": "Midnite",
+    "seconds": 1004
+   },
+   {
+    "title": "Adagio",
+    "seconds": 797
+   },
+   {
+    "title": "Better Off Without You",
+    "seconds": 457
+   },
+   {
+    "title": "Over Birkerot",
+    "seconds": 289
+   },
+   {
+    "title": "Fare Well",
+    "seconds": 689
+   },
+   {
+    "title": "Ballade",
+    "seconds": 359
+   }
+  ],
+  "appleID": "1443077130",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/fd/57/54/fd575404-0404-ba1e-8303-84cbd4f3204a/00042283535527.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22088,
+  "artist": "Oregon",
+  "title": "Winter Light",
+  "year": 1974,
+  "genre": "Fusion",
+  "note": "Folky world jazz.",
+  "tracks": [
+   {
+    "title": "Tide Pool",
+    "seconds": 518
+   },
+   {
+    "title": "Witchi-Tai-To",
+    "seconds": 210
+   },
+   {
+    "title": "Ghost Beads",
+    "seconds": 402
+   },
+   {
+    "title": "Deer Path",
+    "seconds": 171
+   },
+   {
+    "title": "Fond Libre",
+    "seconds": 309
+   },
+   {
+    "title": "Street Dance",
+    "seconds": 132
+   },
+   {
+    "title": "Rainmaker",
+    "seconds": 272
+   },
+   {
+    "title": "Poesia",
+    "seconds": 330
+   },
+   {
+    "title": "Margueritte",
+    "seconds": 245
+   }
+  ],
+  "appleID": "711972612",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/71/09/c6/7109c682-39e9-6008-cd58-69c6dea0dcb5/00015707935050.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22089,
+  "artist": "Weather Report",
+  "title": "Night Passage",
+  "year": 1980,
+  "genre": "Fusion",
+  "note": "Weather Report swing.",
+  "tracks": [
+   {
+    "title": "Night Passage",
+    "seconds": 394
+   },
+   {
+    "title": "Dream Clock",
+    "seconds": 387
+   },
+   {
+    "title": "Port of Entry (Live)",
+    "seconds": 311
+   },
+   {
+    "title": "Forlorn",
+    "seconds": 233
+   },
+   {
+    "title": "Rockin' In Rhythm",
+    "seconds": 183
+   },
+   {
+    "title": "Fast City",
+    "seconds": 379
+   },
+   {
+    "title": "Three Views of a Secret",
+    "seconds": 355
+   },
+   {
+    "title": "Madagascar (Live)",
+    "seconds": 656
+   },
+   {
+    "title": "Teen Town (Live)",
+    "seconds": 422
+   },
+   {
+    "title": "Port of Entry (Live)",
+    "seconds": 483
+   },
+   {
+    "title": "Fast City (Live)",
+    "seconds": 410
+   },
+   {
+    "title": "Night Passage (Live)",
+    "seconds": 354
+   }
+  ],
+  "appleID": "516411445",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/4f/c3/0f/4fc30f8b-c5a6-dfb0-247c-51355d792f15/886443431591.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22090,
+  "artist": "Jaco Pastorius",
+  "title": "Word of Mouth",
+  "year": 1981,
+  "genre": "Fusion",
+  "note": "Jaco's big band, grand and odd.",
+  "tracks": [
+   {
+    "title": "Crisis",
+    "seconds": 320
+   },
+   {
+    "title": "Three Views of a Secret",
+    "seconds": 370
+   },
+   {
+    "title": "Liberty City (feat. Herbie Hancock)",
+    "seconds": 720
+   },
+   {
+    "title": "Chromatic Fantasy",
+    "seconds": 182
+   },
+   {
+    "title": "Blackbird",
+    "seconds": 168
+   },
+   {
+    "title": "Word of Mouth",
+    "seconds": 234
+   },
+   {
+    "title": "John and Mary",
+    "seconds": 654
+   }
+  ],
+  "appleID": "504179391",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/9c/15/28/mzi.yqkazmfo.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
+ },
+ {
+  "id": 22092,
+  "artist": "Mike Nock",
+  "title": "Ondas",
+  "year": 1982,
+  "genre": "Fusion",
+  "note": "ECM piano, soft and lovely.",
+  "tracks": [
+   {
+    "title": "Forgotten Love",
+    "seconds": 958
+   },
+   {
+    "title": "Ondas",
+    "seconds": 552
+   },
+   {
+    "title": "Visionary",
+    "seconds": 696
+   },
+   {
+    "title": "Land of the Long White Cloud",
+    "seconds": 480
+   },
+   {
+    "title": "Doors",
+    "seconds": 389
+   }
+  ],
+  "appleID": "1443120029",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/29/a7/93/29a793d6-830e-4f70-a14a-58c0ab692bcd/00042282916129.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d"
  }
 ]
