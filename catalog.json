@@ -700,57 +700,45 @@
   "note": "Live at the Village Vanguard, weeks before bassist Scott LaFaro died. Listen for the room.",
   "tracks": [
    {
-    "title": "Come Rain Or Come Shine",
-    "seconds": 283
+    "title": "My Foolish Heart",
+    "seconds": 294
    },
    {
-    "title": "Jag Vet En Dejlig Rosa",
-    "seconds": 174
+    "title": "Waltz for Debby (Take 2)",
+    "seconds": 416
    },
    {
-    "title": "Once Upon A Summertime",
-    "seconds": 184
+    "title": "Waltz for Debby (Take 1)",
+    "seconds": 410
    },
    {
-    "title": "So Long Big Time",
-    "seconds": 229
+    "title": "Detour Ahead (Take 2)",
+    "seconds": 456
    },
    {
-    "title": "Monicas vals",
-    "seconds": 167
+    "title": "Detour Ahead (Take 1)",
+    "seconds": 439
    },
    {
-    "title": "Lucky To Be Me",
-    "seconds": 216
+    "title": "My Romance (Take 1)",
+    "seconds": 432
    },
    {
-    "title": "Vindarna Sucka Uti Skogarna",
-    "seconds": 182
-   },
-   {
-    "title": "It Could Happen To You",
-    "seconds": 180
+    "title": "My Romance (Take 2)",
+    "seconds": 432
    },
    {
     "title": "Some Other Time",
-    "seconds": 336
+    "seconds": 299
    },
    {
-    "title": "Om Natten",
-    "seconds": 100
+    "title": "Milestones",
+    "seconds": 391
+   },
+   {
+    "title": "I Loves You Porgy",
+    "seconds": 359
    }
-  ],
-  "youtubeSongs": [
-   "Zf_vXCkqixE",
-   "00LJnNEJ3_o",
-   "TPBjIXzQ6u8",
-   "BbkVxRcLBts",
-   "8-HB6Uh9PvM",
-   "x9mYgc5Z_7k",
-   "4L2P2ehlgqA",
-   "zhryAynlo9Q",
-   "trhNFrj8zcU",
-   "PM-J1OwbgX8"
   ],
   "seasons": [
    "winter"
@@ -4851,66 +4839,45 @@
   "note": "Gal Costa during Tropicália: wild, psychedelic and bold. Her voice can soar and scream.",
   "tracks": [
    {
-    "title": "Saudação Aos Povos Africanos / Ingena",
-    "seconds": 31
+    "title": "Cinema Olympia",
+    "seconds": 187
    },
    {
-    "title": "Revolta Olodum",
-    "seconds": 239
+    "title": "Tuareg",
+    "seconds": 203
    },
    {
-    "title": "Coisas Nossas (São Coisas Nossas)",
-    "seconds": 166
+    "title": "Cultura E Civilizacao",
+    "seconds": 259
    },
    {
-    "title": "Tropicália",
-    "seconds": 273
+    "title": "País Tropical",
+    "seconds": 227
    },
    {
-    "title": "Laziest Gal in town",
-    "seconds": 270
+    "title": "Meu Nome E Gal",
+    "seconds": 204
    },
    {
-    "title": "Raiz",
-    "seconds": 217
+    "title": "Como Medo, Com Pedro",
+    "seconds": 185
    },
    {
-    "title": "Lá Aguibá Oxum Aurá Olu Adupé (Canto Em Loruba)/E D'Oxum",
-    "seconds": 321
+    "title": "The Empty Boat",
+    "seconds": 246
    },
    {
-    "title": "Comunidá",
-    "seconds": 212
+    "title": "Objeto Sim, Objeto Nao",
+    "seconds": 307
    },
    {
-    "title": "Saudação Aos Povos Africanos / Ingena (Interlúdio)",
-    "seconds": 31
-   },
-   {
-    "title": "Cordas De Aço",
-    "seconds": 198
-   },
-   {
-    "title": "Caminhos Cruzados",
-    "seconds": 219
-   },
-   {
-    "title": "Feitio De Oração",
-    "seconds": 279
-   },
-   {
-    "title": "Rumba de Jacarepaguá",
-    "seconds": 252
-   },
-   {
-    "title": "Saudação Aos Povos Africanos / Ingena (Final)",
-    "seconds": 40
+    "title": "Pulsars E Quasars",
+    "seconds": 298
    }
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b3/df/37/b3df3787-905d-9065-3f83-eb5f9fa433a6/00731451499326.rgb.jpg/{w}x{h}bb.jpg",
   "tier": "d",
-  "appleID": "1843705157",
-  "spotifyID": "5ZVLLME05cmciSZz4IGcZu"
+  "appleID": "1443858288"
  },
  {
   "id": 148,
@@ -6622,51 +6589,47 @@
   "title": "Teen Dream",
   "year": 2010,
   "genre": "Dream pop",
-  "note": "Slow-motion romance.",
+  "note": "Their third album, their first on Sub Pop, produced with Chris Coady. Start with Zebra.",
   "tracks": [
    {
-    "title": "Teen Dream",
-    "seconds": 242
+    "title": "Zebra",
+    "seconds": 289
    },
    {
-    "title": "Buried Alive",
-    "seconds": 233
+    "title": "Silver Soul",
+    "seconds": 299
    },
    {
-    "title": "Don't Be Sorry",
-    "seconds": 126
+    "title": "Norway",
+    "seconds": 235
    },
    {
-    "title": "Blame It on Me",
-    "seconds": 179
+    "title": "Walk In the Park",
+    "seconds": 323
    },
    {
-    "title": "Up the Stairs",
-    "seconds": 190
+    "title": "Used to Be",
+    "seconds": 239
    },
    {
-    "title": "Gone Away",
-    "seconds": 243
+    "title": "Lover of Mine",
+    "seconds": 306
    },
    {
-    "title": "No Love",
-    "seconds": 170
+    "title": "Better Times",
+    "seconds": 263
    },
    {
-    "title": "Graveyard Train",
-    "seconds": 152
+    "title": "10 Mile Stereo",
+    "seconds": 304
    },
    {
-    "title": "In the Night",
-    "seconds": 130
+    "title": "Real Love",
+    "seconds": 320
    },
    {
-    "title": "Road to Recovery",
-    "seconds": 199
-   },
-   {
-    "title": "Visions",
-    "seconds": 255
+    "title": "Take Care",
+    "seconds": 348
    }
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d2/0c/e5/d20ce58d-27dc-a429-a4c2-41096d901ee6/mzi.ixtppvys.jpg/{w}x{h}bb.jpg",
@@ -21754,10 +21717,10 @@
  {
   "id": 1303,
   "artist": "The Gap Band",
-  "title": "Gap Band IV",
+  "title": "The Gap Band",
   "year": 1979,
   "genre": "Funk",
-  "note": "The Gap Band's funk, with \"Party Train\" and \"You Dropped a Bomb on Me\". Big and fun.",
+  "note": "Their first album for Mercury, from Tulsa's Wilson brothers. Start with Shake.",
   "tracks": [
    {
     "title": "Shake",
@@ -31354,10 +31317,10 @@
  {
   "id": 1465,
   "artist": "Caetano Veloso",
-  "title": "Caetano Veloso (1971)",
+  "title": "Caetano Veloso",
   "year": 1986,
   "genre": "Bossa nova",
-  "note": "Caetano in exile, singing sad, soft songs in English. Gentle and full of homesickness.",
+  "note": "Recorded in New York for Nonesuch: his voice and guitar alone, with Billie Jean and Eleanor Rigby in a medley. Start with Trilhos Urbanos.",
   "tracks": [
    {
     "title": "Trilhos Urbanos",
@@ -89240,56 +89203,60 @@
   "note": "A glam-rock band with painted faces that shook up Brazil under dictatorship. Wild and theatrical.",
   "tracks": [
    {
-    "title": "Tercer Mundo",
-    "seconds": 158
+    "title": "Sangue latino",
+    "seconds": 130
    },
    {
-    "title": "Flores Astrais",
-    "seconds": 234
+    "title": "O vira",
+    "seconds": 135
    },
    {
-    "title": "O Patrão Nosso De Cada Dia",
-    "seconds": 99
+    "title": "O patrão nosso de cada dia",
+    "seconds": 202
    },
    {
-    "title": "Medo mulato",
-    "seconds": 141
-   },
-   {
-    "title": "Oh! Mulher infiel",
-    "seconds": 93
-   },
-   {
-    "title": "Vôo",
-    "seconds": 156
-   },
-   {
-    "title": "Angústia",
-    "seconds": 168
-   },
-   {
-    "title": "O hierofante",
+    "title": "Amor",
     "seconds": 137
    },
    {
-    "title": "Caixinha de música do João",
-    "seconds": 66
+    "title": "Primavera nos dentes",
+    "seconds": 292
    },
    {
-    "title": "Doce e o Amargo",
-    "seconds": 115
+    "title": "Assim assado",
+    "seconds": 180
    },
    {
-    "title": "Preto velho",
-    "seconds": 63
+    "title": "Mulher barriguda",
+    "seconds": 158
    },
    {
-    "title": "Delírio...",
-    "seconds": 162
+    "title": "El rey",
+    "seconds": 60
+   },
+   {
+    "title": "Rosa de Hiroshima",
+    "seconds": 122
+   },
+   {
+    "title": "Prece cósmica",
+    "seconds": 120
+   },
+   {
+    "title": "Rondó do capitão",
+    "seconds": 64
+   },
+   {
+    "title": "As andorinhas",
+    "seconds": 61
+   },
+   {
+    "title": "Fala",
+    "seconds": 199
    }
   ],
-  "appleID": "1705390606",
-  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/52/62/5e/52625e57-6ae1-4de5-202e-ca0aca183aac/5054197661372.jpg/{w}x{h}bb.jpg",
+  "appleID": "6793711292",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/5e/71/455e7160-9908-f46b-9287-51387d17ac9a/1200214672355.jpg/{w}x{h}bb.jpg",
   "tier": "w"
  },
  {
@@ -148651,48 +148618,48 @@
   "note": "The Blue Album, with \"Say It Ain't So\". Catchy and fun.",
   "tracks": [
    {
-    "title": "Say Yes",
+    "title": "My Name Is Jonas",
+    "seconds": 204
+   },
+   {
+    "title": "No One Else",
     "seconds": 185
    },
    {
-    "title": "Shine Again",
-    "seconds": 246
+    "title": "The World Has Turned And Left Me Here",
+    "seconds": 258
    },
    {
-    "title": "Don't Make It Weird",
-    "seconds": 169
+    "title": "Buddy Holly",
+    "seconds": 159
    },
    {
-    "title": "We Might as Well Be Strangers (ft. Wednesday)",
-    "seconds": 214
+    "title": "Undone - The Sweater Song",
+    "seconds": 305
    },
    {
-    "title": "C.E.O.",
-    "seconds": 174
+    "title": "Surf Wax America",
+    "seconds": 186
    },
    {
-    "title": "Hoops",
-    "seconds": 156
+    "title": "Say It Ain't So",
+    "seconds": 259
    },
    {
-    "title": "Nowhere",
-    "seconds": 168
+    "title": "In The Garage",
+    "seconds": 236
    },
    {
-    "title": "The Show Must Go On",
-    "seconds": 203
+    "title": "Holiday",
+    "seconds": 205
    },
    {
-    "title": "Up In the Clouds",
-    "seconds": 220
-   },
-   {
-    "title": "The LA Sound",
-    "seconds": 237
+    "title": "Only In Dreams",
+    "seconds": 484
    }
   ],
-  "appleID": "6772364953",
-  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7b/4f/c6/7b4fc6dc-bb2a-4b73-0c58-fb1bd3e21102/093624819394.jpg/{w}x{h}bb.jpg",
+  "appleID": "1890580956",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/f8/ab/98f8ab48-2bb6-ef63-4061-404459b02202/16UMGIM52971.rgb.jpg/{w}x{h}bb.jpg",
   "tier": "w"
  },
  {
