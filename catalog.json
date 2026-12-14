@@ -652,7 +652,7 @@
   "title": "Kind of Blue",
   "year": 1959,
   "genre": "Jazz",
-  "note": "Every bar has one. This is why.",
+  "note": "Recorded in two sessions in 1959, with Coltrane, Cannonball and Bill Evans. Start with So What.",
   "tracks": [
    {
     "title": "So What",
@@ -765,7 +765,7 @@
   "title": "Ballads",
   "year": 1963,
   "genre": "Jazz",
-  "note": "Coltrane at his most tender. Slow, gentle and lovely.",
+  "note": "Recorded in two sessions with his classic quartet. Start with Say It (Over and Over Again).",
   "tracks": [
    {
     "title": "Say It (Over and Over Again)",
@@ -1502,7 +1502,7 @@
   "title": "Ambient 1: Music for Airports",
   "year": 1978,
   "genre": "Ambient",
-  "note": "The record that named a genre.",
+  "note": "Made to calm airport passengers. Start with 1/1.",
   "tracks": [
    {
     "title": "1/1",
@@ -1713,7 +1713,7 @@
   "title": "Voodoo",
   "year": 2000,
   "genre": "Soul",
-  "note": "Behind the beat on purpose.",
+  "note": "Questlove's drums behind the beat; Untitled (How Does It Feel) won a Grammy. Start with Untitled (How Does It Feel).",
   "tracks": [
    {
     "title": "Playa Playa",
@@ -2376,7 +2376,7 @@
   "title": "Song for My Father",
   "year": 1965,
   "genre": "Jazz",
-  "note": "That bass line. You know it. Horace Silver's tribute to his Cape Verdean father.",
+  "note": "Song for My Father's bass line became famous through Steely Dan. Start with Song for My Father.",
   "tracks": [
    {
     "title": "Song for My Father",
@@ -2510,7 +2510,7 @@
   "title": "Saxophone Colossus",
   "year": 1956,
   "genre": "Jazz",
-  "note": "St. Thomas opens with a calypso.",
+  "note": "St. Thomas, a calypso, opens; Max Roach on drums. Start with St. Thomas.",
   "tracks": [
    {
     "title": "St. Thomas",
@@ -3048,7 +3048,7 @@
   "title": "Romantic Warrior",
   "year": 1976,
   "genre": "Fusion",
-  "note": "Virtuoso jazz-rock.",
+  "note": "Their best-selling album, Chick Corea, Stanley Clarke, Al Di Meola and Lenny White. Start with Medieval Overture.",
   "tracks": [
    {
     "title": "Medieval Overture",
@@ -3598,7 +3598,7 @@
   "title": "Come to My Garden",
   "year": 1970,
   "genre": "Soul",
-  "note": "Five octaves, Rotary Connection lush.",
+  "note": "Her first solo album, arranged by Charles Stepney. Start with Les Fleurs.",
   "tracks": [
    {
     "title": "Les Fleurs",
@@ -4663,7 +4663,7 @@
   "title": "Previsão do Tempo",
   "year": 1973,
   "genre": "Bossa nova",
-  "note": "Brazilian soul with Azymuth: funky, sunny and smart. Marcos Valle's most loved record.",
+  "note": "Made with Azymuth; his last Brazilian album before he moved to America. Start with Flamengo Até Morrer.",
   "tracks": [
    {
     "title": "Flamengo Até Morrer",
@@ -4986,7 +4986,7 @@
   "title": "Songs of Leonard Cohen",
   "year": 1967,
   "genre": "Folk",
-  "note": "Suzanne and nylon strings. Leonard Cohen's debut, poetry set to the softest guitar.",
+  "note": "His first album, made at 33; Suzanne was already famous through Judy Collins. Start with Suzanne.",
   "tracks": [
    {
     "title": "Suzanne",
@@ -5218,7 +5218,7 @@
   "title": "Carrie & Lowell",
   "year": 2015,
   "genre": "Folk",
-  "note": "Quiet grief, fingerpicked. Sufjan's songs about his mother, soft and raw.",
+  "note": "Written after his mother's death. Start with Should Have Known Better.",
   "tracks": [
    {
     "title": "Death with Dignity",
@@ -5638,7 +5638,7 @@
   "title": "Marquee Moon",
   "year": 1977,
   "genre": "Rock",
-  "note": "Interlocking guitars.",
+  "note": "Tom Verlaine and Richard Lloyd's twin guitars. Start with Marquee Moon.",
   "tracks": [
    {
     "title": "See No Evil",
@@ -6951,7 +6951,7 @@
   "title": "On Fire",
   "year": 1989,
   "genre": "Dream pop",
-  "note": "Slow and luminous.",
+  "note": "Produced by Kramer. Start with Blue Thunder.",
   "tracks": [
    {
     "title": "Blue Thunder",
@@ -7127,7 +7127,7 @@
   "title": "Dummy",
   "year": 1994,
   "genre": "Trip hop",
-  "note": "Bristol noir.",
+  "note": "It won the Mercury Prize. Start with Sour Times.",
   "tracks": [
    {
     "title": "Mysterons",
@@ -7202,7 +7202,7 @@
   "title": "Blue Lines",
   "year": 1991,
   "genre": "Trip hop",
-  "note": "Where it began.",
+  "note": "Unfinished Sympathy with strings; Shara Nelson and Horace Andy sing. Start with Unfinished Sympathy.",
   "tracks": [
    {
     "title": "Safe From Harm (feat. Shara Nelson) [2012 Mix/Master]",
@@ -7691,7 +7691,7 @@
   "title": "The Shape of Jazz to Come",
   "year": 1959,
   "genre": "Jazz",
-  "note": "",
+  "note": "Ornette and Don Cherry with no piano. Start with Lonely Woman.",
   "tracks": [
    {
     "title": "Lonely Woman (Mono)",
@@ -7889,7 +7889,7 @@
   "title": "Page One",
   "year": 1963,
   "genre": "Jazz",
-  "note": "Joe Henderson's debut, with \"Blue Bossa\". Warm and inventive.",
+  "note": "His Blue Note debut with Kenny Dorham; Blue Bossa is Dorham's tune. Start with Blue Bossa.",
   "tracks": [
    {
     "title": "Blue Bossa",
@@ -12158,7 +12158,7 @@
   "title": "The Inner Mounting Flame",
   "year": 1971,
   "genre": "Fusion",
-  "note": "",
+  "note": "John McLaughlin, Jan Hammer, Jerry Goodman, Rick Laird and Billy Cobham. Start with Meeting of the Spirits.",
   "tracks": [
    {
     "title": "Meeting of the Spirits (with John McLaughlin)",
@@ -14640,7 +14640,7 @@
   "title": "The Jewel in the Lotus",
   "year": 1974,
   "genre": "Fusion",
-  "note": "Bennie Maupin's quiet, spiritual jazz, with Herbie Hancock. Mysterious and deep.",
+  "note": "With Herbie Hancock, from the Mwandishi band. Start with Ensenada.",
   "tracks": [
    {
     "title": "Ensenada",
@@ -14775,7 +14775,7 @@
   "title": "Native Dancer",
   "year": 1975,
   "genre": "Fusion",
-  "note": "",
+  "note": "Made with Milton Nascimento, who sings much of it. Start with Ponta de Areia.",
   "tracks": [
    {
     "title": "Ponta de Areia",
@@ -16054,7 +16054,7 @@
   "title": "Hot Buttered Soul",
   "year": 1969,
   "genre": "Soul",
-  "note": "",
+  "note": "Four long tracks; Walk On By runs twelve minutes. Start with Walk On By.",
   "tracks": [
    {
     "title": "Walk On By",
@@ -16651,7 +16651,7 @@
   "title": "I Can't Stand the Rain",
   "year": 1974,
   "genre": "Soul",
-  "note": "Ann Peebles' Memphis soul, with the title track. Deep and sultry.",
+  "note": "Produced by Willie Mitchell; John Lennon called the title song one of his favourites. Start with I Can't Stand the Rain.",
   "tracks": [
    {
     "title": "I Can't Stand the Rain",
@@ -18319,7 +18319,7 @@
   "title": "Back to Black",
   "year": 2006,
   "genre": "Soul",
-  "note": "Amy Winehouse's retro soul, with \"Rehab\" and \"Back to Black\". Raw and brilliant.",
+  "note": "Produced by Mark Ronson and Salaam Remi, with the Dap-Kings as band. Start with Rehab.",
   "tracks": [
    {
     "title": "Rehab",
@@ -19009,7 +19009,7 @@
   "title": "Untitled (Black Is)",
   "year": 2020,
   "genre": "Soul",
-  "note": "A mysterious collective's soulful, political record. Powerful and warm.",
+  "note": "Released anonymously on Juneteenth 2020, weeks after George Floyd's murder. Start with Wildfires.",
   "tracks": [
    {
     "title": "Out the Lies",
@@ -19315,7 +19315,7 @@
   "title": "Sometimes I Might Be Introvert",
   "year": 2021,
   "genre": "Soul",
-  "note": "Little Simz' grand, orchestral rap-soul. Bold and personal.",
+  "note": "It won the Mercury Prize. Start with Introvert.",
   "tracks": [
    {
     "title": "Introvert",
@@ -19746,7 +19746,7 @@
   "title": "The ArchAndroid",
   "year": 2010,
   "genre": "Soul",
-  "note": "Janelle Monáe's sci-fi soul opera. Bold and bright.",
+  "note": "Her first full album, a sci-fi suite. Start with Tightrope.",
   "tracks": [
    {
     "title": "Suite II Overture",
@@ -20315,7 +20315,7 @@
   "title": "Wake Up Everybody",
   "year": 1975,
   "genre": "Soul",
-  "note": "Harold Melvin & The Blue Notes, with Teddy Pendergrass. Lush Philly soul.",
+  "note": "Teddy Pendergrass sings. Start with Wake Up Everybody.",
   "tracks": [
    {
     "title": "Wake Up Everybody (feat. Teddy Pendergrass)",
@@ -20361,7 +20361,7 @@
   "title": "Ship Ahoy",
   "year": 1973,
   "genre": "Soul",
-  "note": "The O'Jays' Philly soul, with \"For the Love of Money\". Grand and funky.",
+  "note": "For the Love of Money is on it. Start with For the Love of Money.",
   "tracks": [
    {
     "title": "Put Your Hands Together",
@@ -20741,7 +20741,7 @@
   "title": "Sign o' the Times",
   "year": 1987,
   "genre": "Soul",
-  "note": "Prince's sprawling double album, with funk, rock and soul. His masterpiece for many.",
+  "note": "A double album; the title song is about the 1980s. Start with Sign o' the Times.",
   "tracks": [
    {
     "title": "Sign O' The Times (2020 Remaster)",
@@ -21171,7 +21171,7 @@
   "title": "I Am",
   "year": 1979,
   "genre": "Funk",
-  "note": "Earth, Wind & Fire's glossy late-70s album, with \"Boogie Wonderland\" and \"After the Love Has Gone\".",
+  "note": "Boogie Wonderland with the Emotions. Start with Boogie Wonderland.",
   "tracks": [
    {
     "title": "In the Stone",
@@ -21221,7 +21221,7 @@
   "title": "Tower of Power",
   "year": 1973,
   "genre": "Funk",
-  "note": "",
+  "note": "Lenny Williams sings; the Oakland band's horns at their sharpest. Start with What Is Hip?",
   "tracks": [
    {
     "title": "What Is Hip?",
@@ -22033,7 +22033,7 @@
   "title": "We Are Family",
   "year": 1979,
   "genre": "Funk",
-  "note": "Sister Sledge with Nile Rodgers, with the title anthem and \"He's the Greatest Dancer\".",
+  "note": "Written and produced by Nile Rodgers and Bernard Edwards. Start with We Are Family.",
   "tracks": [
    {
     "title": "He's the Greatest Dancer",
@@ -23731,7 +23731,7 @@
   "title": "Talking Book",
   "year": 1972,
   "genre": "Funk",
-  "note": "Stevie Wonder's leap forward, with \"Superstition\" and \"You Are the Sunshine of My Life\".",
+  "note": "Superstition and You Are the Sunshine of My Life. Start with Superstition.",
   "tracks": [
    {
     "title": "You Are the Sunshine of My Life",
@@ -24471,7 +24471,7 @@
   "title": "Come Away with ESG",
   "year": 1983,
   "genre": "Funk",
-  "note": "A Bronx band of sisters playing bare, funky dance music. Their beats became hip hop staples.",
+  "note": "Sisters from the South Bronx, produced partly by Martin Hannett. Start with Moody.",
   "tracks": [
    {
     "title": "Come Away",
@@ -26318,7 +26318,7 @@
   "title": "good kid, m.A.A.d city",
   "year": 2012,
   "genre": "Hip hop",
-  "note": "Kendrick Lamar's story of growing up in Compton. Vivid and cinematic.",
+  "note": "A 'short film' of a day in Compton. Start with Money Trees.",
   "tracks": [
    {
     "title": "Sherane a.k.A Master Splinter’s Daughter",
@@ -26697,7 +26697,7 @@
   "title": "Reachin' (A New Refutation of Time and Space)",
   "year": 1993,
   "genre": "Hip hop",
-  "note": "Digable Planets' jazzy, cool hip hop. \"Rebirth of Slick (Cool Like Dat)\" won a Grammy.",
+  "note": "Rebirth of Slick (Cool Like Dat) won a Grammy. Start with Rebirth of Slick (Cool Like Dat).",
   "tracks": [
    {
     "title": "It's Good To Be Here",
@@ -30797,7 +30797,7 @@
   "title": "Os Afro-Sambas",
   "year": 1996,
   "genre": "Bossa nova",
-  "note": "",
+  "note": "Baden Powell and Vinicius de Moraes's songs after Bahia's candomblé. Start with Canto de Ossanha.",
   "tracks": [
    {
     "title": "Abertura",
@@ -31756,7 +31756,7 @@
   "title": "Acabou Chorare",
   "year": 1972,
   "genre": "Bossa nova",
-  "note": "",
+  "note": "Made after João Gilberto visited them and showed them samba. Start with Preta Pretinha.",
   "tracks": [
    {
     "title": "Brasil Pandeiro",
@@ -32080,7 +32080,7 @@
   "title": "Tim Maia Racional, Vol. 1",
   "year": 1975,
   "genre": "Bossa nova",
-  "note": "Tim Maia's soul record from his cult years. Funky, strange and now hugely prized.",
+  "note": "Made during his years in the Rational Culture sect. Start with Imunização Racional (Que Beleza).",
   "tracks": [
    {
     "title": "Imunização Racional (Que Beleza)",
@@ -33290,7 +33290,7 @@
   "title": "Francis Albert Sinatra & Antonio Carlos Jobim",
   "year": 1967,
   "genre": "Bossa nova",
-  "note": "Frank Sinatra singing Jobim, quietly. One of the softest, most romantic records Sinatra ever made.",
+  "note": "Recorded in Hollywood with Claus Ogerman. Start with The Girl from Ipanema.",
   "tracks": [
    {
     "title": "The Girl From Ipanema",
@@ -34311,7 +34311,7 @@
   "title": "Bryter Layter",
   "year": 1971,
   "genre": "Folk",
-  "note": "Nick Drake's second album, with jazzy arrangements and John Cale. Gentle and sad.",
+  "note": "With John Cale and members of Fairport Convention. Start with Northern Sky.",
   "tracks": [
    {
     "title": "Introduction",
@@ -36141,7 +36141,7 @@
   "title": "Joan Baez",
   "year": 1960,
   "genre": "Folk",
-  "note": "Joan Baez's debut, with her clear, pure voice. Folk revival at its root.",
+  "note": "Her debut, on Vanguard, traditional ballads and her guitar. Start with Silver Dagger.",
   "tracks": [
    {
     "title": "Silver Dagger",
@@ -36433,7 +36433,7 @@
   "title": "Harvest",
   "year": 1972,
   "genre": "Folk",
-  "note": "",
+  "note": "Recorded partly in Nashville, with the London Symphony Orchestra on two songs. Start with Heart of Gold.",
   "tracks": [
    {
     "title": "Out on the Weekend",
@@ -36531,7 +36531,7 @@
   "title": "Déjà Vu",
   "year": 1970,
   "genre": "Folk",
-  "note": "Crosby, Stills, Nash & Young's harmonies, with \"Teach Your Children\". Classic 70s.",
+  "note": "Their first with Neil Young. Start with Our House.",
   "tracks": [
    {
     "title": "Carry On",
@@ -36707,7 +36707,7 @@
   "title": "Cold Fact",
   "year": 1970,
   "genre": "Folk",
-  "note": "",
+  "note": "His debut, ignored in America and huge in South Africa. Start with Sugar Man.",
   "tracks": [
    {
     "title": "Sugar Man",
@@ -37646,7 +37646,7 @@
   "title": "For Emma, Forever Ago",
   "year": 2007,
   "genre": "Folk",
-  "note": "Bon Iver's cabin record, made alone during a winter in Wisconsin. Falsetto heartbreak.",
+  "note": "Justin Vernon's songs from a Wisconsin cabin. Start with Skinny Love.",
   "tracks": [
    {
     "title": "Flume",
@@ -39163,7 +39163,7 @@
   "title": "Pet Sounds",
   "year": 1966,
   "genre": "Rock",
-  "note": "",
+  "note": "Brian Wilson's songs with the Wrecking Crew. Start with God Only Knows.",
   "tracks": [
    {
     "title": "Wouldn't It Be Nice",
@@ -39298,7 +39298,7 @@
   "title": "The Kinks Are the Village Green Preservation Society",
   "year": 1968,
   "genre": "Rock",
-  "note": "The Kinks' gentle ode to old England. Warm and wistful.",
+  "note": "It sold poorly on release. Start with Village Green Preservation Society.",
   "tracks": [
    {
     "title": "The Village Green Preservation Society",
@@ -39723,7 +39723,7 @@
   "title": "Transformer",
   "year": 1972,
   "genre": "Rock",
-  "note": "Lou Reed's glam turn, produced by Bowie, with \"Walk on the Wild Side\". Sly and cool.",
+  "note": "Produced by David Bowie and Mick Ronson. Start with Walk on the Wild Side.",
   "tracks": [
    {
     "title": "Vicious",
@@ -39979,7 +39979,7 @@
   "title": "The Notorious Byrd Brothers",
   "year": 1968,
   "genre": "Rock",
-  "note": "The Byrds' dreamy, inventive psych-folk. Lovely and strange.",
+  "note": "Made as the band fell apart; David Crosby left midway. Start with Wasn't Born to Follow.",
   "tracks": [
    {
     "title": "Artificial Energy",
@@ -40340,7 +40340,7 @@
   "title": "Dixie Chicken",
   "year": 1973,
   "genre": "Rock",
-  "note": "Little Feat's New Orleans-flavoured rock. Loose, funky and warm.",
+  "note": "Lowell George's slide guitar. Start with Dixie Chicken.",
   "tracks": [
    {
     "title": "Dixie Chicken",
@@ -40727,7 +40727,7 @@
   "title": "Unknown Pleasures",
   "year": 1979,
   "genre": "Rock",
-  "note": "Joy Division's debut, dark and cold. Haunting post-punk.",
+  "note": "Produced by Martin Hannett; Peter Saville's cover shows a pulsar's radio waves. Start with Disorder.",
   "tracks": [
    {
     "title": "Disorder (2019 Digital Master)",
@@ -40961,7 +40961,7 @@
   "title": "Doolittle",
   "year": 1989,
   "genre": "Rock",
-  "note": "Pixies' loud-quiet-loud classic, with \"Debaser\" and \"Here Comes Your Man\".",
+  "note": "Produced by Gil Norton. Start with Debaser.",
   "tracks": [
    {
     "title": "Debaser",
@@ -41186,7 +41186,7 @@
   "title": "Let It Be",
   "year": 1984,
   "genre": "Rock",
-  "note": "The Replacements' messy, heartfelt rock. Funny and sad.",
+  "note": "I Will Dare has Peter Buck of R.E.M. on guitar. Start with I Will Dare.",
   "tracks": [
    {
     "title": "I Will Dare",
@@ -42069,7 +42069,7 @@
   "title": "Funeral",
   "year": 2004,
   "genre": "Rock",
-  "note": "Arcade Fire's debut, about loss and growing up. Big, emotional and loud.",
+  "note": "Its songs were written after deaths in the band's families. Start with Neighborhood #1 (Tunnels).",
   "tracks": [
    {
     "title": "Neighborhood #1 (Tunnels)",
@@ -43849,7 +43849,7 @@
   "title": "Disraeli Gears",
   "year": 1967,
   "genre": "Rock",
-  "note": "Cream's psychedelic blues-rock, with \"Sunshine of Your Love\". Loud and colourful.",
+  "note": "Recorded in New York at Atlantic. Start with Sunshine of Your Love.",
   "tracks": [
    {
     "title": "Strange Brew",
@@ -44821,7 +44821,7 @@
   "title": "Musik von Harmonia",
   "year": 1974,
   "genre": "Electronic",
-  "note": "German electronic pioneers' soft, cheerful sound. Early ambient pop.",
+  "note": "Michael Rother with Cluster's Moebius and Roedelius, recorded at Forst. Start with Watussi.",
   "tracks": [
    {
     "title": "Watussi",
@@ -45466,7 +45466,7 @@
   "title": "Since I Left You",
   "year": 2000,
   "genre": "Electronic",
-  "note": "",
+  "note": "Built from about 3,500 samples. Start with Since I Left You.",
   "tracks": [
    {
     "title": "Since I Left You",
@@ -45884,7 +45884,7 @@
   "title": "The Orb's Adventures Beyond the Ultraworld",
   "year": 1991,
   "genre": "Electronic",
-  "note": "",
+  "note": "A double album built around A Huge Ever Growing Pulsating Brain. Start with Little Fluffy Clouds.",
   "tracks": [
    {
     "title": "Little Fluffy Clouds",
@@ -50526,7 +50526,7 @@
   "title": "76:14",
   "year": 1994,
   "genre": "Ambient",
-  "note": "",
+  "note": "Tracks named by their lengths. Start with 14:31.",
   "tracks": [
    {
     "title": "4:02",
@@ -50580,7 +50580,7 @@
   "title": "U.F.Orb",
   "year": 1992,
   "genre": "Ambient",
-  "note": "The Orb's first big album. Dub basslines, odd samples and a playful sense of space.",
+  "note": "It went to No. 1 in Britain. Start with Blue Room.",
   "tracks": [
    {
     "title": "O.O.B.E.",
@@ -53594,7 +53594,7 @@
   "title": "Floating into the Night",
   "year": 1989,
   "genre": "Dream pop",
-  "note": "Julee Cruise's dreamy voice, made with David Lynch. The sound of Twin Peaks.",
+  "note": "Produced by David Lynch and Angelo Badalamenti; Falling became the Twin Peaks theme. Start with Falling.",
   "tracks": [
    {
     "title": "Floating",
@@ -55838,7 +55838,7 @@
   "title": "The Moon and the Melodies",
   "year": 1986,
   "genre": "Dream pop",
-  "note": "Cocteau Twins with Harold Budd's piano. A quiet, glowing meeting.",
+  "note": "Cocteau Twins with Harold Budd's piano. Start with Sea, Swallow Me.",
   "tracks": [
    {
     "title": "Sea, Swallow Me",
@@ -58660,7 +58660,7 @@
   "title": "Play",
   "year": 1999,
   "genre": "Trip hop",
-  "note": "Moby's album built on old blues and gospel samples. It sold millions.",
+  "note": "It sold millions after every song was licensed for ads and films. Start with Porcelain.",
   "tracks": [
    {
     "title": "Honey",
@@ -60398,7 +60398,7 @@
   "title": "Out of Season",
   "year": 2002,
   "genre": "Trip hop",
-  "note": "Portishead's Beth Gibbons with Rustin Man. Soft, sad and beautiful.",
+  "note": "Beth Gibbons with Paul Webb of Talk Talk. Start with Mysteries.",
   "tracks": [
    {
     "title": "Mysteries (1)",
@@ -67202,7 +67202,7 @@
   "title": "Baduizm",
   "year": 1997,
   "genre": "Soul",
-  "note": "Erykah Badu's debut, smooth and wise. Neo-soul's crown.",
+  "note": "Produced partly by her and partly by the Roots. Start with On & On.",
   "tracks": [
    {
     "title": "Rim Shot (Intro)",
@@ -67713,7 +67713,7 @@
   "title": "Some Rap Songs",
   "year": 2018,
   "genre": "Hip hop",
-  "note": "Earl Sweatshirt's short, murky songs. Dense and personal.",
+  "note": "Released weeks before his father, the poet Keorapetse Kgositsile, died. Start with Shattered Dreams.",
   "tracks": [
    {
     "title": "Shattered Dreams",
@@ -68200,7 +68200,7 @@
   "title": "Is This It",
   "year": 2001,
   "genre": "Rock",
-  "note": "The Strokes' debut: sharp, cool New York rock. It started a revival.",
+  "note": "Produced by Gordon Raphael; the American release swapped New York City Cops after 9/11. Start with Last Nite.",
   "tracks": [
    {
     "title": "Is This It",
@@ -69445,7 +69445,7 @@
   "title": "Ammnesia",
   "year": 1989,
   "genre": "Electronic",
-  "note": "Mr. Fingers' deep house, soft and warm. Chicago at its most soulful.",
+  "note": "Larry Heard's deep house; Can You Feel It is here. Start with Can You Feel It.",
   "tracks": [
    {
     "title": "Can You Feel It",
@@ -78461,7 +78461,7 @@
   "title": "Burnin'",
   "year": 1973,
   "genre": "Reggae & dub",
-  "note": "The original Wailers' last album, with \"Get Up, Stand Up\" and \"I Shot the Sheriff\".",
+  "note": "The last with Peter Tosh and Bunny Wailer; Get Up, Stand Up and I Shot the Sheriff are here. Start with Get Up, Stand Up.",
   "tracks": [
    {
     "title": "Get Up, Stand Up (Remastered 2001)",
@@ -79724,7 +79724,7 @@
   "title": "East of the River Nile",
   "year": 1977,
   "genre": "Reggae & dub",
-  "note": "Augustus Pablo's dub masterpiece, mystical and slow.",
+  "note": "Augustus Pablo's melodica, recorded at Lee Perry's Black Ark. Start with East of the River Nile.",
   "tracks": [
    {
     "title": "Chant To King Selassie I",
@@ -79943,7 +79943,7 @@
   "title": "Pick a Dub",
   "year": 1974,
   "genre": "Reggae & dub",
-  "note": "Keith Hudson's dark, odd dub. Strange and heavy.",
+  "note": "Often called the first dub album. Start with Pick a Dub.",
   "tracks": [
    {
     "title": "Pick a Dub",
@@ -82985,7 +82985,7 @@
   "title": "Specialist in All Styles",
   "year": 2002,
   "genre": "Afrobeat & highlife",
-  "note": "Senegal's great band, back together after many years away. Cuban rhythms, smooth vocals and lovely guitar.",
+  "note": "Their comeback, produced by Nick Gold. Start with Bul Ma Miin.",
   "tracks": [
    {
     "title": "Bul ma miin",
@@ -83312,7 +83312,7 @@
   "title": "Aman Iman: Water Is Life",
   "year": 2007,
   "genre": "Afrobeat & highlife",
-  "note": "The Tuareg guitar band that became famous worldwide. Rolling riffs and chants of the Sahara.",
+  "note": "Their fourth album, produced by Justin Adams. Start with Cler Achel.",
   "tracks": [
    {
     "title": "Cler Achel",
@@ -85491,7 +85491,7 @@
   "title": "La Voz",
   "year": 1975,
   "genre": "Latin & salsa",
-  "note": "Héctor Lavoe's first solo album, with \"El Todopoderoso\". The voice of salsa.",
+  "note": "His first solo album after leaving Willie Colón. Start with Mi Gente.",
   "tracks": [
    {
     "title": "El Todopoderoso (Remastered 2023)",
@@ -88087,7 +88087,7 @@
   "title": "Hommy: A Latin Opera",
   "year": 1973,
   "genre": "Latin & salsa",
-  "note": "A Latin opera based on The Who's Tommy. Bold and strange.",
+  "note": "Larry Harlow's Latin opera based on the Who's Tommy. Start with Gracia Divina (Live).",
   "tracks": [
    {
     "title": "Introduction",
@@ -91205,7 +91205,7 @@
   "title": "At Newport 1960",
   "year": 1960,
   "genre": "Blues",
-  "note": "Muddy Waters at the Newport Jazz Festival, bringing Chicago blues to a new crowd. Electric and joyful.",
+  "note": "Recorded at Newport in 1960, with Otis Spann on piano. Start with Got My Mojo Working.",
   "tracks": [
    {
     "title": "I Got My Brand On You (Live At Newport Jazz Festival/1960)",
@@ -93634,7 +93634,7 @@
   "title": "At Last!",
   "year": 1960,
   "genre": "Blues",
-  "note": "Etta James' first album, with the title track that became a wedding classic. Rich strings and a voice of steel.",
+  "note": "Her first album, with Riley Hampton's strings. Start with At Last.",
   "tracks": [
    {
     "title": "Anything To Say You're Mine",
@@ -94500,7 +94500,7 @@
   "title": "Safe as Milk",
   "year": 1967,
   "genre": "Blues",
-  "note": "Captain Beefheart's debut, with a young Ry Cooder. Blues, twisted and wild.",
+  "note": "Their debut, with Ry Cooder on guitar. Start with Electricity.",
   "tracks": [
    {
     "title": "Sure 'Nuff 'n' Yes, I Do",
@@ -96489,7 +96489,7 @@
   "title": "Le Samouraï",
   "year": 1967,
   "genre": "Soundtracks & library",
-  "note": "François de Roubaix's cool score for Melville's noir. Spare and moody.",
+  "note": "For Jean-Pierre Melville's film with Alain Delon.",
   "tracks": [
    {
     "title": "Le samouraï (Bande originale du film \"Le samouraï\")",
@@ -97065,7 +97065,7 @@
   "title": "Trouble Man",
   "year": 1972,
   "genre": "Soundtracks & library",
-  "note": "Marvin Gaye's moody blaxploitation score. Smooth and dark.",
+  "note": "His only film score, mostly instrumental. Start with Trouble Man.",
   "tracks": [
    {
     "title": "Main Theme from Trouble Man (2)",
@@ -97368,7 +97368,7 @@
   "title": "Vertigo",
   "year": 1958,
   "genre": "Soundtracks & library",
-  "note": "Herrmann's swirling score for Hitchcock's Vertigo. Obsessive and gorgeous.",
+  "note": "For Hitchcock; its Love Scene borrows from Wagner's Tristan. Start with Prelude.",
   "tracks": [
    {
     "title": "Prelude and Rooftop",
@@ -97669,7 +97669,7 @@
   "title": "Breakfast at Tiffany's",
   "year": 1961,
   "genre": "Soundtracks & library",
-  "note": "Mancini's score with \"Moon River\". Elegant and lovely.",
+  "note": "Moon River won the Oscar. Start with Moon River.",
   "tracks": [
    {
     "title": "Moon River",
@@ -107945,7 +107945,7 @@
   "title": "Roast Fish Collie Weed & Corn Bread",
   "year": 1978,
   "genre": "Reggae & dub",
-  "note": "Perry singing his own strange songs at the Black Ark. Odd and brilliant.",
+  "note": "Made at the Black Ark. Start with Roast Fish & Cornbread.",
   "tracks": [
    {
     "title": "Soul Fire",
@@ -114831,7 +114831,7 @@
   "title": "Adiós Nonino",
   "year": 1969,
   "genre": "Latin & salsa",
-  "note": "Piazzolla's nuevo tango, with his tribute to his father. Passionate and sad.",
+  "note": "Adiós Nonino, written when Piazzolla learned of his father's death. Start with Adiós Nonino.",
   "tracks": [
    {
     "title": "Adiós Nonino",
@@ -127693,7 +127693,7 @@
   "title": "Milestones",
   "year": 1958,
   "genre": "Jazz",
-  "note": "Miles' sextet with Coltrane and Cannonball, just before Kind of Blue. The title track points the way to modal jazz.",
+  "note": "Milestones, an early modal tune. Start with Milestones.",
   "tracks": [
    {
     "title": "Dr. Jekyll",
@@ -128496,7 +128496,7 @@
   "title": "Conversations with Myself",
   "year": 1963,
   "genre": "Jazz",
-  "note": "Bill Evans duets with himself, overdubbing pianos. It won a Grammy.",
+  "note": "Evans overdubbing three pianos; it won a Grammy. Start with 'Round Midnight.",
   "tracks": [
    {
     "title": "'Round Midnight",
@@ -128611,7 +128611,7 @@
   "title": "Blowin' the Blues Away",
   "year": 1959,
   "genre": "Jazz",
-  "note": "Horace Silver's catchy hard bop, with \"Sister Sadie\".",
+  "note": "Sister Sadie is the one. Start with Sister Sadie.",
   "tracks": [
    {
     "title": "Blowin' the Blues Away",
@@ -129911,7 +129911,7 @@
   "title": "Ella Fitzgerald Sings the Cole Porter Song Book",
   "year": 1956,
   "genre": "Jazz",
-  "note": "Ella sings Cole Porter, elegant and warm.",
+  "note": "Norman Granz's first Songbook for his new Verve label. Start with Anything Goes.",
   "tracks": [
    {
     "title": "All Through The Night",
@@ -131100,7 +131100,7 @@
   "title": "Let's Get It On",
   "year": 1973,
   "genre": "Soul",
-  "note": "Marvin's most sensual record, slow and burning.",
+  "note": "Ed Townsend co-wrote the title song. Start with Let's Get It On.",
   "tracks": [
    {
     "title": "Let's Get It On (Remastered 2003)",
@@ -131455,7 +131455,7 @@
   "title": "Call Me",
   "year": 1973,
   "genre": "Soul",
-  "note": "Al Green and Willie Mitchell's Memphis soul at its peak.",
+  "note": "Willie Mitchell's Hi Records band. Start with Call Me (Come Back Home).",
   "tracks": [
    {
     "title": "Call Me (Come Back Home)",
@@ -135224,7 +135224,7 @@
   "title": "Sound & Color",
   "year": 2015,
   "genre": "Soul",
-  "note": "Brittany Howard's huge voice, more adventurous. It won Grammys.",
+  "note": "It won Grammys. Start with Don't Wanna Fight.",
   "tracks": [
    {
     "title": "Sound & Color",
@@ -135440,7 +135440,7 @@
   "title": "Kiwanuka",
   "year": 2019,
   "genre": "Soul",
-  "note": "Michael Kiwanuka's grand, psychedelic soul. It won the Mercury Prize.",
+  "note": "It won the Mercury Prize, produced by Danger Mouse and Inflo. Start with You Ain't the Problem.",
   "tracks": [
    {
     "title": "You Ain't the Problem",
@@ -136968,7 +136968,7 @@
   "title": "Funkentelechy vs. the Placebo Syndrome",
   "year": 1977,
   "genre": "Funk",
-  "note": "With \"Flash Light\". Bernie Worrell's synth bass changed funk.",
+  "note": "Flash Light, with Bernie Worrell's synth bass, went to No. 1 R&B. Start with Flash Light.",
   "tracks": [
    {
     "title": "Bop Gun (Endangered Species)",
@@ -138501,7 +138501,7 @@
   "title": "Zapp II",
   "year": 1982,
   "genre": "Funk",
-  "note": "Roger's talk box funk, with \"Dance Floor\".",
+  "note": "Dance Floor went to No. 1 R&B. Start with Dance Floor.",
   "tracks": [
    {
     "title": "Dance Floor",
@@ -139289,7 +139289,7 @@
   "title": "Mary Jane Girls",
   "year": 1983,
   "genre": "Funk",
-  "note": "Rick James' girl group, with \"All Night Long\".",
+  "note": "Rick James's girl group; All Night Long is the one. Start with All Night Long.",
   "tracks": [
    {
     "title": "Candy Man",
@@ -140551,7 +140551,7 @@
   "title": "24K Magic",
   "year": 2016,
   "genre": "Funk",
-  "note": "Bruno Mars' retro funk party. Bright and slick.",
+  "note": "It won Album of the Year. Start with 24K Magic.",
   "tracks": [
    {
     "title": "24K Magic",
@@ -141020,7 +141020,7 @@
   "title": "Yes We Can",
   "year": 1970,
   "genre": "Funk",
-  "note": "Lee Dorsey with the Meters. Funky and fun.",
+  "note": "Allen Toussaint wrote and produced it, with the Meters backing. Start with Yes We Can, Pt. 1.",
   "tracks": [
    {
     "title": "Yes We Can (Pt. 1)",
@@ -142940,7 +142940,7 @@
   "title": "Shoot Out the Lights",
   "year": 1982,
   "genre": "Folk",
-  "note": "Made as their marriage ended. Raw and powerful.",
+  "note": "Recorded as their marriage ended. Start with Wall of Death.",
   "tracks": [
    {
     "title": "Don't Renege On Our Love",
@@ -144976,7 +144976,7 @@
   "title": "Golden Hour",
   "year": 2018,
   "genre": "Folk",
-  "note": "Country-pop, soft and bright.",
+  "note": "It won Album of the Year. Start with Slow Burn.",
   "tracks": [
    {
     "title": "Slow Burn",
@@ -145342,7 +145342,7 @@
   "title": "The Velvet Underground",
   "year": 1969,
   "genre": "Rock",
-  "note": "The Velvets' quiet, tender third album. \"Pale Blue Eyes\".",
+  "note": "Their third, quieter after John Cale left. Start with Pale Blue Eyes.",
   "tracks": [
    {
     "title": "Candy Says",
@@ -150638,7 +150638,7 @@
   "title": "Everybody Knows This Is Nowhere",
   "year": 1969,
   "genre": "Rock",
-  "note": "Neil Young with Crazy Horse, loose and loud. \"Cinnamon Girl\".",
+  "note": "His first with Crazy Horse. Start with Cinnamon Girl.",
   "tracks": [
    {
     "title": "Cinnamon Girl",
@@ -151064,7 +151064,7 @@
   "title": "Suicide",
   "year": 1977,
   "genre": "Electronic",
-  "note": "Alan Vega and Martin Rev's cold, raw electronic punk.",
+  "note": "Alan Vega's voice and Martin Rev's cheap keyboard and drum machine. Start with Ghost Rider.",
   "tracks": [
    {
     "title": "Ghost Rider (2017 - Remaster)",
@@ -152404,7 +152404,7 @@
   "title": "Promises",
   "year": 2021,
   "genre": "Electronic",
-  "note": "Pharoah's sax, Floating Points' keys and strings. Quiet and holy.",
+  "note": "Recorded with Pharoah Sanders in his eighties; one 46-minute piece in nine movements. Start with Movement 1.",
   "tracks": [
    {
     "title": "Movement 1 (feat. London Symphony Orchestra)",
@@ -157767,7 +157767,7 @@
   "title": "Into the Purple Valley",
   "year": 1972,
   "genre": "Blues",
-  "note": "Ry Cooder's slide and old songs.",
+  "note": "Produced by Lenny Waronker. Start with How Can You Keep Moving (Unless You Migrate Too).",
   "tracks": [
    {
     "title": "How Can You Keep Moving (Unless You Migrate Too)",
@@ -160857,7 +160857,7 @@
   "title": "Castle in the Sky",
   "year": 1986,
   "genre": "Soundtracks & library",
-  "note": "Hisaishi's soaring adventure score.",
+  "note": "For Miyazaki's 1986 film. Start with A Walk in the Sky.",
   "tracks": [
    {
     "title": "Prologue - The Encounter",
@@ -161080,7 +161080,7 @@
   "title": "Cowboy Bebop",
   "year": 1998,
   "genre": "Soundtracks & library",
-  "note": "Yoko Kanno's jazz for the anime. \"Tank!\" is a classic.",
+  "note": "Yoko Kanno's band the Seatbelts. Start with Tank!",
   "tracks": [
    {
     "title": "Tank! (TV Stretch)",
@@ -165690,7 +165690,7 @@
   "title": "Caravanserai",
   "year": 1972,
   "genre": "Fusion",
-  "note": "Santana's jazzy, spiritual turn.",
+  "note": "Santana goes jazz, the first with Neal Schon. Start with Every Step of the Way.",
   "tracks": [
    {
     "title": "Eternal Caravan of Reincarnation",
@@ -165809,7 +165809,7 @@
   "title": "Swiss Movement",
   "year": 1969,
   "genre": "Fusion",
-  "note": "Les McCann and Eddie Harris live. Soulful and fun.",
+  "note": "Recorded unrehearsed at the 1969 Montreux Jazz Festival; Compared to What became a hit. Start with Compared to What.",
   "tracks": [
    {
     "title": "Compared to What (Live at The Montreux Jazz Festival, Switzerland, June 1969)",
@@ -165916,7 +165916,7 @@
   "title": "White Rabbit",
   "year": 1972,
   "genre": "Fusion",
-  "note": "George Benson's jazzy, Spanish-tinged guitar.",
+  "note": "Produced by Creed Taylor, with Don Sebesky's arrangements. Start with White Rabbit.",
   "tracks": [
    {
     "title": "White Rabbit",
@@ -169074,7 +169074,7 @@
   "title": "The Dreaming",
   "year": 1982,
   "genre": "Dream pop",
-  "note": "Kate Bush's wildest record.",
+  "note": "Her first self-produced album. Start with Sat in Your Lap.",
   "tracks": [
    {
     "title": "Sat In Your Lap",
@@ -169581,7 +169581,7 @@
   "title": "The Colour of Spring",
   "year": 1986,
   "genre": "Dream pop",
-  "note": "Grand, soft pop.",
+  "note": "Life's What You Make It went top 20 in Britain. Start with Life's What You Make It.",
   "tracks": [
    {
     "title": "Happiness Is Easy (1997 - Remaster)",
@@ -173052,7 +173052,7 @@
   "title": "O Amor, o Sorriso e a Flor",
   "year": 1960,
   "genre": "Bossa nova",
-  "note": "João's second, gentle and perfect.",
+  "note": "His second album, arranged by Tom Jobim. Start with Samba de uma Nota Só.",
   "tracks": [
    {
     "title": "Samba de uma Nota Só (Ultimate Mix)",
