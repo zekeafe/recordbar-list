@@ -13,7 +13,7 @@ concurrency: nightly
 jobs:
   match:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
       - name: New releases (Fridays)
@@ -29,9 +29,9 @@ jobs:
         continue-on-error: true
         run: python3 spotify.py 200
       - name: Wikipedia articles
-        timeout-minutes: 45
+        timeout-minutes: 190
         continue-on-error: true
-        run: python3 wiki.py 200
+        run: python3 wiki.py 800 180
       - name: Save the updated list
         if: always()
         run: |
