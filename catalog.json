@@ -258,7 +258,8 @@
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/7b/a4/1a/7ba41a51-f5e0-042d-5d10-8fd10b629bab/886447666654.jpg/{w}x{h}bb.jpg",
   "tier": "w",
-  "appleID": "1462847476"
+  "appleID": "1462847476",
+  "wiki": "https://en.wikipedia.org/wiki/Solid_State_Survivor"
  },
  {
   "id": 5,
@@ -745,7 +746,8 @@
   ],
   "appleID": "1440747830",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/90/e4/7490e4c9-1fdf-69b8-6f5c-309fba19b5ac/09CMGIM01610.rgb.jpg/{w}x{h}bb.jpg",
-  "spotifyID": "1BmssDRI0YrPxJr9W9RyEr"
+  "spotifyID": "1BmssDRI0YrPxJr9W9RyEr",
+  "wiki": "https://en.wikipedia.org/wiki/Waltz_for_Debby_(1962_album)"
  },
  {
   "id": 17,
@@ -838,7 +840,8 @@
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4f/e5/f5/4fe5f511-462e-e87b-0711-d4e42809fb17/dj.goshfswo.jpg/{w}x{h}bb.jpg",
   "tier": "c",
   "appleID": "158571524",
-  "spotifyID": "5fmIolILp5NAtNYiRPjhzA"
+  "spotifyID": "5fmIolILp5NAtNYiRPjhzA",
+  "wiki": "https://en.wikipedia.org/wiki/Head_Hunters"
  },
  {
   "id": 19,
@@ -946,7 +949,8 @@
   "seasons": [
    "winter"
   ],
-  "appleID": "1445769114"
+  "appleID": "1445769114",
+  "wiki": "https://en.wikipedia.org/wiki/At_the_Pershing:_But_Not_for_Me"
  },
  {
   "id": 21,
@@ -1338,7 +1342,8 @@
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/51/d0/6a/mzi.zxcjkymx.jpg/{w}x{h}bb.jpg",
   "tier": "c",
   "appleID": "211429791",
-  "spotifyID": "3JcNnjMVSKiNpqhErZarW0"
+  "spotifyID": "3JcNnjMVSKiNpqhErZarW0",
+  "wiki": "https://en.wikipedia.org/wiki/Diamond_Life"
  },
  {
   "id": 28,
@@ -1929,7 +1934,8 @@
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/63/d3/c5/63d3c537-ac30-86e7-8e69-8a03a5346209/792.jpg/{w}x{h}bb.jpg",
   "tier": "c",
   "appleID": "108233171",
-  "spotifyID": "5fMlysqhFE0itGn4KezMBW"
+  "spotifyID": "5fMlysqhFE0itGn4KezMBW",
+  "wiki": "https://en.wikipedia.org/wiki/Donuts_(album)"
  },
  {
   "id": 38,
@@ -4253,7 +4259,8 @@
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/17/43/a2/1743a2ab-0630-6527-cca5-a73d855df4a1/810098505963.png/{w}x{h}bb.jpg",
   "tier": "c",
-  "appleID": "1673853423"
+  "appleID": "1673853423",
+  "wiki": "https://en.wikipedia.org/wiki/3_Feet_High_and_Rising"
  },
  {
   "id": 122,
@@ -4507,7 +4514,8 @@
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0e/48/dd/0e48dd9a-07c9-46de-a838-b4ddb4e508a7/886448814191.jpg/{w}x{h}bb.jpg",
   "tier": "c",
   "appleID": "1536669507",
-  "spotifyID": "2hSdT1p785kAMR4LDIicFC"
+  "spotifyID": "2hSdT1p785kAMR4LDIicFC",
+  "wiki": "https://en.wikipedia.org/wiki/Aquemini"
  },
  {
   "id": 136,
@@ -4573,7 +4581,8 @@
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/4d/d3/f94dd36b-5729-9d63-7a1c-30c4a0b5fb98/14UMGIM16954.rgb.jpg/{w}x{h}bb.jpg",
   "tier": "c",
   "appleID": "1484688152",
-  "spotifyID": "5SSyex1jdJe9h3lbqESv1T"
+  "spotifyID": "5SSyex1jdJe9h3lbqESv1T",
+  "wiki": "https://en.wikipedia.org/wiki/Wave_(Ant%C3%B4nio_Carlos_Jobim_album)"
  },
  {
   "id": 137,
@@ -4877,7 +4886,8 @@
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b3/df/37/b3df3787-905d-9065-3f83-eb5f9fa433a6/00731451499326.rgb.jpg/{w}x{h}bb.jpg",
   "tier": "d",
-  "appleID": "1443858288"
+  "appleID": "1443858288",
+  "wiki": "https://en.wikipedia.org/wiki/Gal_Costa_(album)"
  },
  {
   "id": 148,
@@ -5390,7 +5400,8 @@
    "winter"
   ],
   "appleID": "828118023",
-  "spotifyID": "0PtqooT6O0E1uyizFZevFY"
+  "spotifyID": "0PtqooT6O0E1uyizFZevFY",
+  "wiki": "https://en.wikipedia.org/wiki/Veneer_(album)"
  },
  {
   "id": 162,
@@ -5728,7 +5739,8 @@
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/85/37/51/85375198-43fe-4ab2-aa64-7c33e62f4df8/00888072359536.rgb.jpg/{w}x{h}bb.jpg",
   "tier": "c",
-  "appleID": "1422691834"
+  "appleID": "1422691834",
+  "wiki": "https://en.wikipedia.org/wiki/Number_1_Record"
  },
  {
   "id": 174,
@@ -6488,7 +6500,8 @@
   ],
   "appleID": "714416645",
   "spotifyID": "42Lahj8mKJKxPgncRXPuPw",
-  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/6a/aa/18/6aaa187b-1f88-cf61-52f9-8408486923ba/00077778732754.jpg/{w}x{h}bb.jpg"
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/6a/aa/18/6aaa187b-1f88-cf61-52f9-8408486923ba/00077778732754.jpg/{w}x{h}bb.jpg",
+  "wiki": "https://en.wikipedia.org/wiki/Ambient_3:_Day_of_Radiance"
  },
  {
   "id": 192,
@@ -7343,7 +7356,8 @@
   ],
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/13/bb/b913bb65-2928-41ab-6151-cbb1f6d4e242/00792755850053_Cover.jpg/{w}x{h}bb.jpg",
   "tier": "d",
-  "appleID": "1874945076"
+  "appleID": "1874945076",
+  "wiki": "https://en.wikipedia.org/wiki/The_Mirror_Conspiracy"
  },
  {
   "id": 208,
@@ -7646,7 +7660,8 @@
   ],
   "appleID": "1455686798",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d5/f1/41/d5f1417f-9c45-d013-392f-aa6c7c4b494c/13UABIM03210.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Out_to_Lunch!"
  },
  {
   "id": 1005,
@@ -7804,7 +7819,8 @@
   ],
   "appleID": "1459439436",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ab/02/04/ab0204b6-ff1e-6d25-bd85-9714ea56b299/19UMGIM32048.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Go_(Dexter_Gordon_album)"
  },
  {
   "id": 1009,
@@ -7844,7 +7860,8 @@
    "1CO-eIhgxuU",
    "9XVNzU9OqMc",
    "aQFZNm7JGqg"
-  ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/The_Real_McCoy_(McCoy_Tyner_album)"
  },
  {
   "id": 1010,
@@ -7918,7 +7935,8 @@
   ],
   "appleID": "394272416",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/2d/b0/b2/2db0b242-4d8f-f240-776b-c70f41cb4ad7/dj.xncuinrp.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Red_Clay"
  },
  {
   "id": 1012,
@@ -8803,7 +8821,8 @@
   ],
   "appleID": "1443228150",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b6/71/59/b67159ac-cf01-063d-d103-bff44e08c16b/00042283333024.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Witchi-Tai-To_(album)"
  },
  {
   "id": 1035,
@@ -8903,7 +8922,8 @@
   "tier": "d",
   "seasons": [
    "winter"
-  ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Open,_to_Love"
  },
  {
   "id": 1037,
@@ -9495,7 +9515,8 @@
   "appleID": "1440908967",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/7d/e1/aa/7de1aa4c-ae28-f3ad-64da-90e2d00ab9a2/00602567383789.rgb.jpg/{w}x{h}bb.jpg",
   "tier": "d",
-  "spotifyID": "4pxnDGBdoGu88h8ZInX5f5"
+  "spotifyID": "4pxnDGBdoGu88h8ZInX5f5",
+  "wiki": "https://en.wikipedia.org/wiki/Your_Queen_Is_a_Reptile"
  },
  {
   "id": 1051,
@@ -9790,7 +9811,8 @@
   ],
   "appleID": "1443262305",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/91/2f/9f/912f9f1d-6012-fd2b-1f49-e0fe4b6447c1/00602537433872.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Black_Radio_2"
  },
  {
   "id": 1056,
@@ -9912,7 +9934,8 @@
   ],
   "appleID": "1650599922",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/00/fd/00/00fd0052-2c5b-3feb-b529-daa8a7cbbeee/824833024022_cover.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Ancestral_Recall_(album)"
  },
  {
   "id": 1058,
@@ -10038,7 +10061,8 @@
   ],
   "appleID": "499542389",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/99/78/3a/99783a0c-5c7e-1ca8-df24-8777e0e29c97/cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Accelerando_(album)"
  },
  {
   "id": 1060,
@@ -10275,7 +10299,8 @@
   "tier": "c",
   "seasons": [
    "winter"
-  ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Sarah_Vaughan_(1955_album)"
  },
  {
   "id": 1064,
@@ -10376,7 +10401,8 @@
   ],
   "appleID": "1880974411",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/c3/91/96c391f3-b750-41c7-b1da-6bae2ffe8c23/109491.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Straight_Ahead_(Abbey_Lincoln_album)"
  },
  {
   "id": 1066,
@@ -11422,7 +11448,8 @@
   ],
   "appleID": "1444076539",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/65/8f/b5/658fb537-464d-a17f-4a3d-c87c180f4ddd/00602498909386.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Brasilian_Skies"
  },
  {
   "id": 1109,
@@ -11903,7 +11930,8 @@
   ],
   "appleID": "516411406",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/74/da/60/74da6070-0116-709b-424e-cbadbd2fa674/886443431423.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Black_Market_(Weather_Report_album)"
  },
  {
   "id": 1124,
@@ -12690,7 +12718,8 @@
   "appleID": "525571557",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/35/55/92/35559288-25b0-7ce4-ffdc-9c8169a75e7c/886443461420.jpg/{w}x{h}bb.jpg",
   "tier": "c",
-  "spotifyID": "5vudFxURDDY2t5CtSUfu2h"
+  "spotifyID": "5vudFxURDDY2t5CtSUfu2h",
+  "wiki": "https://en.wikipedia.org/wiki/School_Days_(album)"
  },
  {
   "id": 1140,
@@ -12873,7 +12902,8 @@
   "appleID": "1440743777",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e4/8a/e2/e48ae23d-4b55-68cb-b35d-daf2ddd1eef1/00011105070126.rgb.jpg/{w}x{h}bb.jpg",
   "tier": "c",
-  "spotifyID": "56GUb1eplzyqk2gcy9dviI"
+  "spotifyID": "56GUb1eplzyqk2gcy9dviI",
+  "wiki": "https://en.wikipedia.org/wiki/Street_Life_(The_Crusaders_album)"
  },
  {
   "id": 1144,
@@ -13004,7 +13034,8 @@
   ],
   "appleID": "1543803264",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1f/17/cf/1f17cf93-7b3d-8370-d126-728f9165d063/20CRGIM23850.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Flying_Start_(album)"
  },
  {
   "id": 1148,
@@ -13205,7 +13236,8 @@
   "appleID": "1631587044",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/af/90/0f/af900f16-4328-6498-7fb9-742cd429ae4b/22UMGIM67112.rgb.jpg/{w}x{h}bb.jpg",
   "tier": "d",
-  "held": "Apple has the Canadian rock band Prism, not the Japanese fusion band"
+  "held": "Apple has the Canadian rock band Prism, not the Japanese fusion band",
+  "wiki": "https://en.wikipedia.org/wiki/Prism_(Prism_album)"
  },
  {
   "id": 1152,
@@ -13890,7 +13922,8 @@
   ],
   "appleID": "723752520",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/82/25/dc/8225dc97-bcd9-72bf-94e1-87df5ad8d67f/00077778712053.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Unorthodox_Behaviour"
  },
  {
   "id": 1168,
@@ -13956,7 +13989,8 @@
   ],
   "appleID": "424153109",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/8a/ad/d1/mzi.nebfgjxv.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Third_(Soft_Machine_album)"
  },
  {
   "id": 1170,
@@ -14025,7 +14059,8 @@
   ],
   "appleID": "723439781",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5d/30/e7/5d30e7f7-e89f-62a2-f99d-b886c2d45855/00077778726753.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/The_Rotters%27_Club_(album)"
  },
  {
   "id": 1171,
@@ -14070,7 +14105,8 @@
   ],
   "appleID": "1322208932",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d8/c0/af/d8c0af7c-f1ca-576d-646c-5fa254809dda/824833007056.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/We_Like_It_Here"
  },
  {
   "id": 1172,
@@ -14596,7 +14632,8 @@
    "CcaymoVyT7s",
    "5HBVsFPeGXI",
    "gi8zw66hLS0"
-  ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Sunburst_(Eddie_Henderson_album)"
  },
  {
   "id": 1180,
@@ -14686,7 +14723,8 @@
   ],
   "appleID": "415517814",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/32/c1/4f/mzi.dkkooids.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Free_(Airto_album)"
  },
  {
   "id": 1182,
@@ -15229,7 +15267,8 @@
   "appleID": "1515406115",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e5/8d/3e/e58d3e17-a65c-f4e0-0423-0b65f74c296e/cover.jpg/{w}x{h}bb.jpg",
   "tier": "d",
-  "spotifyID": "0PDExUWo2sdyj7Upk1BILa"
+  "spotifyID": "0PDExUWo2sdyj7Upk1BILa",
+  "wiki": "https://en.wikipedia.org/wiki/Venusian_Summer"
  },
  {
   "id": 1192,
@@ -15548,7 +15587,8 @@
   "appleID": "29168201",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f9/37/7e/f9377e37-bad1-6aee-c672-a9a0bf37cdd4/081227847562.jpg/{w}x{h}bb.jpg",
   "tier": "c",
-  "spotifyID": "3tgJmEz0R0ZsRSrpwafp4R"
+  "spotifyID": "3tgJmEz0R0ZsRSrpwafp4R",
+  "wiki": "https://en.wikipedia.org/wiki/Curtis_(Curtis_Mayfield_album)"
  },
  {
   "id": 1200,
@@ -15598,7 +15638,8 @@
   "appleID": "1018383581",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/6a/ad/326aada6-e5b1-f765-92dc-c4c0d083143c/603497888276.jpg/{w}x{h}bb.jpg",
   "tier": "d",
-  "spotifyID": "7k89fD1BB2xQCibsPtSYyh"
+  "spotifyID": "7k89fD1BB2xQCibsPtSYyh",
+  "wiki": "https://en.wikipedia.org/wiki/Everything_Is_Everything_(Donny_Hathaway_album)"
  },
  {
   "id": 1201,
@@ -15652,7 +15693,8 @@
   "appleID": "989376986",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a3/a6/89/a3a68964-ea23-9fa1-d123-eb9728997231/886445193213.jpg/{w}x{h}bb.jpg",
   "tier": "c",
-  "spotifyID": "0sFuW4rH5mFZUjNKnckO3v"
+  "spotifyID": "0sFuW4rH5mFZUjNKnckO3v",
+  "wiki": "https://en.wikipedia.org/wiki/Still_Bill"
  },
  {
   "id": 1202,
@@ -16286,7 +16328,8 @@
   ],
   "appleID": "6781297373",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/53/ae/1a53ae8b-16a0-9030-1ebc-78b156ba40eb/cover.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Winter_in_America"
  },
  {
   "id": 1211,
@@ -16993,7 +17036,8 @@
   ],
   "appleID": "1713113403",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/18/29/a4/1829a45b-814b-9bba-08f2-c00926595217/23UM1IM15501.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Communication_(Bobby_Womack_album)"
  },
  {
   "id": 1225,
@@ -17403,7 +17447,8 @@
   ],
   "appleID": "190652453",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/81/41/87/81418780-b371-faa6-a3b5-5073be62a6ae/mzi.mskephqn.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Never_Too_Much_(album)"
  },
  {
   "id": 1233,
@@ -17630,7 +17675,8 @@
   ],
   "appleID": "1276760743",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/09/6b/55/096b55c4-ee8f-23bd-df8f-0ca0821f3028/886446727189.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/The_Miseducation_of_Lauryn_Hill"
  },
  {
   "id": 1238,
@@ -18814,7 +18860,8 @@
   "appleID": "1146195596",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/45/68/bb4568f3-68cd-619d-fbcb-4e179916545d/BlondCover-Final.jpg/{w}x{h}bb.jpg",
   "tier": "c",
-  "spotifyID": "3mH6qwIy9crq0I9YQbOuDf"
+  "spotifyID": "3mH6qwIy9crq0I9YQbOuDf",
+  "wiki": "https://en.wikipedia.org/wiki/Blonde_(Frank_Ocean_album)"
  },
  {
   "id": 1254,
@@ -18896,7 +18943,8 @@
   "appleID": "1440765580",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/04/f8/63/04f863fc-2852-604f-c910-a97ac069506b/12UMGIM40339.rgb.jpg/{w}x{h}bb.jpg",
   "tier": "c",
-  "spotifyID": "623Ef2ZEB3Njklix4PC0Rs"
+  "spotifyID": "623Ef2ZEB3Njklix4PC0Rs",
+  "wiki": "https://en.wikipedia.org/wiki/Channel_Orange"
  },
  {
   "id": 1255,
@@ -19841,7 +19889,8 @@
   ],
   "appleID": "343403727",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/86/6f/e3/mzi.zbgmmwim.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Southern_Nights_(Allen_Toussaint_album)"
  },
  {
   "id": 1268,
@@ -20271,7 +20320,8 @@
   ],
   "appleID": "1475125097",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/76/c6/8c/76c68cd4-9227-0cc2-da5a-f89e1168f23d/886447865484.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/360_Degrees_of_Billy_Paul"
  },
  {
   "id": 1275,
@@ -21015,7 +21065,8 @@
    "xC2bl1D-9KM",
    "NVcEVrZBCfQ"
   ],
-  "spotifyID": "3ywVzrwMQ3Kq43N9zBdBQm"
+  "spotifyID": "3ywVzrwMQ3Kq43N9zBdBQm",
+  "wiki": "https://en.wikipedia.org/wiki/Maggot_Brain"
  },
  {
   "id": 1289,
@@ -21525,7 +21576,8 @@
   ],
   "appleID": "1444100904",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e0/06/0c/e0060c5f-8782-b3ae-4625-c57295b6416e/06UMGIM07334.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Rags_to_Rufus"
  },
  {
   "id": 1299,
@@ -21938,7 +21990,8 @@
   ],
   "appleID": "1148946933",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e5/e8/aa/e5e8aaa4-0e42-4cd9-c951-7aa8f2a0f9f7/191018148256.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Do_It_(%27Til_You%27re_Satisfied)_(album)"
  },
  {
   "id": 1308,
@@ -22108,7 +22161,8 @@
   "appleID": "6793735689",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/07/f5/1007f5f4-71b2-6ba1-65e0-52e75b450980/602567826309_Cover.jpg/{w}x{h}bb.jpg",
   "tier": "c",
-  "spotifyID": "58GjBhQvLHwfQFJtdP9Oxg"
+  "spotifyID": "58GjBhQvLHwfQFJtdP9Oxg",
+  "wiki": "https://en.wikipedia.org/wiki/Bad_Girls_(Donna_Summer_album)"
  },
  {
   "id": 1311,
@@ -22153,7 +22207,8 @@
   ],
   "appleID": "1443876831",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d4/cd/f2/d4cdf25a-119b-e428-94bc-e631bb8f7207/00737463537223.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Irons_in_the_Fire"
  },
  {
   "id": 1312,
@@ -22569,7 +22624,8 @@
   ],
   "appleID": "1484994181",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a3/a6/03/a3a60398-6703-8092-bd27-e50200d460ed/889176859243.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/The_Budos_Band_II"
  },
  {
   "id": 1321,
@@ -22598,7 +22654,8 @@
   ],
   "appleID": "559710299",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6b/aa/9b/6baa9b5e-d508-63ac-7327-e29043205984/720841206194_Cover.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Zombie_(album)"
  },
  {
   "id": 1322,
@@ -24017,7 +24074,8 @@
   ],
   "appleID": "1443821595",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/f5/bf/f6/f5bff672-db51-d394-1da8-19736ea5a029/00602547716903.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Drives_(album)"
  },
  {
   "id": 1348,
@@ -24202,7 +24260,8 @@
   ],
   "appleID": "282863529",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/3d/aa/3c3daa01-c44a-7d7b-daf2-232c993a1831/3201.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/No_Parking_on_the_Dance_Floor"
  },
  {
   "id": 1352,
@@ -25193,7 +25252,8 @@
   ],
   "appleID": "265670545",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d1/90/11/d1901153-4595-7f2f-12d2-661be9eef883/012414149022.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Midnight_Marauders"
  },
  {
   "id": 1368,
@@ -25503,7 +25563,8 @@
   ],
   "appleID": "723351765",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/22/ce/9122ce64-3f79-c934-dc04-141de8d5a871/13ULAIM48797.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Moment_of_Truth_(Gang_Starr_album)"
  },
  {
   "id": 1372,
@@ -25812,7 +25873,8 @@
   "appleID": "298566410",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fb/1a/a0/fb1aa0c5-9f37-0a77-4044-9b1bd165660e/730082603225.jpg/{w}x{h}bb.jpg",
   "tier": "d",
-  "spotifyID": "1IaBCF26OjgYwUCEPaIyC0"
+  "spotifyID": "1IaBCF26OjgYwUCEPaIyC0",
+  "wiki": "https://en.wikipedia.org/wiki/ATLiens"
  },
  {
   "id": 1378,
@@ -25898,7 +25960,8 @@
   "appleID": "1479929235",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/93/71/d3/9371d36d-3498-2534-fc78-ea209f944c23/06UMGIM02261.rgb.jpg/{w}x{h}bb.jpg",
   "tier": "c",
-  "spotifyID": "0qbl8aNaCUOvX8HGsZYLfh"
+  "spotifyID": "0qbl8aNaCUOvX8HGsZYLfh",
+  "wiki": "https://en.wikipedia.org/wiki/Things_Fall_Apart_(album)"
  },
  {
   "id": 1379,
@@ -26507,7 +26570,8 @@
   "appleID": "1673121993",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cd/e4/e3/cde4e302-4429-8d8c-7b76-d201ebb56d0f/5400863132385_cover.jpg/{w}x{h}bb.jpg",
   "tier": "d",
-  "spotifyID": "6I4sWoNs2IlWUyMmJ7VDFw"
+  "spotifyID": "6I4sWoNs2IlWUyMmJ7VDFw",
+  "wiki": "https://en.wikipedia.org/wiki/Quality_Control_(album)"
  },
  {
   "id": 1388,
@@ -27100,7 +27164,8 @@
   "appleID": "1500489652",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/89/47/ef/8947efbe-09d2-80d2-0069-9199d0790dbd/091012493768.jpg/{w}x{h}bb.jpg",
   "tier": "d",
-  "spotifyID": "5Di7sTCL8zU5rHMl98qliQ"
+  "spotifyID": "5Di7sTCL8zU5rHMl98qliQ",
+  "wiki": "https://en.wikipedia.org/wiki/Enta_da_Stage"
  },
  {
   "id": 1396,
@@ -27177,7 +27242,8 @@
   ],
   "appleID": "14141262",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/52/ec/98/52ec9872-e654-98c4-d441-76ead7c98ecb/091010200566.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Dah_Shinin%27"
  },
  {
   "id": 1397,
@@ -27412,7 +27478,8 @@
   ],
   "appleID": "1591903482",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f7/84/f6/f784f61e-8946-a81c-2684-5753dc85dcc1/7027.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Stress:_The_Extinction_Agenda"
  },
  {
   "id": 1400,
@@ -27598,7 +27665,8 @@
   ],
   "appleID": "716706036",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/8e/fb/f2/8efbf20d-84d2-5b34-f617-6a026e1bacee/05099996879351.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Only_Built_4_Cuban_Linx..._Pt._II"
  },
  {
   "id": 1405,
@@ -28128,7 +28196,8 @@
   ],
   "appleID": "1568159122",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9e/18/6d/9e186d5c-7eb0-72b0-8437-996ac59818fb/194690528033_cover.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Pray_for_Haiti"
  },
  {
   "id": 1413,
@@ -28384,7 +28453,8 @@
   ],
   "appleID": "1639156399",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a0/47/53/a04753cc-ac8e-ea83-72c9-26ba265fcfa2/193436024624.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Room_25"
  },
  {
   "id": 1418,
@@ -28729,7 +28799,8 @@
   "appleID": "1142690534",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/a8/68/f9a868c3-c3fe-94fc-a719-35145692be73/0801061027636.png/{w}x{h}bb.jpg",
   "tier": "w",
-  "spotifyID": "3A1vnUJDPz0xYMful9pO4I"
+  "spotifyID": "3A1vnUJDPz0xYMful9pO4I",
+  "wiki": "https://en.wikipedia.org/wiki/Atrocity_Exhibition_(album)"
  },
  {
   "id": 1426,
@@ -28980,7 +29051,8 @@
   "appleID": "1823170250",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2e/5d/42/2e5d421d-f275-9a9a-eb2f-d6d7513d15d4/659123513722.jpg/{w}x{h}bb.jpg",
   "tier": "w",
-  "spotifyID": "4Xu0FFswocNS3YrsAScPHP"
+  "spotifyID": "4Xu0FFswocNS3YrsAScPHP",
+  "wiki": "https://en.wikipedia.org/wiki/Marcberg"
  },
  {
   "id": 1431,
@@ -29073,7 +29145,8 @@
   ],
   "appleID": "2827195",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/44/d2/d3/44d2d391-1ee8-4f44-7022-e7be94355397/s03.jrcsyicy.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/O.S.T._(album)"
  },
  {
   "id": 1432,
@@ -30107,7 +30180,8 @@
   ],
   "appleID": "1443918957",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6e/03/50/6e035083-632f-6978-858e-5e62af8b9426/06UMGIM17277.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Tha_Carter_II"
  },
  {
   "id": 1444,
@@ -30306,7 +30380,8 @@
   ],
   "appleID": "1440755899",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/63/9c/05/639c0568-e961-2146-f4cb-819a1f9226d3/06UMGIM01547.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Mama%27s_Gun"
  },
  {
   "id": 1447,
@@ -30526,7 +30601,8 @@
   ],
   "appleID": "1469580375",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9c/32/22/9c32222d-0faa-90ce-f761-146be72a7bc9/14UMGIM17170.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Jazz_Samba"
  },
  {
   "id": 1452,
@@ -30587,7 +30663,8 @@
   ],
   "appleID": "1443195351",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5b/88/b7/5b88b7b4-1e6b-4a3f-b3e1-a43c5c881d2a/00602537859146.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Beach_Samba"
  },
  {
   "id": 1454,
@@ -30753,7 +30830,8 @@
   ],
   "appleID": "1520508744",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a1/ee/d3/a1eed3ce-5661-e88d-209b-2f17c261859c/20UMGIM44239.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Dez_Anos_Depois"
  },
  {
   "id": 1457,
@@ -31642,7 +31720,8 @@
    "yinrZlg_7Ew",
    "Pedw1PWF4fM",
    "GBqdvkzzxOQ"
-  ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/L%C3%B4_Borges_(album)"
  },
  {
   "id": 1472,
@@ -31712,7 +31791,8 @@
    "h52oWzSDH08",
    "N3-JOVO8Od4",
    "PJYZFqYrAds"
-  ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Os_Mutantes_(album)"
  },
  {
   "id": 1473,
@@ -33202,7 +33282,8 @@
   ],
   "appleID": "1651276813",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/44/2d/dc442d24-6fb1-f04b-4ee9-7fabbd6043c6/644110043399.png/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Cavalo_(album)"
  },
  {
   "id": 1504,
@@ -34663,7 +34744,8 @@
   ],
   "appleID": "190758914",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/63/3c/98/633c98ab-b4f3-3f40-798b-bdb49d923468/074640878626.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/The_Freewheelin%27_Bob_Dylan"
  },
  {
   "id": 1530,
@@ -34909,7 +34991,8 @@
   "appleID": "393790303",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/b2/91/69/mzi.czlkdkoo.jpg/{w}x{h}bb.jpg",
   "tier": "d",
-  "spotifyID": "1jKfTvT64lcQwA74WmkKiJ"
+  "spotifyID": "1jKfTvT64lcQwA74WmkKiJ",
+  "wiki": "https://en.wikipedia.org/wiki/Goodbye_and_Hello_(Tim_Buckley_album)"
  },
  {
   "id": 1535,
@@ -34975,7 +35058,8 @@
    "5jxSN0XDtTA",
    "JQr2jfkjX48"
   ],
-  "spotifyID": "7wpo5k9gqXQHfxISH1jatO"
+  "spotifyID": "7wpo5k9gqXQHfxISH1jatO",
+  "wiki": "https://en.wikipedia.org/wiki/Fred_Neil_(album)"
  },
  {
   "id": 1536,
@@ -35434,7 +35518,8 @@
   ],
   "appleID": "1488043391",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/df/9d/31/df9d3101-8813-940e-00da-01c7cf6bef63/19UM1IM00313.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Folk_Roots,_New_Routes"
  },
  {
   "id": 1543,
@@ -35895,7 +35980,8 @@
   "appleID": "1439330402",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ab/bf/84/abbf842b-991f-bad1-3120-e28da02a8614/4050538444506.jpg/{w}x{h}bb.jpg",
   "tier": "d",
-  "spotifyID": "6mG81wTA7T3Lij9f02eBQt"
+  "spotifyID": "6mG81wTA7T3Lij9f02eBQt",
+  "wiki": "https://en.wikipedia.org/wiki/Rosemary_Lane_(album)"
  },
  {
   "id": 1549,
@@ -36045,7 +36131,8 @@
   ],
   "appleID": "397029239",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/23/3f/9a/mzi.tcxyqxeb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/The_5000_Spirits_or_the_Layers_of_the_Onion"
  },
  {
   "id": 1551,
@@ -36230,7 +36317,8 @@
   "appleID": "1018515332",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/b1/e4/beb1e4e8-ca93-8e83-1f57-a0a19709c0d1/603497887569.jpg/{w}x{h}bb.jpg",
   "tier": "d",
-  "spotifyID": "2IPD9EcNjUmsHvqULDMU9Y"
+  "spotifyID": "2IPD9EcNjUmsHvqULDMU9Y",
+  "wiki": "https://en.wikipedia.org/wiki/Sundown_(Gordon_Lightfoot_album)"
  },
  {
   "id": 1554,
@@ -36906,7 +36994,8 @@
    "ZMWe4vDq5qg",
    "mZuFMlZOaRA",
    "gWdO2TAmGOs"
-  ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Chelsea_Girl"
  },
  {
   "id": 1568,
@@ -37139,7 +37228,8 @@
   "appleID": "1674575643",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/1e/ea/af1eeac7-1c1f-2190-24b6-21a03ca5ac8f/5032698667321.jpg/{w}x{h}bb.jpg",
   "tier": "d",
-  "spotifyID": "0dZaHQ0OJlIyVrEuvnXmS9"
+  "spotifyID": "0dZaHQ0OJlIyVrEuvnXmS9",
+  "wiki": "https://en.wikipedia.org/wiki/You_Don%27t_Mess_Around_with_Jim"
  },
  {
   "id": 1572,
@@ -37204,7 +37294,8 @@
   ],
   "appleID": "1018524551",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/70/1f/ec/701fec1e-e9c0-6f34-9d0e-43eca7ae1e6a/603497887583.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/John_Prine_(album)"
  },
  {
   "id": 1573,
@@ -37425,7 +37516,8 @@
   "seasons": [
    "winter"
   ],
-  "spotifyID": "6ntb18dIoT5KvUFwWgkmMw"
+  "spotifyID": "6ntb18dIoT5KvUFwWgkmMw",
+  "wiki": "https://en.wikipedia.org/wiki/The_Creek_Drank_the_Cradle"
  },
  {
   "id": 1577,
@@ -37603,7 +37695,8 @@
   "tier": "c",
   "seasons": [
    "winter"
-  ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Fleet_Foxes_(album)"
  },
  {
   "id": 1579,
@@ -38052,7 +38145,8 @@
   ],
   "appleID": "1473012904",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/44/1e/68/441e686c-9276-b50c-ad68-f7d3e2d53b38/cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Two_Hands_(Big_Thief_album)"
  },
  {
   "id": 1587,
@@ -39586,7 +39680,8 @@
   ],
   "appleID": "1065973975",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/e0/ab/aae0ab6a-d906-a189-81bf-70b56aa43f7a/886445635843.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Wish_You_Were_Here_(Pink_Floyd_album)"
  },
  {
   "id": 1618,
@@ -39643,7 +39738,8 @@
   ],
   "appleID": "1039798000",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f0/b9/68/f0b9680e-b028-b3d6-f793-7c268256499a/825646286034.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Hunky_Dory"
  },
  {
   "id": 1619,
@@ -39851,7 +39947,8 @@
   ],
   "appleID": "1650885288",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/08/f3/f1/08f3f17c-e92a-516f-57c0-0a5d250c6cdc/22UM1IM01200.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Can%27t_Buy_a_Thrill"
  },
  {
   "id": 1623,
@@ -42632,7 +42729,8 @@
   ],
   "appleID": "6789834398",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/04/eb/e004eb2b-754f-4a76-9ecc-87d4eea2a327/cover.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Salad_Days_(Mac_DeMarco_album)"
  },
  {
   "id": 1668,
@@ -42870,7 +42968,8 @@
   ],
   "appleID": "1668408274",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/91/a0/d6/91a0d6d7-9ba7-e923-5bfe-09855bca8b26/829410481359_cover.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/...And_Don%27t_the_Kids_Just_Love_It"
  },
  {
   "id": 1671,
@@ -42927,7 +43026,8 @@
   ],
   "appleID": "1675246944",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ef/7c/e8/ef7ce86d-101f-e521-2d19-26567fae19e7/4547366604276.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Happy_End_(1970_album)"
  },
  {
   "id": 1673,
@@ -43587,7 +43687,8 @@
   ],
   "appleID": "293336477",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/d5/25/5cd52578-4325-b85a-2724-0f3f3ffc763d/8712944661958.png/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/At_Home_(Shocking_Blue_album)"
  },
  {
   "id": 1686,
@@ -44027,7 +44128,8 @@
   ],
   "appleID": "1582735247",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/58/ea/35/58ea3514-dc1d-527d-c407-7141e1b34448/21UMGIM48777.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/This_Year%27s_Model"
  },
  {
   "id": 1693,
@@ -44550,7 +44652,8 @@
   ],
   "appleID": "1479414061",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/7a/c4/a2/7ac4a2a5-8e0e-27f0-7393-c7c1b8d8097a/886447941485.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/B-2_Unit"
  },
  {
   "id": 1701,
@@ -44778,7 +44881,8 @@
   "appleID": "1443545779",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/8f/ae/19/8fae19cf-7589-300e-739e-2e337a0cba69/00602498631072.rgb.jpg/{w}x{h}bb.jpg",
   "tier": "d",
-  "spotifyID": "6lE5ickVjJ90hRAFdNCpjv"
+  "spotifyID": "6lE5ickVjJ90hRAFdNCpjv",
+  "wiki": "https://en.wikipedia.org/wiki/From_Here_to_Eternity_(Giorgio_Moroder_album)"
  },
  {
   "id": 1707,
@@ -46135,7 +46239,8 @@
   ],
   "appleID": "1839061724",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/a7/10/e1a71039-67b3-faf9-df5e-5a2b90fad741/56555.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Our_Love_(Caribou_album)"
  },
  {
   "id": 1730,
@@ -46238,7 +46343,8 @@
   "seasons": [
    "winter"
   ],
-  "spotifyID": "3BUBgKzArn0mf9tWmmgQRG"
+  "spotifyID": "3BUBgKzArn0mf9tWmmgQRG",
+  "wiki": "https://en.wikipedia.org/wiki/Elaenia_(album)"
  },
  {
   "id": 1732,
@@ -46361,7 +46467,8 @@
   ],
   "appleID": "1169245868",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/be/f1/d0/bef1d063-ed73-bd7d-3899-2217762cdcda/5054429005721.png/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Migration_(Bonobo_album)"
  },
  {
   "id": 1734,
@@ -47778,7 +47885,8 @@
   ],
   "appleID": "1364979868",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/45/20/18/45201842-cea4-9931-485d-568bcfe62167/886447028735.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Kakusei_(album)"
  },
  {
   "id": 1759,
@@ -47908,7 +48016,8 @@
   ],
   "appleID": "260898505",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/9e/7f/e79e7fea-85ae-07c4-1bf3-b5930e8df995/0801061005436.png/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Not_for_Threes"
  },
  {
   "id": 1761,
@@ -48080,7 +48189,8 @@
   ],
   "appleID": "1077883780",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/67/52/28/675228d2-152d-719f-2099-59e028dd91bf/751937435525.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Ears_(album)"
  },
  {
   "id": 1764,
@@ -48440,7 +48550,8 @@
   ],
   "appleID": "1040981945",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d2/3f/c8/d23fc8e7-3baa-eae3-7301-7a868d00ab09/825646053803.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Power,_Corruption_%26_Lies"
  },
  {
   "id": 1770,
@@ -48489,7 +48600,8 @@
   ],
   "appleID": "665404621",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6c/e8/37/6ce837a3-d2d6-d1d0-1586-a3205c9813a1/0094636010359.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Violator_(album)"
  },
  {
   "id": 1771,
@@ -49656,7 +49768,8 @@
    "UwRTjc22Rxs",
    "HYtFLWXhVN4",
    "pIpJ20ExdJk"
-  ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/12_(Ryuichi_Sakamoto_album)"
  },
  {
   "id": 1792,
@@ -50874,7 +50987,8 @@
   "tier": "c",
   "seasons": [
    "winter"
-  ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/The_Blue_Notebooks"
  },
  {
   "id": 1811,
@@ -50938,7 +51052,8 @@
   "tier": "d",
   "seasons": [
    "winter"
-  ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Re:member_(album)"
  },
  {
   "id": 1812,
@@ -50995,7 +51110,8 @@
   ],
   "appleID": "1451166665",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/25/3c/3e/253c3e06-cd31-0952-1b90-4de69a77def5/4050486102855_cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Spaces_(Nils_Frahm_album)"
  },
  {
   "id": 1813,
@@ -51404,7 +51520,8 @@
   ],
   "appleID": "1577256636",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/19/a8/31/19a83145-64f7-885a-9fdb-2a8becf54391/24193.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Departure_Songs"
  },
  {
   "id": 1821,
@@ -52449,7 +52566,8 @@
   "tier": "w",
   "seasons": [
    "winter"
-  ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Antarctica_(Vangelis_album)"
  },
  {
   "id": 1845,
@@ -52498,7 +52616,8 @@
   ],
   "appleID": "1669842632",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f1/67/fb/f167fb28-8ea8-d0a7-1ad3-2f99263479ea/196589860897.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Vapor_Drawings"
  },
  {
   "id": 1846,
@@ -53001,7 +53120,8 @@
   ],
   "appleID": "724675215",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ff/7a/e0/ff7ae040-2a0c-c2b6-e9b2-320eba204491/00077779650859.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/She_Hangs_Brightly"
  },
  {
   "id": 1858,
@@ -53178,7 +53298,8 @@
   "tier": "d",
   "seasons": [
    "winter"
-  ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/I_Could_Live_in_Hope"
  },
  {
   "id": 1861,
@@ -53240,7 +53361,8 @@
   "appleID": "311187779",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c9/72/31/c97231e4-d039-1353-e15d-8c32593a0d7d/652637200287.png/{w}x{h}bb.jpg",
   "tier": "d",
-  "spotifyID": "5NSgxemDL3eSm79jFkqxuw"
+  "spotifyID": "5NSgxemDL3eSm79jFkqxuw",
+  "wiki": "https://en.wikipedia.org/wiki/Spooky_(album)"
  },
  {
   "id": 1862,
@@ -53854,7 +53976,8 @@
   "tier": "d",
   "seasons": [
    "winter"
-  ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/And_Then_Nothing_Turned_Itself_Inside-Out"
  },
  {
   "id": 1873,
@@ -54070,7 +54193,8 @@
    "fBHgPMdd7Sw",
    "_CHh5unvWM8"
   ],
-  "spotifyID": "10nM1bEq6nBmY5CvK9gDVI"
+  "spotifyID": "10nM1bEq6nBmY5CvK9gDVI",
+  "wiki": "https://en.wikipedia.org/wiki/The_Noise_Made_by_People"
  },
  {
   "id": 1876,
@@ -55468,7 +55592,8 @@
   ],
   "appleID": "1505807398",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/bb/f7/ee/bbf7ee99-7f18-d85c-fa65-1f3c4969fbe5/644110406071.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Keepsake_(Hatchie_album)"
  },
  {
   "id": 1898,
@@ -55648,7 +55773,8 @@
   ],
   "appleID": "299710177",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c3/e8/4c/c3e84cec-9489-62af-2fad-4c76cc4836e7/mzi.dlnvjlfx.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Velocity_:_Design_:_Comfort"
  },
  {
   "id": 1901,
@@ -55985,7 +56111,8 @@
   ],
   "appleID": "1046817772",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/aa/ee/11/aaee1181-2bfa-31bf-44e9-c15f67df43ca/887828034192.png/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Have_You_in_My_Wilderness"
  },
  {
   "id": 1906,
@@ -56433,7 +56560,8 @@
   ],
   "appleID": "630306478",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/83/e8/1f/83e81f20-a81c-0a43-eb8f-629c32460865/chromatics_KillForLove.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Kill_for_Love"
  },
  {
   "id": 1913,
@@ -57207,7 +57335,8 @@
    "ht3Ig5Vh5d0",
    "KCqevNcoECI",
    "vwZyuPxg_ek"
-  ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Out_of_Tune_(album)"
  },
  {
   "id": 1929,
@@ -57419,7 +57548,8 @@
   "appleID": "724410562",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/db/2d/65/db2d6579-b267-7283-ee16-a618650ec8d1/00724383988358.rgb.jpg/{w}x{h}bb.jpg",
   "tier": "c",
-  "spotifyID": "5CnZjFfPDmxOX7KnWLLqpC"
+  "spotifyID": "5CnZjFfPDmxOX7KnWLLqpC",
+  "wiki": "https://en.wikipedia.org/wiki/Protection_(Massive_Attack_album)"
  },
  {
   "id": 1933,
@@ -58357,7 +58487,8 @@
   "appleID": "1439671684",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/9c/69/3a/9c693aa0-42ec-cd38-55f4-0fbdf3ac10c7/4050538256062.jpg/{w}x{h}bb.jpg",
   "tier": "d",
-  "spotifyID": "5HMZTqSusVo6QDstVaqPBV"
+  "spotifyID": "5HMZTqSusVo6QDstVaqPBV",
+  "wiki": "https://en.wikipedia.org/wiki/Formica_Blues"
  },
  {
   "id": 1946,
@@ -58904,7 +59035,8 @@
   "appleID": "416319613",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/e5/10/dfe51059-869b-7765-5ff9-2da748e38bc1/5051083020695.png/{w}x{h}bb.jpg",
   "tier": "d",
-  "spotifyID": "5HLoU4oijKdSIFOk2o7mYn"
+  "spotifyID": "5HLoU4oijKdSIFOk2o7mYn",
+  "wiki": "https://en.wikipedia.org/wiki/Days_to_Come_(album)"
  },
  {
   "id": 1953,
@@ -59629,7 +59761,8 @@
   ],
   "appleID": "416351183",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4e/47/3f/4e473ff0-06f3-37b7-3876-405079935c16/mzi.mfjiifft.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Music_by_Cavelight"
  },
  {
   "id": 1962,
@@ -59830,7 +59963,8 @@
   ],
   "appleID": "304756740",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ef/0b/ea/ef0beafb-6ea2-94c9-ddb3-b8f491c27f15/mzi.lpgwugud.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Vertigo_(Groove_Armada_album)"
  },
  {
   "id": 1965,
@@ -60539,7 +60673,8 @@
   ],
   "appleID": "258615649",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/a0/74/81/mzi.ybszkvnq.tif/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Little_Dragon_(album)"
  },
  {
   "id": 1976,
@@ -60838,7 +60973,8 @@
   ],
   "appleID": "416338893",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fd/4a/93/fd4a93a0-6f82-bdd8-b03e-ffc2039bed19/mzi.zsrxrxrr.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Every_Day_(album)"
  },
  {
   "id": 1980,
@@ -62316,7 +62452,8 @@
   "appleID": "1698689214",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/81/4f/2a/814f2a04-5f89-8015-d6d7-1ec23a473724/cover.jpg/{w}x{h}bb.jpg",
   "tier": "w",
-  "spotifyID": "59mqJqc42MU4BZKRGLYwvB"
+  "spotifyID": "59mqJqc42MU4BZKRGLYwvB",
+  "wiki": "https://en.wikipedia.org/wiki/ISON_(album)"
  },
  {
   "id": 2005,
@@ -62459,7 +62596,8 @@
   ],
   "appleID": "1444055249",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ea/68/f8/ea68f871-823f-cae2-ccb4-ff0b965efbc7/00602547292667.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Goddess_(Banks_album)"
  },
  {
   "id": 2007,
@@ -62924,7 +63062,8 @@
   ],
   "appleID": "762980504",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7b/d5/94/7bd5944b-7533-c842-bc12-a9d7160f63a0/5055317207197_Cover.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Crooks_%26_Lovers"
  },
  {
   "id": 2017,
@@ -63241,7 +63380,8 @@
   "seasons": [
    "holiday"
   ],
-  "seasonOnly": true
+  "seasonOnly": true,
+  "wiki": "https://en.wikipedia.org/wiki/A_Charlie_Brown_Christmas_(soundtrack)"
  },
  {
   "id": 5002,
@@ -63320,7 +63460,8 @@
    "O_7SMECcuVI",
    "6U2wbVjZgfI"
   ],
-  "spotifyID": "2qecynSla5V5qcg8Xdqzgw"
+  "spotifyID": "2qecynSla5V5qcg8Xdqzgw",
+  "wiki": "https://en.wikipedia.org/wiki/Have_Yourself_a_Soulful_Little_Christmas"
  },
  {
   "id": 5003,
@@ -63388,7 +63529,8 @@
    "Eh0bV4Xqjw8",
    "5EnlIRmAPW0",
    "MQuQtbx5Xlc"
-  ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Christmas_%2764"
  },
  {
   "id": 5004,
@@ -63609,7 +63751,8 @@
    "_kCT_byZXtY",
    "Rnz8i1LaiEA",
    "kqqT1D5FkAk"
-  ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Sound_of_Christmas"
  },
  {
   "id": 5007,
@@ -64206,7 +64349,8 @@
   "seasons": [
    "holiday"
   ],
-  "seasonOnly": true
+  "seasonOnly": true,
+  "wiki": "https://en.wikipedia.org/wiki/A_Dave_Brubeck_Christmas"
  },
  {
   "id": 5017,
@@ -64270,7 +64414,8 @@
   "seasons": [
    "holiday"
   ],
-  "seasonOnly": true
+  "seasonOnly": true,
+  "wiki": "https://en.wikipedia.org/wiki/A_Merry_Christmas!"
  },
  {
   "id": 5018,
@@ -64395,7 +64540,8 @@
    "holiday"
   ],
   "seasonOnly": true,
-  "spotifyID": "35UKwJSye10xPwHukR51CA"
+  "spotifyID": "35UKwJSye10xPwHukR51CA",
+  "wiki": "https://en.wikipedia.org/wiki/Carla%27s_Christmas_Carols"
  },
  {
   "id": 5021,
@@ -65022,7 +65168,8 @@
   "seasons": [
    "holiday"
   ],
-  "seasonOnly": true
+  "seasonOnly": true,
+  "wiki": "https://en.wikipedia.org/wiki/Merry_Christmas_(The_Supremes_album)"
  },
  {
   "id": 5030,
@@ -65317,7 +65464,8 @@
    "holiday"
   ],
   "seasonOnly": true,
-  "spotifyID": "3JEvXjX2yApZaGLuXjBAc5"
+  "spotifyID": "3JEvXjX2yApZaGLuXjBAc5",
+  "wiki": "https://en.wikipedia.org/wiki/This_Christmas,_Aretha"
  },
  {
   "id": 5035,
@@ -65381,7 +65529,8 @@
   "seasons": [
    "holiday"
   ],
-  "seasonOnly": true
+  "seasonOnly": true,
+  "wiki": "https://en.wikipedia.org/wiki/In_the_Christmas_Spirit"
  },
  {
   "id": 5036,
@@ -65670,7 +65819,8 @@
    "holiday"
   ],
   "seasonOnly": true,
-  "spotifyID": "6QkoN5LPk7PbD5c9RVrey6"
+  "spotifyID": "6QkoN5LPk7PbD5c9RVrey6",
+  "wiki": "https://en.wikipedia.org/wiki/This_Is_Christmas_(Luther_Vandross_album)"
  },
  {
   "id": 5042,
@@ -65726,7 +65876,8 @@
   "seasons": [
    "holiday"
   ],
-  "seasonOnly": true
+  "seasonOnly": true,
+  "wiki": "https://en.wikipedia.org/wiki/Christmas_Interpretations"
  },
  {
   "id": 5043,
@@ -66300,7 +66451,8 @@
    "holiday"
   ],
   "seasonOnly": true,
-  "spotifyID": "2GS4FcHbfVcOaj5IH6Hopy"
+  "spotifyID": "2GS4FcHbfVcOaj5IH6Hopy",
+  "wiki": "https://en.wikipedia.org/wiki/No%C3%ABl_(Joan_Baez_album)"
  },
  {
   "id": 5051,
@@ -66452,7 +66604,8 @@
    "holiday"
   ],
   "seasonOnly": true,
-  "spotifyID": "3FGUuuml7BwQVDrhb20Elz"
+  "spotifyID": "3FGUuuml7BwQVDrhb20Elz",
+  "wiki": "https://en.wikipedia.org/wiki/Light_of_the_Stable"
  },
  {
   "id": 5053,
@@ -66637,7 +66790,8 @@
   "seasons": [
    "holiday"
   ],
-  "seasonOnly": true
+  "seasonOnly": true,
+  "wiki": "https://en.wikipedia.org/wiki/Tinsel_and_Lights"
  },
  {
   "id": 5056,
@@ -66842,7 +66996,8 @@
    "holiday"
   ],
   "seasonOnly": true,
-  "spotifyID": "581uOc2TNDiBSHGwURmJTO"
+  "spotifyID": "581uOc2TNDiBSHGwURmJTO",
+  "wiki": "https://en.wikipedia.org/wiki/The_Christmas_Spirit"
  },
  {
   "id": 5059,
@@ -66907,7 +67062,8 @@
    "holiday"
   ],
   "seasonOnly": true,
-  "spotifyID": "5Vdf8rMX6hBLQ0AQPunYQx"
+  "spotifyID": "5Vdf8rMX6hBLQ0AQPunYQx",
+  "wiki": "https://en.wikipedia.org/wiki/Pretty_Paper_(album)"
  },
  {
   "id": 5060,
@@ -66979,7 +67135,8 @@
   "seasons": [
    "holiday"
   ],
-  "seasonOnly": true
+  "seasonOnly": true,
+  "wiki": "https://en.wikipedia.org/wiki/Snow_Angels_(album)"
  },
  {
   "id": 5061,
@@ -67044,7 +67201,8 @@
    "holiday"
   ],
   "seasonOnly": true,
-  "spotifyID": "3noozWldFMzyXLt9Mkakhy"
+  "spotifyID": "3noozWldFMzyXLt9Mkakhy",
+  "wiki": "https://en.wikipedia.org/wiki/A_Very_Rosie_Christmas"
  },
  {
   "id": 5001,
@@ -67109,7 +67267,8 @@
    "holiday"
   ],
   "seasonOnly": true,
-  "spotifyID": "0LXUDoUAKI8BxbhIXHR493"
+  "spotifyID": "0LXUDoUAKI8BxbhIXHR493",
+  "wiki": "https://en.wikipedia.org/wiki/Ella_Wishes_You_a_Swinging_Christmas"
  },
  {
   "id": 1214,
@@ -68460,7 +68619,8 @@
   ],
   "appleID": "1585987796",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ab/4d/2b/ab4d2b84-99b1-cfc4-2a52-78fdc456cd1e/4260017594848_3000.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/E2-E4"
  },
  {
   "id": 1046,
@@ -69354,7 +69514,8 @@
   ],
   "appleID": "277774122",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/bf/ed/d4/bfedd4d7-9958-617d-9393-8ea39f10685f/dj.huonvivw.tif/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Thing_of_the_Past"
  },
  {
   "id": 1722,
@@ -69758,7 +69919,8 @@
   ],
   "appleID": "1510553383",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/32/68/95/32689544-858f-7f1c-cc22-d9f3ef1aaa3f/5056163017633_cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Vrioon"
  },
  {
   "id": 1828,
@@ -69971,7 +70133,8 @@
   ],
   "appleID": "1536220293",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a4/54/2d/a4542d3c-eac1-8184-bf79-62f6f62f3c3c/jacket_ESCB03226B00Z_550.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Three_Out_Change"
  },
  {
   "id": 1921,
@@ -70488,7 +70651,8 @@
   ],
   "appleID": "1671915477",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/3a/2b/e83a2b42-b8a7-b821-32e4-912a2ee9bfec/23UMGIM09953.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Love_Trip_(Takako_Mamiya_album)"
  },
  {
   "id": 1094,
@@ -72588,7 +72752,8 @@
   ],
   "appleID": "720393471",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/eb/0a/8e/eb0a8e77-9a15-c633-35f8-e55fb9bfe426/00094631425752.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Sappukei"
  },
  {
   "id": 1678,
@@ -73851,7 +74016,8 @@
   "released": "2026-10-02",
   "newOn": [
    "2026-12-15"
-  ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Post_Script"
  },
  {
   "id": 9016,
@@ -74844,7 +75010,8 @@
   "released": "2026-09-11",
   "newOn": [
    "2026-12-15"
-  ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Here_Because_of_Hope"
  },
  {
   "id": 9030,
@@ -75101,7 +75268,8 @@
   "newOn": [
    "2026-12-14"
   ],
-  "spotifyID": "1nkNzpjmKmAOypmfp7a8Ic"
+  "spotifyID": "1nkNzpjmKmAOypmfp7a8Ic",
+  "wiki": "https://en.wikipedia.org/wiki/The_Gem_(album)"
  },
  {
   "id": 9034,
@@ -75175,7 +75343,8 @@
   "newOn": [
    "2026-12-14"
   ],
-  "spotifyID": "00OZPs97oWrOfioA8UUWRh"
+  "spotifyID": "00OZPs97oWrOfioA8UUWRh",
+  "wiki": "https://en.wikipedia.org/wiki/Danceteria_(album)"
  },
  {
   "id": 9035,
@@ -76946,7 +77115,8 @@
   "released": "2026-09-16",
   "newOn": [
    "2026-12-15"
-  ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Pylon_(Beabadoobee_album)"
  },
  {
   "id": 9061,
@@ -78354,7 +78524,8 @@
    "iccUFwkfnNA",
    "od2dKdDTTrY",
    "gd6MSuv9m6w"
-  ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Exodus_(Bob_Marley_and_the_Wailers_album)"
  },
  {
   "id": 10002,
@@ -78542,7 +78713,8 @@
   ],
   "appleID": "1440813900",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bc/5c/8b/bc5c8b70-763f-e992-4ebe-6e702d74f365/06UMGIM04446.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Survival_(Bob_Marley_and_the_Wailers_album)"
  },
  {
   "id": 10005,
@@ -79378,7 +79550,8 @@
   ],
   "appleID": "1469584606",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bc/5b/1e/bc5b1e9f-675c-cc43-ff3c-e4b30aa9c452/15UMGIM78300.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/War_Ina_Babylon"
  },
  {
   "id": 10021,
@@ -79683,7 +79856,8 @@
   ],
   "appleID": "1533707240",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/23/86/5f/23865ff8-4f99-c071-25ce-a0f950400cda/881626559765_cover.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/King_Tubbys_Meets_Rockers_Uptown"
  },
  {
   "id": 10028,
@@ -80246,7 +80420,8 @@
   ],
   "appleID": "1480067980",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ba/95/f0/ba95f03c-434d-35dc-d454-4673f7aa4656/18UMGIM33406.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Handsworth_Revolution"
  },
  {
   "id": 10038,
@@ -81216,7 +81391,8 @@
   ],
   "appleID": "1052995151",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music19/v4/74/c6/a3/74c6a3aa-ce2d-7139-bb9b-c7087e49db1c/mzm.sqyubjxv.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Sunday_Coming"
  },
  {
   "id": 10057,
@@ -81949,7 +82125,8 @@
   ],
   "appleID": "1443210297",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/32/75/0f/32750f44-3ee4-119e-ad0a-ca1d81119921/00602547748966.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Super_Ape"
  },
  {
   "id": 10103,
@@ -83022,7 +83199,8 @@
   ],
   "appleID": "451472765",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/37/2f/35/mzi.mwvvrzdl.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Immigr%C3%A9s"
  },
  {
   "id": 11031,
@@ -83128,7 +83306,8 @@
   ],
   "appleID": "1471009184",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/51/b6/8f/51b68fb9-aa56-121f-34f4-647951eef82c/5056032309722.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/The_Source_(Ali_Farka_Tour%C3%A9_album)"
  },
  {
   "id": 11033,
@@ -83271,7 +83450,8 @@
   ],
   "appleID": "56371957",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0b/a1/4d/0ba14d54-b1ec-0906-0d13-55a99e0b71db/s05.iefbqmqe.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Dimanche_%C3%A0_Bamako"
  },
  {
   "id": 11036,
@@ -85317,7 +85497,8 @@
   ],
   "appleID": "1474828111",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/48/fa/59/48fa593c-62e9-6454-1825-242e7d811180/0859381180951.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Fatou_(album)"
  },
  {
   "id": 12000,
@@ -88355,7 +88536,8 @@
   ],
   "appleID": "1796304153",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/b6/1c/2db61c95-3100-6556-b7b8-be2e30bc2f19/24CRGIM45888.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Son_Con_Guaguanc%C3%B3"
  },
  {
   "id": 12105,
@@ -89074,7 +89256,8 @@
   "appleID": "1442796081",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7a/1d/7e/7a1d7ec0-d1e7-df3e-c93a-45aeeb9dae30/06UMGIM46187.rgb.jpg/{w}x{h}bb.jpg",
   "tier": "w",
-  "spotifyID": "2LxncTIR5lf2dzoZb3QNC6"
+  "spotifyID": "2LxncTIR5lf2dzoZb3QNC6",
+  "wiki": "https://en.wikipedia.org/wiki/Meus_Caros_Amigos"
  },
  {
   "id": 13023,
@@ -89438,7 +89621,8 @@
   "appleID": "1482610392",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/32/ea/ff/32eaff99-8a8e-9372-f98b-95f4bf6d7e13/886447867778.jpg/{w}x{h}bb.jpg",
   "tier": "d",
-  "spotifyID": "4Qne4oiv308eCB3LMNam98"
+  "spotifyID": "4Qne4oiv308eCB3LMNam98",
+  "wiki": "https://en.wikipedia.org/wiki/Z%C3%A9_Ramalho_(album)"
  },
  {
   "id": 13040,
@@ -89874,7 +90058,8 @@
   ],
   "appleID": "1475996389",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e4/fa/f2/e4faf215-e5dd-12b9-2b38-9cfbfa80d97b/cover.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Pa%C3%AAbir%C3%BA"
  },
  {
   "id": 13057,
@@ -90249,7 +90434,8 @@
   ],
   "appleID": "402146830",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/a4/8b/69a48bad-2a30-14be-f0f4-b72cf8766f25/884977330298.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Da_Lama_ao_Caos"
  },
  {
   "id": 13102,
@@ -90637,7 +90823,8 @@
   ],
   "appleID": "1444075457",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/74/7e/5a/747e5aa0-a56a-cdef-ff72-cf299b9ca338/00602527830407.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Solta_o_Pav%C3%A3o"
  },
  {
   "id": 13120,
@@ -91394,7 +91581,8 @@
   "appleID": "1425203542",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b2/ed/5e/b2ed5ea1-2bc0-5b3a-8297-7df5ed2d13b8/15UMGIM29010.rgb.jpg/{w}x{h}bb.jpg",
   "tier": "w",
-  "spotifyID": "76MT4lqzC1oSvSYnHHjMam"
+  "spotifyID": "76MT4lqzC1oSvSYnHHjMam",
+  "wiki": "https://en.wikipedia.org/wiki/Moanin%27_in_the_Moonlight"
  },
  {
   "id": 14007,
@@ -91444,7 +91632,8 @@
   "appleID": "1443903193",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d0/11/92/d011926c-1869-9188-858b-00f38419a921/00076732927120.rgb.jpg/{w}x{h}bb.jpg",
   "tier": "w",
-  "spotifyID": "6AToTGNfNIiOSMcl6xGJTY"
+  "spotifyID": "6AToTGNfNIiOSMcl6xGJTY",
+  "wiki": "https://en.wikipedia.org/wiki/The_Real_Folk_Blues_(John_Lee_Hooker_album)"
  },
  {
   "id": 14008,
@@ -93338,7 +93527,8 @@
   ],
   "appleID": "711980272",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/44/31/09/443109bc-fc67-22d7-f403-cedf858865d2/00015707927253.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/A_Man_and_the_Blues"
  },
  {
   "id": 14040,
@@ -94783,7 +94973,8 @@
   ],
   "appleID": "1440860087",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c1/38/15/c138152a-52c3-a1b3-c9d2-7cbb83bd3af4/00602537845507.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Strong_Persuader"
  },
  {
   "id": 14064,
@@ -99234,7 +99425,8 @@
   ],
   "appleID": "714051180",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/c1/72/5d/c1725d1b-1b0d-e93c-4458-178aab6081a7/00094635636253.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Faust_IV"
  },
  {
   "id": 16008,
@@ -99417,7 +99609,8 @@
   "appleID": "1675513888",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/11/9e/c0/119ec09b-2851-d802-c5cb-59d5a56af7d5/0859381038986.jpg/{w}x{h}bb.jpg",
   "tier": "w",
-  "spotifyID": "6hAV1FLshS1aiOuXT52pjw"
+  "spotifyID": "6hAV1FLshS1aiOuXT52pjw",
+  "wiki": "https://en.wikipedia.org/wiki/Yeti_(album)"
  },
  {
   "id": 16014,
@@ -101363,7 +101556,8 @@
   ],
   "appleID": "1523531674",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f6/42/c5/f642c5d9-6316-6936-0217-3cef7c494dfb/881626599761_cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Deserter%27s_Songs"
  },
  {
   "id": 16063,
@@ -101928,7 +102122,8 @@
   ],
   "appleID": "1488850318",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/27/82/a1278285-808d-3841-2007-3aef13a66860/19CRGIM16967.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Be_Altitude:_Respect_Yourself"
  },
  {
   "id": 17004,
@@ -102029,7 +102224,8 @@
   ],
   "appleID": "1442258286",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a7/9e/76/a79e7691-42e6-d444-099f-860a8fd01b4e/00829410756372.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Uncloudy_Day_(album)"
  },
  {
   "id": 17005,
@@ -103658,7 +103854,8 @@
   ],
   "appleID": "1138098023",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/74/50/6d74501e-ec89-f611-9ff8-794fcb750130/886445927924.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/How_Great_Thou_Art_(Elvis_Presley_album)"
  },
  {
   "id": 17038,
@@ -103720,7 +103917,8 @@
   "appleID": "825829134",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/cb/53/16/cb5316ad-c0fe-25e6-e8b7-a001966042d4/886444469272.jpg/{w}x{h}bb.jpg",
   "tier": "d",
-  "spotifyID": "7kBFVcdGUF4yMCTIpHZuna"
+  "spotifyID": "7kBFVcdGUF4yMCTIpHZuna",
+  "wiki": "https://en.wikipedia.org/wiki/Hymns_by_Johnny_Cash"
  },
  {
   "id": 17039,
@@ -104855,7 +105053,8 @@
   ],
   "appleID": "1492874574",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b5/5b/e9/b55be92b-e426-0d23-2e62-4126a0c3b582/748926808514_cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Jesus_Is_Born"
  },
  {
   "id": 17065,
@@ -105593,7 +105792,8 @@
   ],
   "appleID": "1535122521",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ca/e5/bb/cae5bbda-5dd4-2933-af6f-ebbd6485dcb8/20CRGIM24161.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Gears_(album)"
  },
  {
   "id": 18019,
@@ -105654,7 +105854,8 @@
   ],
   "appleID": "1444048865",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/79/b6/f3/79b6f3f7-6b77-0733-be42-f07d1e047085/00602567229179.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Astral_Signal"
  },
  {
   "id": 18021,
@@ -106001,7 +106202,8 @@
   ],
   "appleID": "1453776083",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/da/b1/e9/dab1e927-2723-1e81-7dba-e1c55d91f571/00602577487200.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Blue_Mode"
  },
  {
   "id": 18035,
@@ -108129,7 +108331,8 @@
   ],
   "appleID": "1073293491",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ed/de/57/edde5716-8194-f883-7054-b1a688833c5c/054645703963.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Original_Rockers"
  },
  {
   "id": 10221,
@@ -108280,7 +108483,8 @@
   ],
   "appleID": "1443876021",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/44/65/4a/44654ac1-575b-3890-908a-4d9e8dd7e572/00016253956827.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Tribute_to_the_Martyrs"
  },
  {
   "id": 10226,
@@ -110929,7 +111133,8 @@
   ],
   "appleID": "1422653660",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c0/c7/d4/c0c7d4a2-af80-aa7f-ea88-b07dd75ce0e9/00602547748638.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/%27Til_Shiloh"
  },
  {
   "id": 10282,
@@ -111136,7 +111341,8 @@
   ],
   "appleID": "309108287",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/4d/b0/be4db06a-07e4-e130-84eb-75e4ede22975/054645163767.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Black_Woman_%26_Child"
  },
  {
   "id": 10286,
@@ -111575,7 +111781,8 @@
   ],
   "appleID": "553108335",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/5d/c2/4b5dc25a-b772-c171-9e89-79ebed88e28d/720841205593_Cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Teacher_Don%27t_Teach_Me_Nonsense"
  },
  {
   "id": 11207,
@@ -112177,7 +112384,8 @@
   ],
   "appleID": "1818632149",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/fc/7e/74fc7eec-97e6-f9d4-8c50-4c06e2dd7b8b/0045778714834.png/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Tassili_(album)"
  },
  {
   "id": 11237,
@@ -113423,7 +113631,8 @@
   ],
   "appleID": "1464263836",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/22/6b/eb/226beb74-f3d4-9fc4-ccef-a7ff26c87f55/18CRGIM08535.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/El_Juicio"
  },
  {
   "id": 12208,
@@ -115328,7 +115537,8 @@
   ],
   "appleID": "170115057",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/10/24/4c/mzi.dacjoqem.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Perspectiva_(album)"
  },
  {
   "id": 12278,
@@ -115487,7 +115697,8 @@
   ],
   "appleID": "121971583",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f5/9d/b2/f59db220-c7ec-336d-fe1b-cdc3a4c61ffc/mzi.lnxfaxwn.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Mambo_Sinuendo"
  },
  {
   "id": 12281,
@@ -116709,7 +116920,8 @@
   ],
   "appleID": "1513009322",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/75/15/14/75151472-b4a0-2323-28f0-d4316b94c851/195081588193.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Tribalistas_(2002_album)"
  },
  {
   "id": 13282,
@@ -117043,7 +117255,8 @@
   ],
   "appleID": "45434408",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/53/fd/9e/53fd9ef2-f912-ea47-eb7c-845864a18596/dj.eclqxbmt.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Blues_from_the_Gutter"
  },
  {
   "id": 14227,
@@ -117670,7 +117883,8 @@
   ],
   "appleID": "1469582218",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/61/d1/eb61d15b-6376-0b99-0b87-0bd036c0bec5/07UMGIM12336.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Lady_Sings_the_Blues_(Billie_Holiday_album)"
  },
  {
   "id": 14250,
@@ -118028,7 +118242,8 @@
   ],
   "appleID": "197970004",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/fc/57/8b/mzi.tyhmequg.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Second_Winter"
  },
  {
   "id": 14264,
@@ -123299,7 +123514,8 @@
   ],
   "appleID": "323024349",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/4d/23/b2/mzi.cnddpbmr.tif/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Ogdens%27_Nut_Gone_Flake"
  },
  {
   "id": 16138,
@@ -124078,7 +124294,8 @@
   ],
   "appleID": "1185725672",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9c/e3/33/9ce333d8-f046-ba93-c07e-f155e91d60e0/886446281773.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Sun_Structures"
  },
  {
   "id": 16169,
@@ -124326,7 +124543,8 @@
   ],
   "appleID": "1532628173",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d3/c0/b9/d3c0b986-3c57-f0df-a660-31311ec1509f/7071245054250.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Ta_det_lugnt"
  },
  {
   "id": 16179,
@@ -124547,7 +124765,8 @@
   ],
   "appleID": "780234002",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c8/3a/fa/c83afa2a-a76b-a115-89db-e3cddcd8c7bf/075679039224.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/In-A-Gadda-Da-Vida_(album)"
  },
  {
   "id": 17104,
@@ -126643,7 +126862,8 @@
   ],
   "appleID": "904168508",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/65/73/f6/6573f610-c8f3-a3f5-59dc-d33d76ff8b43/886444333832.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/You_Are_My_Starship"
  },
  {
   "id": 18145,
@@ -126737,7 +126957,8 @@
   ],
   "appleID": "1442863691",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/30/9f/d6/309fd627-9f11-b4d7-906c-e425e13997d4/00602537383955.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Sounds...and_Stuff_Like_That!!"
  },
  {
   "id": 18148,
@@ -127597,7 +127818,8 @@
   ],
   "appleID": "1621512735",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/98/5f/43/985f4351-d1d0-867e-b4a5-fd648522ee5f/5060384613437.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/The_Return_(Kamaal_Williams_album)"
  },
  {
   "id": 18188,
@@ -127918,7 +128140,8 @@
   ],
   "appleID": "1442376779",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/79/16/45/791645dd-164f-d984-bd6d-37c9f4470869/00025218612821.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Cookin%27_with_the_Miles_Davis_Quintet"
  },
  {
   "id": 20008,
@@ -128658,7 +128881,8 @@
   ],
   "appleID": "724670579",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/a3/f1/6c/a3f16c9a-f41d-ba7c-c0d0-eca95c19ee06/00724354003059.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Roll_Call_(album)"
  },
  {
   "id": 20033,
@@ -129130,7 +129354,8 @@
   ],
   "appleID": "1794908400",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ff/03/f1/ff03f1a0-c279-cd70-f314-392500552068/24CRGIM45642.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/The_Incredible_Jazz_Guitar_of_Wes_Montgomery"
  },
  {
   "id": 20055,
@@ -129167,7 +129392,8 @@
   ],
   "appleID": "1872248473",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/32/89/01328942-241c-b2dc-874b-296d55657ab1/25CRGIM51738.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Full_House_(Wes_Montgomery_album)"
  },
  {
   "id": 20057,
@@ -130090,7 +130316,8 @@
   ],
   "appleID": "1443220010",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5f/96/8e/5f968ee1-9fb7-c924-7781-c5a6cd839356/00602557962819.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/The_Audience_with_Betty_Carter"
  },
  {
   "id": 20098,
@@ -130359,7 +130586,8 @@
   ],
   "appleID": "1443108524",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/89/77/29/89772906-ea02-72d8-d6e1-d758cd45f7db/00602547060570.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Black_Fire_(album)"
  },
  {
   "id": 20105,
@@ -130710,7 +130938,8 @@
   ],
   "appleID": "1783202971",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/5e/dd/e65eddba-91d7-8755-13e3-dbe12f6803c1/0720841302001_Cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Where_I%27m_Meant_to_Be"
  },
  {
   "id": 20123,
@@ -130767,7 +130996,8 @@
   ],
   "appleID": "1649774334",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/01/da/1a/01da1a95-73b1-21f8-f283-5a12dbf25610/824833009654_cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Stretch_Music"
  },
  {
   "id": 20124,
@@ -130828,7 +131058,8 @@
   ],
   "appleID": "1886552182",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c7/1c/af/c71caf72-0c16-ea71-a19a-c8b5adeb3e56/125032.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/WomanChild"
  },
  {
   "id": 20125,
@@ -131228,7 +131459,8 @@
   ],
   "appleID": "1440858437",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c6/a9/05/c6a9050c-338f-cd45-6d1e-75d9b2e1e85a/00602537672905.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Music_of_My_Mind"
  },
  {
   "id": 23005,
@@ -131689,7 +131921,8 @@
   ],
   "appleID": "1440762537",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/00/41/47/004147b7-823c-eddb-3311-a36eb9ad284b/15ABKIM00035.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Ain%27t_That_Good_News_(album)"
  },
  {
   "id": 23017,
@@ -132094,7 +132327,8 @@
   ],
   "appleID": "943198988",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fc/da/25/fcda258b-dc69-fe7b-e8cc-45be76475ed2/886444339773.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Imagination_(Gladys_Knight_%26_the_Pips_album)"
  },
  {
   "id": 23026,
@@ -133028,7 +133262,8 @@
   ],
   "appleID": "530966861",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/28/be/2a/28be2a43-4aa3-7cb6-033a-5175e585023b/603497062669.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Rock_%27N_Soul_(Solomon_Burke_album)"
  },
  {
   "id": 23050,
@@ -134961,7 +135196,8 @@
   ],
   "appleID": "1443312157",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/11/b8/70/11b870fc-b893-52b9-d81b-ad5c5cecaffa/00602547811745.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Burn_to_Shine_(album)"
  },
  {
   "id": 23084,
@@ -136193,7 +136429,8 @@
   ],
   "appleID": "1440832945",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/60/68/5b/60685bdb-5f89-b56f-ad14-06a92d4f6fac/16UMGIM10771.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Untitled_Unmastered"
  },
  {
   "id": 23115,
@@ -137471,7 +137708,8 @@
   ],
   "appleID": "1434909253",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ac/1a/8e/ac1a8e0f-09a2-9db5-2d8f-30c1f63af48d/00602567825906.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Honey_(Ohio_Players_album)"
  },
  {
   "id": 24019,
@@ -137508,7 +137746,8 @@
   ],
   "appleID": "1595684022",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ca/4e/c8/ca4ec8db-ec12-0173-bff5-8a8d2f3df0e0/artwork.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Pain_(Ohio_Players_album)"
  },
  {
   "id": 24020,
@@ -137642,7 +137881,8 @@
   ],
   "appleID": "523223736",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/48/e7/e5/48e7e5be-c322-26ed-1b77-feb2f56eb06b/dj.hzoxakii.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/All_%27n_All"
  },
  {
   "id": 24022,
@@ -137695,7 +137935,8 @@
   ],
   "appleID": "1443131945",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1d/6f/61/1d6f61b0-21bd-379f-a6eb-c0e654aaff4d/00602547308931.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Machine_Gun_(Commodores_album)"
  },
  {
   "id": 24023,
@@ -137748,7 +137989,8 @@
   ],
   "appleID": "1444057236",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/94/a9/c4/94a9c481-3162-02c5-da55-60324e89d8ca/00008811023621.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Rufusized"
  },
  {
   "id": 24024,
@@ -138001,7 +138243,8 @@
   ],
   "appleID": "1783199185",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/16/f0/9a16f016-15bd-ec3b-fcfe-4dbeb3800f14/0720841302605_Cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Second_Time_Round"
  },
  {
   "id": 24032,
@@ -138132,7 +138375,8 @@
   ],
   "appleID": "277036183",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/01/d0/90/01d09066-30fd-7b56-291f-7e764ae03e74/dj.iqvedsqk.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/A_Blow_for_Me,_a_Toot_to_You"
  },
  {
   "id": 24035,
@@ -138405,7 +138649,8 @@
   ],
   "appleID": "1746833068",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/17/f2/0017f24f-e580-b77a-71a8-1bc7b75881bf/603497822065.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Purple_Rain_(album)"
  },
  {
   "id": 24044,
@@ -139103,7 +139348,8 @@
   ],
   "appleID": "120994736",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d7/1f/94/d71f944f-cbdd-8e50-b395-11f873b8658c/081227005566.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Real_People_(album)"
  },
  {
   "id": 24059,
@@ -140102,7 +140348,8 @@
   ],
   "appleID": "111212374",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ef/90/df/ef90df94-334b-bfbc-0341-b92dff12b5d9/mzi.uctdbpka.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/The_Baby_Huey_Story:_The_Living_Legend"
  },
  {
   "id": 24087,
@@ -141386,7 +141633,8 @@
   ],
   "appleID": "1673847295",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/85/a0/2c/85a02c4e-42ba-fee9-ca30-5d82ec882267/810098505987.png/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Buhloone_Mindstate"
  },
  {
   "id": 25011,
@@ -141443,7 +141691,8 @@
   ],
   "appleID": "1442940211",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/53/ca/ab/53caabae-f289-5265-c483-0e1ff454858f/00602547742131.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Follow_the_Leader_(Eric_B._%26_Rakim_album)"
  },
  {
   "id": 25012,
@@ -142128,7 +142377,8 @@
   ],
   "appleID": "1437467864",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/15/05/09/15050911-a2f1-9ebc-0d16-6e8faad1cf80/00602567924326.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/The_College_Dropout"
  },
  {
   "id": 25071,
@@ -142583,7 +142833,8 @@
   ],
   "appleID": "1444181457",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a1/5a/9a/a15a9a30-26d0-89df-b00e-cb269852dcf9/00042284255523.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/One_World_(John_Martyn_album)"
  },
  {
   "id": 27007,
@@ -143555,7 +143806,8 @@
   ],
   "appleID": "1079243361",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/ed/19/88/ed198893-ccf8-f123-4e9d-2c2296bca744/886445720600.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Live_at_the_Old_Quarter,_Houston,_Texas"
  },
  {
   "id": 27048,
@@ -143742,7 +143994,8 @@
   ],
   "appleID": "1586832328",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f3/0f/49/f30f497b-e969-c446-45c2-59420aee51f8/21UMGIM68968.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Teaser_and_the_Firecat"
  },
  {
   "id": 27059,
@@ -143921,7 +144174,8 @@
   ],
   "appleID": "908303090",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a0/ad/8a/a0ad8a5f-6805-b41a-c076-ee1f779d2a42/603497928323.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Crosby,_Stills_%26_Nash_(album)"
  },
  {
   "id": 27063,
@@ -144356,7 +144610,8 @@
   ],
   "appleID": "111190810",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fe/47/99/fe4799f0-b36a-a86b-e7ac-d50633082b42/mzi.zxsyaxzu.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/I_Ain%27t_Marching_Any_More"
  },
  {
   "id": 27079,
@@ -144417,7 +144672,8 @@
   ],
   "appleID": "1443923920",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e3/2f/c9/e32fc9dc-1eba-9e50-3443-4c6e8f0f6f7c/00602547920393.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Tim_Hardin_1"
  },
  {
   "id": 27082,
@@ -144446,7 +144702,8 @@
   ],
   "appleID": "667758082",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/7d/99/6d/7d996d2d-cd68-776c-8d57-636e59bdd85d/cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Stormcock_(album)"
  },
  {
   "id": 27083,
@@ -144637,7 +144894,8 @@
   ],
   "appleID": "5644896",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8c/89/fb/8c89fbb6-8822-1490-0e70-a90e5ddc97e2/s05.jgqayucj.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Our_Endless_Numbered_Days"
  },
  {
   "id": 27092,
@@ -144698,7 +144956,8 @@
   ],
   "appleID": "425059566",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/06/04/db/0604db2a-2970-19e1-c550-21b2cf87dec1/098787088861.png/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Helplessness_Blues"
  },
  {
   "id": 27097,
@@ -145214,7 +145473,8 @@
   ],
   "appleID": "79565550",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b8/c4/31/b8c431e9-a67d-3917-72e5-be9f5a1ebc46/075596077460.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Tracy_Chapman_(album)"
  },
  {
   "id": 28001,
@@ -145429,7 +145689,8 @@
   ],
   "appleID": "1441164359",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/af/20/aa/af20aa89-4002-11fb-25d8-ff544af67eb4/00602567725404.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Rubber_Soul"
  },
  {
   "id": 28004,
@@ -147290,7 +147551,8 @@
   ],
   "appleID": "1328869087",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3b/74/70/3b747001-cb50-23eb-a6b7-e7dc8f56608b/cover.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Chairs_Missing"
  },
  {
   "id": 28034,
@@ -147416,7 +147678,8 @@
   ],
   "appleID": "1440764567",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/32/44/01/32440139-f4aa-0be8-cb1d-51742508c535/00602498369142.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Juju_(Siouxsie_and_the_Banshees_album)"
  },
  {
   "id": 28036,
@@ -147563,7 +147826,8 @@
   ],
   "appleID": "282971465",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/96/38/e4/mzi.rzvphnxn.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/The_Head_on_the_Door"
  },
  {
   "id": 28039,
@@ -148446,7 +148710,8 @@
   ],
   "appleID": "1440858699",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e3/20/03/e32003a4-99bc-1c70-40ba-001882f35dba/00602537526840.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/In_Utero"
  },
  {
   "id": 28061,
@@ -149429,7 +149694,8 @@
   ],
   "appleID": "1586495450",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/84/79/7d/84797d8f-d1c0-f728-e578-be00c0e24882/744861129752.png/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Ga_Ga_Ga_Ga_Ga"
  },
  {
   "id": 28083,
@@ -149559,7 +149825,8 @@
   ],
   "appleID": "1443996694",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ee/48/7e/ee487e5e-dbfb-e54d-e967-b0e3f7b4cfef/00602517417199.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Songs_for_the_Deaf"
  },
  {
   "id": 28087,
@@ -149864,7 +150131,8 @@
   ],
   "appleID": "6781023399",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/86/92/dd86925d-484d-8ee7-3985-ef3264214269/602527644264.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/A_Night_at_the_Opera_(Queen_album)"
  },
  {
   "id": 28094,
@@ -150603,7 +150871,8 @@
   ],
   "appleID": "1440948745",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f3/81/ca/f381ca2b-0779-4102-2c64-8b2563eedb96/00888072355996.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Cosmo%27s_Factory"
  },
  {
   "id": 28108,
@@ -151302,7 +151571,8 @@
   ],
   "appleID": "714757729",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0e/c5/be/0ec5be9c-9c21-c546-6ada-44575995c117/00724358150759.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Architecture_%26_Morality"
  },
  {
   "id": 29028,
@@ -152537,7 +152807,8 @@
   ],
   "appleID": "1203295856",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5f/be/33/5fbe33cc-f182-8909-1b0f-1c6b43abc77f/cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Arca_(album)"
  },
  {
   "id": 29094,
@@ -152819,7 +153090,8 @@
   ],
   "appleID": "679251532",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/46/be/ed/46beed8a-5d0f-1077-cbeb-aace15e69f44/cover.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Dive_(Tycho_album)"
  },
  {
   "id": 10500,
@@ -153397,7 +153669,8 @@
   ],
   "appleID": "1414479641",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e2/25/41/e22541bd-0fd3-5fce-d34f-2b273978d7db/00602567751083.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Bass_Culture"
  },
  {
   "id": 10529,
@@ -157732,7 +158005,8 @@
   ],
   "appleID": "1440650452",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fe/6c/20/fe6c20d8-ec75-591d-1c48-731eb664c5a7/00042281000126.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Troubadour_(J._J._Cale_album)"
  },
  {
   "id": 14578,
@@ -159332,7 +159606,8 @@
   ],
   "appleID": "255993095",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/d3/5e/f6/d35ef62c-ba9d-ccb3-9bc9-6012b3dbe6c0/dj.pbydkakf.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Hatari!_(soundtrack)"
  },
  {
   "id": 15538,
@@ -161585,7 +161860,8 @@
   ],
   "appleID": "1440307473",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/85/10/d9/8510d9fb-b003-b310-859f-6b7e68d0cc5a/780163532326.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/If_Beale_Street_Could_Talk_(soundtrack)"
  },
  {
   "id": 15592,
@@ -162989,7 +163265,8 @@
   ],
   "appleID": "1184942268",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/d0/1c/16/d01c165a-e287-51ea-73d4-9e42f0da921a/4050486800843_cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Durch_die_W%C3%BCste"
  },
  {
   "id": 30020,
@@ -163071,7 +163348,8 @@
   ],
   "appleID": "1443151820",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d3/ca/fd/d3cafde6-f5d6-afff-476e-28f5a6dc897f/00602547884565.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Soil_Festivities"
  },
  {
   "id": 30027,
@@ -163336,7 +163614,8 @@
   ],
   "appleID": "40886816",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/6e/07/20/6e0720ae-5fa3-45a4-ba49-44f412376670/dj.lepjddjz.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/The_Tired_Sounds_Of"
  },
  {
   "id": 30040,
@@ -163381,7 +163660,8 @@
   ],
   "appleID": "1208640408",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a8/d9/b3/a8d9b3bd-f56b-ebfe-dc8f-7177c6c302ae/880319823817_cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/K%C3%B6nigsforst"
  },
  {
   "id": 30046,
@@ -163515,7 +163795,8 @@
   ],
   "appleID": "699511308",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features4/v4/52/31/c3/5231c34d-8566-0e12-73fa-6be28ff4ed7e/dj.qeqrsvxx.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Virgins_(album)"
  },
  {
   "id": 30048,
@@ -164121,7 +164402,8 @@
   ],
   "appleID": "1588271926",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f1/4c/e7/f14ce762-fa92-de48-1ee2-b33924c01c28/27096.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Does_It_Look_Like_I%27m_Here%3F"
  },
  {
   "id": 30072,
@@ -164319,7 +164601,8 @@
   ],
   "appleID": "274067007",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b8/e0/d5/b8e0d5d8-7beb-6da4-4ccb-a7cdfd43989b/4011687300921.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Flash_of_the_Spirit"
  },
  {
   "id": 30077,
@@ -164510,7 +164793,8 @@
   ],
   "appleID": "140755569",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/f1/80/da/mzi.qkzmnzdc.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/My_Life_in_the_Bush_of_Ghosts_(album)"
  },
  {
   "id": 30081,
@@ -165048,7 +165332,8 @@
   ],
   "appleID": "298144082",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/84/95/3a/84953a2d-9f08-0a48-04ea-e40ca397be18/mzi.reptbohi.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Birds_of_Fire"
  },
  {
   "id": 22012,
@@ -165077,7 +165362,8 @@
   ],
   "appleID": "1445876621",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/32/f7/2e/32f72eab-d932-8ff0-e81b-d3c46e513976/00602537765348.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Return_to_Forever_(Chick_Corea_album)"
  },
  {
   "id": 22013,
@@ -165477,7 +165763,8 @@
   ],
   "appleID": "1473133400",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/f1/59/2e/f1592e7b-1c66-9dc3-6d81-1c7ba42847aa/19UMGIM62578.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Shamal_(album)"
  },
  {
   "id": 22030,
@@ -165612,7 +165899,8 @@
   ],
   "appleID": "158639291",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/89/d4/5889d461-9c28-5926-11ae-f7ea7dca6382/074643340922.jpg/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/Blow_by_Blow"
  },
  {
   "id": 22038,
@@ -165657,7 +165945,8 @@
   ],
   "appleID": "171216188",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d9/66/ab/d966abcb-6f21-f9e7-6efa-40acdff089c9/696998543928.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Wired_(Jeff_Beck_album)"
  },
  {
   "id": 22039,
@@ -165776,7 +166065,8 @@
   ],
   "appleID": "157298107",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/a4/55/d8/mzi.qufyhohy.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Shakti_(Shakti_album)"
  },
  {
   "id": 22044,
@@ -166063,7 +166353,8 @@
   ],
   "appleID": "1445884105",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/f2/e4/52/f2e452e9-06b9-dda4-2fcf-fe4bb4057d16/00602547683793.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Man_Made_Object"
  },
  {
   "id": 22073,
@@ -166634,7 +166925,8 @@
   ],
   "appleID": "504179391",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/9c/15/28/mzi.yqkazmfo.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Word_of_Mouth_(Jaco_Pastorius_album)"
  },
  {
   "id": 22092,
@@ -166667,7 +166959,8 @@
   ],
   "appleID": "1443120029",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/29/a7/93/29a793d6-830e-4f70-a14a-58c0ab692bcd/00042282916129.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Ondas_(album)"
  },
  {
   "id": 16500,
@@ -166865,7 +167158,8 @@
   ],
   "appleID": "932550440",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e4/b2/b6/e4b2b663-287d-dcbd-a8d9-b33e9679c189/2292-300_1_copy.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/The_Seeds_(album)"
  },
  {
   "id": 16506,
@@ -166938,7 +167232,8 @@
   ],
   "appleID": "254004035",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music82/v4/db/32/23/db322376-d298-b7d6-18b5-5cf2a1cfc3dc/828765322522.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/After_Bathing_at_Baxter%27s"
  },
  {
   "id": 16509,
@@ -167016,7 +167311,8 @@
   ],
   "appleID": "1065973614",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/a8/b7/18a8b7ed-365d-ef37-d724-88ce764c3ee7/886445635911.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Meddle"
  },
  {
   "id": 16523,
@@ -168439,7 +168735,8 @@
   ],
   "appleID": "697188726",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/23/6f/82/236f82b6-1b5b-73ca-8fc1-65deb7498760/796441804627_cover.tif/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Things_We_Lost_in_the_Fire_(album)"
  },
  {
   "id": 31024,
@@ -168602,7 +168899,8 @@
   ],
   "appleID": "327300080",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/58/b3/7a/58b37aa1-14fd-ac19-87e1-cd9f94b1461e/mzi.mdscfhqa.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Logos_(Atlas_Sound_album)"
  },
  {
   "id": 31032,
@@ -169041,7 +169339,8 @@
   ],
   "appleID": "6830331386",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/26/3f/b1263f9b-eb71-9783-982e-0f12b53b675f/70035.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Crack-Up_(album)"
  },
  {
   "id": 31045,
@@ -169507,7 +169806,8 @@
   ],
   "appleID": "1617799716",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7e/b3/bf/7eb3bf04-6419-b506-4405-c4416527b0be/077778646952.png/{w}x{h}bb.jpg",
-  "tier": "c"
+  "tier": "c",
+  "wiki": "https://en.wikipedia.org/wiki/A_Walk_Across_the_Rooftops"
  },
  {
   "id": 31054,
@@ -169548,7 +169848,8 @@
   ],
   "appleID": "1617325766",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/ec/7b/71ec7bc0-36a9-3d3d-6c17-ea37b24a770c/3663729102690.png/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Hats_(album)"
  },
  {
   "id": 31055,
@@ -170354,7 +170655,8 @@
   ],
   "appleID": "595192081",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/03/38/92/0338922d-1f45-264f-5779-e20db22a41fb/603497925513.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Going_Blank_Again"
  },
  {
   "id": 31081,
@@ -170512,7 +170814,8 @@
   ],
   "appleID": "1475817544",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/36/6a/41/366a4102-a143-4206-9373-56ebef166482/644918819462.png/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Quique_(album)"
  },
  {
   "id": 31083,
@@ -170565,7 +170868,8 @@
   ],
   "appleID": "258199307",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ea/1a/e0/ea1ae0ab-7a1e-96eb-b2d0-e6878d81c94a/652637080780.png/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Blue_Bell_Knoll"
  },
  {
   "id": 31085,
@@ -170614,7 +170918,8 @@
   ],
   "appleID": "1479309415",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9d/82/b9/9d82b975-d959-b43f-9608-84061032c28d/artwork.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Midnight_Cleaners"
  },
  {
   "id": 31086,
@@ -170900,7 +171205,8 @@
   ],
   "appleID": "1589192189",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/27/89/dd278973-a48a-c7d7-363f-79af3926e930/744861036166.png/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Tigermilk"
  },
  {
   "id": 11510,
@@ -171280,7 +171586,8 @@
   ],
   "appleID": "724912194",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/2c/82/9f/2c829fab-4fdb-42c4-4304-f162013ad2fe/00077778619550.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Set_(Youssou_N%27Dour_album)"
  },
  {
   "id": 11543,
@@ -171602,7 +171909,8 @@
   ],
   "appleID": "1194280511",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/39/1e/a9/391ea919-8182-a9e3-7d53-8725fe49dd2b/888295543651.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Shaka_Zulu_(album)"
  },
  {
   "id": 11572,
@@ -171720,7 +172028,8 @@
   ],
   "appleID": "1821326196",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/04/d2/3a04d2c4-3809-4c1b-8b68-2a223ba770e2/0045778728138.png/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Emmaar"
  },
  {
   "id": 11575,
@@ -172064,7 +172373,8 @@
   ],
   "appleID": "724009965",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b7/2e/e7/b72ee7ed-a691-f483-a335-34ba9afcfef3/00724383124855.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Everything_I_Play_Is_Funky"
  },
  {
   "id": 18530,
@@ -172289,7 +172599,8 @@
   ],
   "appleID": "451756938",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/06/cc/7e/mzi.felyftze.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Fingers_(album)"
  },
  {
   "id": 18539,
@@ -172383,7 +172694,8 @@
   ],
   "appleID": "1482162717",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/85/b6/9a/85b69ad3-2a38-4c9b-704b-09445c25a9d3/886447898000.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Love_Will_Find_a_Way_(Pharoah_Sanders_album)"
  },
  {
   "id": 18545,
@@ -172685,7 +172997,8 @@
   ],
   "appleID": "1527761823",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/06/46/5a/06465a11-788f-4028-c269-a80818c32459/607618218157.png/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Southern_Freeez_(album)"
  },
  {
   "id": 18564,
@@ -173540,7 +173853,8 @@
   ],
   "appleID": "1612710407",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5e/6b/01/5e6b01ad-2249-87e4-99c0-0e91db881e21/196626419538.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Sambalan%C3%A7o_Trio_(album)"
  },
  {
   "id": 26030,
@@ -174564,7 +174878,8 @@
   ],
   "appleID": "1443332644",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/c9/3d/2b/c93d2bdf-b9ba-0ced-9547-0ea9498b2885/5410377904538_cover.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Bebel_Gilberto_(album)"
  },
  {
   "id": 26071,
@@ -174947,7 +175262,8 @@
   ],
   "appleID": "1443795643",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/0b/5f/55/0b5f553d-f243-40a4-24f5-ee9eee9f3eec/00602527830490.rgb.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Ben_%C3%89_Samba_Bom"
  },
  {
   "id": 26087,
@@ -178071,7 +178387,8 @@
   ],
   "appleID": "281194787",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/88/39/5b88395c-5162-2524-5acd-c8f06fb01f92/0801061009533.png/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Mind_Elevation"
  },
  {
   "id": 32033,
@@ -178701,7 +179018,8 @@
   ],
   "appleID": "815097727",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/33/d8/5a/33d85ac1-0750-28ac-bb1c-36f65393e1a3/2796.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/Northern_Star_(Groove_Armada_album)"
  },
  {
   "id": 32050,
@@ -178888,7 +179206,8 @@
   ],
   "appleID": "988337754",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f3/bf/62/f3bf62b9-3f1d-b523-c9b3-450e3751a6c7/dj.dcswxbdu.jpg/{w}x{h}bb.jpg",
-  "tier": "d"
+  "tier": "d",
+  "wiki": "https://en.wikipedia.org/wiki/St_Germain_(album)"
  },
  {
   "id": 32056,
@@ -179918,7 +180237,8 @@
   ],
   "appleID": "723371523",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/c9/9f/94/c99f9432-73be-f166-e0c8-c4f4e05f6899/00724384029050.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/No_Protection_(Massive_Attack_album)"
  },
  {
   "id": 32084,
@@ -180339,7 +180659,8 @@
   ],
   "appleID": "1479528721",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/3f/af/72/3faf72ee-6ed5-6580-8f34-4eb76105515f/Cover.jpg/{w}x{h}bb.jpg",
-  "tier": "w"
+  "tier": "w",
+  "wiki": "https://en.wikipedia.org/wiki/Saravah!"
  },
  {
   "id": 21054,
