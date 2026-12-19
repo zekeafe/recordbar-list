@@ -84585,5 +84585,2325 @@
    "holiday"
   ],
   "seasonOnly": true
+ },
+ {
+  "id": 35000,
+  "artist": "Fleet Foxes",
+  "title": "Shore (Expanded Edition)",
+  "year": 2021,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1556694339",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/48/93/8a/48938af7-6dca-4161-24c4-fb7715af8263/0045778781423.png/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35001,
+  "artist": "Iron & Wine",
+  "title": "Beast Epic",
+  "year": 2017,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1238344396",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/63/5a/de/635ade49-0520-5f89-73a9-11498b373f59/IronandWine_BeastEpic_3000.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35002,
+  "artist": "Sufjan Stevens",
+  "title": "Greetings from Michigan, The Great Lake State (Deluxe Version)",
+  "year": 2003,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "327920307",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/02/0a/bd/020abd4e-2a9d-2016-4aa5-d884f94e2eb6/mzi.hgoyjdcn.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35003,
+  "artist": "Sufjan Stevens",
+  "title": "The Ascension",
+  "year": 2020,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1519363099",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/02/51/19/0251193c-7a00-253f-07df-ce14378a6886/729920164301.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35004,
+  "artist": "Adrianne Lenker",
+  "title": "Bright Future",
+  "year": 2024,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1721534468",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/db/d5/b5/dbd5b594-1e28-23e0-c4b2-26ddbe473dfb/191400064973.png/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35005,
+  "artist": "Julien Baker",
+  "title": "Sprained Ankle",
+  "year": 2015,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1874477871",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/86/84/8f/86848f96-5152-1a8c-7675-54d1c795b358/122282.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35006,
+  "artist": "Julien Baker",
+  "title": "Turn Out the Lights",
+  "year": 2017,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1586490468",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/df/dd/9e/dfdd9e52-4329-3ca8-b2a9-2027ff3b8d35/744861112952.png/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35007,
+  "artist": "Mount Eerie",
+  "title": "Clear Moon",
+  "year": 2012,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "508606137",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/d8/ef/a9/d8efa929-4747-b121-6239-5bc85893c053/cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35008,
+  "artist": "The Microphones",
+  "title": "The Glow, Pt. 2",
+  "year": 2001,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "483212192",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/78/c6/06/mzi.wzxrrwjx.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35009,
+  "artist": "Cat Power",
+  "title": "The Covers Record",
+  "year": 2000,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1589243447",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cc/ed/b8/ccedb89c-e5ba-c59c-465b-bfc517e4a9ba/744861042631.png/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35010,
+  "artist": "Daughter",
+  "title": "Not To Disappear",
+  "year": 2016,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1771713360",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/16/cc/2816cc3c-d6fb-78e5-5b22-8c65fb5d353b/0044003183407_Cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35011,
+  "artist": "Agnes Obel",
+  "title": "Aventine",
+  "year": 2013,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "681187053",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/83/a1/e7/83a1e7e4-7a4b-145b-aa3c-b1bbdbca5779/5414939568275_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35012,
+  "artist": "Agnes Obel",
+  "title": "Philharmonics (Deluxe Edition)",
+  "year": 2010,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1537980210",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/be/91/19/be911968-ee1d-77b4-41cc-9321a7a2114d/5414939114878_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35013,
+  "artist": "Agnes Obel",
+  "title": "Citizen of Glass",
+  "year": 2016,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1132114456",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6f/56/6b/6f566bb4-d9ee-b1d9-bfb4-c193231e607e/cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35014,
+  "artist": "Ólafur Arnalds",
+  "title": "some kind of peace",
+  "year": 2020,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1524005856",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ba/ca/a4/bacaa478-7f8b-3705-61bf-dc36d4f42b30/20UMGIM53475.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35015,
+  "artist": "Sigur Rós",
+  "title": "Takk...",
+  "year": 2005,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1447486974",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ce/3e/b8/ce3eb805-fb13-0200-5856-081ed0014e13/190296926952.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35016,
+  "artist": "Sigur Rós",
+  "title": "Valtari",
+  "year": 2012,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1447494480",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f4/64/95/f4649520-b4ef-c054-23aa-dc2932960ffd/190296919596.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35017,
+  "artist": "Sóley",
+  "title": "We Sink",
+  "year": 2011,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "452619920",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/81/95/0e/81950e6a-69bd-1f44-c38f-e457468c4a1a/880918010724.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35018,
+  "artist": "Ásgeir",
+  "title": "In the Silence (Bonus Edition)",
+  "year": 2014,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1802239638",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/f4/c5/07f4c5a7-9e82-2825-4a9a-201783adbf96/5016958108113.png/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35019,
+  "artist": "Of Monsters and Men",
+  "title": "My Head Is an Animal",
+  "year": 2011,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440808821",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a3/a8/c2/a3a8c2ee-79ca-f4f0-8adb-0060e04432fd/12UMGIM10062.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35020,
+  "artist": "Jónsi",
+  "title": "Go Live",
+  "year": 2010,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1447500455",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e2/23/02/e2230267-1836-69eb-983a-cf386c49e3f3/190296919688.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35021,
+  "artist": "Amiina",
+  "title": "Kurr",
+  "year": 2007,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1587385795",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/24/f6/97/24f697eb-fff2-33ea-728d-46ec4c32e20c/3614978999210.png/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35022,
+  "artist": "Eivør",
+  "title": "Slør",
+  "year": 2015,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1049335300",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/dd/c4/82/ddc482b8-ef30-8760-4afb-22e26cdf5533/mzm.kuujgowc.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35023,
+  "artist": "KALEO",
+  "title": "A / B",
+  "year": 2016,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1107254993",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/74/fb/5e/74fb5e22-3a1b-4468-dc14-e097dc635e44/075679911506.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35024,
+  "artist": "Hozier",
+  "title": "Hozier",
+  "year": 2014,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "923529751",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2f/0a/cb/2f0acb50-8ec8-577f-9405-478b5329c83b/886444702157.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35025,
+  "artist": "Gregory Alan Isakov",
+  "title": "This Empty Northern Hemisphere",
+  "year": 2009,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "316335828",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/99/1c/79/991c79fb-60fd-8ea2-a3fe-696f6f227844/mzi.vlwdrreu.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35026,
+  "artist": "Gregory Alan Isakov",
+  "title": "Evening Machines",
+  "year": 2018,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1753327640",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/ed/83/15ed83dc-8e46-09b2-fb12-764a65a281a3/18573.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35027,
+  "artist": "José González",
+  "title": "In Our Nature",
+  "year": 2007,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "828050112",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/37/5e/30/375e3049-0c0f-4549-7f5c-ef7340b034aa/724596936764.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35028,
+  "artist": "José González",
+  "title": "Vestiges & Claws",
+  "year": 2015,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "933546159",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/db/d0/75/dbd0759c-daa3-4f61-0a3e-9265dca4698e/724596961261.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35029,
+  "artist": "The Tallest Man On Earth",
+  "title": "The Wild Hunt (Bonus Track Version)",
+  "year": 2010,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "445968858",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/13/46/da/mzi.vphzbjfh.tif/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35030,
+  "artist": "The Tallest Man On Earth",
+  "title": "Shallow Grave",
+  "year": 2008,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "385331057",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a0/37/16/a0371670-45af-e032-2ba3-483e46c6c0bd/mzi.pnyetyjq.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35031,
+  "artist": "Great Lake Swimmers",
+  "title": "Ongiara",
+  "year": 2007,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "215886657",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2c/2f/ee/2c2fee2e-98df-b2ac-2a16-cb8d15ed2dda/067003069151.png/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35032,
+  "artist": "Ben Howard",
+  "title": "Every Kingdom",
+  "year": 2011,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440804636",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/87/ea/a8/87eaa882-e383-c351-984d-9c8a4daea14e/11UMGIM20073.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35033,
+  "artist": "Ben Howard",
+  "title": "I Forget Where We Were",
+  "year": 2014,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440821129",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/65/c2/41/65c241c2-ea02-e989-4c70-c616a5cd94ec/00602547010322.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35034,
+  "artist": "Bonny Light Horseman",
+  "title": "Bonny Light Horseman (feat. Eric D. Johnson, Josh Kaufman & Anais Mitchell)",
+  "year": 2020,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1480433371",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/68/42/45/684245d4-4861-6e08-8405-601350d82207/656605347981.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35035,
+  "artist": "Lord Huron",
+  "title": "Lonesome Dreams (Bonus Track Version)",
+  "year": 2012,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1758066410",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/b6/00/f3b600c3-e128-6fe6-8f0a-162145c2d4be/886443581227_Cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35036,
+  "artist": "The Lumineers",
+  "title": "The Lumineers",
+  "year": 2012,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1754219081",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ee/5b/95/ee5b95dc-4086-4e71-98c9-07f9dde84375/18513.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35037,
+  "artist": "Noah Gundersen",
+  "title": "Ledges",
+  "year": 2014,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1654173758",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1c/f8/44/1cf844f8-fa20-bb58-214a-5261b1568021/0.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35038,
+  "artist": "First Aid Kit",
+  "title": "The Lion's Roar (Bonus Track Version)",
+  "year": 2012,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "487053599",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/19/4a/d5/194ad5ce-6cd7-139a-0d0e-756382431416/mzi.eeogqhjc.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35039,
+  "artist": "First Aid Kit",
+  "title": "Ruins",
+  "year": 2018,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1298785869",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b1/4b/87/b14b873c-e987-b447-fbf7-9793b939f8db/886446818238.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35040,
+  "artist": "Lady Lamb",
+  "title": "Ripely Pine (2023 Remastered Version)",
+  "year": 2013,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "594294251",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/11/5d/1d/115d1d7a-9487-4c72-71b6-ec76323240ea/dj.ifrhxnfv.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35041,
+  "artist": "Angel Olsen",
+  "title": "Burn Your Fire For No Witness",
+  "year": 2014,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "738001888",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e6/36/62/e63662cd-1f44-9ccb-2490-fd1d0090ba79/656605224466.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35042,
+  "artist": "Angel Olsen",
+  "title": "MY WOMAN",
+  "year": 2016,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1115790664",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/28/e9/d8/28e9d80b-a026-63aa-818d-f02afb2e5532/656605228464.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35043,
+  "artist": "Angel Olsen",
+  "title": "All Mirrors",
+  "year": 2019,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1472009368",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/30/80/0f/30800ffa-f303-9af5-17e7-7f21be89b91b/656605234465.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35044,
+  "artist": "Joanna Newsom",
+  "title": "Have One On Me",
+  "year": 2010,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "354800970",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6d/fc/5f/6dfc5f8a-0d71-2920-c79c-9484ab06a1d2/781484039020.png/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35045,
+  "artist": "Harold Budd",
+  "title": "Lovely Thunder",
+  "year": 1986,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "714927549",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/ba/9a/6c/ba9a6c88-2e5b-b6f1-ea65-4b5b43519884/00017046156752.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35046,
+  "artist": "Nils Frahm",
+  "title": "All Melody",
+  "year": 2018,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "1451143439",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/82/4f/16/824f16c4-eea7-71ef-ec3b-6b68ad3be0a0/4050486114421_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35047,
+  "artist": "Nils Frahm",
+  "title": "Solo",
+  "year": 2015,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "1451164610",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/96/cc/7b/96cc7b8c-e021-29b4-f3a8-fbaea382d389/4050486110133_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35048,
+  "artist": "Nils Frahm",
+  "title": "Empty",
+  "year": 2020,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "1504523483",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/d6/7b/df/d67bdf8c-80df-3858-ce07-40c356bac88b/3663729116840_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35049,
+  "artist": "A Winged Victory For The Sullen",
+  "title": "Atomos",
+  "year": 2014,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "894692856",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/99/aa/07/99aa0747-a1e5-f3be-4b58-b53b7cc484da/888831406013.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35050,
+  "artist": "Max Richter",
+  "title": "Infra",
+  "year": 2014,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440753701",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/05/2f/30/052f3048-48ad-6fa0-5bf9-8684131482b1/00028947933168.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35051,
+  "artist": "Max Richter",
+  "title": "From Sleep",
+  "year": 2015,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440771769",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b9/44/16/b94416b6-82ea-f6fd-86f5-777b994f787b/15UMGIM26114.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35052,
+  "artist": "Max Richter",
+  "title": "Voices (Pt. 1 & 2)",
+  "year": 2021,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "1565963340",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ab/06/5f/ab065fba-63c6-acbd-30e2-9211736c72b0/20UMGIM35072.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35053,
+  "artist": "Jóhann Jóhannsson",
+  "title": "Fordlândia (Bonus Track Version)",
+  "year": 2008,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "293921148",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/54/6f/43/546f430a-0e5c-c9aa-64dc-094152a917a0/652637281217.png/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35054,
+  "artist": "Hania Rani",
+  "title": "Home",
+  "year": 2020,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "1579362259",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/96/b9/4b/96b94b87-a595-3580-4590-3405f9567daf/5050580731981_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35055,
+  "artist": "Hania Rani",
+  "title": "Ghosts",
+  "year": 2023,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "1691156889",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9e/37/b8/9e37b858-8e49-513b-ebf9-91b171d1c50f/4062548065084_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35056,
+  "artist": "Poppy Ackroyd",
+  "title": "Feathers",
+  "year": 2019,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "1745753077",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/e9/aa/a4e9aaf7-757f-7c06-7bd5-a6c8a1d689ee/5016958995812.png/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35057,
+  "artist": "Poppy Ackroyd",
+  "title": "Resolve",
+  "year": 2018,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "1775527878",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/86/92/da86924b-ee5b-0fda-b339-60d442ef9176/5016958107376.png/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35058,
+  "artist": "Peter Broderick",
+  "title": "Home",
+  "year": 2010,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "452971460",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/a3/3c/10/mzi.xnssytlp.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35059,
+  "artist": "Peter Broderick",
+  "title": "Music for Falling from Trees",
+  "year": 2009,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "377393049",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/39/ab/56/mzi.uxegmvjy.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35060,
+  "artist": "Dustin O'Halloran",
+  "title": "Piano Solos",
+  "year": 2004,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "1763138190",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/25/e6/9c25e689-3570-4705-b7e9-5e3b92575f5b/artwork.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35061,
+  "artist": "Dustin O'Halloran",
+  "title": "Lumiere",
+  "year": 2011,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "1680109480",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/34/9e/fa/349efa80-e7a1-d82d-3acb-dbbe642aaf90/artwork.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35062,
+  "artist": "Hammock",
+  "title": "Everything and Nothing",
+  "year": 2016,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "1577252801",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ff/df/22/ffdf2228-b82c-bccc-017e-44f7438b1661/24159.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35063,
+  "artist": "Explosions In the Sky",
+  "title": "The Earth Is Not a Cold Dead Place",
+  "year": 2003,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "318951781",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/82/ea/6c/82ea6c96-4f61-9b4a-9fad-ce4bbef9f6ed/mzi.fntrndfr.tif/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35064,
+  "artist": "Explosions In the Sky",
+  "title": "Those Who Tell the Truth Shall Die, Those Who Tell the Truth Shall Live Forever",
+  "year": 2001,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "318950013",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/4b/64/01/mzi.egvlreac.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35065,
+  "artist": "Marconi Union",
+  "title": "Weightless (Ambient Transmission, Vol. 2)",
+  "year": 2014,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "909259846",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/08/ac/60/08ac6087-4021-0336-dda3-a762ca95bf8e/cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35066,
+  "artist": "Biosphere",
+  "title": "Shenzhou",
+  "year": 2002,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "122663579",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features/04/92/1c/dj.lwmotonq.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35067,
+  "artist": "Loscil",
+  "title": "Submers",
+  "year": 2002,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "40888244",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/09/71/58/097158d5-d475-285b-70e8-21a0612b974f/dj.ytosgehz.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35068,
+  "artist": "Loscil",
+  "title": "Sea Island",
+  "year": 2014,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "919188909",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9b/02/25/9b022502-332c-b833-bda4-156b598528ce/888831786788.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35069,
+  "artist": "Eluvium",
+  "title": "Talk Amongst the Trees",
+  "year": 2005,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "319355240",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/fd/0f/71fd0f56-e45a-09e7-7747-d7bf187bd4e0/mzi.zkrjhwjz.tif/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35070,
+  "artist": "Eluvium",
+  "title": "An Accidental Memory In the Case of Death",
+  "year": 2004,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "318804033",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/84/fb/c5/mzi.wdfltbpi.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35071,
+  "artist": "Fennesz",
+  "title": "Venice",
+  "year": 2004,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "77854229",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/12/84/22/12842285-f023-e1e7-f13a-c1d7e12c72a1/dj.nucojbbr.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35072,
+  "artist": "Ryuichi Sakamoto",
+  "title": "Out of Noise",
+  "year": 2009,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "1581111016",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0c/69/3f/0c693f28-c0b8-0a97-53ef-44bf7a869fa8/881036000086_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35073,
+  "artist": "Haruomi Hosono",
+  "title": "MERCURIC DANCE(マーキュリック・ダンス～躍動の踊り)",
+  "year": 2008,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "1864929460",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/e2/f7/d6e2f7e8-ca10-d793-b6f4-ebcebceb000f/cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35074,
+  "artist": "Joe Hisaishi",
+  "title": "Kiki's Delivery Service (Original Sountrack)",
+  "year": 1989,
+  "genre": "Ambient",
+  "note": "",
+  "tracks": [],
+  "appleID": "882658777",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/03/9f/2e039f17-8c87-2783-f4a7-2718e1a7c6a9/TKCA-72742.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35075,
+  "artist": "Bill Evans",
+  "title": "Alone (Expanded Edition)",
+  "year": 1968,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1423271295",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c0/c1/5e/c0c15e35-d505-f05a-e958-96d903c08393/06UMGIM10034.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35076,
+  "artist": "Bill Evans",
+  "title": "Symbiosis",
+  "year": 1974,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1299681572",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4e/be/6f/4ebe6fb5-2355-98ff-fbf6-a4ba13752571/cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35077,
+  "artist": "Bill Evans",
+  "title": "Quintessence",
+  "year": 1976,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1596157298",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a7/9d/63/a79d63e2-a9a1-5197-2413-a36ca4a8a820/21CRGIM29889.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35078,
+  "artist": "Keith Jarrett",
+  "title": "The Melody At Night, With You",
+  "year": 1999,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440930475",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8a/c0/17/8ac0178b-e3a4-7d1e-b0c8-c91a2f9577c4/00731454794923.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35079,
+  "artist": "Keith Jarrett",
+  "title": "Sun Bear Concerts (Live)",
+  "year": 1978,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1576461131",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6b/8c/2f/6b8c2f35-692c-54fb-98ee-21f1fed2c6da/21UMGIM37894.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35080,
+  "artist": "Keith Jarrett",
+  "title": "Rio",
+  "year": 2011,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1443535222",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/fc/30/e1/fc30e137-ffe9-1526-3440-62b9a582db7c/00602527766454.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35081,
+  "artist": "Charlie Haden & Pat Metheny",
+  "title": "Beyond the Missouri Sky (Short Stories)",
+  "year": 1996,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440918548",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ca/fc/c4/cafcc466-5800-3ca4-3a55-c57fbfc9f72b/00731453713024.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35082,
+  "artist": "David Darling, Ketil Bjørnstad, Jon Christensen & Terje Rypdal",
+  "title": "The Sea",
+  "year": 1994,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1443877470",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/1f/05/ff/1f05ff8e-c36a-99d5-aaa9-d4bb5d35ef97/00731452171825.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35083,
+  "artist": "Tord Gustavsen Trio",
+  "title": "Changing Places",
+  "year": 2003,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1443161213",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/97/5e/e3/975ee3e6-5af3-6650-c6dc-8f0c7b5a670e/00044001639722.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35084,
+  "artist": "Tord Gustavsen Trio",
+  "title": "The Ground",
+  "year": 2005,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1443927853",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/77/6a/39/776a3976-e7c8-6a72-fd4a-fbd374d990a9/00028947619383.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35085,
+  "artist": "Tord Gustavsen Trio",
+  "title": "Being There",
+  "year": 2007,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1444025848",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c2/5f/d0/c25fd05c-3686-ac0a-512d-8f8659bbd6cf/00602517235175.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35086,
+  "artist": "Esbjörn Svensson Trio",
+  "title": "Good Morning Susie Soho",
+  "year": 2000,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "300018107",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/18/57/24185721-a837-b47b-96e9-1d57ef01e666/cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35087,
+  "artist": "Esbjörn Svensson Trio",
+  "title": "Viaticum (Platinum Edition)",
+  "year": 2005,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "307509920",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/33/f6/c2/33f6c232-29fb-8475-d7e5-7605d45cade3/cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35088,
+  "artist": "Esbjörn Svensson Trio",
+  "title": "Tuesday Wonderland",
+  "year": 2006,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1444031964",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/5c/8f/20/5c8f20de-2118-176f-ab11-53aeb0ae3d11/00602517256200.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35089,
+  "artist": "Bobo Stenson, Anders Jormin & Jon Fält",
+  "title": "Cantando",
+  "year": 2008,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1443425989",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ea/6d/0e/ea6d0eb2-7718-b588-b5c0-ca38bcbe03a7/00602517754621.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35090,
+  "artist": "Bobo Stenson, Anders Jormin & Paul Motian",
+  "title": "Goodbye",
+  "year": 2005,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1444073978",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/8a/31/d08a3106-cdf7-b8e2-971f-357d77034785/00602498251737.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35091,
+  "artist": "Nils Landgren",
+  "title": "Sentimental Journey",
+  "year": 2002,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "299888436",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2b/af/0d/2baf0dc0-db85-13ac-ec5c-cdfe69e5190f/cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35092,
+  "artist": "Ralph Towner",
+  "title": "Anthem",
+  "year": 2001,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1444064952",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cd/79/c8/cd79c810-7a6c-9f64-fbe4-7f60f1e0c639/00731454381420.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35093,
+  "artist": "Ralph Towner",
+  "title": "Open Letter",
+  "year": 1992,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1442984050",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/bd/5d/bc/bd5dbc05-5ee6-27b0-b5fe-ccf864d319b3/00731451198021.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35094,
+  "artist": "John Abercrombie, Jan Hammer & Jack DeJohnette",
+  "title": "Timeless",
+  "year": 1975,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1443388139",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/66/80/17/66801750-44fe-2af5-186b-fecfc9310ee8/00602547809100.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35095,
+  "artist": "John Abercrombie, Dave Holland & Jack DeJohnette",
+  "title": "Gateway",
+  "year": 1975,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1863144602",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/80/b5/ce80b5c6-2573-4544-6815-3418e7c717c8/25UM1IM98143.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35096,
+  "artist": "John Abercrombie",
+  "title": "Characters",
+  "year": 1978,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1443644607",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/02/a9/46/02a946e4-b80f-4050-74e2-7581ef61df81/00042282937223.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35097,
+  "artist": "Gary Burton",
+  "title": "Alone At Last",
+  "year": 1971,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "78969911",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m08/d17/h18/mzi.dewlkvld.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35098,
+  "artist": "Stan Getz",
+  "title": "Sweet Rain",
+  "year": 1967,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1444963171",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/59/6f/9d/596f9d81-e9b3-08a6-30ac-3b55e7c4cac7/00602577174742.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35099,
+  "artist": "Chet Baker",
+  "title": "The Touch of Your Lips",
+  "year": 1979,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "159233558",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/48/79/a4/mzi.wencfque.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35100,
+  "artist": "Chet Baker",
+  "title": "Chet Baker Sings and Plays (Remastered)",
+  "year": 1955,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "724842792",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/bb/17/eb/bb17eb71-0669-45ee-d464-7ae3510dbaa1/13UABIM29636.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35101,
+  "artist": "Ben Webster Quintet",
+  "title": "Soulville",
+  "year": 1957,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1448387601",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/dc/6e/b8/dc6eb830-4a12-0d21-1f83-93055b95b995/00602577174865.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35102,
+  "artist": "Ben Webster",
+  "title": "Ben Webster And Associates (2025 Remaster)",
+  "year": 1959,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1809266545",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/10/62/86106211-e707-98fc-601d-b339185f194a/25UMGIM29928.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35103,
+  "artist": "Tomasz Stanko Quartet",
+  "title": "Lontano",
+  "year": 2006,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1443858965",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/88/3c/c7/883cc736-6110-13c0-ea37-745431445f20/00602498773802.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35104,
+  "artist": "Tomasz Stanko",
+  "title": "Leosia",
+  "year": 1997,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1443798849",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d8/1d/65/d81d655b-6037-e3e2-8083-e5a04221a2d3/00731453169326.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35105,
+  "artist": "Tomasz Stanko New York Quartet",
+  "title": "Wisława",
+  "year": 2013,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1444221733",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a6/5e/d9/a65ed96c-635c-96bf-4eba-f886fdb577db/00602537137725.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35106,
+  "artist": "Enrico Rava, John Abercrombie, Jon Christensen & Palle Danielsson",
+  "title": "The Plot",
+  "year": 1977,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1444200248",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4e/1f/16/4e1f16fa-a4db-ce4a-5b9f-9d2630592fec/00731452328229.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35107,
+  "artist": "Enrico Rava, Paul Motian & Stefano Bollani",
+  "title": "TATI",
+  "year": 2005,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1443650395",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/3c/96/c8/3c96c88f-5ea9-653e-8123-ba4f022ad92f/00602498701744.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35108,
+  "artist": "Enrico Rava & Enrico Rava Quintet",
+  "title": "Easy Living",
+  "year": 2004,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1443212459",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/83/cc/3c/83cc3cc2-fb28-d9e4-7125-38409ed84fe6/00602498120507.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35109,
+  "artist": "Stefano Bollani, Jesper Bodilsen, Morten Lund, Mark Turner & Bill Frisell",
+  "title": "Joy In Spite of Everything",
+  "year": 2014,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1443174063",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/36/19/e8/3619e8db-ffab-1e35-9722-ef9bebc26033/00602537844609.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35110,
+  "artist": "Stefano Bollani Trio",
+  "title": "Stone In The Water",
+  "year": 2009,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1442950085",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/6a/6a/fc/6a6afcdc-7451-7618-7577-c1eaab1d3f47/00602517941618.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35111,
+  "artist": "Marcin Wasilewski Trio",
+  "title": "January",
+  "year": 2008,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1443105968",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a3/74/13/a37413a7-9bd4-e249-6bb1-4a9ca429b965/00602517373457.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35112,
+  "artist": "Marcin Wasilewski, Slawomir Kurkiewicz & Michal Miskiewicz",
+  "title": "Faithful",
+  "year": 2011,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1435770914",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0d/e1/3a/0de13a7c-c8d6-cbcc-8c25-2a30efef51ae/00602567870951.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35113,
+  "artist": "Marcin Wasilewski Trio & Joakim Milder",
+  "title": "Spark of Life",
+  "year": 2014,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1443259469",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/58/e9/da/58e9da20-76c9-b59d-2c64-a50b514b078a/00602547012302.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35114,
+  "artist": "Marcin Wasilewski, Michal Miskiewicz & Slawomir Kurkiewicz",
+  "title": "Trio",
+  "year": 2005,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1442857518",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/79/ad/94/79ad94a3-2814-2b36-32b3-65da61d91e33/00602498206324.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35115,
+  "artist": "Anouar Brahem",
+  "title": "Astrakan Café",
+  "year": 2000,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1658553106",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1d/da/7b/1dda7b00-a114-0876-0766-683f847702e6/15UMGIM67083.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35116,
+  "artist": "Anouar Brahem",
+  "title": "Le pas du chat noir",
+  "year": 2001,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1443296408",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/42/6d/78/426d78ad-35e5-a59f-d7b0-cb951d135b5e/00044001637322.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35117,
+  "artist": "Anouar Brahem",
+  "title": "The Astounding Eyes of Rita",
+  "year": 2009,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1443766830",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e9/2d/f5/e92df566-f19c-f4ca-cb39-08bea6c6c159/00602537765362.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35118,
+  "artist": "Anouar Brahem, Dave Holland, Jack DeJohnette & Django Bates",
+  "title": "Blue Maqams",
+  "year": 2017,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1446742145",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a0/15/80/a01580af-0e71-42ba-a644-2926d27a2a41/00602557672701.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35119,
+  "artist": "Anouar Brahem",
+  "title": "Souvenance",
+  "year": 2014,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1443863672",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a7/68/08/a76808c7-4e99-8a50-8c3a-b259a5ab633b/00602547010865.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35120,
+  "artist": "Jan Garbarek, Ustad Shaukat Hussain & Anouar Brahem",
+  "title": "Madar",
+  "year": 1992,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1443206622",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/3b/50/2c/3b502ccb-cc88-7d3c-0aa2-a56376c38702/00731451907524.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35121,
+  "artist": "Cocteau Twins",
+  "title": "Four-Calendar Café",
+  "year": 1993,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "1712294106",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a9/52/fd/a952fd47-cbbd-261e-e487-467a03fd5318/191400071469.png/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35122,
+  "artist": "Slowdive",
+  "title": "Pygmalion",
+  "year": 1995,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "400647147",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/52/e0/c9/52e0c9eb-f45b-8bfd-a7f6-149783a0a866/mzi.afbfwfqw.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35123,
+  "artist": "Slowdive",
+  "title": "everything is alive",
+  "year": 2023,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "1688456129",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/4f/17/944f17a6-f6b9-3761-bbe4-3257346aa718/68374.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35124,
+  "artist": "Mazzy Star",
+  "title": "Among My Swan",
+  "year": 1996,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "724609718",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c8/b0/7b/c8b07b78-7610-5969-0d34-57dd520d70b1/00724382722458.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35125,
+  "artist": "Mazzy Star",
+  "title": "Seasons of Your Day",
+  "year": 2013,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "676488437",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ba/1c/fa/ba1cfa42-68b5-0d99-5230-4a44720e6d79/887158442087_Cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35126,
+  "artist": "Beach House",
+  "title": "7",
+  "year": 2018,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "1353635536",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/59/90/0c/59900c7a-1e05-4048-6a0b-830bd0f6cbc7/Beach_House_7_Cover_3000x3000_300.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35127,
+  "artist": "Beach House",
+  "title": "Become - EP",
+  "year": 2023,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "1677217316",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/11/0d/3e110de7-8e17-6031-4353-041ebe9c71a7/098787154566.png/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35128,
+  "artist": "Beach House",
+  "title": "Beach House",
+  "year": 2006,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "1248058009",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/13/ca/b8/13cab847-b13e-1053-d934-c54bd1c96849/dj.evcgrean.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35129,
+  "artist": "Lorde",
+  "title": "Melodrama",
+  "year": 2017,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "1428764777",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/11/b1/5811b172-e180-25a6-69e6-4385fbbfb5dc/17UM1IM02207.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35130,
+  "artist": "Lorde",
+  "title": "Solar Power",
+  "year": 2021,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "1572940891",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/46/9d/e2/469de216-6c4f-eb7f-7240-396f167bfe07/21UMGIM51680.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35131,
+  "artist": "Men I Trust",
+  "title": "Headroom",
+  "year": 2015,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "1758207866",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/09/94/3a099457-ae26-1f9e-c0ed-dc43374d0deb/artwork.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35132,
+  "artist": "Clairo",
+  "title": "Sling",
+  "year": 2021,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "1571219341",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8d/2d/26/8d2d263f-9a28-0e61-2eba-25ebcce35a8d/21UMGIM42676.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35133,
+  "artist": "Mitski",
+  "title": "Puberty 2 (10th Anniversary Deluxe Edition)",
+  "year": 2016,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "6769529005",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/86/ed/9a86ed4e-fcd6-2c89-3229-2062173e120d/66100.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35134,
+  "artist": "Mitski",
+  "title": "Laurel Hell",
+  "year": 2022,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "1589295663",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fe/01/99/fe019995-88e4-9e5c-9621-d28953dc9aa5/27273.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35135,
+  "artist": "Mitski",
+  "title": "The Land Is Inhospitable and So Are We",
+  "year": 2023,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "1697335341",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8f/4b/40/8f4b4044-d02b-dc25-7d01-7d9d225fdce4/40240.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35136,
+  "artist": "Wild Nothing",
+  "title": "Nocturne",
+  "year": 2012,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "6789835065",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/e7/2d/64e72dde-b745-f107-af8c-b9283e0dd1a5/cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35137,
+  "artist": "Wild Nothing",
+  "title": "Life of Pause",
+  "year": 2016,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "6789820098",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/95/da/7395dafb-4301-33d5-c9a2-55df6479f216/cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35138,
+  "artist": "Washed Out",
+  "title": "Paracosm (Bonus Track Version)",
+  "year": 2013,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "655768700",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4c/bb/cb/4cbbcbee-1c7b-ff40-b89a-0f369745dba4/WashedOut_Paracosm_2400.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35139,
+  "artist": "Washed Out",
+  "title": "Purple Noon",
+  "year": 2020,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "1520488140",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/88/8c/e6/888ce6d1-9e11-9310-5322-abd0d2d4bb0b/purplenooncopyfrom_clipboard.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35140,
+  "artist": "Real Estate",
+  "title": "Atlas",
+  "year": 2014,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "784925483",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0e/4a/9d/0e4a9db7-ef12-7c27-d9e8-743807a814d3/Real_Estate_-_Atlas.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35141,
+  "artist": "Real Estate",
+  "title": "Real Estate",
+  "year": 2009,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "808285572",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c9/79/6f/c9796f6f-368d-4bb8-4211-872a07f2bc2b/616822087527_cover.tif/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35142,
+  "artist": "The xx",
+  "title": "I See You",
+  "year": 2017,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "1170763548",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bc/c2/4e/bcc24e7c-b389-682c-8f17-5bcb3c4e5f8f/889030016157.png/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35143,
+  "artist": "Jessica Pratt",
+  "title": "Jessica Pratt",
+  "year": 2012,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "1785240808",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c8/13/a3/c813a3c6-974f-7053-0a71-684f65e94d05/539770.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 35144,
+  "artist": "Jessica Pratt",
+  "title": "Here in the Pitch",
+  "year": 2024,
+  "genre": "Dream pop",
+  "note": "",
+  "tracks": [],
+  "appleID": "1778084718",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/71/38/ab7138ca-5377-12ab-1270-fe413685d2f2/3663729350244_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "winter"
+  ],
+  "seasonOnly": true
  }
 ]
