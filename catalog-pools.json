@@ -86905,5 +86905,373 @@
    "winter"
   ],
   "seasonOnly": true
+ },
+ {
+  "id": 36000,
+  "artist": "Elton John",
+  "title": "Step Into Christmas",
+  "year": 2023,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1714636962",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ca/8f/fa/ca8ffa5a-de90-17eb-3688-861091fc0185/23UM1IM46570.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 36001,
+  "artist": "Robbie Williams",
+  "title": "The Christmas Present (Deluxe)",
+  "year": 2020,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1539183426",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d1/73/c9/d173c945-4b56-2e17-5da5-874b9a8c609c/886448887188.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 36002,
+  "artist": "Rod Stewart",
+  "title": "Merry Christmas, Baby (Deluxe Edition)",
+  "year": 2012,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440855561",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2b/6a/20/2b6a20bd-be19-ebe8-e0d0-94c4755dc0ac/12UMGIM47959.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 36003,
+  "artist": "Ashanti",
+  "title": "Ashanti's Christmas",
+  "year": 2003,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1445667015",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ca/78/fb/ca78fb60-d09e-476e-1457-21a46ce574b2/06UMGIM16940.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 36004,
+  "artist": "Alicia Keys",
+  "title": "Santa Baby",
+  "year": 2022,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1651348683",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4a/e0/53/4ae05324-5a87-3b20-7551-dcc6e7a62cae/194690962998_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 36005,
+  "artist": "Donny Osmond",
+  "title": "Christmas At Home",
+  "year": 1998,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1490941092",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/df/de/2e/dfde2e8b-5e29-6ff6-4a41-63af9eb21636/886448202981.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 36006,
+  "artist": "Lauren Daigle",
+  "title": "Behold",
+  "year": 2016,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1560662720",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/81/f4/2d/81f42d0a-36da-e025-eeb4-36df9d1cd539/829619143959.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 36007,
+  "artist": "Tori Kelly",
+  "title": "A Tori Kelly Christmas",
+  "year": 2020,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1536066369",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fd/08/71/fd08714b-a4cc-9c8e-a4ca-313e76b86a0a/20UMGIM76293.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 36008,
+  "artist": "Jonas Brothers",
+  "title": "A Very Jonas Christmas Movie (Original Soundtrack)",
+  "year": 2025,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1847733259",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/5c/9d/295c9ded-1084-c43c-4a15-8b18a3ac1bb7/25UM1IM68789.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 36009,
+  "artist": "Susan Boyle",
+  "title": "The Gift",
+  "year": 2010,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "400756489",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/b5/db/67/mzi.wtaunazm.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 36010,
+  "artist": "Susan Boyle",
+  "title": "Home For Christmas",
+  "year": 2013,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "717419700",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/31/fc/cf/31fccf19-7804-e7cb-0168-cd2e06919ded/886444019194.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 36011,
+  "artist": "Cher",
+  "title": "Christmas (Deluxe Edition)",
+  "year": 2026,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "6823799579",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/f9/28/38f92879-1260-dcc8-9463-773ebaa63cdd/093624812098.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 36012,
+  "artist": "Jimmy Fallon",
+  "title": "Holiday Seasoning (Sweater Deluxe)",
+  "year": 2025,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1854676754",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/f4/7f/97f47f9e-0141-1836-affe-39eea558e6e1/24UM1IM09810.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 36013,
+  "artist": "Andrea Bocelli",
+  "title": "My Christmas",
+  "year": 2009,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440829322",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0e/5e/e9/0e5ee96a-89e2-1d5a-815d-3daa0fb0e6bf/15UMGIM02110.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 36014,
+  "artist": "Michael McDonald",
+  "title": "Season of Peace - The Christmas Collection",
+  "year": 2018,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1821043657",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/9b/95/679b9509-28f1-2b65-9e1d-c4807e9b7445/4050538425475.png/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 36015,
+  "artist": "Gladys Knight",
+  "title": "A Christmas Celebration",
+  "year": 2006,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1811468666",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ee/55/4e/ee554e24-6b94-b084-4e98-ba615f0f3d15/783027004625.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 36016,
+  "artist": "Jackie Evancho",
+  "title": "Heavenly Christmas",
+  "year": 2011,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "566736008",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/9f/de/a9/9fdea91e-7409-f4fb-9394-cdde4c51e8ac/886443620025.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 36017,
+  "artist": "Il Divo",
+  "title": "The Christmas Collection",
+  "year": 2005,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "203803456",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/84/ad/4b/mzi.ccpovrfp.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 36018,
+  "artist": "Straight No Chaser",
+  "title": "I'll Have Another...Christmas Album",
+  "year": 2016,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1157640511",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/da/8b/f9da8baf-2cc5-8811-22b5-82dfde580740/075679910417.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 36019,
+  "artist": "Straight No Chaser",
+  "title": "Christmas Cheers (Deluxe)",
+  "year": 2009,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "737692536",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/50/10/c0/5010c0f4-5e46-d874-96b3-4e1acb3c57f0/075679947390.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 36020,
+  "artist": "Brett Eldredge",
+  "title": "Glow (Deluxe)",
+  "year": 2016,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1438552401",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cf/7b/b6/cf7bb6d7-cee7-b803-241d-b20223bafdf4/093624904656.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 36021,
+  "artist": "Kenny Chesney",
+  "title": "All I Want For Christmas Is A Real Good Tan (Deluxe Version)",
+  "year": 2003,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1538055661",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/7a/bf/9d/7abf9d41-8992-e12b-33c3-66ba45df8823/886448815891.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 36022,
+  "artist": "Chris Young",
+  "title": "It Must Be Christmas",
+  "year": 2016,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1162237901",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/f2/2a/36/f22a3606-c8ca-16ef-3243-287f7a86625c/886446131627.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
  }
 ]
