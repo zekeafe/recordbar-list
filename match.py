@@ -141,7 +141,10 @@ GENRES = ['Jazz', 'City pop', 'Fusion', 'Soul', 'Funk', 'Hip hop', 'Bossa nova',
           'Folk', 'Rock', 'Electronic', 'Ambient', 'Dream pop', 'Trip hop',
           # December 2026: new genres, at the end so the others keep their picks. Off in the app until someone turns them on.
           'Reggae & dub', 'Afrobeat & highlife', 'Latin & salsa', 'Brazilian', 'Blues',
-          'Soundtracks & library', 'Psych & krautrock', 'Gospel', 'Jazz-funk & boogie']
+          'Soundtracks & library', 'Psych & krautrock', 'Gospel', 'Jazz-funk & boogie',
+          # December 19: broader genres, off in the app until turned on
+          'Americana & country', 'Pop', 'Indie & alternative', 'Singer-songwriter', 'Punk & new wave',
+          'Disco & dance', 'R&B', 'Classical & modern classical', 'World & Celtic']
 
 
 def mix(x):
