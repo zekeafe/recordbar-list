@@ -102,7 +102,7 @@ def add_pool(catalog):
             continue
         r = {'id': p['id'], 'artist': p['artist'], 'title': p['title'], 'year': p['year'], 'genre': p['genre'],
              'note': p.get('note') or '', 'tracks': p.get('tracks') or []}
-        for k in ('appleID', 'artwork', 'tier'):
+        for k in ('appleID', 'artwork', 'tier', 'seasons', 'seasonOnly'):
             if p.get(k): r[k] = p[k]
         ids.add(r['id'])
         twins.append(r)

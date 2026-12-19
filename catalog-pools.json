@@ -82377,5 +82377,2213 @@
   "appleID": "558283899",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/c7/1b/8b/c71b8b95-87b0-0a70-ad04-af7574ac0a18/838446001950.jpg/{w}x{h}bb.jpg",
   "tier": "d"
+ },
+ {
+  "id": 34000,
+  "artist": "Frank Sinatra",
+  "title": "Christmas",
+  "year": 2013,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440842651",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/70/bc/31/70bc3108-06a8-1e22-beaf-5cb8170d9023/15UMGIM45332.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34001,
+  "artist": "Perry Como",
+  "title": "Season's Greetings",
+  "year": 1959,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "308412615",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/f8/95/8a/mzi.bqgdjfus.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34002,
+  "artist": "Andy Williams",
+  "title": "The Andy Williams Christmas Album",
+  "year": 1963,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "171434474",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34003,
+  "artist": "Johnny Mathis",
+  "title": "Merry Christmas",
+  "year": 1958,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "192688332",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/30/bb/1c/30bb1ce6-2882-d5cf-8b5f-c068ffeaf0fc/074640802126.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34004,
+  "artist": "Johnny Mathis",
+  "title": "Christmas Eve with Johnny Mathis",
+  "year": 1986,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "198229035",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2e/19/eb/2e19ebcd-5413-933b-72f5-d9d7a8b76845/074644044720.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34005,
+  "artist": "Ray Conniff and The Ray Conniff Singers",
+  "title": "We Wish You A Merry Christmas",
+  "year": 1962,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "217288063",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/de/56/f7/de56f7a3-99fd-66a0-e251-902439d8d0e7/dj.aqhbgkyr.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34006,
+  "artist": "Doris Day",
+  "title": "The Doris Day Christmas Album",
+  "year": 1964,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "294428439",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/42/0e/e3/mzi.zhbufrnu.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34007,
+  "artist": "Eartha Kitt",
+  "title": "Santa Baby",
+  "year": 2020,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1540371770",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f0/1c/9e/f01c9e20-ef4f-a90c-1583-0fd6f7a3fceb/886448919353.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34008,
+  "artist": "Tony Bennett",
+  "title": "A Swingin' Christmas (feat. Count Basie and His Big Band)",
+  "year": 2008,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "293005698",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/8d/54/1a/8d541a44-47f5-699f-b615-8a835c378af2/888880804846.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34009,
+  "artist": "Michael Bublé",
+  "title": "Christmas",
+  "year": 2011,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "669854820",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34010,
+  "artist": "Michael Bublé",
+  "title": "Christmas (Deluxe 10th Anniversary Edition)",
+  "year": 2024,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1831874210",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34011,
+  "artist": "Harry Connick, Jr.",
+  "title": "When My Heart Finds Christmas",
+  "year": 1993,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "209700462",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/90/f3/5d/90f35d4a-f4b6-47f7-7928-b72526aa46b0/mzi.igdzzbyv.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34012,
+  "artist": "Harry Connick, Jr.",
+  "title": "Harry For The Holidays",
+  "year": 2003,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "290666071",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/1e/6a/24/mzi.hkjhqpsx.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34013,
+  "artist": "Harry Connick, Jr.",
+  "title": "What A Night! A Christmas Album",
+  "year": 2008,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "294373574",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/61/9d/fd/619dfdf3-6eaa-ad4f-5c11-b2a45a700c30/dj.umftcjho.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34014,
+  "artist": "Rod Stewart",
+  "title": "Merry Christmas, Baby",
+  "year": 2012,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440719963",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/7b/0b/68/7b0b6823-7164-a21c-6932-aa9f97cde37a/12UMGIM47957.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34015,
+  "artist": "Barry Manilow",
+  "title": "In The Swing Of Christmas",
+  "year": 2007,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "332823733",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/22/32/5c/mzi.symnersv.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34016,
+  "artist": "Barry Manilow",
+  "title": "A Christmas Gift Of Love",
+  "year": 2002,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "198113442",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/e2/86/8a/mzi.dtjbmkqu.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34017,
+  "artist": "Gloria Estefan",
+  "title": "Christmas Through Your Eyes (Deluxe Version)",
+  "year": 1993,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1587238024",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/56/a8/c7/56a8c7fa-0dec-8f92-9498-c5d90bfde1be/886448698913.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34018,
+  "artist": "Rosemary Clooney",
+  "title": "White Christmas",
+  "year": 1996,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1444038105",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ba/bd/57/babd5781-682e-8024-9e8b-fbde51a493a1/00013431471929.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34019,
+  "artist": "Kenny G",
+  "title": "Miracles: The Holiday Album",
+  "year": 1994,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "402046254",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a0/bd/ff/a0bdff4d-a57f-ab16-986e-4191b7b1b830/mzi.hvikmhfq.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34020,
+  "artist": "The Brian Setzer Orchestra",
+  "title": "Boogie Woogie Christmas",
+  "year": 2002,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1861537554",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/4f/b1/be4fb17b-a006-3817-00a4-79384c892567/196292590685_Cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34021,
+  "artist": "The Brian Setzer Orchestra",
+  "title": "Dig That Crazy Christmas (Bonus Track Version)",
+  "year": 2008,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1866755082",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/ee/6e/a2ee6e24-bff0-c1b5-d7bf-819e2cb6a167/196292590425_Cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34022,
+  "artist": "Pink Martini",
+  "title": "Joy to the World",
+  "year": 2010,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1030676206",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/7b/c3/a7/7bc3a795-5878-0126-4057-553af85960b2/886445450668.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34023,
+  "artist": "Straight No Chaser",
+  "title": "Holiday Spirits (10th Anniversary Edition) [Bonus Track Version]",
+  "year": 2008,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1442592195",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fe/d9/11/fed91111-79de-7225-1b9a-a4cccef7ef71/075679857835.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34024,
+  "artist": "Chris Botti",
+  "title": "December (Deluxe Version)",
+  "year": 2002,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1587233431",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fe/df/36/fedf361d-9e5a-5335-016c-943dcb5e33be/886448698357.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34025,
+  "artist": "Kurt Elling",
+  "title": "The Beautiful Day (Kurt Elling Sings Christmas)",
+  "year": 2016,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1165541507",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/83/7a/f8/837af84b-ef36-051c-65f9-b3ee3f4053b9/886445937084.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34026,
+  "artist": "Mel Tormé",
+  "title": "Christmas Songs",
+  "year": 1992,
+  "genre": "Jazz",
+  "note": "",
+  "tracks": [],
+  "appleID": "1443296453",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/d1/11/4dd11163-a784-bdd7-0ac9-39e87c359e57/00888072380110.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34027,
+  "artist": "Mariah Carey",
+  "title": "Merry Christmas (Deluxe Anniversary Edition)",
+  "year": 1994,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1480780245",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1f/db/b1/1fdbb174-b7f3-2cb9-1e28-83e8137b95ae/886447958520.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34028,
+  "artist": "Mariah Carey",
+  "title": "Merry Christmas II You",
+  "year": 2010,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1445727176",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/14/7f/27147f3a-2d17-1ff0-071a-9e085522d34b/10UMGIM27509.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34029,
+  "artist": "Mariah Carey",
+  "title": "Mariah Carey's Magical Christmas Special (Apple TV+ Original Soundtrack)",
+  "year": 2020,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1541405636",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a2/2e/30/a22e30d1-d843-2713-110e-8c78a04e59e3/886448926689.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34030,
+  "artist": "Whitney Houston",
+  "title": "One Wish: The Holiday Album",
+  "year": 2003,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "255944953",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/07/e1/c5/07e1c530-d0f9-bb4b-9e88-6ec7be297107/dj.vxmstojt.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34031,
+  "artist": "Céline Dion",
+  "title": "These Are Special Times",
+  "year": 1998,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1537178490",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a1/19/40/a11940e9-2bf4-7d56-df1d-47fe7c736d7e/886448694656.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34032,
+  "artist": "Christina Aguilera",
+  "title": "My Kind Of Christmas",
+  "year": 2000,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "402051707",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/e7/c4/31/mzi.cmrkadag.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34033,
+  "artist": "Mary J. Blige",
+  "title": "A Mary Christmas",
+  "year": 2013,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440819962",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b5/b2/09/b5b2091b-fbc0-772c-8244-e442a5f22e39/13UAAIM79700.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34034,
+  "artist": "John Legend",
+  "title": "A Legendary Christmas: Deluxe Edition",
+  "year": 2018,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1485014022",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/72/c9/f7/72c9f778-6936-43a9-9cc0-f2e38b34ff40/886447898284.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34035,
+  "artist": "Jennifer Hudson",
+  "title": "The Gift Of Love",
+  "year": 2024,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1778381464",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/80/bf/2e/80bf2e2d-006c-324b-8eb3-c713a3a93a1c/24UMGIM90830.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34036,
+  "artist": "Toni Braxton",
+  "title": "Snowflakes",
+  "year": 2001,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "255373671",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/eb/fd/f0/ebfdf006-d409-e62b-05ac-a98a120dd14e/078221472326.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34037,
+  "artist": "Destiny's Child",
+  "title": "8 Days of Christmas (Deluxe Version)",
+  "year": 2001,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1596948695",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0b/6c/79/0b6c7971-6713-9a4a-bcca-b37e6373aef7/886449439836.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34038,
+  "artist": "Kirk Franklin & The Family",
+  "title": "Christmas",
+  "year": 1995,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "299542281",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/54/fa/04/54fa04aa-12c1-a4b7-168e-17a60e0622e7/mzi.kgpltceb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34039,
+  "artist": "CeCe Winans",
+  "title": "Joyful, Joyful: A Christmas Album",
+  "year": 2024,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1773340266",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/2b/3d/102b3dd4-d317-7df2-8846-31e579dde03a/196872460209.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34040,
+  "artist": "Anita Baker",
+  "title": "Christmas Fantasy",
+  "year": 2005,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1489841828",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/18/09/f3/1809f307-683d-6995-56e4-4d86d1f4a43d/859735485145_cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34041,
+  "artist": "Babyface",
+  "title": "Christmas with Babyface (Deluxe Version)",
+  "year": 1998,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1537673144",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fd/0b/22/fd0b2279-0cd5-7159-a270-bf1bdd702b32/886448695776.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34042,
+  "artist": "Brenda Lee",
+  "title": "Merry Christmas from Brenda Lee",
+  "year": 1964,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1442732091",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a3/81/94/a38194ee-2df6-8b03-f9ce-4e4889616d4a/18UMGIM75360.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34043,
+  "artist": "Brenda Lee",
+  "title": "Rockin' Around the Christmas Tree",
+  "year": 1999,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1444032014",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34044,
+  "artist": "Jackie Wilson",
+  "title": "Merry Christmas from Jackie Wilson",
+  "year": 1963,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "403289468",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/dd/e4/d6/mzi.qjejujwd.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34045,
+  "artist": "Justin Bieber",
+  "title": "Under The Mistletoe (Deluxe Edition)",
+  "year": 2011,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440640693",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/71/b9/49/71b9493c-57d3-c2dc-0ef0-d38417d7e937/11UMGIM34123.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34046,
+  "artist": "Kelly Clarkson",
+  "title": "When Christmas Comes Around...",
+  "year": 2021,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1586039341",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/31/1c/4e/311c4e60-af75-321d-7323-1a31ffd08eb0/075679773852.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34047,
+  "artist": "Leona Lewis",
+  "title": "Christmas, With Love",
+  "year": 2013,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "731437243",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features6/v4/db/50/59/db5059dd-0c32-3894-de46-50b2707217ba/dj.arsktdnn.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34048,
+  "artist": "Meghan Trainor",
+  "title": "A Very Trainor Christmas (Deluxe)",
+  "year": 2021,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1771953317",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/88/86/14/888614f5-cf41-f967-dce2-90a473f7e5ed/196872523751.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34049,
+  "artist": "Sia",
+  "title": "Everyday Is Christmas (Deluxe)",
+  "year": 2017,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440098012",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/c3/21/85c32113-1c4c-571c-7602-88f568d8081c/075679861016.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34050,
+  "artist": "Gwen Stefani",
+  "title": "You Make It Feel Like Christmas (Deluxe Edition - 2020)",
+  "year": 2020,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1536494800",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a1/89/5d/a1895dd5-f61e-e14e-b7b2-c1c4aa434934/20UMGIM91349.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34051,
+  "artist": "Jessie James Decker",
+  "title": "This Christmas",
+  "year": 2015,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1737497430",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/af/8d/0eaf8d4f-a2b0-afe4-60a8-923c85ff4b98/859715923612_JessieJamesDeckerThisChristmasEP.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34052,
+  "artist": "Michael Bolton",
+  "title": "A Swingin' Christmas",
+  "year": 2007,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1854473860",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/fb/e3/3bfbe369-d608-2e22-cc08-a79e2799c3fc/5056868104928.png/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34053,
+  "artist": "Kylie Minogue",
+  "title": "Kylie Christmas (Fully Wrapped)",
+  "year": 2025,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "6796030567",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/04/53/460453db-a937-a90f-5246-98e36d8d436d/5026854149585.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34054,
+  "artist": "Cher",
+  "title": "Christmas",
+  "year": 2023,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1707634090",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ac/d5/7f/acd57f02-85dc-6110-e352-efcab992b595/093624851219.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34055,
+  "artist": "Kacey Musgraves",
+  "title": "A Very Kacey Christmas",
+  "year": 2016,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440870474",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/10/61/a6/1061a630-6bba-a05f-6375-2d340c82ecdb/16UMGIM63225.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34056,
+  "artist": "Jewel",
+  "title": "Joy: A Holiday Collection",
+  "year": 1999,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1576788474",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/a7/ce/fba7cecd-be02-7436-ab9b-84cd4f218e4f/18CRGIM06001.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34057,
+  "artist": "José Feliciano",
+  "title": "Feliz Navidad",
+  "year": 1970,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "255615877",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34058,
+  "artist": "*NSYNC",
+  "title": "Home For Christmas (Deluxe Version)",
+  "year": 1998,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1587240105",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/1a/8f/e51a8f6f-a18c-596f-2011-bb1dad5f5958/886449471355.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34059,
+  "artist": "Backstreet Boys",
+  "title": "A Very Backstreet Christmas",
+  "year": 2022,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1639886283",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/95/e5/49/95e549de-b4c7-b6a8-72ca-d30000bab9ac/4050538854701.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34060,
+  "artist": "Hanson",
+  "title": "Snowed In",
+  "year": 1997,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440911534",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c2/c5/f4/c2c5f42d-6cfb-c1c5-8f4f-1fb9ed707864/06UMGIM03167.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34061,
+  "artist": "98°",
+  "title": "This Christmas",
+  "year": 1999,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440796354",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/53/22/cd/5322cd60-29aa-a21d-5e67-f920777bd726/06UMGIM03582.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34062,
+  "artist": "New Kids On the Block",
+  "title": "Merry, Merry Christmas",
+  "year": 1989,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "293908636",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/d1/1a/a3/d11aa3bb-618a-8e9b-5995-bf50f642a738/888880740960.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34063,
+  "artist": "Trisha Yearwood",
+  "title": "Christmas",
+  "year": 2016,
+  "genre": "Soul",
+  "note": "",
+  "tracks": [],
+  "appleID": "1442873781",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/f9/73/23/f973232b-d504-6ada-debc-032721f97c5f/00602557078145.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34064,
+  "artist": "Elvis Presley",
+  "title": "Elvis' Christmas Album",
+  "year": 1957,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "676288305",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e0/04/02/e0040287-bd23-a030-693b-c48d146de930/886444095303.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34065,
+  "artist": "Elvis Presley",
+  "title": "Elvis Sings the Wonderful World of Christmas",
+  "year": 1971,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1011272662",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/40/c8/5840c874-0c80-db42-f631-2edf34c9bb55/886445345926.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34066,
+  "artist": "Dolly Parton & Kenny Rogers",
+  "title": "Once Upon a Christmas",
+  "year": 1984,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "258611459",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/59/e5/6f/59e56f9c-645c-02c2-1020-1e96f5506d2b/dj.vwmzfxdz.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34067,
+  "artist": "Dolly Parton",
+  "title": "A Holly Dolly Christmas (Ultimate Deluxe Edition)",
+  "year": 2020,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1641677077",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f4/06/91/f4069179-c077-6e1e-8259-9c20c974ba5b/093624870265.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34068,
+  "artist": "Kenny Rogers",
+  "title": "Christmas",
+  "year": 1981,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1435547978",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/af/6d/faaf6d2e-8080-1c4c-b18c-3f18c9a5b571/18UMGIM31496.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34069,
+  "artist": "Kenny Rogers",
+  "title": "The Gift",
+  "year": 1996,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "199090095",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/c6/49/6e/mzi.xwuxbotw.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34070,
+  "artist": "John Denver & The Muppets",
+  "title": "A Christmas Together",
+  "year": 1979,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1482519604",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ec/65/48/ec6548ad-db62-2169-6141-5dc60369b9db/cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34071,
+  "artist": "John Denver",
+  "title": "Rocky Mountain Christmas",
+  "year": 1975,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1453877734",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/eb/93/9a/eb939adb-b648-d674-726d-10ab105f3b34/886447581902.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34072,
+  "artist": "Bob Dylan",
+  "title": "Christmas In The Heart",
+  "year": 2009,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "331549170",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c5/a7/45/c5a74586-c39b-74a3-539b-990457e9a657/884977351545.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34073,
+  "artist": "Neil Diamond",
+  "title": "The Christmas Album",
+  "year": 1992,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440844765",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/fb/20/77/fb2077de-14c8-c6e7-367f-33429d183c53/00602547673343.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34074,
+  "artist": "Neil Diamond",
+  "title": "A Cherry Cherry Christmas",
+  "year": 2009,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1443086898",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d4/6f/45/d46f457c-5ff2-5d38-a21c-ed4923435ad3/00602547671189.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34075,
+  "artist": "James Taylor",
+  "title": "James Taylor At Christmas",
+  "year": 2004,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1842965267",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/95/46/8d/95468dd0-c57d-e1bf-8cec-8ccb9eca9b38/196873384382.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34076,
+  "artist": "Sarah McLachlan",
+  "title": "Wintersong",
+  "year": 2006,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "200880196",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/b0/4b/c1/b04bc17b-56f2-3712-348d-961b796c25e7/dj.flyjelne.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34077,
+  "artist": "Sting",
+  "title": "If On a Winter's Night... (Bonus Track Version)",
+  "year": 2009,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1445748451",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/50/f9/ca/50f9caf9-8a96-4ce1-ba8e-3fbcddfaa736/00602527207001.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34078,
+  "artist": "Loreena McKennitt",
+  "title": "A Midwinter Night's Dream",
+  "year": 2013,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440825467",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/f1/cf/91/f1cf9151-b45d-32c7-9042-675297c41ebd/00602537646333.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34079,
+  "artist": "Enya",
+  "title": "And Winter Came (Deluxe Version)",
+  "year": 2008,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "295597610",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/42/48/9a/42489ab0-bde6-2bd6-8a2a-141cbc6051c9/mzi.jzcqycxg.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34080,
+  "artist": "Mannheim Steamroller",
+  "title": "Christmas",
+  "year": 1984,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "577633220",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/db/01/07/db010777-943b-12a5-06ce-f57307e92467/Cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34081,
+  "artist": "Mannheim Steamroller",
+  "title": "A Fresh Aire Christmas",
+  "year": 1993,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "577924267",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/d0/e7/4a/d0e74a22-b0fb-0b05-0166-8f2c4c04bc62/dj.yvtglpsq.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34082,
+  "artist": "Trans-Siberian Orchestra",
+  "title": "Christmas Eve and Other Stories",
+  "year": 1996,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "206345419",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e0/7c/f4/e07cf4d8-8fbf-96df-ae7a-6a25c8583256/mzi.sxqwkjew.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34083,
+  "artist": "Trans-Siberian Orchestra",
+  "title": "The Lost Christmas Eve",
+  "year": 2004,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "26243329",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/46/d9/b8/46d9b83b-736b-37d7-8abf-b1a08e4e06e9/dj.qxegphpt.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34084,
+  "artist": "Trans-Siberian Orchestra",
+  "title": "The Ghosts of Christmas Eve",
+  "year": 2016,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1159442656",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/60/13/95/60139550-3e79-aee7-5eaa-7cbae49fd96e/603497872008.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34085,
+  "artist": "Carpenters",
+  "title": "Christmas Portrait (Special Edition)",
+  "year": 1978,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1434882633",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/1f/ca/a9/1fcaa99f-073c-4deb-7a48-c78895b8ed71/06UMGIM06725.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34086,
+  "artist": "Barbra Streisand",
+  "title": "A Christmas Album (2024 Remaster)",
+  "year": 1967,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1763705308",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/ff/b1/40ffb1f8-e22d-0a34-9d34-1bf37e34f354/196872097726.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34087,
+  "artist": "Barbra Streisand",
+  "title": "Christmas Memories (2024 Remastered)",
+  "year": 2001,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1769100261",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9a/bc/75/9abc753d-7d4f-7278-e738-37dcd736a236/196872320879.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34088,
+  "artist": "Amy Grant",
+  "title": "Home for Christmas",
+  "year": 1992,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "716132264",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f7/93/e9/f793e94a-b1c5-e20b-4a6a-d7b4859e9b61/13UACIM70122.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34089,
+  "artist": "Amy Grant",
+  "title": "A Christmas Album",
+  "year": 1983,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "716360690",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7b/c8/c2/7bc8c21c-37d6-3d95-81f7-14bc454a0440/00094639679157.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34090,
+  "artist": "Amy Grant",
+  "title": "Tennessee Christmas (10th Anniversary Edition)",
+  "year": 2026,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "6826480005",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/19/11/90/191190d9-5c79-3020-0888-d1a901a97b6e/26SYMIM37506.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34091,
+  "artist": "Vince Gill",
+  "title": "Let There Be Peace On Earth",
+  "year": 1993,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440752169",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/19/d7/2b19d7ce-ee49-9f0c-7355-142dca219eac/06UMGIM06376.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34092,
+  "artist": "Vince Gill & Patrick Williams and His Orchestra",
+  "title": "Breath of Heaven: A Christmas Collection",
+  "year": 1998,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1444149954",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/a1/5d/8ba15dd3-eac2-bd6d-f192-cafd3574e0e1/06UMGIM03486.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34093,
+  "artist": "Reba McEntire",
+  "title": "My Kind of Christmas",
+  "year": 2016,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1444794419",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6c/61/de/6c61de24-eb3d-2086-2fbd-46783eb09081/18OPBMR00117.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34094,
+  "artist": "Carrie Underwood",
+  "title": "My Gift (Special Edition)",
+  "year": 2020,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1581268977",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/68/ae/3d/68ae3deb-44cf-3d8b-283a-a410206f8309/21UMGIM63387.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34095,
+  "artist": "Blake Shelton",
+  "title": "Cheers, It's Christmas. (Deluxe Version)",
+  "year": 2012,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1292301997",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/82/63/80/826380d3-54ec-68e3-91ad-057ef1ed463b/093624910633.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34096,
+  "artist": "Pentatonix",
+  "title": "That's Christmas To Me (Deluxe Edition)",
+  "year": 2014,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1049042966",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/44/85/cc/4485cc53-2ad8-c1cd-c6bc-d3e302e964ca/886445528350.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34097,
+  "artist": "Pentatonix",
+  "title": "A Pentatonix Christmas (Deluxe)",
+  "year": 2017,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1296454740",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/20/9c/87/209c87ba-7992-8062-0576-758c8550564a/886446670744.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34098,
+  "artist": "Pentatonix",
+  "title": "PTXmas (Deluxe Edition)",
+  "year": 2012,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "877653086",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c6/f4/3d/c6f43d4b-52f8-4e8c-b7dd-f937d39bb960/886444622783.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34099,
+  "artist": "Pentatonix",
+  "title": "Christmas Is Here!",
+  "year": 2018,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1438662939",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/80/af/bd/80afbd1c-a3d1-d790-3662-fa206e0d7b71/886447285084.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34100,
+  "artist": "Pentatonix",
+  "title": "The Greatest Christmas Hits",
+  "year": 2023,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1703313332",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f8/0e/ff/f80eff2c-0683-3509-ee6d-5d2eb3cad7a2/196871348294.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34101,
+  "artist": "Pentatonix",
+  "title": "Holidays Around the World",
+  "year": 2022,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1645380889",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f8/1e/86/f81e86bd-630f-4ed6-182b-b9059c228c6f/196589406675.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34102,
+  "artist": "Pentatonix",
+  "title": "We Need A Little Christmas",
+  "year": 2020,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1538484436",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/63/19/7563194b-7cec-6709-cd0d-bad29d9b0a9c/886448750703.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34103,
+  "artist": "Pentatonix",
+  "title": "Evergreen",
+  "year": 2021,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1586855816",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a0/73/27/a07327f9-a7ab-ef7c-32e5-a8c7b1a2420e/886449547548.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34104,
+  "artist": "Home Free",
+  "title": "Full Of Cheer (Deluxe)",
+  "year": 2014,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "922564767",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/db/1f/ea/db1fea9b-e2a3-9cac-1419-c17e3f2980cf/886444866323.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34105,
+  "artist": "Straight No Chaser",
+  "title": "Under the Influence: Holiday Edition",
+  "year": 2013,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "936246268",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2d/19/4a/2d194aea-b969-9dd5-4f36-3371b4d30853/075679932617.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34106,
+  "artist": "Josh Groban",
+  "title": "Noël (Deluxe Edition)",
+  "year": 2007,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1293259210",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fa/6f/53/fa6f5325-58af-3b8f-0053-fb99326c5144/093624909460.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34107,
+  "artist": "Idina Menzel",
+  "title": "Holiday Wishes",
+  "year": 2014,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "924313589",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5d/97/71/5d9771e1-42ee-c97a-0d34-4227f107d696/093624934257.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34108,
+  "artist": "Idina Menzel",
+  "title": "Christmas: A Season of Love (Deluxe Video Edition)",
+  "year": 2019,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1540196877",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/eb/15/37/eb1537ae-2394-47e9-e364-e72bce3ea0fa/19UMGIM82898.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34109,
+  "artist": "Burl Ives",
+  "title": "Have a Holly Jolly Christmas",
+  "year": 1965,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1444213347",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/af/6a/56af6a9b-6c5c-5ce2-ca5e-76ea29bb5feb/06UMGIM17860.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34110,
+  "artist": "Burl Ives",
+  "title": "Christmas Album",
+  "year": 1968,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1644979073",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2f/85/ee/2f85ee7b-374f-6d56-5853-19cac4ab5761/196589443823.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34111,
+  "artist": "Bobby Helms",
+  "title": "Jingle Bell Rock (1967 Re-Recording)",
+  "year": 1967,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1474288092",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/f0/a7/f3/f0a7f3d7-14b7-f68b-6600-2f6dc6b51992/027779021326.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34112,
+  "artist": "Peter, Paul & Mary",
+  "title": "A Holiday Celebration with The New York Choral Society",
+  "year": 1988,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "358057518",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c2/d3/de/c2d3ded9-cdec-26fd-6e4f-e6cacf9f1c7e/093624507062.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34113,
+  "artist": "The Chieftains",
+  "title": "The Bells Of Dublin",
+  "year": 1991,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "293908592",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/89/9e/6a/mzi.vmjcrznc.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34114,
+  "artist": "Sufjan Stevens",
+  "title": "Silver & Gold",
+  "year": 2012,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "571955371",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/54/a3/4454a3d8-b09e-2f80-c293-9ea66e644e7d/59824.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34115,
+  "artist": "She & Him",
+  "title": "Christmas Party",
+  "year": 2016,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1167030638",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/06/fb/a0/06fba080-56e0-3259-2f57-dfeb60207a43/886446080765.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34116,
+  "artist": "Tori Amos",
+  "title": "Midwinter Graces (Deluxe Edition)",
+  "year": 2009,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1445751173",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/70/28/39/7028394d-5af4-877e-ab11-87ca5fa17007/00602527253985.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34117,
+  "artist": "Annie Lennox",
+  "title": "A Christmas Cornucopia (10th Anniversary Edition)",
+  "year": 2010,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1532215136",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/66/98/36/66983631-d2a9-c1ec-297f-a9ced2b0b7ca/20UMGIM78226.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34118,
+  "artist": "Mindy Smith",
+  "title": "My Holiday",
+  "year": 2007,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "712158271",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/5d/f1/12/5df11270-2996-486d-682e-ef835ee0acbf/00015707983853.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34119,
+  "artist": "Lady A",
+  "title": "On This Winter's Night (Deluxe Edition)",
+  "year": 2012,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1536060552",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2a/63/22/2a6322d9-0d44-d8a7-8645-70bd2c2295ff/20BMR0001589.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34120,
+  "artist": "George Strait",
+  "title": "Merry Christmas Strait to You",
+  "year": 1986,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440620862",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/8d/47/33/8d473334-0738-e2d0-f06e-abb805e9b5a6/00076732580028.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34121,
+  "artist": "Alan Jackson",
+  "title": "Honky Tonk Christmas (Deluxe Version)",
+  "year": 1993,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "1537659821",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3c/a5/7c/3ca57c62-67d1-3ae0-d471-a01f768217f5/886448811466.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34122,
+  "artist": "The Beach Boys",
+  "title": "The Beach Boys' Christmas Album",
+  "year": 1964,
+  "genre": "Rock",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440855604",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/65/0a/39/650a39be-5682-77b8-e98d-7a72285b5602/13UABIM51358.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34123,
+  "artist": "Jethro Tull",
+  "title": "The Jethro Tull Christmas Album",
+  "year": 2003,
+  "genre": "Rock",
+  "note": "",
+  "tracks": [],
+  "appleID": "1749114175",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/55/07/345507a0-2474-b5fd-c3ff-27aa5149968e/196872069204.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34124,
+  "artist": "Chicago",
+  "title": "Chicago Christmas: What's It Gonna Be Santa",
+  "year": 2003,
+  "genre": "Rock",
+  "note": "",
+  "tracks": [],
+  "appleID": "1107829654",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/1b/cc/c1/1bccc17c-6e95-3454-a902-c3b6c72df748/603497878611.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34125,
+  "artist": "Eric Clapton",
+  "title": "Happy Xmas (Deluxe Edition)",
+  "year": 2018,
+  "genre": "Rock",
+  "note": "",
+  "tracks": [],
+  "appleID": "1592779078",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c3/04/3f/c3043fa4-17ca-f4ed-f6ed-eff2947f8f87/196292585988.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34126,
+  "artist": "Cheap Trick",
+  "title": "Christmas Christmas",
+  "year": 2017,
+  "genre": "Rock",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440935831",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bc/64/82/bc648252-8c48-58ba-acf4-56a22cabd475/00843930032808.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34127,
+  "artist": "Chris Isaak",
+  "title": "Christmas",
+  "year": 2004,
+  "genre": "Rock",
+  "note": "",
+  "tracks": [],
+  "appleID": "6785937585",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/c7/66/71c76695-2d41-8192-ddab-c4be5fea52cf/00792755800157_Cover.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34128,
+  "artist": "Los Lobos",
+  "title": "Llegó Navidad",
+  "year": 2019,
+  "genre": "Rock",
+  "note": "",
+  "tracks": [],
+  "appleID": "1476093938",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a9/7f/23/a97f238c-e518-c03b-d1d6-23b4dad7c037/603497849413.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34129,
+  "artist": "Bad Religion",
+  "title": "Christmas Songs",
+  "year": 2013,
+  "genre": "Rock",
+  "note": "",
+  "tracks": [],
+  "appleID": "1485058765",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/85/b0/50/85b050fc-a510-e48e-f5b1-ff7438f44452/0045778727605.png/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34130,
+  "artist": "Twisted Sister",
+  "title": "A Twisted Christmas",
+  "year": 2006,
+  "genre": "Rock",
+  "note": "",
+  "tracks": [],
+  "appleID": "1788379503",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/e5/ef/83e5effa-fa22-7833-ef04-b379387534e6/0603497844739.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34131,
+  "artist": "Barenaked Ladies",
+  "title": "Barenaked For The Holidays (Deluxe Edition)",
+  "year": 2004,
+  "genre": "Rock",
+  "note": "",
+  "tracks": [],
+  "appleID": "1651998456",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/4a/79/e5/4a79e51a-e66c-c274-01e4-8f90ad4ffc7a/22CRGIM34981.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34132,
+  "artist": "Train",
+  "title": "Christmas In Tahoe",
+  "year": 2025,
+  "genre": "Rock",
+  "note": "",
+  "tracks": [],
+  "appleID": "1852937116",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fc/98/59/fc985952-496c-621b-c631-eae6ec259c41/ticket.yntoksqv.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34133,
+  "artist": "Cyndi Lauper",
+  "title": "Merry Christmas...Have A Nice Life",
+  "year": 1998,
+  "genre": "Rock",
+  "note": "",
+  "tracks": [],
+  "appleID": "201426686",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/59/f0/e9/mzi.ayzwhpuu.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34134,
+  "artist": "Ringo Starr",
+  "title": "I Wanna Be Santa Claus",
+  "year": 1999,
+  "genre": "Rock",
+  "note": "",
+  "tracks": [],
+  "appleID": "1442973217",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/11/02/0b/11020b15-3e0e-1033-d6a0-7a6eb2871846/00602537980383.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34135,
+  "artist": "The Killers",
+  "title": "Don't Waste Your Wishes",
+  "year": 2016,
+  "genre": "Rock",
+  "note": "",
+  "tracks": [],
+  "appleID": "1440867210",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/59/4b/89/594b8978-e678-124c-ae56-32ecced8dd33/16UMGIM78970.rgb.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34136,
+  "artist": "Bright Eyes",
+  "title": "A Christmas Album",
+  "year": 2002,
+  "genre": "Rock",
+  "note": "",
+  "tracks": [],
+  "appleID": "1565211426",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e3/a8/af/e3a8af6d-9b61-608e-6521-67792f061534/505.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
+ },
+ {
+  "id": 34137,
+  "artist": "Los Straitjackets",
+  "title": "Yuletide Beat",
+  "year": 2009,
+  "genre": "Rock",
+  "note": "",
+  "tracks": [],
+  "appleID": "336650327",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/82/09/df/mzi.vyuztima.jpg/{w}x{h}bb.jpg",
+  "tier": "d",
+  "seasons": [
+   "holiday"
+  ],
+  "seasonOnly": true
  }
 ]

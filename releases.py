@@ -10,7 +10,7 @@ from match import GENRES, Stop, alike, apple, fetch, load, plain, save
 
 AGENT = {'User-Agent': 'record-list/1.0'}
 DAYS, KEEP, NEAR = 90, 84, 40
-MOST = 10        # albums of one genre in a week
+MOST = 16        # albums of one genre in a week
 SIMILAR = 'session_based_days_7500_session_300_contribution_5_threshold_10_limit_100_filter_True_skip_30'
 
 
@@ -125,7 +125,7 @@ def find(book, catalog, today):
     print(len(taste), 'shop artists;', len(pool), 'albums to check')
     tried, count, new = 0, collections.Counter(), []
     for x in pool:
-        if tried >= 250: break
+        if tried >= 500: break
         if count[x['genre']] >= MOST or plain(x['artist']) in artists: continue
         tried += 1
         try: a = on_apple(x, today)
@@ -195,6 +195,12 @@ def main():
     """python3 releases.py [plan]: "plan" lays out a new week without looking for albums."""
     today = datetime.date.today()
     catalog, book = load('catalog.json', []), load('new-releases.json', {'cut': [], 'albums': []})
+    if 'due' in sys.argv:
+        # GitHub starts the nightly run at uneven hours, so "Friday" can be missed: run when the last plan is over instead.
+        last = max((d for a in book['albums'] for d in a['days']), default='')
+        if last > str(today):
+            print('this week is planned until', last)
+            return
     if 'plan' not in sys.argv: find(book, catalog, today)
     plan(book, today)
     save('new-releases.json', book)
