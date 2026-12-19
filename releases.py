@@ -115,17 +115,18 @@ def fits(x):
     return x['score'] >= 0.7 and bool(re.search(FITS.get(x['genre'], '$^'), x['appleGenre'] or '', re.I))
 
 
-def find(book, catalog, today):
-    """Adds new albums to the book."""
+def find(book, catalog, today, recent=None):
+    """Adds new albums to the book. With recent, only those out in the last so many days (the nightly look between weekly plans)."""
     taste = learn(catalog)
     ours = {(plain(r['artist']), plain(r['title'])) for r in catalog if not r.get('released')}
     known = {(plain(a['artist']), plain(a['title'])) for a in book['albums'] + book['cut']}
     artists = {plain(a['artist']) for a in book['albums'] if not expired(a, today)}
     pool = [x for x in candidates(taste) if (plain(x['artist']), plain(x['title'])) not in ours | known and plain(x['artist']) not in artists]
+    if recent: pool = [x for x in pool if (today - datetime.date.fromisoformat(x['date'])).days <= recent]
     print(len(taste), 'shop artists;', len(pool), 'albums to check')
     tried, count, new = 0, collections.Counter(), []
     for x in pool:
-        if tried >= 500: break
+        if tried >= (150 if recent else 500): break
         if count[x['genre']] >= MOST or plain(x['artist']) in artists: continue
         tried += 1
         try: a = on_apple(x, today)
@@ -141,6 +142,7 @@ def find(book, catalog, today):
         artists.add(plain(x['artist']))
         new.append(x)
     add(book, new)
+    return len(new)
 
 
 def add(book, new):
@@ -160,25 +162,50 @@ def expired(a, today):
 
 
 def plan(book, start):
-    """Seven days from start, 12 albums each, no album twice unless there aren't enough."""
+    """Seven days from start, 12 albums each. The newer an album, the sooner and the more often it is in: out under 3 days it is in 5 days
+    of the week, under a week 3, under three weeks 2, older 1 (the ones that have been in the crate least first). No album twice in a day."""
     for a in book['albums']: a['days'] = [d for d in a['days'] if d < str(start)]
+    age = lambda a: (start - datetime.date.fromisoformat(a['date'])).days
     live = sorted((a for a in book['albums'] if not expired(a, start)), key=lambda a: (max(a['days'], default=''), -a['score']))
     count, week, extra = collections.Counter(), [], []
     for a in live:
         (week if count[a['genre']] < MOST else extra).append(a)
         count[a['genre']] += 1
-    week = (week + extra)[:KEEP]
-    fresh = [a for a in week if (start - datetime.date.fromisoformat(a['date'])).days < 7]
-    week = sorted(fresh, key=lambda a: a['date'], reverse=True) + sorted((a for a in week if a not in fresh), key=lambda a: (a['genre'], a['id']))
+    week = week + extra
+    fresh = sorted((a for a in week if age(a) < 21), key=lambda a: (a['date'], a['score']), reverse=True)
+    rest = [a for a in week if age(a) >= 21]
+    times = lambda a: 5 if age(a) < 3 else 3 if age(a) < 7 else 2
     days = [str(start + datetime.timedelta(n)) for n in range(7)]
-    for n, a in enumerate(week): a['days'].append(days[n % 7])
-    for d in days:      # short of 84: bring back ones from furthest in the week
-        while (have := [a for a in week if d in a['days']]) and len(have) < 12:
-            rest = [a for a in week if d not in a['days']]
-            if not rest: break
-            far = lambda a: min(abs((datetime.date.fromisoformat(x) - datetime.date.fromisoformat(d)).days) for x in a['days'])
-            min(rest, key=lambda a: (len(a['days']), -far(a), a['id']))['days'].append(d)
-    print(len(week), 'albums this week,', len(fresh), 'out in the last 7 days')
+    placed = {d: [] for d in days}
+    def put(a, soonest):
+        open_days = [d for d in days if a not in placed[d] and len(placed[d]) < 12]
+        if not open_days: return False
+        placed[min(open_days, key=(lambda d: d) if soonest else (lambda d: (len(placed[d]), d)))].append(a)
+        return True
+    for a in fresh: put(a, True)                      # the newest come in on the first days
+    for n in range(1, 5):
+        for a in fresh:
+            if times(a) > n: put(a, False)
+    for a in rest: put(a, False)
+    for d in days:
+        for a in sorted(rest + fresh, key=lambda a: (len(a['days']), -len(a['date']), a['id'])):    # short of 12: bring back the least shown
+            if len(placed[d]) >= 12: break
+            if a not in placed[d]: placed[d].append(a)
+        for a in placed[d]: a['days'].append(d)
+    print(len({a['id'] for d in days for a in placed[d]}), 'albums this week,', len([a for a in fresh if age(a) < 7]), 'out in the last 7 days')
+
+
+def squeeze(book, new, today):
+    """New albums in the middle of a week: in on each day left (up to 4), each taking the place of the oldest album of that day."""
+    left = sorted({d for a in book['albums'] for d in a['days'] if d >= str(today)})
+    for a in sorted(new, key=lambda a: a['date'], reverse=True):
+        for d in left[:4]:
+            day = [b for b in book['albums'] if d in b['days'] and b is not a]
+            if len(day) >= 12:
+                old = min(day, key=lambda b: (b['date'], b['id']))
+                old['days'].remove(d)
+            a['days'].append(d)
+        print('added mid-week:', a['artist'], '-', a['title'])
 
 
 def publish(book, catalog, today):
@@ -196,10 +223,15 @@ def main():
     today = datetime.date.today()
     catalog, book = load('catalog.json', []), load('new-releases.json', {'cut': [], 'albums': []})
     if 'due' in sys.argv:
-        # GitHub starts the nightly run at uneven hours, so "Friday" can be missed: run when the last plan is over instead.
+        # GitHub starts the nightly run at uneven hours, so "Friday" can be missed: plan again when the last plan is over instead.
         last = max((d for a in book['albums'] for d in a['days']), default='')
         if last > str(today):
-            print('this week is planned until', last)
+            # The week is planned. Still look for albums out in the last 10 days and put the new ones into the days that are left.
+            before = {a['id'] for a in book['albums']}
+            find(book, catalog, today, recent=10)
+            squeeze(book, [a for a in book['albums'] if a['id'] not in before], today)
+            save('new-releases.json', book)
+            publish(book, catalog, today)
             return
     if 'plan' not in sys.argv: find(book, catalog, today)
     plan(book, today)
