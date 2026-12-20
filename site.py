@@ -47,6 +47,10 @@ h1{margin:22px 0 0;font-size:30px;line-height:1.1;font-weight:700}
 .play[hidden]{display:none}
 .play small{display:block;font-size:12px;color:#cdbfae}
 .note{margin-top:16px;background:var(--card);border:1px solid #e4d6c1;border-radius:12px;padding:14px 16px}
+.tl{list-style:none;margin:0 0 6px;padding:0;counter-reset:t}
+.tl li{counter-increment:t;display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid #e3d6c3;font-size:15px}
+.tl li::before{content:counter(t);width:22px;flex:none;color:var(--dim);font-size:13px;text-align:right}
+.tl .n{flex:1;min-width:0}.tl .d{color:var(--dim);font-size:13px;font-variant-numeric:tabular-nums}
 .note b{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#3F6E6A;margin-bottom:6px}
 .note p{margin:0;font-size:14px;line-height:1.5}
 .label{margin:22px 0 8px;font-size:13px;font-weight:600;color:var(--dim)}
@@ -110,6 +114,11 @@ def record_page(r):
         p += f'<button class="play" id="play" hidden type="button" data-id="{esc(aid)}"><span class="b"><svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path id="pi" d="M1 1l10 6-10 6z" fill="#1A1310"/></svg></span><span><b id="pt">Play a preview</b><small id="ps">30 seconds</small></span></button><audio id="au" preload="none"></audio>'
     if r.get("note"):
         p += f'<div class="note"><b>From behind the counter</b><p>{esc(r["note"])}</p></div>'
+    tr = r.get("tracks") or []
+    if tr:
+        p += '<p class="label">Setlist</p><ol class="tl">' + "".join(
+            f'<li><span class="n">{esc(t.get("title",""))}</span>' + (f'<span class="d">{int(t["seconds"])//60}:{int(t["seconds"])%60:02d}</span>' if t.get("seconds") else '') + '</li>'
+            for t in tr) + '</ol>'
     p += '<p class="label">Listen to the whole album</p>'
     p += f'<div class="three"><a href="{esc(apple)}">Apple Music</a><a href="{esc(spot)}">Spotify</a><a href="{esc(yurl)}">YouTube</a></div>'
     p += '<p class="label">Own the record</p><div class="chips">'
