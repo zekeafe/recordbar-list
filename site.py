@@ -59,6 +59,13 @@ h1{margin:22px 0 0;font-size:30px;line-height:1.1;font-weight:700}
 .foot p{margin:0 0 10px;font:19px Fraunces,Georgia,serif}
 .foot small,.foot small a{font-size:12px;color:var(--dim)}
 .store{display:inline-block;background:var(--lacquer);color:#fff;text-decoration:none;border-radius:10px;padding:10px 18px;font-size:14px;font-weight:600;margin-bottom:12px}
+.tracks{background:var(--card);border:1px solid #e4d6c1;border-radius:12px;padding:6px 16px 10px}
+.tracks h2{margin:12px 0 2px;font:600 11px Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#3F6E6A}
+.tracks ol{margin:0;padding-left:26px;color:var(--dim);font-size:14px}
+.tracks li{padding:7px 0;border-bottom:1px solid var(--hair)}
+.tracks li:last-child{border-bottom:0}
+.tracks li span{display:inline-block;width:calc(100% - 46px);vertical-align:top;color:var(--ink)}
+.tracks time{float:right;font-size:13px;color:var(--dim)}
 .doc h1{margin-top:28px}.doc h2{font-size:20px;margin:26px 0 6px}.doc p,.doc li{font-size:15px}
 """
 
@@ -87,6 +94,35 @@ def art(r, size):
     return a.replace("{w}", str(size)).replace("{h}", str(size)) if a else None
 
 
+def sides(tracks):
+    """Side A and side B, split at the halfway point of the running time (same rule as the app)."""
+    total = sum(t.get("seconds", 0) for t in tracks)
+    a, b, elapsed = [], [], 0
+    for k, t in enumerate(tracks):
+        (a if elapsed < total / 2 - 1 else b).append(k)
+        elapsed += t.get("seconds", 0)
+    if not b and len(a) > 1:
+        b.append(a.pop())
+    return a, b
+
+
+def tracklist(r):
+    tracks = r.get("tracks") or []
+    if not tracks:
+        return ""
+    def mmss(sec): return f"{sec // 60}:{sec % 60:02d}"
+    out = '<p class="label">Setlist</p><div class="tracks">'
+    a, b = sides(tracks)
+    for name, idx in (("Side A", a), ("Side B", b)):
+        if not idx: continue
+        out += f'<h2>{name}</h2><ol start="{idx[0] + 1}">'
+        for k in idx:
+            t = tracks[k]
+            out += f'<li><span>{esc(t["title"])}</span><time>{mmss(t.get("seconds", 0))}</time></li>'
+        out += '</ol>'
+    return out + '</div>'
+
+
 def record_page(r):
     title, artist = r["title"], r["artist"]
     term = f'{artist} {title}'
@@ -110,6 +146,7 @@ def record_page(r):
         p += f'<button class="play" id="play" hidden type="button" data-id="{esc(aid)}"><span class="b"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path id="ic" d="M2 1l11 6-11 6z" fill="#1A1310"/></svg></span><span><b id="pt">Play a preview</b><small id="ps">30 seconds</small></span></button><audio id="au" preload="none"></audio>'
     if r.get("note"):
         p += f'<div class="note"><b>From behind the counter</b><p>{esc(r["note"])}</p></div>'
+    p += tracklist(r)
     p += '<p class="label">Listen to the whole album</p>'
     p += f'<div class="three"><a href="{esc(apple)}">Apple Music</a><a href="{esc(spot)}">Spotify</a><a href="{esc(yurl)}">YouTube</a></div>'
     p += '<p class="label">Own the record</p><div class="chips">'
