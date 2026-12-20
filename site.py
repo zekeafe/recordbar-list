@@ -62,17 +62,10 @@ h1{margin:22px 0 0;font-size:30px;line-height:1.1;font-weight:700}
 .tracks{background:var(--card);border:1px solid #e4d6c1;border-radius:12px;padding:6px 16px 10px}
 .tracks h2{margin:12px 0 2px;font:600 11px Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#3F6E6A}
 .tracks ol{margin:0;padding-left:26px;color:var(--dim);font-size:14px}
-.tracks li{border-bottom:1px solid var(--hair)}
-.rw{display:flex;align-items:center;gap:8px;min-height:44px}
+.tracks li{padding:7px 0;border-bottom:1px solid var(--hair)}
 .tracks li:last-child{border-bottom:0}
-.tracks .t{flex:1;min-width:0;color:var(--ink)}
-.tracks time{flex:none;width:38px;text-align:right;font-size:13px;color:var(--dim);font-variant-numeric:tabular-nums}
-.pb{flex:none;width:28px;height:28px;border-radius:50%;border:0;background:var(--brass);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
-.pb svg{fill:#1A1310}
-.pb:disabled{background:#e1d6c3;cursor:default}
-.pb:disabled svg{fill:#a89983}
-li.on .t{color:var(--amberText);font-weight:700}
-li.on::marker{color:var(--amberText)}
+.tracks li span{display:inline-block;width:calc(100% - 46px);vertical-align:top;color:var(--ink)}
+.tracks time{float:right;font-size:13px;color:var(--dim)}
 .doc h1{margin-top:28px}.doc h2{font-size:20px;margin:26px 0 6px}.doc p,.doc li{font-size:15px}
 """
 
@@ -114,7 +107,6 @@ def sides(tracks):
 
 
 def tracklist(r):
-    """The setlist: Side A and Side B, each song with a small play button for its 30-second preview."""
     tracks = r.get("tracks") or []
     if not tracks:
         return ""
@@ -126,10 +118,7 @@ def tracklist(r):
         out += f'<h2>{name}</h2><ol start="{idx[0] + 1}">'
         for k in idx:
             t = tracks[k]
-            out += (f'<li><div class="rw"><span class="t">{esc(t["title"])}</span>'
-                    f'<button type="button" class="pb" data-k="{k}" disabled aria-label="Play a 30 second preview of {esc(t["title"])}">'
-                    f'<svg width="10" height="10" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1l11 6-11 6z"/></svg></button>'
-                    f'<time>{mmss(t.get("seconds", 0))}</time></div></li>')
+            out += f'<li><span>{esc(t["title"])}</span><time>{mmss(t.get("seconds", 0))}</time></li>'
         out += '</ol>'
     return out + '</div>'
 
@@ -163,31 +152,18 @@ def record_page(r):
     p += '<p class="label">Own the record</p><div class="chips">'
     p += f'<a href="https://bandcamp.com/search?item_type=a&amp;q={q(term)}">Bandcamp</a><a href="https://www.discogs.com/search/?type=all&amp;format_exact=Vinyl&amp;q={q(term)}">Discogs</a></div>'
     p += footer() + '</div>'
-    p += r"""<script>
-(function(){
-var b=document.getElementById('play');if(!b)return;var a=document.getElementById('au');
-var ic=document.getElementById('ic'),pt=document.getElementById('pt'),ps=document.getElementById('ps');
+    if aid:
+        p += """<script>
+(function(){var b=document.getElementById('play');if(!b)return;var a=document.getElementById('au');
+var ic=document.getElementById('ic'),pt=document.getElementById('pt'),ps=document.getElementById('ps'),name='';
 var PLAY='M2 1l11 6-11 6z',PAUSE='M2 1h3.5v12H2zM8.500 1H12v12H8.500z';
-var rows=[].slice.call(document.querySelectorAll('.pb')),prev={},cur=-1,names={};
-var PP='M2 1l11 6-11 6z';
-rows.forEach(function(r){names[r.dataset.k]=r.closest('li').querySelector('.t').textContent});
-function norm(x){return x.toLowerCase().replace(/\(.*?\)|\[.*?\]/g,'').replace(/[^a-z0-9]+/g,' ').trim()}
 function show(){var on=!a.paused&&!a.ended;ic.setAttribute('d',on?PAUSE:PLAY);pt.textContent=on?'Pause':'Play a preview';
-var k=cur>=0?cur:first();ps.textContent=(k>=0&&names[k]?'"'+names[k]+'" \u00b7 ':'')+(on?'playing':'30 seconds');
-b.setAttribute('aria-label',on?'Pause the preview':'Play a 30 second preview');
-rows.forEach(function(r){var m=+r.dataset.k===cur,p=r.querySelector('path');r.closest('li').classList.toggle('on',m);p.setAttribute('d',m&&on?PAUSE:PLAY);r.setAttribute('aria-pressed',m&&on)})}
-function first(){for(var i=0;i<rows.length;i++){if(prev[rows[i].dataset.k])return+rows[i].dataset.k}return -1}
-function tap(k){if(!prev[k])return;if(cur===k){if(a.paused){a.play()}else{a.pause()}return}cur=k;a.src=prev[k];a.play();show()}
+ps.textContent=(name?'"'+name+'" \u00b7 ':'')+(on?'playing':'30 seconds');b.setAttribute('aria-label',on?'Pause the preview':'Play a 30 second preview')}
 ['play','pause','ended'].forEach(function(e){a.addEventListener(e,show)});
-fetch('https://itunes.apple.com/lookup?entity=song&limit=200&id='+b.dataset.id).then(function(r){return r.json()}).then(function(d){
-var ts=(d.results||[]).filter(function(x){return x.wrapperType==='track'&&x.previewUrl});
-ts.sort(function(x,y){return (x.discNumber||1)-(y.discNumber||1)||(x.trackNumber||0)-(y.trackNumber||0)});
-var by={};ts.forEach(function(x){by[norm(x.trackName)]=x.previewUrl});
-rows.forEach(function(r,i){var k=r.dataset.k,u=by[norm(names[k])];
-if(!u&&ts.length===rows.length&&ts[+k]&&norm(ts[+k].trackName)===norm(names[k]))u=ts[+k].previewUrl;
-if(u){prev[k]=u;r.disabled=false;r.onclick=function(){tap(+k)}}});
-if(first()<0){if(ts.length){var f=ts[0];prev[-1]=f.previewUrl;names[-1]=f.trackName;b.hidden=false;cur=-1;b.onclick=function(){if(!a.src){a.src=prev[-1]}if(a.paused){a.play()}else{a.pause()}};show()}return}
-b.hidden=false;b.onclick=function(){if(cur<0){tap(first())}else{tap(cur)}};show()}).catch(function(){})})();
+fetch('https://itunes.apple.com/lookup?entity=song&limit=3&id='+b.dataset.id).then(function(r){return r.json()}).then(function(d){
+var s=(d.results||[]).filter(function(x){return x.wrapperType==='track'&&x.previewUrl})[0];if(!s)return;
+a.src=s.previewUrl;name=s.trackName;b.hidden=false;show();
+b.onclick=function(){if(a.paused){a.play()}else{a.pause()}}}).catch(function(){})})();
 </script>"""
     return p + '</body></html>'
 
