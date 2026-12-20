@@ -107,7 +107,7 @@ def record_page(r):
     p += '<div class="sleeve"><div class="disc"></div>' + (f'<img class="cover" src="{esc(art(r, 600))}" alt="Cover of {esc(title)}" width="300" height="300">' if cover else '<div class="cover"></div>') + '</div>'
     p += f'<h1>{esc(title)}</h1><p class="artist">{esc(artist)}</p><p class="meta">{esc(meta)}</p>'
     if aid:
-        p += f'<button class="play" id="play" hidden type="button" data-id="{esc(aid)}"><span class="b"><svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path d="M1 1l10 6-10 6z" fill="#1A1310"/></svg></span><span><b id="pt">Play a preview</b><small id="ps">30 seconds</small></span></button><audio id="au" preload="none"></audio>'
+        p += f'<button class="play" id="play" hidden type="button" data-id="{esc(aid)}"><span class="b"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path id="ic" d="M2 1l11 6-11 6z" fill="#1A1310"/></svg></span><span><b id="pt">Play a preview</b><small id="ps">30 seconds</small></span></button><audio id="au" preload="none"></audio>'
     if r.get("note"):
         p += f'<div class="note"><b>From behind the counter</b><p>{esc(r["note"])}</p></div>'
     p += '<p class="label">Listen to the whole album</p>'
@@ -118,11 +118,15 @@ def record_page(r):
     if aid:
         p += """<script>
 (function(){var b=document.getElementById('play');if(!b)return;var a=document.getElementById('au');
+var ic=document.getElementById('ic'),pt=document.getElementById('pt'),ps=document.getElementById('ps'),name='';
+var PLAY='M2 1l11 6-11 6z',PAUSE='M2 1h3.5v12H2zM8.500 1H12v12H8.500z';
+function show(){var on=!a.paused&&!a.ended;ic.setAttribute('d',on?PAUSE:PLAY);pt.textContent=on?'Pause':'Play a preview';
+ps.textContent=(name?'"'+name+'" \u00b7 ':'')+(on?'playing':'30 seconds');b.setAttribute('aria-label',on?'Pause the preview':'Play a 30 second preview')}
+['play','pause','ended'].forEach(function(e){a.addEventListener(e,show)});
 fetch('https://itunes.apple.com/lookup?entity=song&limit=3&id='+b.dataset.id).then(function(r){return r.json()}).then(function(d){
 var s=(d.results||[]).filter(function(x){return x.wrapperType==='track'&&x.previewUrl})[0];if(!s)return;
-a.src=s.previewUrl;b.hidden=false;document.getElementById('pt').textContent='Play a preview';document.getElementById('ps').textContent='"'+s.trackName+'" · 30 seconds';
-b.onclick=function(){if(a.paused){a.play();document.getElementById('pt').textContent='Pause'}else{a.pause();document.getElementById('pt').textContent='Play a preview'}};
-a.onended=function(){document.getElementById('pt').textContent='Play a preview'}}).catch(function(){})})();
+a.src=s.previewUrl;name=s.trackName;b.hidden=false;show();
+b.onclick=function(){if(a.paused){a.play()}else{a.pause()}}}).catch(function(){})})();
 </script>"""
     return p + '</body></html>'
 
