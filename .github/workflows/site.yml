@@ -1,0 +1,38 @@
+name: Website
+
+# Builds littletokyorecordbar.com from catalog.json and publishes it with GitHub Pages
+# (repository Settings > Pages > Source: GitHub Actions).
+on:
+  push:
+    branches: [main]
+    paths: [site.py, .github/workflows/site.yml]
+  workflow_run:
+    workflows: ["Nightly YouTube batch"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 site.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deploy
+        uses: actions/deploy-pages@v4
