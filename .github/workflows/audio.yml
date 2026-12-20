@@ -26,7 +26,7 @@ jobs:
           ffmpeg -version | head -1
           pip install librosa
       - name: Measure previews (about 4 hours a night, picks up where it left off)
-        run: python3 audio.py 240
+        run: python3 audio.py 290
       - name: Save the measurements
         if: always()
         run: |

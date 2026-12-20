@@ -5,7 +5,7 @@ judge a song by how it actually sounds and not by its album's genre.
 
 Writes audio.json: { "<record id>": [ [bpm, loudness_db, onsets_per_sec] or null for each track, in tracklist order ] }.
 Free to run: Apple's public lookup + previews, ffmpeg and librosa on the runner. Safe to stop at any time; it picks up where it left off."""
-import json, os, subprocess, sys, tempfile, time, unicodedata, urllib.request, urllib.parse
+import concurrent.futures, json, os, subprocess, sys, tempfile, threading, time, unicodedata, urllib.request, urllib.parse
 
 OUT = "audio.json"
 START = time.time()
@@ -42,7 +42,7 @@ def measure(data):
     with tempfile.TemporaryDirectory() as d:
         src, wav = os.path.join(d, "p.m4a"), os.path.join(d, "p.wav")
         open(src, "wb").write(data)
-        done = subprocess.run(["ffmpeg", "-v", "error", "-i", src, "-ac", "1", "-ar", "22050", wav], capture_output=True, text=True)
+        done = subprocess.run(["ffmpeg", "-v", "error", "-i", src, "-ac", "1", "-ar", "22050", wav], capture_output=True, text=True, timeout=60)
         if done.returncode != 0:
             fail("ffmpeg: " + done.stderr.strip()[:200])
             return None
@@ -59,53 +59,74 @@ def measure(data):
     return [round(tempo), round(float(db), 1), round(len(onsets) / (len(y) / sr), 2)]
 
 
+def album(rec):
+    """One record's songs measured: (id, row), where row is None if it should be tried again another night."""
+    rid = str(rec["id"])
+    raw = get("https://itunes.apple.com/lookup?id=%s&entity=song&country=us" % urllib.parse.quote(str(rec["appleID"])))
+    if raw is None:
+        return rid, None          # no answer: try again another night, don't count it as done
+    try:
+        songs = [t for t in json.loads(raw)["results"] if t.get("wrapperType") == "track" and t.get("previewUrl")]
+    except Exception as e:
+        fail("lookup answer: %s" % e)
+        return rid, None
+    if not songs:
+        return rid, [None] * len(rec["tracks"])      # Apple really has no previews for it
+    row = []
+    for i, t in enumerate(rec["tracks"]):
+        # Match by title, else by position when the lengths agree.
+        m = next((s for s in songs if norm(s["trackName"]) == norm(t["title"])), None)
+        if not m and len(songs) == len(rec["tracks"]):
+            m = next((s for s in songs if s.get("trackNumber") == i + 1), None)
+        data = get(m["previewUrl"]) if m else None
+        try:
+            row.append(measure(data) if data else None)
+        except Exception as e:
+            fail("measuring: %s: %s" % (type(e).__name__, e))
+            row.append(None)
+    return rid, (row if any(row) else None)
+
+
+def save(done):
+    json.dump(done, open(OUT + ".tmp", "w"), separators=(",", ":"))
+    os.replace(OUT + ".tmp", OUT)
+
+
 def main():
     cat = json.load(open("catalog.json"))
     done = json.load(open(OUT)) if os.path.exists(OUT) else {}
+    todo = [r for r in cat if str(r["id"]) not in done and not r.get("held") and r.get("appleID") and r.get("tracks")]
     n = tried = 0
-    for rec in cat:
-        if time.time() - START > BUDGET:
-            break
-        rid = str(rec["id"])
-        if rid in done or rec.get("held") or not rec.get("appleID") or not rec.get("tracks"):
-            continue
-        raw = get("https://itunes.apple.com/lookup?id=%s&entity=song&country=us" % urllib.parse.quote(str(rec["appleID"])))
-        if raw is None:
-            tried += 1
-            continue          # no answer: try again another night, don't count it as done
-        try:
-            songs = [t for t in json.loads(raw)["results"] if t.get("wrapperType") == "track" and t.get("previewUrl")]
-        except Exception as e:
-            fail("lookup answer: %s" % e)
-            continue
-        if not songs:
-            done[rid] = [None] * len(rec["tracks"])      # Apple really has no previews for it
-            continue
-        row = []
-        for i, t in enumerate(rec["tracks"]):
-            # Match by title, else by position when the lengths agree.
-            m = next((s for s in songs if norm(s["trackName"]) == norm(t["title"])), None)
-            if not m and len(songs) == len(rec["tracks"]):
-                m = next((s for s in songs if s.get("trackNumber") == i + 1), None)
-            data = get(m["previewUrl"]) if m else None
-            try:
-                row.append(measure(data) if data else None)
-            except Exception as e:
-                fail("measuring: %s: %s" % (type(e).__name__, e))
-                row.append(None)
-        tried += 1
-        if not any(row):
-            # Nothing could be measured on this record: not done, so it's tried again, and a run where nothing works stops early.
-            if tried >= 12 and n == 0:
-                print("stopping: the first %d records measured nothing" % tried, ERRORS)
-                sys.exit(1)
-            continue
-        done[rid] = row
-        n += 1
-        if n % 10 == 0:
-            json.dump(done, open(OUT, "w"), separators=(",", ":"))
-    json.dump(done, open(OUT, "w"), separators=(",", ":"))
+    workers = 4          # the runner's four cores
+    # A hard stop, whatever hangs: the run saves what it has and ends.
+    threading.Timer(BUDGET + 900, lambda: (save(done), os._exit(0))).start()
+    with concurrent.futures.ProcessPoolExecutor(workers) as pool:
+        pending, it = set(), iter(todo)
+        while True:
+            while len(pending) < workers * 2 and time.time() - START < BUDGET:
+                rec = next(it, None)
+                if rec is None: break
+                pending.add(pool.submit(album, rec))
+            if not pending: break
+            finished, pending = concurrent.futures.wait(pending, timeout=120, return_when=concurrent.futures.FIRST_COMPLETED)
+            for f in finished:
+                tried += 1
+                try: rid, row = f.result()
+                except Exception as e:
+                    fail("album: %s: %s" % (type(e).__name__, e))
+                    continue
+                if row is None:
+                    if tried >= 12 and n == 0:
+                        print("stopping: the first %d records measured nothing" % tried, ERRORS)
+                        save(done)
+                        os._exit(1)
+                    continue
+                done[rid] = row
+                n += 1
+                if n % 20 == 0: save(done)
+    save(done)
     print("albums measured this run:", n, "tried:", tried, "total:", len(done), "problems:", ERRORS)
 
 
-main()
+if __name__ == "__main__":
+    main()
