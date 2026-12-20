@@ -1,0 +1,76 @@
+#!/usr/bin/env python3
+"""Text embeddings for each record, for the app's "records like this" matching.
+
+Reads catalog.json, builds a short description per record (genre, era, artist, title,
+staff note, track titles, plus blurbs.json if present), embeds it with a small free
+open-source model (all-MiniLM-L6-v2 via fastembed, runs on CPU), and writes:
+
+  embeddings.bin   "LTRB", uint32 count, uint32 dim, int32 ids[count], int8 vectors[count*dim]
+                   (each vector L2-normalised then scaled by 127, so a dot product / 16129 = cosine)
+  embeddings.json  {"model":..., "dim":..., "hashes": {id: text hash}}  (only new or changed records are re-embedded)
+
+Usage: python3 embed.py            (incremental)
+       python3 embed.py --all      (re-embed everything)
+"""
+import json, struct, hashlib, sys, os
+import numpy as np
+
+MODEL = "sentence-transformers/all-MiniLM-L6-v2"
+BIN, META = "embeddings.bin", "embeddings.json"
+
+def describe(r, blurbs):
+    y = r.get("year")
+    era = f"{y // 10 * 10}s " if y else ""
+    parts = [f"{era}{r['genre']} album from {y}." if y else f"{r['genre']} album.",
+             f"{r['artist']}: {r['title']}."]
+    if r.get("note"):
+        parts.append(r["note"])
+    b = blurbs.get(str(r["id"]))
+    if b:
+        parts.append(b)
+    tr = [t["title"] for t in r.get("tracks", [])[:8]]
+    if tr:
+        parts.append("Tracks: " + "; ".join(tr) + ".")
+    return " ".join(parts)
+
+def load_old():
+    if not (os.path.exists(BIN) and os.path.exists(META)):
+        return {}, {}
+    meta = json.load(open(META))
+    raw = open(BIN, "rb").read()
+    n, d = struct.unpack("<II", raw[4:12])
+    ids = np.frombuffer(raw, "<i4", n, 12)
+    vecs = np.frombuffer(raw, "i1", n * d, 12 + 4 * n).reshape(n, d)
+    return {int(i): vecs[k] for k, i in enumerate(ids)}, meta.get("hashes", {})
+
+def main():
+    catalog = json.load(open("catalog.json"))
+    blurbs = json.load(open("blurbs.json")) if os.path.exists("blurbs.json") else {}
+    old, oldh = ({}, {}) if "--all" in sys.argv else load_old()
+    texts, hashes, todo = {}, {}, []
+    for r in catalog:
+        t = describe(r, blurbs)
+        h = hashlib.sha1(t.encode()).hexdigest()[:12]
+        texts[r["id"]], hashes[str(r["id"])] = t, h
+        if r["id"] not in old or oldh.get(str(r["id"])) != h:
+            todo.append(r["id"])
+    print(f"{len(catalog)} records, {len(todo)} to embed", flush=True)
+    new = {}
+    if todo:
+        from fastembed import TextEmbedding
+        m = TextEmbedding(MODEL)
+        for i, v in zip(todo, m.embed([texts[i] for i in todo], batch_size=64)):
+            v = v / np.linalg.norm(v)
+            new[i] = np.round(v * 127).astype("i1")
+    ids = [r["id"] for r in catalog]
+    vecs = np.stack([new.get(i, old.get(i)) for i in ids])
+    dim = vecs.shape[1]
+    with open(BIN, "wb") as f:
+        f.write(b"LTRB" + struct.pack("<II", len(ids), dim))
+        f.write(np.array(ids, "<i4").tobytes())
+        f.write(vecs.astype("i1").tobytes())
+    json.dump({"model": MODEL, "dim": dim, "hashes": hashes}, open(META, "w"), separators=(",", ":"))
+    print("wrote", BIN, os.path.getsize(BIN), "bytes")
+
+if __name__ == "__main__":
+    main()
