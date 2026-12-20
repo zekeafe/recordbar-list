@@ -15,3 +15,5 @@ The YouTube key is the repository secret `YOUTUBE_API_KEY`. Never put it in a fi
 
 Records with `seasons` go in that season's crate; `seasonOnly` ones appear nowhere else. The search starts with the records
 in the shop today, front to back, so `match.py` repeats the app's picks (DailyCrate.swift). Change both together.
+
+`embed.py` writes `embeddings.bin` (+ `embeddings.json`): one small vector per record from its genre, era, artist, title, note and track titles (and `blurbs.json` if it exists), made with the free all-MiniLM-L6-v2 model. The app downloads it and finds similar records on the phone. Format: `LTRB`, uint32 count, uint32 dim, int32 ids, int8 vectors (unit length x127). Only new or changed records are re-embedded each night.
