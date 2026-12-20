@@ -59,23 +59,20 @@ h1{margin:22px 0 0;font-size:30px;line-height:1.1;font-weight:700}
 .foot p{margin:0 0 10px;font:19px Fraunces,Georgia,serif}
 .foot small,.foot small a{font-size:12px;color:var(--dim)}
 .store{display:inline-block;background:var(--lacquer);color:#fff;text-decoration:none;border-radius:10px;padding:10px 18px;font-size:14px;font-weight:600;margin-bottom:12px}
-.sides{display:flex;align-items:center;gap:6px;margin-top:22px}
-.tab{font:700 14px Inter,system-ui,sans-serif;color:var(--ink);background:rgba(26,19,16,.06);border:0;border-radius:999px;padding:0 14px;min-height:36px;cursor:pointer}
-.tab[aria-pressed=true]{background:var(--card);box-shadow:0 1px 2px rgba(0,0,0,.12)}
-.sidetime{margin-left:auto;font-size:13px;color:var(--dim);font-variant-numeric:tabular-nums}
-.tracks{margin-top:14px;background:var(--card);border-radius:18px;overflow:hidden}
-.side{list-style:none;margin:0;padding:0}
-.side[hidden]{display:none}
-.side li+li{border-top:1px solid var(--hair)}
-.row{display:flex;align-items:center;gap:8px;width:100%;min-height:44px;padding:0 14px;border:0;background:none;font:15px Inter,system-ui,sans-serif;color:var(--ink);text-align:left;cursor:pointer}
-.row:disabled{cursor:default}
-.row .n{width:26px;flex:none;font-size:13px;color:var(--dim);font-variant-numeric:tabular-nums}
-.row .t{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.row time{flex:none;width:40px;text-align:right;font-size:13px;color:var(--dim);font-variant-numeric:tabular-nums}
-.row:not(:disabled):hover{background:rgba(26,19,16,.04)}
-.row.on .t,.row.on .n{color:var(--amberText);font-weight:700}
-.row.on.playing .n{font-size:0}
-.row.on.playing .n::before{content:"";display:inline-block;box-sizing:content-box;width:3px;height:11px;border-left:3px solid var(--amberText);border-right:3px solid var(--amberText)}
+.tracks{background:var(--card);border:1px solid #e4d6c1;border-radius:12px;padding:6px 16px 10px}
+.tracks h2{margin:12px 0 2px;font:600 11px Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#3F6E6A}
+.tracks ol{margin:0;padding-left:26px;color:var(--dim);font-size:14px}
+.tracks li{border-bottom:1px solid var(--hair)}
+.rw{display:flex;align-items:center;gap:8px;min-height:44px}
+.tracks li:last-child{border-bottom:0}
+.tracks .t{flex:1;min-width:0;color:var(--ink)}
+.tracks time{flex:none;width:38px;text-align:right;font-size:13px;color:var(--dim);font-variant-numeric:tabular-nums}
+.pb{flex:none;width:28px;height:28px;border-radius:50%;border:0;background:var(--brass);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.pb svg{fill:#1A1310}
+.pb:disabled{background:#e1d6c3;cursor:default}
+.pb:disabled svg{fill:#a89983}
+li.on .t{color:var(--amberText);font-weight:700}
+li.on::marker{color:var(--amberText)}
 .doc h1{margin-top:28px}.doc h2{font-size:20px;margin:26px 0 6px}.doc p,.doc li{font-size:15px}
 """
 
@@ -117,24 +114,22 @@ def sides(tracks):
 
 
 def tracklist(r):
-    """The setlist in the app's format: Side A / Side B tabs, a card of rows (number, song, time); tapping a row plays its preview."""
+    """The setlist: Side A and Side B, each song with a small play button for its 30-second preview."""
     tracks = r.get("tracks") or []
     if not tracks:
         return ""
     def mmss(sec): return f"{sec // 60}:{sec % 60:02d}"
+    out = '<p class="label">Setlist</p><div class="tracks">'
     a, b = sides(tracks)
-    sd = [(n, idx) for n, idx in (("A", a), ("B", b)) if idx]
-    out = '<div class="sides" id="sides">'
-    for n, idx in sd:
-        out += f'<button type="button" class="tab" data-side="{n}" aria-pressed="{"true" if n == "A" else "false"}">Side {n}</button>'
-    out += '<span class="sidetime" id="sidetime"></span></div><div class="tracks" id="tracks">'
-    for n, idx in sd:
-        total = sum(tracks[k].get("seconds", 0) for k in idx)
-        out += f'<ol class="side" data-side="{n}" data-time="Side {n} \u00b7 {mmss(total)}">'
-        for i, k in enumerate(idx):
+    for name, idx in (("Side A", a), ("Side B", b)):
+        if not idx: continue
+        out += f'<h2>{name}</h2><ol start="{idx[0] + 1}">'
+        for k in idx:
             t = tracks[k]
-            out += (f'<li><button type="button" class="row" data-k="{k}" disabled><span class="n">{i + 1}</span>'
-                    f'<span class="t">{esc(t["title"])}</span><time>{mmss(t.get("seconds", 0))}</time></button></li>')
+            out += (f'<li><div class="rw"><span class="t">{esc(t["title"])}</span>'
+                    f'<button type="button" class="pb" data-k="{k}" disabled aria-label="Play a 30 second preview of {esc(t["title"])}">'
+                    f'<svg width="10" height="10" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1l11 6-11 6z"/></svg></button>'
+                    f'<time>{mmss(t.get("seconds", 0))}</time></div></li>')
         out += '</ol>'
     return out + '</div>'
 
@@ -170,19 +165,17 @@ def record_page(r):
     p += footer() + '</div>'
     p += r"""<script>
 (function(){
-var tabs=[].slice.call(document.querySelectorAll('.tab')),lists=[].slice.call(document.querySelectorAll('.side')),st=document.getElementById('sidetime');
-function side(n){tabs.forEach(function(t){t.setAttribute('aria-pressed',t.dataset.side===n)});lists.forEach(function(l){l.hidden=l.dataset.side!==n;if(!l.hidden&&st)st.textContent=l.dataset.time})}
-tabs.forEach(function(t){t.onclick=function(){side(t.dataset.side)}});if(tabs.length)side('A');
 var b=document.getElementById('play');if(!b)return;var a=document.getElementById('au');
 var ic=document.getElementById('ic'),pt=document.getElementById('pt'),ps=document.getElementById('ps');
 var PLAY='M2 1l11 6-11 6z',PAUSE='M2 1h3.5v12H2zM8.500 1H12v12H8.500z';
-var rows=[].slice.call(document.querySelectorAll('.row')),prev={},cur=-1,names={};
-rows.forEach(function(r){names[r.dataset.k]=r.querySelector('.t').textContent});
+var rows=[].slice.call(document.querySelectorAll('.pb')),prev={},cur=-1,names={};
+var PP='M2 1l11 6-11 6z';
+rows.forEach(function(r){names[r.dataset.k]=r.closest('li').querySelector('.t').textContent});
 function norm(x){return x.toLowerCase().replace(/\(.*?\)|\[.*?\]/g,'').replace(/[^a-z0-9]+/g,' ').trim()}
 function show(){var on=!a.paused&&!a.ended;ic.setAttribute('d',on?PAUSE:PLAY);pt.textContent=on?'Pause':'Play a preview';
 var k=cur>=0?cur:first();ps.textContent=(k>=0&&names[k]?'"'+names[k]+'" \u00b7 ':'')+(on?'playing':'30 seconds');
 b.setAttribute('aria-label',on?'Pause the preview':'Play a 30 second preview');
-rows.forEach(function(r){var m=+r.dataset.k===cur;r.classList.toggle('on',m);r.classList.toggle('playing',m&&on)})}
+rows.forEach(function(r){var m=+r.dataset.k===cur,p=r.querySelector('path');r.closest('li').classList.toggle('on',m);p.setAttribute('d',m&&on?PAUSE:PLAY);r.setAttribute('aria-pressed',m&&on)})}
 function first(){for(var i=0;i<rows.length;i++){if(prev[rows[i].dataset.k])return+rows[i].dataset.k}return -1}
 function tap(k){if(!prev[k])return;if(cur===k){if(a.paused){a.play()}else{a.pause()}return}cur=k;a.src=prev[k];a.play();show()}
 ['play','pause','ended'].forEach(function(e){a.addEventListener(e,show)});
