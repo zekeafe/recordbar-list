@@ -96,6 +96,9 @@ def main():
     cat = json.load(open("catalog.json"))
     done = json.load(open(OUT)) if os.path.exists(OUT) else {}
     todo = [r for r in cat if str(r["id"]) not in done and not r.get("held") and r.get("appleID") and r.get("tracks")]
+    # Genres the radio stations lean on that have no measurements yet go first; the rest keep their order.
+    first = {"Disco & dance", "Afrobeat & highlife", "Latin & salsa", "Pop", "Punk & new wave", "Jazz-funk & boogie"}
+    todo.sort(key=lambda r: r.get("genre") not in first)      # stable: False (a priority genre) sorts before True
     n = tried = 0
     workers = 4          # the runner's four cores
     # A hard stop, whatever hangs: the run saves what it has and ends.
