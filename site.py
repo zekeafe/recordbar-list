@@ -107,7 +107,7 @@ def record_page(r):
     p += '<div class="sleeve"><div class="disc"></div>' + (f'<img class="cover" src="{esc(art(r, 600))}" alt="Cover of {esc(title)}" width="300" height="300">' if cover else '<div class="cover"></div>') + '</div>'
     p += f'<h1>{esc(title)}</h1><p class="artist">{esc(artist)}</p><p class="meta">{esc(meta)}</p>'
     if aid:
-        p += f'<button class="play" id="play" hidden type="button" data-id="{esc(aid)}"><span class="b"><svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path d="M1 1l10 6-10 6z" fill="#1A1310"/></svg></span><span><b id="pt">Play a preview</b><small id="ps">30 seconds</small></span></button><audio id="au" preload="none"></audio>'
+        p += f'<button class="play" id="play" hidden type="button" data-id="{esc(aid)}"><span class="b"><svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path id="pi" d="M1 1l10 6-10 6z" fill="#1A1310"/></svg></span><span><b id="pt">Play a preview</b><small id="ps">30 seconds</small></span></button><audio id="au" preload="none"></audio>'
     if r.get("note"):
         p += f'<div class="note"><b>From behind the counter</b><p>{esc(r["note"])}</p></div>'
     p += '<p class="label">Listen to the whole album</p>'
@@ -121,8 +121,10 @@ def record_page(r):
 fetch('https://itunes.apple.com/lookup?entity=song&limit=3&id='+b.dataset.id).then(function(r){return r.json()}).then(function(d){
 var s=(d.results||[]).filter(function(x){return x.wrapperType==='track'&&x.previewUrl})[0];if(!s)return;
 a.src=s.previewUrl;b.hidden=false;document.getElementById('pt').textContent='Play a preview';document.getElementById('ps').textContent='"'+s.trackName+'" · 30 seconds';
-b.onclick=function(){if(a.paused){a.play();document.getElementById('pt').textContent='Pause'}else{a.pause();document.getElementById('pt').textContent='Play a preview'}};
-a.onended=function(){document.getElementById('pt').textContent='Play a preview'}}).catch(function(){})})();
+var PLAY='M1 1l10 6-10 6z',PAUSE='M1 1h3.5v12H1zM7.5 1H11v12H7.5z',label=document.getElementById('pt'),icon=document.getElementById('pi');
+function show(on){label.textContent=on?'Pause':'Play a preview';icon.setAttribute('d',on?PAUSE:PLAY);b.setAttribute('aria-label',on?'Pause the preview':'Play a preview')}
+b.onclick=function(){if(a.paused){var p=a.play();if(p&&p.catch)p.catch(function(){show(false)})}else{a.pause()}};
+a.onplay=a.onplaying=function(){show(true)};a.onpause=a.onended=function(){show(false)}}).catch(function(){})})();
 </script>"""
     return p + '</body></html>'
 
