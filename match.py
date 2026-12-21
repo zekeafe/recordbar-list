@@ -173,6 +173,21 @@ def crates(catalog, until):
     def pick(n, ids, d, salt, rank):
         base = mix(mix(d) ^ salt)
         return sorted(ids, key=lambda i: (rank(i), mix(base ^ i), i))[:n]
+    tier = {r['id']: r.get('tier') or 'd' for r in catalog}
+
+    def pick_mixed(n, ids, d, salt, rank):
+        """A genre crate: about 4 classics, 6 deeper cuts and 2 well-known, best ranked of each; a record that's had its turn lately
+        (rank 1,000,000 or more) never fills a place for its kind. Whatever's short comes from the rest. Same as pickMixed in DailyCrate.swift."""
+        base = mix(mix(d) ^ salt)
+        ordered = sorted(ids, key=lambda i: (rank(i), mix(base ^ i), i))
+        want, chosen = {'c': 4, 'd': 6, 'w': 2}, set()
+        for i in ordered:
+            if rank(i) < 1000000 and want.get(tier[i], 0) > 0:
+                want[tier[i]] -= 1
+                chosen.add(i)
+        for i in ordered:
+            if len(chosen) < n: chosen.add(i)
+        return [i for i in ordered if i in chosen][:n]
     place = {r['id']: GENRES.index(r['genre']) if r['genre'] in GENRES else 99 for r in catalog}
 
     def by_genre(list_): return sorted(list_, key=lambda i: place[i])
@@ -214,7 +229,7 @@ def crates(catalog, until):
             def turn(i):
                 if i in seen_on and d - seen_on[i] <= wait: return 1000000 - (d - seen_on[i])
                 return times.get(i, 0)
-            today.append(pick(12, [i for i in genre[g] if i not in taken], d, 100 + k, turn))
+            today.append(pick_mixed(12, [i for i in genre[g] if i not in taken], d, 100 + k, turn))
         for i in featured:
             featured_on[i] = d
             featured_times[i] = featured_times.get(i, 0) + 1
