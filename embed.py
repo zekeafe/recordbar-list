@@ -15,7 +15,7 @@ Usage: python3 embed.py            (incremental)
 import json, struct, hashlib, sys, os, re
 import numpy as np
 
-MODEL = os.environ.get("EMBED_MODEL", "sentence-transformers/all-MiniLM-L6-v2")
+MODEL = os.environ.get("EMBED_MODEL", "BAAI/bge-base-en-v1.5")
 BIN, META = "embeddings.bin", "embeddings.json"
 
 def clean(text, r):
