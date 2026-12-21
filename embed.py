@@ -15,7 +15,7 @@ Usage: python3 embed.py            (incremental)
 import json, struct, hashlib, sys, os, re
 import numpy as np
 
-MODEL = "sentence-transformers/all-MiniLM-L6-v2"
+MODEL = os.environ.get("EMBED_MODEL", "sentence-transformers/all-MiniLM-L6-v2")
 BIN, META = "embeddings.bin", "embeddings.json"
 
 def clean(text, r):
@@ -23,10 +23,15 @@ def clean(text, r):
     for name in (r.get("title"), r.get("artist")):
         for part in {name, *(name or "").replace("/", " ").replace("&", " ").split(" and ")}:
             if part and len(part) > 2:
-                text = re.sub(re.escape(part), "this album" if part == r.get("title") else "the artist", text, flags=re.I)
-    return text
+                text = re.sub(re.escape(part), "", text, flags=re.I)
+    # The release-details boilerplate ("is the second studio album by ..., released on <date> by <label>") is the same for every
+    # album and made unrelated records look alike, so cut it down to what kind of music and who made it.
+    text = re.sub(r",?\s*(and\s+)?(was\s+)?(first\s+|later\s+)?(released|recorded)\b[^.]*\.", ".", text)
+    text = re.sub(r"\b(this album|)\s*(is|was)\s+(the|a|an)\s+(\w+\s+){0,3}?(studio album|album|extended play|EP|soundtrack album|compilation album|live album|mixtape)\s+(by|from)\b", "A record by", text, flags=re.I)
+    text = re.sub(r"\bthis album\b", "", text, flags=re.I)
+    return re.sub(r"\s+", " ", text).strip()
 
-def describe(r, blurbs, ctx={}):
+def describe(r, blurbs, ctx={}, artists={}):
     y = r.get("year")
     era = f"{y // 10 * 10}s " if y else ""
     # No title either: titles pulled in look-alikes by wording ("Midnights" by Taylor Swift and Katy Perry's "Teenage Dream" came up
@@ -36,7 +41,7 @@ def describe(r, blurbs, ctx={}):
     parts = [f"{era}{r['genre']} album from {y}." if y else f"{r['genre']} album."]
     if r.get("note"):
         parts.append(r["note"])
-    c = ctx.get(str(r["id"])) or {}
+    c = ctx.get(str(r["id"])) or artists.get(r["artist"]) or {}
     if c.get("g"):
         parts.append("Styles: " + ", ".join(c["g"][:5]) + ".")
     if c.get("w"):
@@ -63,10 +68,11 @@ def main():
     catalog = json.load(open("catalog.json"))
     blurbs = json.load(open("blurbs.json")) if os.path.exists("blurbs.json") else {}
     ctx = json.load(open("context.json")) if os.path.exists("context.json") else {}
+    artists = json.load(open("artists.json")) if os.path.exists("artists.json") else {}
     old, oldh = ({}, {}) if "--all" in sys.argv else load_old()
     texts, hashes, todo = {}, {}, []
     for r in catalog:
-        t = describe(r, blurbs, ctx)
+        t = describe(r, blurbs, ctx, artists)
         h = hashlib.sha1(t.encode()).hexdigest()[:12]
         texts[r["id"]], hashes[str(r["id"])] = t, h
         if r["id"] not in old or oldh.get(str(r["id"])) != h:
