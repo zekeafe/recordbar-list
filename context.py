@@ -9,9 +9,9 @@ Run: python3 context.py [minutes at most, 60 if not given]
 import json, re, sys, time, urllib.parse, urllib.request, urllib.error
 from urllib.parse import unquote
 
-AGENT = {"User-Agent": "record-list/1.0 (album similarity; github.com/zekeafe/recordbar-list)"}
+AGENT = {"Accept": "application/sparql-results+json", "User-Agent": "record-list/1.0 (album similarity; github.com/zekeafe/recordbar-list)"}
 WP = "https://en.wikipedia.org/w/api.php"
-WD = "https://www.wikidata.org/w/api.php"
+SPARQL = "https://query.wikidata.org/sparql"
 OUT = "context.json"
 
 
@@ -19,7 +19,7 @@ def get(base, **p):
     url = base + "?" + urllib.parse.urlencode(dict(format="json", **p))
     for n in range(5):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=AGENT), timeout=60) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=AGENT), timeout=30) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
             if e.code == 400: return {}
@@ -32,25 +32,6 @@ def get(base, **p):
 def chunks(xs, n):
     for i in range(0, len(xs), n):
         yield xs[i:i + n]
-
-
-def claims(c, prop):
-    out = []
-    for x in c.get(prop, []):
-        v = x.get("mainsnak", {}).get("datavalue", {}).get("value")
-        if isinstance(v, dict) and v.get("id"): out.append(v["id"])
-    return out
-
-
-def labels(qids):
-    got = {}
-    for ch in chunks(sorted(set(qids)), 50):
-        d = get(WD, action="wbgetentities", ids="|".join(ch), props="labels", languages="en")
-        for q, e in d.get("entities", {}).items():
-            l = e.get("labels", {}).get("en", {}).get("value")
-            if l: got[q] = l
-        time.sleep(0.5)
-    return got
 
 
 def intro(text):
@@ -86,24 +67,23 @@ def main():
             p = pages.get(t) or {}
             rec[i] = dict(w=intro(p.get("extract")), q=p.get("pageprops", {}).get("wikibase_item"))
         items = sorted({r["q"] for r in rec.values() if r["q"]})
-        ent = {}
+        genres = {}
         if items:
-            e = get(WD, action="wbgetentities", ids="|".join(items), props="claims")
-            ent = {k: v.get("claims", {}) for k, v in e.get("entities", {}).items()}
-        artists = sorted({a for c in ent.values() for a in claims(c, "P175")})
-        art_genres = {}
-        for ch in chunks(artists, 50):
-            e = get(WD, action="wbgetentities", ids="|".join(ch), props="claims")
-            for k, v in e.get("entities", {}).items(): art_genres[k] = claims(v.get("claims", {}), "P136")
-        lab = labels([g for c in ent.values() for g in claims(c, "P136")] + [g for gs in art_genres.values() for g in gs])
+            q = """SELECT ?x ?g ?ag WHERE { VALUES ?x { %s }
+              OPTIONAL { ?x wdt:P136 ?gi . ?gi rdfs:label ?g FILTER(lang(?g) = "en") }
+              OPTIONAL { ?x wdt:P175 ?a . ?a wdt:P136 ?agi . ?agi rdfs:label ?ag FILTER(lang(?ag) = "en") } }""" % " ".join("wd:" + i for i in items)
+            d = get(SPARQL, query=q)
+            for row in d.get("results", {}).get("bindings", []):
+                x = row["x"]["value"].rsplit("/", 1)[1]
+                e = genres.setdefault(x, ([], []))
+                if "g" in row and row["g"]["value"] not in e[0]: e[0].append(row["g"]["value"])
+                if "ag" in row and row["ag"]["value"] not in e[1]: e[1].append(row["ag"]["value"])
         for i, r in rec.items():
-            c = ent.get(r["q"], {})
-            gs = []
-            for g in claims(c, "P136") + [g for a in claims(c, "P175") for g in art_genres.get(a, [])]:
-                if g in lab and lab[g] not in gs: gs.append(lab[g])
-            have[i] = dict(g=gs[:6], w=r["w"])
-        json.dump(have, open(OUT, "w"), separators=(",", ":"), ensure_ascii=False)
-        time.sleep(1)
+            own, art = genres.get(r["q"], ([], []))
+            have[i] = dict(g=(own + [g for g in art if g not in own])[:6], w=r["w"])
+        print(len(have), flush=True)
+        if len(have) % 200 < 20: json.dump(have, open(OUT, "w"), separators=(",", ":"), ensure_ascii=False)
+    json.dump(have, open(OUT, "w"), separators=(",", ":"), ensure_ascii=False)
     print(len(have), "done")
 
 
