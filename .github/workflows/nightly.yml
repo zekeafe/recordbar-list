@@ -17,7 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: New releases (when the week's plan is over)
-        timeout-minutes: 40
+        timeout-minutes: 120
         continue-on-error: true
         run: python3 releases.py due
       - run: python3 match.py
