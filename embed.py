@@ -21,10 +21,11 @@ BIN, META = "embeddings.bin", "embeddings.json"
 def describe(r, blurbs):
     y = r.get("year")
     era = f"{y // 10 * 10}s " if y else ""
+    # No title either: titles pulled in look-alikes by wording ("Midnights" by Taylor Swift and Katy Perry's "Teenage Dream" came up
+    # next to Midnight Marauders). Without it, 83% of a record's ten nearest are its own genre (was 72%).
     # No artist name: with it, a record's neighbours were 20% the same artist (and look-alike names like Fugees and Fugazi).
     # Without it they group by kind of music, era, notes and songs; "more by this artist" uses the artist field, not the vectors.
-    parts = [f"{era}{r['genre']} album from {y}." if y else f"{r['genre']} album.",
-             f"{r['title']}."]
+    parts = [f"{era}{r['genre']} album from {y}." if y else f"{r['genre']} album."]
     if r.get("note"):
         parts.append(r["note"])
     b = blurbs.get(str(r["id"]))
