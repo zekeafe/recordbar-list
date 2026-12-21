@@ -24,7 +24,7 @@ GENRES = [
     ('americana', 'Americana & country'), ('punk', 'Punk & new wave'), ('new wave', 'Punk & new wave'),
     ('indie', 'Indie & alternative'), ('classical', 'Classical & modern classical'), ('celtic', 'World & Celtic'),
     ('world', 'World & Celtic'), ('rock', 'Rock'), ('alternative', 'Indie & alternative'), ('pop', 'Pop')]
-XMAS = re.compile(r'christmas|holiday|xmas|noel|navidad|santa|winter wonderland', re.I)
+XMAS = re.compile(r'christmas|holiday|xmas|noel|navidad|santa|winter wonderland|mistletoe|yule|sleigh', re.I)
 
 
 def load(name, default):
