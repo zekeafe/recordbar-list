@@ -88,7 +88,7 @@ def candidates(taste):
 BAD = (r'\b(live|deluxe|remaster|remix|anniversary|edition|best of|greatest hits|collection|anthology|soundtrack|score|'
        r'christmas|holiday|noel|xmas|demos?|sessions|outtakes|karaoke|tribute|instrumentals?|box set|expanded|reissue|unreleased|rarities|'
        r'bootleg|complete|b-sides|vol(ume)?\.? ?\d+)\b')
-NOT_OURS = r'metal|country|classical|children|comedy|spoken|fitness|christian|gospel|holiday|christmas|soundtrack|karaoke|opera'
+NOT_OURS = r'children|comedy|spoken|fitness|holiday|christmas|karaoke|opera'
 
 
 def on_apple(x, today):
@@ -106,13 +106,47 @@ def on_apple(x, today):
 FITS = {'Jazz': 'jazz', 'Fusion': 'jazz|fusion', 'City pop': 'j-pop|pop|jazz', 'Soul': 'r&b|soul|neo', 'Funk': 'funk|soul|r&b|disco|afro',
         'Hip hop': 'hip-hop|rap', 'Bossa nova': 'mpb|bossa|latin|brazil|samba', 'Folk': 'folk|singer|americana|alternative',
         'Rock': 'rock|alternative|indie', 'Electronic': 'electro|dance|house|techno|ambient|downtempo', 'Dream pop': 'alternative|indie|rock|pop|shoegaze',
-        'Ambient': 'ambient|electro|new age|classical', 'Trip hop': 'electro|downtempo|trip|ambient|alternative'}
+        'Ambient': 'ambient|electro|new age|classical', 'Trip hop': 'electro|downtempo|trip|ambient|alternative',
+        'Pop': 'pop', 'Indie & alternative': 'alternative|indie|rock', 'Singer-songwriter': 'singer|folk|pop', 'Punk & new wave': 'rock|alternative|punk',
+        'Disco & dance': 'dance|disco|electro|pop', 'R&B': 'r&b|soul', 'World & Celtic': 'world|celtic|folk|latin|african', 'Americana & country': 'country|americana|folk',
+        'Reggae & dub': 'reggae', 'Latin & salsa': 'latin|salsa', 'Blues': 'blues', 'Brazilian': 'brazil|mpb|latin', 'Afrobeat & highlife': 'afro|world|african'}
+
+
+def from_shop(catalog, today):
+    """Second source: the newest albums of the shop's own artists, straight from Apple (no matching needed)."""
+    shop = {}
+    for r in catalog:
+        if not r.get('seasonOnly') and r.get('appleID'): shop.setdefault(r['artist'], r)
+    ids, out = {}, []
+    rows = list(shop.values())
+    for i in range(0, len(rows), 100):
+        try:
+            for a in fetch('https://itunes.apple.com/lookup?id=' + ','.join(r['appleID'] for r in rows[i:i + 100]) + '&country=us').get('results', []):
+                ids[str(a['collectionId'])] = a.get('artistId')
+        except Stop as e: print('Apple:', e)
+    for r in rows:
+        aid = ids.get(str(r['appleID']))
+        if not aid: continue
+        time.sleep(1.5)
+        try:
+            res = fetch(f'https://itunes.apple.com/lookup?id={aid}&entity=album&sort=recent&limit=6&country=us').get('results', [])
+        except Stop as e:
+            print('Apple:', e); time.sleep(30); continue
+        for a in res:
+            if a.get('wrapperType') != 'collection' or not a.get('releaseDate'): continue
+            age = (today - datetime.date.fromisoformat(a['releaseDate'][:10])).days
+            if not 0 <= age <= 60 or a.get('trackCount', 0) < 6: continue
+            if re.search(NOT_OURS, a.get('primaryGenreName', ''), re.I) or re.search(BAD, a['collectionName'], re.I): continue
+            out.append(dict(artist=a['artistName'], title=a['collectionName'], date=a['releaseDate'][:10], score=3.0, genre=r['genre'], sure=1.0,
+                            inShop=True, like=[], appleID=str(a['collectionId']), appleGenre=a.get('primaryGenreName'),
+                            artwork=a['artworkUrl100'].replace('100x100', '{w}x{h}')))
+    return out
 
 
 def fits(x):
     """Artists in the shop are in. Others need enough of the shop's artists leading to them, or Apple agreeing on the genre."""
     if x['inShop'] or x['score'] >= 1.3: return True
-    return x['score'] >= 0.7 and bool(re.search(FITS.get(x['genre'], '$^'), x['appleGenre'] or '', re.I))
+    return x['score'] >= 0.5 and bool(re.search(FITS.get(x['genre'], '$^'), x['appleGenre'] or '', re.I))
 
 
 def find(book, catalog, today, recent=None):
@@ -124,6 +158,9 @@ def find(book, catalog, today, recent=None):
     pool = [x for x in candidates(taste) if (plain(x['artist']), plain(x['title'])) not in ours | known and plain(x['artist']) not in artists]
     if recent: pool = [x for x in pool if (today - datetime.date.fromisoformat(x['date'])).days <= recent]
     print(len(taste), 'shop artists;', len(pool), 'albums to check')
+    direct = [x for x in from_shop(catalog, today) if (plain(x['artist']), plain(x['title'])) not in ours | known
+              and not (recent and (today - datetime.date.fromisoformat(x['date'])).days > recent)]
+    print(len(direct), 'new albums by shop artists')
     tried, count, new = 0, collections.Counter(), []
     for x in pool:
         if tried >= (150 if recent else 500): break
@@ -141,6 +178,10 @@ def find(book, catalog, today, recent=None):
         count[x['genre']] += 1
         artists.add(plain(x['artist']))
         new.append(x)
+    seen = {x['appleID'] for x in new} | {b['appleID'] for b in book['albums'] + book['cut']}
+    for x in sorted(direct, key=lambda x: x['date'], reverse=True):
+        if x['appleID'] in seen or count[x['genre']] >= MOST * 2: continue
+        seen.add(x['appleID']); count[x['genre']] += 1; new.append(x)
     add(book, new)
     return len(new)
 
