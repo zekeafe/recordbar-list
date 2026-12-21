@@ -41,6 +41,10 @@ jobs:
         timeout-minutes: 190
         continue-on-error: true
         run: python3 wiki.py 800 180
+      - name: Wikipedia intros and genres for embeddings
+        timeout-minutes: 120
+        continue-on-error: true
+        run: python3 context.py 110
       - name: Record embeddings (new or changed records only)
         timeout-minutes: 30
         continue-on-error: true
@@ -52,7 +56,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add catalog.json state.json heldback.json new-releases.json taste.json spotify.json wiki.json embeddings.bin embeddings.json
+          git add catalog.json state.json heldback.json new-releases.json taste.json spotify.json wiki.json context.json embeddings.bin embeddings.json
           git diff --cached --quiet && exit 0
           git commit -m "Update matches"
           git pull --rebase

@@ -2,7 +2,7 @@
 """Text embeddings for each record, for the app's "records like this" matching.
 
 Reads catalog.json, builds a short description per record (genre, era, title,
-staff note, track titles, plus blurbs.json if present), embeds it with a small free
+staff note, Wikidata styles and Wikipedia intro from context.json, track titles, plus blurbs.json if present), embeds it with a small free
 open-source model (all-MiniLM-L6-v2 via fastembed, runs on CPU), and writes:
 
   embeddings.bin   "LTRB", uint32 count, uint32 dim, int32 ids[count], int8 vectors[count*dim]
@@ -12,13 +12,21 @@ open-source model (all-MiniLM-L6-v2 via fastembed, runs on CPU), and writes:
 Usage: python3 embed.py            (incremental)
        python3 embed.py --all      (re-embed everything)
 """
-import json, struct, hashlib, sys, os
+import json, struct, hashlib, sys, os, re
 import numpy as np
 
 MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 BIN, META = "embeddings.bin", "embeddings.json"
 
-def describe(r, blurbs):
+def clean(text, r):
+    """Wikipedia intro without the artist's or album's name (same rule as the rest of the text)."""
+    for name in (r.get("title"), r.get("artist")):
+        for part in {name, *(name or "").replace("/", " ").replace("&", " ").split(" and ")}:
+            if part and len(part) > 2:
+                text = re.sub(re.escape(part), "this album" if part == r.get("title") else "the artist", text, flags=re.I)
+    return text
+
+def describe(r, blurbs, ctx={}):
     y = r.get("year")
     era = f"{y // 10 * 10}s " if y else ""
     # No title either: titles pulled in look-alikes by wording ("Midnights" by Taylor Swift and Katy Perry's "Teenage Dream" came up
@@ -28,6 +36,11 @@ def describe(r, blurbs):
     parts = [f"{era}{r['genre']} album from {y}." if y else f"{r['genre']} album."]
     if r.get("note"):
         parts.append(r["note"])
+    c = ctx.get(str(r["id"])) or {}
+    if c.get("g"):
+        parts.append("Styles: " + ", ".join(c["g"][:5]) + ".")
+    if c.get("w"):
+        parts.append(clean(c["w"], r))
     b = blurbs.get(str(r["id"]))
     if b:
         parts.append(b)
@@ -49,10 +62,11 @@ def load_old():
 def main():
     catalog = json.load(open("catalog.json"))
     blurbs = json.load(open("blurbs.json")) if os.path.exists("blurbs.json") else {}
+    ctx = json.load(open("context.json")) if os.path.exists("context.json") else {}
     old, oldh = ({}, {}) if "--all" in sys.argv else load_old()
     texts, hashes, todo = {}, {}, []
     for r in catalog:
-        t = describe(r, blurbs)
+        t = describe(r, blurbs, ctx)
         h = hashlib.sha1(t.encode()).hexdigest()[:12]
         texts[r["id"]], hashes[str(r["id"])] = t, h
         if r["id"] not in old or oldh.get(str(r["id"])) != h:
