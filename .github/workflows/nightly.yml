@@ -56,7 +56,7 @@ jobs:
         continue-on-error: true
         run: python3 artist.py 50
       - name: Record embeddings (new or changed records only)
-        timeout-minutes: 30
+        timeout-minutes: 150
         continue-on-error: true
         run: |
           pip install -q fastembed numpy
