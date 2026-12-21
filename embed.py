@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Text embeddings for each record, for the app's "records like this" matching.
 
-Reads catalog.json, builds a short description per record (genre, era, artist, title,
+Reads catalog.json, builds a short description per record (genre, era, title,
 staff note, track titles, plus blurbs.json if present), embeds it with a small free
 open-source model (all-MiniLM-L6-v2 via fastembed, runs on CPU), and writes:
 
@@ -21,8 +21,10 @@ BIN, META = "embeddings.bin", "embeddings.json"
 def describe(r, blurbs):
     y = r.get("year")
     era = f"{y // 10 * 10}s " if y else ""
+    # No artist name: with it, a record's neighbours were 20% the same artist (and look-alike names like Fugees and Fugazi).
+    # Without it they group by kind of music, era, notes and songs; "more by this artist" uses the artist field, not the vectors.
     parts = [f"{era}{r['genre']} album from {y}." if y else f"{r['genre']} album.",
-             f"{r['artist']}: {r['title']}."]
+             f"{r['title']}."]
     if r.get("note"):
         parts.append(r["note"])
     b = blurbs.get(str(r["id"]))
