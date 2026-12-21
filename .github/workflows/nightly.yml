@@ -20,6 +20,12 @@ jobs:
         timeout-minutes: 120
         continue-on-error: true
         run: python3 releases.py due
+      - name: Records people brought in
+        continue-on-error: true
+        run: python3 brought.py
+        env:
+          CLOUDKIT_API_TOKEN: ${{ secrets.CLOUDKIT_API_TOKEN }}
+          CLOUDKIT_ENV: development      # the app is only installed from Xcode so far; change to production when TestFlight starts
       - run: python3 match.py
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
@@ -28,7 +34,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add catalog.json state.json heldback.json new-releases.json taste.json
+          git add catalog.json catalog-pools.json brought.json state.json heldback.json new-releases.json taste.json
           git diff --cached --quiet && exit 0
           git commit -m "Update catalog"
           git pull --rebase
@@ -52,7 +58,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add catalog.json state.json heldback.json new-releases.json taste.json spotify.json wiki.json embeddings.bin embeddings.json
+          git add catalog.json catalog-pools.json brought.json state.json heldback.json new-releases.json taste.json spotify.json wiki.json embeddings.bin embeddings.json
           git diff --cached --quiet && exit 0
           git commit -m "Update matches"
           git pull --rebase
