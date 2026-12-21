@@ -58,6 +58,8 @@ def load_old():
     if not (os.path.exists(BIN) and os.path.exists(META)):
         return {}, {}
     meta = json.load(open(META))
+    if meta.get("model") != MODEL:          # a different model: every vector must be redone
+        return {}, {}
     raw = open(BIN, "rb").read()
     n, d = struct.unpack("<II", raw[4:12])
     ids = np.frombuffer(raw, "<i4", n, 12)
