@@ -25,6 +25,7 @@ jobs:
         run: python3 brought.py
         env:
           CLOUDKIT_API_TOKEN: ${{ secrets.CLOUDKIT_API_TOKEN }}
+          CLOUDKIT_ENV: development      # the app is only installed from Xcode so far; change to production when TestFlight starts
       - run: python3 match.py
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
