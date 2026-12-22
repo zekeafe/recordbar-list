@@ -156861,5 +156861,57 @@
   "appleID": "1736025051",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9a/8d/37/9a8d37d5-7b0b-12f7-6ebf-65a2ab374054/881626803462_cover.jpg/{w}x{h}bb.jpg",
   "tier": "d"
+ },
+ {
+  "id": 44614,
+  "artist": "Mac Miller",
+  "title": "The Divine Feminine",
+  "year": 2016,
+  "genre": "Hip hop",
+  "note": "",
+  "tracks": [],
+  "appleID": "1137965822",
+  "tier": "d",
+  "brought": true,
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/33/cc/4d/33cc4d85-e92a-b171-1b72-4dc882ce2359/093624918844.jpg/800x800bb.jpg"
+ },
+ {
+  "id": 44615,
+  "artist": "2Pac",
+  "title": "All Eyez On Me",
+  "year": 1996,
+  "genre": "Hip hop",
+  "note": "",
+  "tracks": [],
+  "appleID": "1588480719",
+  "tier": "d",
+  "brought": true,
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/33/84/fc/3384fc51-1eeb-e78f-2770-14844fcdd3b5/21UM1IM16262.rgb.jpg/800x800bb.jpg"
+ },
+ {
+  "id": 44616,
+  "artist": "John Mayer",
+  "title": "Heavier Things",
+  "year": 2003,
+  "genre": "Folk",
+  "note": "",
+  "tracks": [],
+  "appleID": "199049977",
+  "tier": "d",
+  "brought": true,
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/df/0a/be/mzi.bwiyzxrl.jpg/800x800bb.jpg"
+ },
+ {
+  "id": 44617,
+  "artist": "Royal Philharmonic Orchestra & David Maninov",
+  "title": "The Nutcracker (Complete Ballet Score)",
+  "year": 1994,
+  "genre": "Classical & modern classical",
+  "note": "",
+  "tracks": [],
+  "appleID": "269682146",
+  "tier": "d",
+  "brought": true,
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/88/80/13/mzi.idgkoaea.jpg/800x800bb.jpg"
  }
 ]
