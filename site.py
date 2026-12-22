@@ -245,36 +245,26 @@ def build_map():
 
 
 def build_neighbours(out, keep=20):
-    """docs/neighbours.json: for each dot (same order as map.json) its closest records by embedding similarity, as a flat
-    [dot index, percent, ...] list, never the same artist twice. Needs numpy and embeddings.bin; without them the map falls
-    back to the closest dots on the map."""
+    """docs/neighbours.json: for each dot (same order as map.json) its closest records, best first, as a flat [dot index, -1, ...]
+    list, ranked the way the app's "Also worth pulling" row is (similar.py). Needs numpy, embeddings.bin and near.json; without
+    them the map falls back to the closest dots on the map."""
     try:
-        import numpy as np, struct
-        raw = open("embeddings.bin", "rb").read()
+        import similar
     except Exception as e:
         print("site: no neighbours (" + str(e) + ")"); return
-    n, d = struct.unpack("<II", raw[4:12])
-    ids = np.frombuffer(raw, "<i4", n, 12)
-    V = np.frombuffer(raw, "i1", n * d, 12 + 4 * n).reshape(n, d).astype("float32") / 127.0
-    row = {int(i): k for k, i in enumerate(ids)}
-    have = [(k, row[r[0]]) for k, r in enumerate(out) if r[0] in row]
-    E = V[[e for _, e in have]]
-    E /= np.linalg.norm(E, axis=1, keepdims=True) + 1e-9
-    dot_of = [k for k, _ in have]
-    artist = [out[k][1] for k in dot_of]
-    res = [[] for _ in out]
-    for a in range(0, len(have), 1000):
-        S = E[a:a + 1000] @ E.T
-        top = np.argsort(-S, axis=1)[:, :60]
-        for i in range(top.shape[0]):
-            me = a + i; seen = {artist[me]}; lst = []
-            for j in top[i]:
-                if j == me or artist[j] in seen: continue
-                seen.add(artist[j]); lst += [dot_of[j], int(round(max(0.0, float(S[i, j])) * 100))]
-                if len(lst) >= keep * 2: break
-            res[dot_of[me]] = lst
+    dot = {r[0]: k for k, r in enumerate(out)}
+    ids = [r[0] for r in out]
+    import multiprocessing as mp
+    with mp.get_context("fork").Pool() as pool:
+        found = pool.map(similar.neighbours_for, ids, chunksize=50)
+    res = []
+    for lst in found:
+        flat = []
+        for i in lst:
+            if i in dot: flat += [dot[i], -1]
+        res.append(flat)
     (OUT / "neighbours.json").write_text(json.dumps(res, separators=(",", ":")))
-    print(f"site: neighbours for {len(have)} dots")
+    print(f"site: neighbours for {sum(1 for r in res if r)} dots")
 
 
 def map_section():
