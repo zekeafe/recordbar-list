@@ -1,6 +1,6 @@
 (function(){
 var cv=document.getElementById('mapc'),ctx=cv.getContext('2d'),tip=document.getElementById('maptip'),panel=document.getElementById('mapcard'),lvl=document.getElementById('maplevel');
-var R=[],G=[],on=[],NB=null,view={s:1,x:0,y:0},fitS=1,sel=-1,hov=-1,dpr=Math.min(2,window.devicePixelRatio||1),W=0,H=0,near=[],gpos=[],trail=[],anim=0;
+var R=[],G=[],on=[],NB=null,view={s:1,x:0,y:0},fitS=1,sel=-1,hov=-1,dpr=Math.min(2,window.devicePixelRatio||1),W=0,H=0,near=[],ST={},gpos=[],trail=[],anim=0;
 var imgs={},want={},ART=null,labelsA=[];
 var LV={artists:2.6,records:7,art:14};
 var pal=['#4e9be0','#e0763a','#59c06a','#e04f5f','#a07ad8','#c8a24a','#3cc5c5','#e07ab8','#9bd24a','#d8d84a','#7a8fe0','#d89a6a','#6ad8a8','#c06a6a','#8ab0c8','#b08ad8','#e8c85a','#5ab08a','#d86a9a','#88a0a0','#c88840','#6a9ad8','#a8c860','#d85a40','#8a70b0','#58b8d0','#d0a0c0','#a0b858','#e09050','#70c0a0','#c0c0c0'];
@@ -23,9 +23,10 @@ function draw(){ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
  for(var g=0;g<G.length;g++){if(!on[g])continue;ctx.fillStyle=pal[g%pal.length];ctx.globalAlpha=dim?.22:.85;ctx.beginPath();
   for(var i=0;i<R.length;i++){var p=R[i];if(p[3]!==g||isn[i]||i===sel)continue;var x=sx(p[4]),y=sy(p[5]);if(x<-8||y<-8||x>W+8||y>H+8)continue;ctx.moveTo(x+r,y);ctx.arc(x,y,r,0,6.2832)}ctx.fill()}
  ctx.globalAlpha=1;
- if(sel>=0){var s=R[sel];ctx.strokeStyle='#E9B45C';ctx.globalAlpha=.55;ctx.lineWidth=1.2;
-  for(var q=0;q<near.length;q++){var o=R[near[q]];ctx.beginPath();ctx.moveTo(sx(s[4]),sy(s[5]));ctx.lineTo(sx(o[4]),sy(o[5]));ctx.stroke()}
-  ctx.globalAlpha=1;for(var q=0;q<near.length;q++){var o=R[near[q]];ctx.fillStyle=pal[o[3]%pal.length];ctx.beginPath();ctx.arc(sx(o[4]),sy(o[5]),r+2,0,6.2832);ctx.fill()}
+ if(sel>=0){var s=R[sel];ctx.strokeStyle='#E9B45C';
+  for(var q=near.length-1;q>=0;q--){var o=R[near[q]],st=(ST[near[q]]||50)/100;ctx.globalAlpha=.1+.75*st*st;ctx.lineWidth=.5+3*st;ctx.beginPath();ctx.moveTo(sx(s[4]),sy(s[5]));ctx.lineTo(sx(o[4]),sy(o[5]));ctx.stroke()}
+  for(var q=near.length-1;q>=0;q--){var o=R[near[q]],st=(ST[near[q]]||50)/100;ctx.globalAlpha=.3+.7*st;ctx.fillStyle=pal[o[3]%pal.length];ctx.beginPath();ctx.arc(sx(o[4]),sy(o[5]),r+.5+2.5*st,0,6.2832);ctx.fill()}
+  ctx.globalAlpha=1
   ctx.strokeStyle='#E9B45C';ctx.lineWidth=2;ctx.beginPath();ctx.arc(sx(s[4]),sy(s[5]),r+5,0,6.2832);ctx.stroke()}
  if(hov>=0&&hov!==sel){ctx.strokeStyle='#fff';ctx.lineWidth=2;ctx.beginPath();ctx.arc(sx(R[hov][4]),sy(R[hov][5]),r+3,0,6.2832);ctx.stroke()}
  ctx.textAlign='center';
@@ -33,7 +34,7 @@ function draw(){ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
  // covers (close in) and the picked record's neighbours
  var tiles=[];
  if(sel>=0){var all=[sel].concat(near);var showCov=k>=LV.records||true;
-  all.forEach(function(i){var p=R[i],x=sx(p[4]),y=sy(p[5]);tiles.push([i,x,y,i===sel?52:42])})}
+  all.slice().reverse().forEach(function(i){var p=R[i],x=sx(p[4]),y=sy(p[5]),st=i===sel?1:(ST[i]||50)/100;tiles.push([i,x,y,i===sel?54:28+18*st,0,i===sel?1:.4+.6*st])})}
  var artFade=ramp(k,LV.art-1,LV.art+1);
  if(artFade>0&&!dim){var vis=[];for(var i=0;i<R.length&&vis.length<400;i++){var p=R[i];if(on[p[3]]&&ART&&ART[i]&&inView(p,30,40))vis.push(i)}
   vis.forEach(function(i){if(tiles.length<60&&!tiles.some(function(t){return Math.abs(t[1]-sx(R[i][4]))<48&&Math.abs(t[2]-sy(R[i][5]))<56})){tiles.push([i,sx(R[i][4]),sy(R[i][5]),44,1])}})}
@@ -50,9 +51,9 @@ function draw(){ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
  if(rf>0){var c2=0;for(var i=0;i<R.length&&c2<90;i++){var p=R[i];if(!on[p[3]]||!inView(p,30,34))continue;var x=sx(p[4]),y=sy(p[5])-8;if(!free(x,y,124,28))continue;c2++;ctx.font='700 10px Inter,system-ui,sans-serif';lab(p[1],x,y-12,'#F3E6CF',.9*rf);ctx.font='400 9.5px Inter,system-ui,sans-serif';lab(p[2],x,y,'#cdbfae',rf)}}
  // draw covers on top
  tiles.forEach(function(t){var p=R[t[0]],im=imgs[t[0]],w=t[3],x=t[1]-w/2,y=t[2]-w-6;
-  ctx.globalAlpha=t[4]?artFade:1;ctx.fillStyle='#2a1d16';ctx.fillRect(x,y,w,w);if(im)ctx.drawImage(im,x,y,w,w);
+  ctx.globalAlpha=t[4]?artFade:(t[5]||1);ctx.fillStyle='#2a1d16';ctx.fillRect(x,y,w,w);if(im)ctx.drawImage(im,x,y,w,w);
   ctx.strokeStyle=t[0]===sel?'#E9B45C':'rgba(243,230,207,.5)';ctx.lineWidth=t[0]===sel?2:1;ctx.strokeRect(x,y,w,w);
-  ctx.font='600 9.5px Inter,system-ui,sans-serif';lab(p[1],t[1],t[2]+11,t[0]===sel?'#E9B45C':'#F3E6CF',t[4]?artFade:1)});
+  ctx.font='600 9.5px Inter,system-ui,sans-serif';lab(p[1],t[1],t[2]+11,t[0]===sel?'#E9B45C':'#F3E6CF',t[4]?artFade:(t[5]||1))});
  ctx.globalAlpha=1;
 }
 function nearest(i){var s=R[i];
@@ -69,13 +70,13 @@ function frame(ids,keepZoom){var x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;ids.forEach(funct
 function select(i,from){
  if(i<0){sel=-1;near=[];trail=[];panel.style.display='none';draw();return}
  if(from!=null&&from!==sel&&sel>=0)trail.push(sel);
- sel=i;var nn=nearest(i);near=nn.map(function(a){return a[0]}).filter(function(j){return on[R[j][3]]});
+ sel=i;var nn=nearest(i);ST={};nn.forEach(function(a,k){ST[a[0]]=a[1]!=null&&a[1]>=0?a[1]:Math.round(100-85*k/Math.max(1,nn.length-1))});near=nn.map(function(a){return a[0]}).filter(function(j){return on[R[j][3]]});
  var s=R[i],link=s[6]?'/r/'+s[0]+'/':(s[7]?'https://music.apple.com/album/'+s[7]:'');
  panel.style.display='block';
  panel.innerHTML='<div class="mp-h"><img alt="" id="mapart" '+(artUrl(i)?'src="'+artUrl(i)+'"':'')+'><div class="mp-t"><b>'+esc(s[1])+'</b><small>'+esc(s[2])+'<br>'+esc(G[s[3]])+(s[8]?' \u00b7 '+s[8]:'')+'</small>'+(link?'<a href="'+link+'">'+(s[6]?'Open this record':'Open in Apple Music')+'</a>':'')+'</div><button class="x" aria-label="Close">\u00d7</button></div>'
   +(trail.length?'<button class="mp-back" type="button">\u2190 Back</button>':'')
-  +'<div class="mp-l">Closest to this record</div>'
-  +nn.map(function(a){var q=R[a[0]];return '<button class="mp-r" data-j="'+a[0]+'" type="button"><span class="mp-p">'+(a[1]==null||a[1]<0?'':a[1]+'%')+'</span><b>'+esc(q[1])+'</b><small>'+esc(q[2])+' \u00b7 '+esc(G[q[3]])+'</small></button>'}).join('');
+  +'<div class="mp-l">Closest to this record<span class="mp-k">Brighter and thicker = closer</span></div>'
+  +nn.map(function(a){var q=R[a[0]];return '<button class="mp-r" data-j="'+a[0]+'" type="button"><b>'+esc(q[1])+'</b><small>'+esc(q[2])+' \u00b7 '+esc(G[q[3]])+'</small><span class="mp-bar" title="Closeness"><i style="width:'+ST[a[0]]+'%"></i></span></button>'}).join('');
  panel.scrollTop=0;
  panel.querySelector('.x').onclick=function(){select(-1)};
  var bk=panel.querySelector('.mp-back');if(bk)bk.onclick=function(){var p=trail.pop();select(p)};

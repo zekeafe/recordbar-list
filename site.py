@@ -173,8 +173,7 @@ def home():
     p += '<div class="wrap">' + top()
     p += '<h1 style="font-size:44px;line-height:1.05;margin-top:48px">Dig a fresh crate every day.</h1>'
     p += '<p style="font-size:18px;color:var(--dim)">A music app that feels like a Tokyo record bar. Flick through twelve records a day across dozens of genres, drop the needle, and play full albums with Apple Music.</p>'
-    p += '<div class="sleeve" style="margin-top:36px;aspect-ratio:1;width:min(300px,100%)"><div class="disc" style="right:auto;left:0;width:100%;top:0"></div></div>'
-    p += '</div>' + map_section() + '<div class="wrap" style="padding-top:0">' + footer() + '</div></body></html>'
+    p += '</div>' + crates_section() + map_section() + '<div class="wrap" style="padding-top:0">' + footer() + '</div></body></html>'
     return p
 
 
@@ -199,13 +198,37 @@ MAP_CSS = """
 .mapcard .mp-back{background:none;border:0;color:#E9B45C;font:inherit;font-size:13px;padding:0 12px 6px;cursor:pointer;min-height:36px}
 .mapcard .mp-l{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#a99679;padding:6px 12px;border-top:1px solid #3a2a20}
 .mapcard .mp-r{display:block;width:100%;text-align:left;background:none;border:0;border-top:1px solid #2e211a;color:#F3E6CF;font:inherit;padding:8px 12px;cursor:pointer;min-height:48px}
-.mapcard .mp-r:hover{background:#2a1d16}.mapcard .mp-r .mp-p{float:right;color:#E9B45C;font-size:13px;margin-left:8px}
+.mapcard .mp-r:hover{background:#2a1d16}
+.mapcard .mp-bar{display:block;height:3px;background:#3a2a20;border-radius:2px;margin-top:6px}.mapcard .mp-bar i{display:block;height:100%;background:#E9B45C;border-radius:2px}
+.mapcard .mp-k{display:block;text-transform:none;letter-spacing:0;font-size:11px;color:#8c7a62;margin-top:2px}
 .maplevel{position:absolute;left:12px;top:12px;z-index:2;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#E9B45C;background:rgba(26,19,16,.85);border:1px solid #5a4030;border-radius:999px;padding:5px 10px;pointer-events:none}
 @media(max-width:700px){.mapcard{left:0;right:0;bottom:0;top:auto;width:auto;height:46%;border-radius:14px 14px 0 0}.mapbox{height:min(86vh,760px)}}
 .mapchips{display:flex;flex-wrap:wrap;gap:6px;padding:14px 0 6px}
 .mapchips span{font-size:12px;padding:6px 10px;border-radius:999px;border:1px solid;cursor:pointer;user-select:none;min-height:32px;display:inline-flex;align-items:center}
 .mapchips span.off{opacity:.3}
 #mapres button{display:block;width:100%;text-align:left;min-height:44px;padding:8px 12px;border:0;border-bottom:1px solid #3a2a20;background:#2a1d16;color:#F3E6CF;font:inherit;cursor:pointer}
+.crates{max-width:1100px;margin:44px auto 0;padding:0 22px}
+.chead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.crates h2{margin:0;font-size:32px;line-height:1.1}.cfresh{font-size:13px;color:var(--dim)}.csub{margin:6px 0 18px;color:var(--dim)}
+.ctabs{display:flex;gap:6px;flex-wrap:wrap}
+.ctabs button{background:var(--lacquer);color:#E9D3A0;border:0;border-radius:8px 8px 0 0;padding:0 18px;min-height:44px;font:600 13px Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.ctabs button.on{background:var(--brass);color:var(--lacquer)}
+.crow{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding:34px 18px 16px;background:#E6D9C2;border-radius:0 14px 14px 14px;-webkit-overflow-scrolling:touch}
+.sl{flex:0 0 150px;scroll-snap-align:start;background:none;border:0;padding:0;text-align:left;font:inherit;color:var(--ink);cursor:pointer;transition:transform .25s}
+.sl .cv{display:block;position:relative;width:150px;height:150px;border-radius:3px;background:#cdbfa8;box-shadow:0 8px 18px rgba(26,19,16,.3)}
+.sl img{width:100%;height:100%;object-fit:cover;border-radius:3px;display:block}
+.sl b{display:block;margin-top:8px;font-size:13px;line-height:1.2;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.sl small{display:block;font-size:12px;color:var(--dim);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.sl:hover{transform:translateY(-8px)}.sl.pick{transform:translateY(-18px)}
+.sl.pick .cv{box-shadow:0 18px 26px rgba(26,19,16,.4),0 0 0 2px var(--brass)}
+.cdetail{min-height:64px;padding:16px 4px 0}.chint{margin:0;color:var(--dim);font-size:14px}
+.cd{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.cdart{position:relative;width:132px;height:112px;flex:none}
+.cdart img{position:absolute;left:0;top:0;width:112px;height:112px;border-radius:3px;object-fit:cover;box-shadow:0 8px 18px rgba(26,19,16,.3);z-index:1}
+.cdisc{position:absolute;right:0;top:6px;width:100px;height:100px;border-radius:50%;background:radial-gradient(circle,var(--amber) 0 17%,#1A1310 17.5% 19%,#241a15 19.5%);animation:spin 6s linear infinite}
+@media (prefers-reduced-motion:reduce){.cdisc{animation:none}}
+.cd b{display:block;font:700 20px Fraunces,Georgia,serif}.cd span{display:block}.cd small{display:block;color:var(--dim);margin:2px 0 10px}
+.cbtn{display:inline-block;background:var(--lacquer);color:#F3EBDD;border-radius:999px;padding:11px 18px;font-weight:600;text-decoration:none;font-size:14px;min-height:44px;line-height:22px}
 .mapnote{font-size:12px;color:#a99679;padding:6px 0 28px}
 .mapsec + .wrap{padding-top:0}
 """
@@ -241,11 +264,11 @@ def build_map():
     cov = [(art[r[0]][len(pre):-len(suf)] if art.get(r[0], "").startswith(pre) and art[r[0]].endswith(suf) else "") for r in out]
     (OUT / "art.json").write_text(json.dumps(cov, separators=(",", ":")))
     build_neighbours(out)
-    shutil.copy("map.js", OUT / "map.js")
+    shutil.copy("map.js", OUT / "map.js"); shutil.copy("crates.js", OUT / "crates.js")
 
 
 def build_neighbours(out, keep=20):
-    """docs/neighbours.json: for each dot (same order as map.json) its closest records, best first, as a flat [dot index, -1, ...]
+    """docs/neighbours.json: for each dot (same order as map.json) its closest records, best first, as a flat [dot index, strength 15-100, ...]
     list, ranked the way the app's "Also worth pulling" row is (similar.py). Needs numpy, embeddings.bin and near.json; without
     them the map falls back to the closest dots on the map."""
     try:
@@ -259,22 +282,32 @@ def build_neighbours(out, keep=20):
         found = pool.map(similar.neighbours_for, ids, chunksize=50)
     res = []
     for lst in found:
+        lst = [(i, s) for i, s in lst if i in dot]
         flat = []
-        for i in lst:
-            if i in dot: flat += [dot[i], -1]
+        if lst:
+            hi, lo = lst[0][1], lst[-1][1]
+            for i, s in lst:      # how close, 15 (the last on the list) to 100 (the best), for fading and line weight
+                flat += [dot[i], int(round(15 + 85 * (s - lo) / (hi - lo))) if hi > lo else 100]
         res.append(flat)
     (OUT / "neighbours.json").write_text(json.dumps(res, separators=(",", ":")))
     print(f"site: neighbours for {sum(1 for r in res if r)} dots")
 
 
+def crates_section():
+    return ('<section class="crates" id="crates"><div class="chead"><h2 class="serif">Dig through today\'s crates</h2><span class="cfresh"></span></div>'
+            '<p class="csub">Three crates are out on the floor today. Flick through, pull one, and take a listen.</p>'
+            '<div class="ctabs"></div><div class="crow"></div><div class="cdetail"></div>'
+            '<script src="/crates.js" defer></script></section>')
+
+
 def map_section():
     return ('<section class="mapsec"><div class="in"><h2 class="serif">The record map</h2>'
-            '<p>Every record in the shop, laid out by how alike they sound and feel. Records that sit close together go well together. Tap a dot to see its closest records and the connections between them. Zoom in: genres, then artists, then records, then album art.</p>'
+            '<p>A map of the records in the bar, laid out by how alike they sound and feel. Records that sit close together go well together. Tap a dot to see its closest records and the connections between them. Zoom in: genres, then artists, then records, then album art.</p>'
             '<div class="mapbar"><input id="mapq" type="search" placeholder="Search an artist or album" aria-label="Search the map" autocomplete="off"><button id="mapreset" type="button">Reset view</button></div>'
             '<div id="mapres" style="display:none;margin-bottom:10px"></div>'
             '<div class="mapbox"><canvas id="mapc" aria-label="Map of every record in the shop"></canvas><div class="maptip" id="maptip"></div><div class="maplevel" id="maplevel">Genres</div><div class="mapcard" id="mapcard"></div></div>'
             '<div class="mapchips" id="mapchips"></div>'
-            '<div class="mapnote"><span id="mapcount"></span> · Drag to move, scroll or pinch to zoom. Tap a genre to hide it, shift-tap to show only that one.</div>'
+            '<div class="mapnote"><span id="mapcount"></span> in the bar · Drag to move, scroll or pinch to zoom. Tap a genre to hide it, shift-tap to show only that one.</div>'
             '</div><script src="/map.js" defer></script></section>')
 
 

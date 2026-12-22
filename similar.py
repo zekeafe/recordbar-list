@@ -153,7 +153,7 @@ def site_rank(rec,count=12):
 
 
 def neighbours_for(rec_id, count=20):
-    """Catalog ids of the closest records to `rec_id`, best first (empty if it has no vector)."""
+    """(catalog id, score) of the closest records to `rec_id`, best first (empty if it has no vector)."""
     rec = byid.get(rec_id)
     if rec is None or vec(rec) is None: return []
-    return [r["id"] for _, r in app_rank(rec, count)]
+    return [(r["id"], s) for s, r in app_rank(rec, count)]
