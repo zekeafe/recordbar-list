@@ -74,18 +74,19 @@ function loop(now){raf=0;var dt=Math.min(48,now-tLast||16);tLast=now;var busy=fa
 function start(){if(!raf){tLast=performance.now();raf=requestAnimationFrame(loop)}}
 var held={c:false,r:false},moved=false;
 function goRecord(j){var c=picks[cur];j=clamp(j,0,c.ids.length-1);c.tgt=j;pulled=false;start()}
-function goCrate(k){k=clamp(k,0,picks.length-1);cur=k;cTarget=k;pulled=false;lastInfo='';start()}
+function centre(){var b=stage.getBoundingClientRect(),m=(b.top+b.bottom)/2-innerHeight/2;if(Math.abs(m)>30&&b.height<innerHeight)scrollBy({top:m,behavior:reduce?'auto':'smooth'})}
+function goCrate(k){var ch=k!==cur;k=clamp(k,0,picks.length-1);cur=k;if(ch)centre();cTarget=k;pulled=false;lastInfo='';start()}
 function nudge(d){var c=picks[cur];goRecord(Math.round(c.tgt==null?c.at:c.tgt)+d)}
 // --- wheel / trackpad: scrolling moves the records under your fingers 1:1 and they settle on release; a wheel notch flips one
 var W={t:0,timer:0,ax:'y',cs:0,lock:null};
 function settle(){W.timer=0;held.r=held.c=false;var c=picks[cur];
- if(W.ax==='y'){c.tgt=clamp(Math.round(c.pos),0,c.ids.length-1)}else{cTarget=clamp(Math.round(cpos),0,picks.length-1);cur=cTarget;lastInfo=''}
+ if(W.ax==='y'){c.tgt=clamp(Math.round(c.pos),0,c.ids.length-1)}else{cTarget=clamp(Math.round(cpos),0,picks.length-1);cur=cTarget;lastInfo='';centre()}
  start()}
 stage.addEventListener('wheel',function(e){
  var now=performance.now(),m=e.deltaMode?32:1,dx=e.deltaX*m,dy=e.deltaY*m,gap=now-W.t,c=picks[cur];
  if(Math.max(Math.abs(dx),Math.abs(dy))<.5)return;
  // one axis per gesture: wait for the first few events to say which way it goes, then stick with it
- if(!W.timer&&gap>70||!W.lock){W.lock=null;W.sx=0;W.sy=0}
+ if(!W.timer&&gap>220||!W.lock){W.lock=null;W.sx=0;W.sy=0}
  if(!W.lock){W.sx+=dx;W.sy+=dy;if(Math.abs(W.sx)+Math.abs(W.sy)<24&&!e.deltaMode&&Math.max(Math.abs(dx),Math.abs(dy))<50){e.preventDefault();W.t=now;return}
   W.lock=Math.abs(W.sx)>Math.abs(W.sy)*1.2?'x':'y';dx=W.lock==='x'?W.sx:0;dy=W.lock==='y'?W.sy:0}
  else if(W.lock==='x'){dy=0}else{dx=0}
@@ -98,7 +99,7 @@ stage.addEventListener('wheel',function(e){
  if(notch){if(horiz)goCrate(cur+(dx>0?1:-1));else nudge(dy>0?1:-1);return}
  if(horiz){if(!W.timer||W.ax!=='x'){W.cs=Math.round(cTarget)}W.ax='x';held.c=true;held.r=false;cpos=clamp(cpos+dx/(side*1.1),Math.max(0,W.cs-1),Math.min(picks.length-1,W.cs+1));cTarget=cpos;cur=clamp(Math.round(cpos),0,picks.length-1)}
  else{W.ax='y';held.r=true;held.c=false;c.pos=clamp(c.pos+dy/(side*.42),0,c.ids.length-1);c.tgt=null}
- start();clearTimeout(W.timer);W.timer=setTimeout(settle,90)
+ start();clearTimeout(W.timer);W.timer=setTimeout(settle,150)
 },{passive:false});
 // --- touch / mouse drag
 var D=null;
@@ -110,7 +111,7 @@ stage.addEventListener('pointermove',function(e){if(!D||e.pointerId!==D.id)retur
  else if(D.ax==='x'){var cs=Math.round(D.c0);cpos=clamp(D.c0-dx/(side*.8),Math.max(0,cs-1),Math.min(picks.length-1,cs+1));cTarget=cpos;cur=clamp(Math.round(cpos),0,picks.length-1);start()}});
 function up(e){if(!D||e.pointerId!==D.id)return;var d=D;D=null;stage.classList.remove('drag');held.r=held.c=false;var c=picks[cur];
  if(d.ax==='y'){c.tgt=clamp(Math.round(c.pos+clamp(d.vy*160/(side*.45),-1.2,1.2)),0,c.ids.length-1)}
- else if(d.ax==='x'){var cs2=Math.round(d.c0);cTarget=clamp(Math.round(cpos-clamp(d.vx*200/(side*.8),-1,1)),Math.max(0,cs2-1),Math.min(picks.length-1,cs2+1));cur=cTarget;lastInfo=''}
+ else if(d.ax==='x'){var cs2=Math.round(d.c0);cTarget=clamp(Math.round(cpos-clamp(d.vx*200/(side*.8),-1,1)),Math.max(0,cs2-1),Math.min(picks.length-1,cs2+1));cur=cTarget;lastInfo='';centre()}
  start();setTimeout(function(){moved=false},0)}
 stage.addEventListener('pointerup',up);stage.addEventListener('pointercancel',up);
 root.addEventListener('keydown',function(e){if(e.key==='ArrowDown'){e.preventDefault();nudge(1)}else if(e.key==='ArrowUp'){e.preventDefault();nudge(-1)}else if(e.key==='ArrowRight'){e.preventDefault();goCrate(cur+1)}else if(e.key==='ArrowLeft'){e.preventDefault();goCrate(cur-1)}});
