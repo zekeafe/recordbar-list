@@ -216,11 +216,10 @@ MAP_CSS = """
 .cdots button.on:after{background:var(--teal,#3F6E6A);width:12px;margin-left:-6px;border-radius:4px}
 .cstage{position:relative;overflow:hidden;touch-action:none;will-change:contents;user-select:none;-webkit-user-select:none;outline:none;margin-top:6px;cursor:grab}
 .cstage.drag{cursor:grabbing}
-.crate{position:absolute;left:50%;top:0;width:var(--side);margin-left:calc(var(--side) / -2);height:100%;perspective:1500px;transition:transform .42s cubic-bezier(.3,.9,.3,1),opacity .3s}
+.crate{position:absolute;left:50%;top:0;width:var(--side);margin-left:calc(var(--side) / -2);height:100%;perspective:1500px;will-change:transform,opacity}
 .cshelf{display:flex;gap:10px;justify-content:center;padding:14px 12px 0;border-bottom:8px solid #C99A5B;box-shadow:0 5px 8px -4px rgba(26,19,16,.3);margin-top:14px;background:linear-gradient(#0000 55%,rgba(255,255,255,.35))}
 .cshelf a{flex:0 1 96px;display:block;line-height:0}.cshelf img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:2px 2px 0 0;box-shadow:0 -1px 6px rgba(26,19,16,.18);background:#cdbfa8;transition:transform .2s}.cshelf a:hover img{transform:translateY(-4px)}
-.cs{position:absolute;left:0;top:var(--head,150px);width:var(--side);height:var(--side);transform-origin:50% 100%;transition:transform .38s cubic-bezier(.3,.9,.3,1),opacity .38s,filter .38s;cursor:pointer;outline:none;will-change:transform}
-.cstage.drag .cs,.cstage.drag .crate{transition:none}
+.cs{position:absolute;left:0;top:var(--head,150px);width:var(--side);height:var(--side);transform-origin:50% 100%;cursor:pointer;outline:none;will-change:transform,opacity;backface-visibility:hidden}
 .cs .cov{position:absolute;inset:0;z-index:1;background:#cdbfa8;border-radius:3px;box-shadow:0 14px 26px rgba(26,19,16,.28);overflow:hidden}
 .cs .cov img{width:100%;height:100%;object-fit:cover;display:block;-webkit-user-drag:none}
 .cs .vin{position:absolute;left:3%;top:3%;width:94%;height:94%;border-radius:50%;background:repeating-radial-gradient(circle,#0c0807 0 3px,#1f1612 3px 5px);transition:transform .4s cubic-bezier(.3,.9,.3,1)}
