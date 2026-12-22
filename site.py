@@ -174,8 +174,138 @@ def home():
     p += '<h1 style="font-size:44px;line-height:1.05;margin-top:48px">Dig a fresh crate every day.</h1>'
     p += '<p style="font-size:18px;color:var(--dim)">A music app that feels like a Tokyo record bar. Flick through twelve records a day across dozens of genres, drop the needle, and play full albums with Apple Music.</p>'
     p += '<div class="sleeve" style="margin-top:36px;aspect-ratio:1;width:min(300px,100%)"><div class="disc" style="right:auto;left:0;width:100%;top:0"></div></div>'
-    p += footer() + '</div></body></html>'
+    p += '</div>' + map_section() + '<div class="wrap" style="padding-top:0">' + footer() + '</div></body></html>'
     return p
+
+
+MAP_CSS = """
+.hero{max-width:560px;margin:0 auto;padding:18px 22px 0}
+.mapsec{background:#1A1310;color:#F3E6CF;margin-top:44px;padding:40px 0 0}
+.mapsec .in{max-width:1100px;margin:0 auto;padding:0 22px}
+.mapsec h2{margin:0 0 8px;font-size:34px;line-height:1.1;color:#F3E6CF}
+.mapsec p{margin:0 0 18px;color:#cdbfae;max-width:620px}
+.mapbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.mapbar input{flex:1 1 220px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid #5a4030;background:#2a1d16;color:#F3E6CF;font:inherit}
+.mapbar button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #B08D4A;background:transparent;color:#E9B45C;font:inherit;cursor:pointer}
+.mapbox{position:relative;height:min(72vh,680px);min-height:420px;border-radius:16px;overflow:hidden;background:#120c09;border:1px solid #3a2a20}
+#mapc{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+.maptip{position:absolute;pointer-events:none;background:#000d;border:1px solid #5a4030;padding:6px 9px;border-radius:8px;font-size:13px;display:none;max-width:260px;z-index:2}
+.mapcard{position:absolute;left:12px;bottom:12px;right:12px;max-width:380px;background:rgba(26,19,16,.95);border:1px solid #5a4030;border-radius:14px;padding:12px;display:none;gap:12px;align-items:center;z-index:3}
+.mapcard img{width:72px;height:72px;border-radius:4px;background:#2a1d16;object-fit:cover;flex:none}
+.mapcard b{display:block;font-size:15px}.mapcard small{color:#cdbfae;font-size:12px}
+.mapcard a{display:inline-block;margin-top:6px;color:#E9B45C;font-weight:600;font-size:14px}
+.mapcard .x{position:absolute;right:6px;top:2px;background:none;border:0;color:#cdbfae;font-size:20px;cursor:pointer;min-width:44px;min-height:44px}
+.mapchips{display:flex;flex-wrap:wrap;gap:6px;padding:14px 0 6px}
+.mapchips span{font-size:12px;padding:6px 10px;border-radius:999px;border:1px solid;cursor:pointer;user-select:none;min-height:32px;display:inline-flex;align-items:center}
+.mapchips span.off{opacity:.3}
+#mapres button{display:block;width:100%;text-align:left;min-height:44px;padding:8px 12px;border:0;border-bottom:1px solid #3a2a20;background:#2a1d16;color:#F3E6CF;font:inherit;cursor:pointer}
+.mapnote{font-size:12px;color:#a99679;padding:6px 0 28px}
+.mapsec + .wrap{padding-top:0}
+"""
+
+MAP_JS = """
+(function(){
+var cv=document.getElementById('mapc'),ctx=cv.getContext('2d'),tip=document.getElementById('maptip'),card=document.getElementById('mapcard');
+var R=[],G=[],on=[],view={s:1,x:0,y:0},sel=-1,hov=-1,dpr=Math.min(2,window.devicePixelRatio||1),W=0,H=0,near=[],gpos=[];
+var pal=['#4e9be0','#e0763a','#59c06a','#e04f5f','#a07ad8','#c8a24a','#3cc5c5','#e07ab8','#9bd24a','#d8d84a','#7a8fe0','#d89a6a','#6ad8a8','#c06a6a','#8ab0c8','#b08ad8','#e8c85a','#5ab08a','#d86a9a','#88a0a0','#c88840','#6a9ad8','#a8c860','#d85a40','#8a70b0','#58b8d0','#d0a0c0','#a0b858','#e09050','#70c0a0','#c0c0c0'];
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function sx(x){return view.x+x*view.s}function sy(y){return view.y+y*view.s}
+function fit(){var m=24;view.s=Math.min(W,H)-m*2;view.x=(W-view.s)/2;view.y=(H-view.s)/2}
+function size(){var b=cv.getBoundingClientRect();W=b.width;H=b.height;cv.width=W*dpr;cv.height=H*dpr;fit();draw()}
+function lab(t,x,y,c){ctx.lineWidth=4;ctx.strokeStyle='#120c09';ctx.strokeText(t,x,y);ctx.fillStyle=c;ctx.fillText(t,x,y)}
+function draw(){ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
+ var r=Math.max(1.5,Math.min(7,view.s/330)),isn={};for(var k=0;k<near.length;k++)isn[near[k]]=1;
+ var dim=sel>=0;
+ for(var g=0;g<G.length;g++){if(!on[g])continue;ctx.fillStyle=pal[g%pal.length];ctx.globalAlpha=dim?.22:.85;ctx.beginPath();
+  for(var i=0;i<R.length;i++){var p=R[i];if(p[3]!==g||isn[i]||i===sel)continue;var x=sx(p[4]),y=sy(p[5]);if(x<-8||y<-8||x>W+8||y>H+8)continue;ctx.moveTo(x+r,y);ctx.arc(x,y,r,0,6.2832)}ctx.fill()}
+ ctx.globalAlpha=1;
+ if(sel>=0){var s=R[sel];ctx.strokeStyle='#E9B45C';ctx.globalAlpha=.5;ctx.lineWidth=1;
+  for(var k=0;k<near.length;k++){var q=R[near[k]];ctx.beginPath();ctx.moveTo(sx(s[4]),sy(s[5]));ctx.lineTo(sx(q[4]),sy(q[5]));ctx.stroke()}
+  ctx.globalAlpha=1;for(var k=0;k<near.length;k++){var q=R[near[k]];ctx.fillStyle=pal[q[3]%pal.length];ctx.beginPath();ctx.arc(sx(q[4]),sy(q[5]),r+1.5,0,6.2832);ctx.fill()}
+  ctx.strokeStyle='#E9B45C';ctx.lineWidth=2;ctx.beginPath();ctx.arc(sx(s[4]),sy(s[5]),r+5,0,6.2832);ctx.stroke()}
+ if(hov>=0){ctx.strokeStyle='#fff';ctx.lineWidth=2;ctx.beginPath();ctx.arc(sx(R[hov][4]),sy(R[hov][5]),r+3,0,6.2832);ctx.stroke()}
+ ctx.textAlign='center';ctx.font='700 12px Inter,system-ui,sans-serif';
+ for(var g=0;g<G.length;g++){if(on[g]&&view.s<2600)lab(G[g].toUpperCase(),sx(gpos[g][0]),sy(gpos[g][1]),pal[g%pal.length])}
+ if(sel>=0){ctx.font='12px Inter,system-ui,sans-serif';for(var k=0;k<near.length;k++){var q=R[near[k]];lab(q[1],sx(q[4]),sy(q[5])-r-6,'#F3E6CF')}lab(R[sel][1],sx(R[sel][4]),sy(R[sel][5])-r-10,'#E9B45C')}
+}
+function pick(mx,my){var b=-1,bd=1e9,lim=Math.max(8,Math.min(7,view.s/330)+5);lim*=lim;for(var i=0;i<R.length;i++){var p=R[i];if(!on[p[3]])continue;var dx=sx(p[4])-mx,dy=sy(p[5])-my,d=dx*dx+dy*dy;if(d<lim&&d<bd){bd=d;b=i}}return b}
+function select(i,zoom){sel=i;near=[];
+ if(i<0){card.style.display='none';draw();return}
+ var s=R[i],ds=[];for(var j=0;j<R.length;j++){if(j===i||!on[R[j][3]])continue;var dx=R[j][4]-s[4],dy=R[j][5]-s[5];ds.push([dx*dx+dy*dy,j])}
+ ds.sort(function(a,b){return a[0]-b[0]});near=ds.slice(0,12).map(function(a){return a[1]});
+ var link=s[6]?'/r/'+s[0]+'/':(s[7]?'https://music.apple.com/album/'+s[7]:'');
+ card.style.display='flex';
+ card.innerHTML='<button class="x" aria-label="Close">\\u00d7</button><img alt="" id="mapart"><div><b>'+esc(s[1])+'</b><small>'+esc(s[2])+'<br>'+esc(G[s[3]])+(s[8]?' \\u00b7 '+s[8]:'')+'</small>'+(link?'<br><a href="'+link+'">'+(s[6]?'Open this record':'Open in Apple Music')+'</a>':'')+'</div>';
+ card.querySelector('.x').onclick=function(){select(-1)};
+ if(s[7])fetch('https://itunes.apple.com/lookup?id='+s[7]).then(function(r){return r.json()}).then(function(d){var a=d.results&&d.results[0];if(a&&sel===i)document.getElementById('mapart').src=a.artworkUrl100.replace('100x100','200x200')}).catch(function(){});
+ if(zoom){view.s=Math.max(view.s,3200);view.x=W/2-s[4]*view.s;view.y=H/2-s[5]*view.s}
+ draw()}
+var ptr={},drag=null,pinch=null;
+cv.addEventListener('pointerdown',function(e){cv.setPointerCapture(e.pointerId);ptr[e.pointerId]=[e.clientX,e.clientY];var n=Object.keys(ptr).length;
+ if(n===1)drag={x:e.clientX,y:e.clientY,vx:view.x,vy:view.y,m:false};else if(n===2){var k=Object.keys(ptr),a=ptr[k[0]],b=ptr[k[1]];pinch={d:Math.hypot(a[0]-b[0],a[1]-b[1]),s:view.s,x:view.x,y:view.y};drag=null}});
+cv.addEventListener('pointermove',function(e){var b=cv.getBoundingClientRect(),mx=e.clientX-b.left,my=e.clientY-b.top;
+ if(ptr[e.pointerId])ptr[e.pointerId]=[e.clientX,e.clientY];
+ if(pinch){var k=Object.keys(ptr);if(k.length<2)return;var a=ptr[k[0]],c=ptr[k[1]],d=Math.hypot(a[0]-c[0],a[1]-c[1]),cx=(a[0]+c[0])/2-b.left,cy=(a[1]+c[1])/2-b.top,ns=Math.min(60000,Math.max(300,pinch.s*d/pinch.d)),f=ns/pinch.s;view.x=cx-(cx-pinch.x)*f;view.y=cy-(cy-pinch.y)*f;view.s=ns;draw();return}
+ if(drag){var dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.abs(dx)+Math.abs(dy)>4)drag.m=true;if(drag.m){view.x=drag.vx+dx;view.y=drag.vy+dy;cv.style.cursor='grabbing';draw()}return}
+ if(e.pointerType==='mouse'){var h=pick(mx,my);if(h!==hov){hov=h;draw()}
+  if(h>=0){var p=R[h];tip.style.display='block';tip.innerHTML='<b>'+esc(p[1])+'</b><br>'+esc(p[2])+'<br><small>'+esc(G[p[3]])+'</small>';tip.style.left=Math.min(mx+14,W-270)+'px';tip.style.top=(my+14)+'px'}else tip.style.display='none'}});
+function up(e){var b=cv.getBoundingClientRect();cv.style.cursor='grab';
+ if(drag&&!drag.m&&ptr[e.pointerId]){select(pick(e.clientX-b.left,e.clientY-b.top))}
+ delete ptr[e.pointerId];if(Object.keys(ptr).length<2)pinch=null;if(!Object.keys(ptr).length)drag=null}
+cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+cv.addEventListener('wheel',function(e){e.preventDefault();var b=cv.getBoundingClientRect(),mx=e.clientX-b.left,my=e.clientY-b.top,s=Math.min(60000,Math.max(300,view.s*Math.exp(-e.deltaY*.0015))),k=s/view.s;view.x=mx-(mx-view.x)*k;view.y=my-(my-view.y)*k;view.s=s;draw()},{passive:false});
+document.getElementById('mapreset').onclick=function(){select(-1);fit();draw()};
+var qi=document.getElementById('mapq'),res=document.getElementById('mapres');
+qi.oninput=function(){var q=qi.value.toLowerCase().trim();if(q.length<2){res.style.display='none';return}
+ var m=[];for(var i=0;i<R.length&&m.length<8;i++)if((R[i][1]+' '+R[i][2]).toLowerCase().indexOf(q)>-1)m.push(i);
+ res.innerHTML=m.map(function(i){return '<button data-i="'+i+'">'+esc(R[i][1])+' \\u2014 '+esc(R[i][2])+'</button>'}).join('');res.style.display=m.length?'block':'none';
+ Array.prototype.forEach.call(res.children,function(b){b.onclick=function(){select(+b.dataset.i,true);res.style.display='none'}})};
+addEventListener('resize',size);
+fetch('/map.json').then(function(r){return r.json()}).then(function(d){G=d.genres;R=d.r;
+ var by={};R.forEach(function(p){(by[p[3]]=by[p[3]]||[]).push(p)});
+ G.forEach(function(n,g){on[g]=true;var a=(by[g]||[]).map(function(p){return p[4]}).sort(function(a,b){return a-b}),b=(by[g]||[]).map(function(p){return p[5]}).sort(function(a,b){return a-b}),h=a.length>>1;gpos[g]=[a[h]||0,b[h]||0]});
+ var ch=document.getElementById('mapchips');G.forEach(function(n,g){var c=document.createElement('span');c.textContent=n;c.style.color=pal[g%pal.length];c.style.borderColor=pal[g%pal.length];
+  c.onclick=function(e){if(e.shiftKey){G.forEach(function(_,k){on[k]=k===g});Array.prototype.forEach.call(ch.children,function(x){x.classList.toggle('off',x!==c)})}else{on[g]=!on[g];c.classList.toggle('off',!on[g])}select(-1);draw()};ch.appendChild(c)});
+ document.getElementById('mapcount').textContent=R.length.toLocaleString('en-US')+' records';size()});
+})();
+"""
+
+
+def build_map():
+    """Writes docs/map.json: every record that has a dot on the app's record map (Resources/recordmap.json, copied here as
+    recordmap.json), as [id, artist, title, genre#, x, y, has page, apple id, year]. Records newer than the snapshot are put
+    next to another record by the same artist or album that has a dot; ones with neither are left off."""
+    m = json.load(open("recordmap.json"))
+    pos = {i: (x, y) for i, x, y in zip(m["ids"], m["x"], m["y"])}
+    cat = [r for r in json.load(open("catalog.json")) if not r.get("held")]
+    byartist = {}
+    for r in cat:
+        if r["id"] in pos: byartist.setdefault(r["artist"], []).append(pos[r["id"]])
+    genres = sorted({r["genre"] for r in cat})
+    gi = {g: n for n, g in enumerate(genres)}
+    out = []
+    for r in cat:
+        p = pos.get(r["id"])
+        if p is None:
+            near = byartist.get(r["artist"])
+            if not near: continue
+            jx = ((r["id"] * 2654435761) & 0xFFFF) / 65536 * 12 - 6; jy = ((r["id"] * 40503) & 0xFFFF) / 65536 * 12 - 6
+            p = (sum(a for a, _ in near) / len(near) + jx, sum(b for _, b in near) / len(near) + jy)
+        out.append([r["id"], r["artist"], r["title"], gi[r["genre"]], round(p[0] / 1000, 4), round(p[1] / 1000, 4),
+                    1 if r.get("tracks") else 0, r.get("appleID") or "", r.get("year") or ""])
+    (OUT / "map.json").write_text(json.dumps({"genres": genres, "r": out}, ensure_ascii=False, separators=(",", ":")))
+    print(f"site: map with {len(out)} dots")
+
+
+def map_section():
+    return ('<section class="mapsec"><div class="in"><h2 class="serif">The record map</h2>'
+            '<p>Every record in the shop, laid out by how alike they sound and feel. Records that sit close together go well together. Tap a dot to see what\'s nearby, or search for something you love.</p>'
+            '<div class="mapbar"><input id="mapq" type="search" placeholder="Search an artist or album" aria-label="Search the map" autocomplete="off"><button id="mapreset" type="button">Reset view</button></div>'
+            '<div id="mapres" style="display:none;margin-bottom:10px"></div>'
+            '<div class="mapbox"><canvas id="mapc" aria-label="Map of every record in the shop"></canvas><div class="maptip" id="maptip"></div><div class="mapcard" id="mapcard"></div></div>'
+            '<div class="mapchips" id="mapchips"></div>'
+            '<div class="mapnote"><span id="mapcount"></span> · Drag to move, scroll or pinch to zoom. Tap a genre to hide it, shift-tap to show only that one.</div>'
+            f'</div><script>{MAP_JS}</script></section>')
 
 
 def doc(title, body, path):
@@ -220,7 +350,7 @@ def main():
     if OUT.exists(): shutil.rmtree(OUT)
     (OUT / ".well-known").mkdir(parents=True)
     (OUT / ".nojekyll").write_text("")
-    (OUT / "site.css").write_text(CSS)
+    (OUT / "site.css").write_text(CSS + MAP_CSS)
     (OUT / "CNAME").write_text(DOMAIN + "\n")
     aasa = {"applinks": {"details": [{"appIDs": [APP_ID], "components": [{"/": "/r/*"}]}]}}
     (OUT / ".well-known" / "apple-app-site-association").write_text(json.dumps(aasa))
@@ -229,6 +359,7 @@ def main():
     for name, body, path in (("Privacy policy", PRIVACY, "privacy"), ("Terms", TERMS, "terms"), ("Support", SUPPORT_BODY, "support")):
         (OUT / path).mkdir(); (OUT / path / "index.html").write_text(doc(name, body, f"/{path}/"))
     (OUT / "404.html").write_text(doc("Record not found", '<p>That page isn\'t on the shelf. <a href="/">Back to the shop</a>.</p>', "/404.html"))
+    build_map()
     n = 0
     for r in json.load(open("catalog.json")):
         if r.get("held") or not r.get("tracks"): continue
