@@ -6,6 +6,7 @@ var LV={artists:2.6,records:7,art:14};
 var pal=['#4e9be0','#e0763a','#59c06a','#e04f5f','#a07ad8','#c8a24a','#3cc5c5','#e07ab8','#9bd24a','#d8d84a','#7a8fe0','#d89a6a','#6ad8a8','#c06a6a','#8ab0c8','#b08ad8','#e8c85a','#5ab08a','#d86a9a','#88a0a0','#c88840','#6a9ad8','#a8c860','#d85a40','#8a70b0','#58b8d0','#d0a0c0','#a0b858','#e09050','#70c0a0','#c0c0c0'];
 var B=window.LTRB_BASE==null?'/':window.LTRB_BASE;
 var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+var mc={};function mixc(h,t){var k=h+t.toFixed(2);if(mc[k])return mc[k];var v=parseInt(h.slice(1),16),r=v>>16,g=v>>8&255,b=v&255,br=40,bg=32,bb=28;return mc[k]='rgb('+Math.round(br+(r-br)*t)+','+Math.round(bg+(g-bg)*t)+','+Math.round(bb+(b-bb)*t)+')'}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function sx(x){return view.x+x*view.s}function sy(y){return view.y+y*view.s}
 function ramp(x,a,b){return Math.max(0,Math.min(1,(x-a)/(b-a)))}
@@ -31,11 +32,11 @@ function draw(){ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
    ctx.globalAlpha=1}
   if(hov>=0&&NB[hov]){var hl=NB[hov],hp=R[hov];ctx.strokeStyle='#E9B45C';
    for(var m=hl.length-2;m>=0;m-=2){var o=R[hl[m]],st=hl[m+1]/100;ctx.globalAlpha=.12+.7*st*st;ctx.lineWidth=.5+2.6*st;ctx.beginPath();ctx.moveTo(sx(hp[4]),sy(hp[5]));ctx.lineTo(sx(o[4]),sy(o[5]));ctx.stroke()}
-   for(var m=hl.length-2;m>=0;m-=2){var o=R[hl[m]],st=hl[m+1]/100;ctx.globalAlpha=.3+.7*st;ctx.fillStyle=pal[o[3]%pal.length];ctx.beginPath();ctx.arc(sx(o[4]),sy(o[5]),r+.5+2.5*st,0,6.2832);ctx.fill()}
+   for(var m=hl.length-2;m>=0;m-=2){var o=R[hl[m]],st=hl[m+1]/100;ctx.globalAlpha=.55+.45*st;ctx.fillStyle=mixc(pal[o[3]%pal.length],.12+.88*st);ctx.beginPath();ctx.arc(sx(o[4]),sy(o[5]),r+.5+2.5*st,0,6.2832);ctx.fill();if(st>.8){ctx.strokeStyle='#F3E6CF';ctx.lineWidth=1.5;ctx.stroke();ctx.strokeStyle='#E9B45C'}}
    ctx.globalAlpha=1}}
  if(sel>=0){var s=R[sel];ctx.strokeStyle='#E9B45C';
   for(var q=near.length-1;q>=0;q--){var o=R[near[q]],st=(ST[near[q]]||50)/100;ctx.globalAlpha=.1+.75*st*st;ctx.lineWidth=.5+3*st;ctx.beginPath();ctx.moveTo(sx(s[4]),sy(s[5]));ctx.lineTo(sx(o[4]),sy(o[5]));ctx.stroke()}
-  for(var q=near.length-1;q>=0;q--){var o=R[near[q]],st=(ST[near[q]]||50)/100;ctx.globalAlpha=.3+.7*st;ctx.fillStyle=pal[o[3]%pal.length];ctx.beginPath();ctx.arc(sx(o[4]),sy(o[5]),r+.5+2.5*st,0,6.2832);ctx.fill()}
+  for(var q=near.length-1;q>=0;q--){var o=R[near[q]],st=(ST[near[q]]||50)/100;ctx.globalAlpha=.55+.45*st;ctx.fillStyle=mixc(pal[o[3]%pal.length],.12+.88*st);ctx.beginPath();ctx.arc(sx(o[4]),sy(o[5]),r+.5+2.5*st,0,6.2832);ctx.fill();if(st>.8){ctx.strokeStyle='#F3E6CF';ctx.lineWidth=1.5;ctx.stroke();ctx.strokeStyle='#E9B45C'}}
   ctx.globalAlpha=1
   ctx.strokeStyle='#E9B45C';ctx.lineWidth=2;ctx.beginPath();ctx.arc(sx(s[4]),sy(s[5]),r+5,0,6.2832);ctx.stroke()}
  if(hov>=0&&hov!==sel){ctx.strokeStyle='#fff';ctx.lineWidth=2;ctx.beginPath();ctx.arc(sx(R[hov][4]),sy(R[hov][5]),r+3,0,6.2832);ctx.stroke()}
@@ -86,7 +87,7 @@ function select(i,from){
  panel.innerHTML='<div class="mp-h"><img alt="" id="mapart" '+(artUrl(i)?'src="'+artUrl(i)+'"':'')+'><div class="mp-t"><b>'+esc(s[2])+'</b><small>'+esc(s[1])+'<br>'+esc(G[s[3]])+'</small>'+(link?'<a href="'+link+'">'+(s[6]?'Open this record':'Open in Apple Music')+'</a>':'')+'</div><button class="x" aria-label="Close">\u00d7</button></div>'
   +(trail.length?'<button class="mp-back" type="button">\u2190 Back</button>':'')
   +'<div class="mp-l">Closest to this record</div>'
-  +nn.map(function(a){var q=R[a[0]];return '<button class="mp-r" data-j="'+a[0]+'" type="button"><b>'+esc(q[2])+'</b><small>'+esc(q[1])+' \u00b7 '+esc(G[q[3]])+'</small><span class="mp-bar" title="Closeness"><i style="width:'+ST[a[0]]+'%"></i></span></button>'}).join('');
+  +nn.map(function(a){var q=R[a[0]];return '<button class="mp-r" data-j="'+a[0]+'" type="button"><span class="mp-d" style="background:'+mixc(pal[q[3]%pal.length],.12+.88*ST[a[0]]/100)+'"></span><b>'+esc(q[2])+'</b><small>'+esc(q[1])+' \u00b7 '+esc(G[q[3]])+'</small><span class="mp-bar" title="Closeness"><i style="width:'+ST[a[0]]+'%"></i></span></button>'}).join('');
  panel.scrollTop=0;
  panel.querySelector('.x').onclick=function(){select(-1)};
  var bk=panel.querySelector('.mp-back');if(bk)bk.onclick=function(){var p=trail.pop();select(p)};

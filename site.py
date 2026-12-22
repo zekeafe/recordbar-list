@@ -199,6 +199,7 @@ MAP_CSS = """
 .mapcard .mp-l{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#a99679;padding:6px 12px;border-top:1px solid #3a2a20}
 .mapcard .mp-r{display:block;width:100%;text-align:left;background:none;border:0;border-top:1px solid #2e211a;color:#F3E6CF;font:inherit;padding:8px 12px;cursor:pointer;min-height:48px}
 .mapcard .mp-r:hover{background:#2a1d16}
+.mapcard .mp-d{float:left;width:11px;height:11px;border-radius:50%;margin:4px 10px 0 0;border:1px solid rgba(243,230,207,.35)}
 .mapcard .mp-bar{display:block;height:3px;background:#3a2a20;border-radius:2px;margin-top:6px}.mapcard .mp-bar i{display:block;height:100%;background:#E9B45C;border-radius:2px}
 .mapcard .mp-k{display:block;text-transform:none;letter-spacing:0;font-size:11px;color:#8c7a62;margin-top:2px}
 .maplevel{position:absolute;left:12px;top:12px;z-index:2;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#E9B45C;background:rgba(26,19,16,.85);border:1px solid #5a4030;border-radius:999px;padding:5px 10px;pointer-events:none}
@@ -213,10 +214,12 @@ MAP_CSS = """
 .cdots{display:flex;gap:2px}.cdots button{width:32px;height:44px;background:none;border:0;padding:0;cursor:pointer;position:relative}
 .cdots button:after{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:#cdbba3}
 .cdots button.on:after{background:var(--teal,#3F6E6A);width:12px;margin-left:-6px;border-radius:4px}
-.cstage{position:relative;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;outline:none;margin-top:6px;cursor:grab}
+.cstage{position:relative;overflow:hidden;touch-action:none;will-change:contents;user-select:none;-webkit-user-select:none;outline:none;margin-top:6px;cursor:grab}
 .cstage.drag{cursor:grabbing}
 .crate{position:absolute;left:50%;top:0;width:var(--side);margin-left:calc(var(--side) / -2);height:100%;perspective:1500px;transition:transform .42s cubic-bezier(.3,.9,.3,1),opacity .3s}
-.cs{position:absolute;left:0;top:150px;width:var(--side);height:var(--side);transform-origin:50% 100%;transition:transform .38s cubic-bezier(.3,.9,.3,1),opacity .38s,filter .38s;cursor:pointer;outline:none}
+.cshelf{display:flex;gap:10px;justify-content:center;padding:14px 12px 0;border-bottom:8px solid #C99A5B;box-shadow:0 5px 8px -4px rgba(26,19,16,.3);margin-top:14px;background:linear-gradient(#0000 55%,rgba(255,255,255,.35))}
+.cshelf a{flex:0 1 96px;display:block;line-height:0}.cshelf img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:2px 2px 0 0;box-shadow:0 -1px 6px rgba(26,19,16,.18);background:#cdbfa8;transition:transform .2s}.cshelf a:hover img{transform:translateY(-4px)}
+.cs{position:absolute;left:0;top:var(--head,150px);width:var(--side);height:var(--side);transform-origin:50% 100%;transition:transform .38s cubic-bezier(.3,.9,.3,1),opacity .38s,filter .38s;cursor:pointer;outline:none;will-change:transform}
 .cstage.drag .cs,.cstage.drag .crate{transition:none}
 .cs .cov{position:absolute;inset:0;z-index:1;background:#cdbfa8;border-radius:3px;box-shadow:0 14px 26px rgba(26,19,16,.28);overflow:hidden}
 .cs .cov img{width:100%;height:100%;object-fit:cover;display:block;-webkit-user-drag:none}
@@ -224,9 +227,9 @@ MAP_CSS = """
 .cs .vin span{position:absolute;left:35%;top:35%;width:30%;height:30%;border-radius:50%;background:var(--amber)}
 .cs.out .vin{transform:translateX(34%)}
 .cs.out .cov{box-shadow:0 22px 34px rgba(26,19,16,.34)}
-.ctab{position:absolute;top:-21px;left:18%;z-index:0;background:var(--lacquer);color:#E9D3A0;font:600 10px Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px 4px;border-radius:6px 6px 0 0}
+.ctab{position:absolute;top:-21px;left:18%;z-index:0;background:var(--brass);color:var(--lacquer);font:600 10px Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px 4px;border-radius:6px 6px 0 0}
 .cs:nth-child(3n+1) .ctab{left:48%}.cs:nth-child(3n+2) .ctab{left:8%}
-.cinfo{display:grid;grid-template-columns:1fr auto;gap:2px 12px;max-width:520px;margin:14px auto 0}
+.cinfo{display:grid;grid-template-columns:1fr auto;gap:2px 12px;max-width:440px;margin:14px auto 0}
 .cinfo b{font:700 22px/1.2 Fraunces,Georgia,serif;grid-column:1/3;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .cinfo span{color:var(--dim);font-size:14px}.cinfo em{font-style:normal;color:var(--dim);font-size:13px;align-self:end}
 .cseg{grid-column:1/3;display:flex;gap:4px;margin:8px 0 14px}.cseg i{flex:1;height:3px;border-radius:2px;background:#d8cbb4}.cseg i.on{background:var(--teal,#3F6E6A)}
@@ -298,6 +301,7 @@ def build_neighbours(out, keep=20):
 
 def crates_section():
     return ('<section class="crates" id="crates"><div class="chead"><div><h2 class="serif cname">Today\'s crates</h2><div class="cfresh"></div></div><div class="cdots"></div></div>'
+            '<div class="cshelf" aria-label="On the shelf"></div>'
             '<div class="cstage" tabindex="0" aria-label="Today\'s crates. Up and down flips through the records, left and right changes crate."></div>'
             '<div class="cinfo"></div><p class="chint">Swipe or scroll up and down to flip through a crate, left and right for the next one. Tap a record to pull it out.</p>'
             '<script src="/crates.js" defer></script></section>')
