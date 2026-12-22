@@ -25,7 +25,7 @@ def q(s): return urllib.parse.quote(s, safe="")
 CSS = """
 :root{--paper:#F4EDE0;--card:#FFFCF6;--ink:#1A1310;--dim:#6B5843;--brass:#B08D4A;--amber:#C8792A;--amberText:#A35A14;--lacquer:#1A1310;--bulb:#E9B45C;--hair:rgba(26,19,16,.12)}
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 Inter,-apple-system,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+body{overflow-x:clip;margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 Inter,-apple-system,system-ui,sans-serif;-webkit-text-size-adjust:100%}
 h1,h2,.serif{font-family:Fraunces,Georgia,serif}
 a{color:var(--amberText)}
 .wrap{max-width:560px;margin:0 auto;padding:18px 22px 40px}
@@ -214,7 +214,7 @@ MAP_CSS = """
 .cdots{display:flex;gap:2px}.cdots button{width:32px;height:44px;background:none;border:0;padding:0;cursor:pointer;position:relative}
 .cdots button:after{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:#cdbba3}
 .cdots button.on:after{background:var(--teal,#3F6E6A);width:12px;margin-left:-6px;border-radius:4px}
-.cstage{position:relative;overflow:hidden;touch-action:none;will-change:contents;user-select:none;-webkit-user-select:none;outline:none;margin-top:6px;cursor:grab}
+.cstage{position:relative;width:100vw;max-width:100vw;margin-left:calc(50% - 50vw);overflow:hidden;touch-action:none;will-change:contents;user-select:none;-webkit-user-select:none;outline:none;margin-top:6px;cursor:grab}
 .cstage.drag{cursor:grabbing}
 .crate{position:absolute;left:50%;top:0;width:var(--side);margin-left:calc(var(--side) / -2);height:100%;perspective:1500px;will-change:transform,opacity}
 .cshelf{display:flex;gap:10px;justify-content:center;padding:14px 12px 0;border-bottom:8px solid #C99A5B;box-shadow:0 5px 8px -4px rgba(26,19,16,.3);margin-top:14px;background:linear-gradient(#0000 55%,rgba(255,255,255,.35))}
@@ -300,7 +300,6 @@ def build_neighbours(out, keep=20):
 
 def crates_section():
     return ('<section class="crates" id="crates"><div class="chead"><div><h2 class="serif cname">Today\'s crates</h2><div class="cfresh"></div></div><div class="cdots"></div></div>'
-            '<div class="cshelf" aria-label="On the shelf"></div>'
             '<div class="cstage" tabindex="0" aria-label="Today\'s crates. Up and down flips through the records, left and right changes crate."></div>'
             '<div class="cinfo"></div><p class="chint">Swipe or scroll up and down to flip through a crate, left and right for the next one. Tap a record to pull it out.</p>'
             '<script src="/crates.js" defer></script></section>')
