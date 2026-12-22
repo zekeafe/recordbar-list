@@ -232,7 +232,14 @@ MAP_CSS = """
 .cinfo b{font:700 22px/1.2 Fraunces,Georgia,serif;grid-column:1/3;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .cinfo span{color:var(--dim);font-size:14px}.cinfo em{font-style:normal;color:var(--dim);font-size:13px;align-self:end}
 .cseg{grid-column:1/3;display:flex;gap:4px;margin:8px 0 14px}.cseg i{flex:1;height:3px;border-radius:2px;background:#d8cbb4}.cseg i.on{background:var(--teal,#3F6E6A)}
-.cbtn{grid-column:1/3;justify-self:start;background:var(--lacquer);color:#F3EBDD;border-radius:999px;padding:11px 18px;font-weight:600;text-decoration:none;font-size:14px;min-height:44px;line-height:22px}
+.cinfo .cnow{grid-column:1/3;color:var(--dim);font-size:12px;min-height:16px;margin-top:6px}
+.clink{grid-column:2;grid-row:6;justify-self:end;align-self:center;font-size:14px;color:var(--amberText)}
+.ccta{grid-column:1/3;display:none;margin-top:10px;background:var(--lacquer);color:#F3E6CF;border-radius:14px;padding:16px 18px}
+.cinfo.open .ccta{display:block}
+.ccta b{font:700 18px Fraunces,Georgia,serif;display:block;color:var(--bulb)}.ccta p{margin:6px 0 12px;font-size:14px;line-height:1.45;color:#d8c7ab}
+.cstore{display:inline-block;background:var(--bulb);color:var(--lacquer);font-weight:700;text-decoration:none;border-radius:999px;padding:11px 18px;min-height:44px;line-height:22px;font-size:14px}
+.csoon{display:inline-block;border:1px solid var(--brass);color:var(--bulb);border-radius:999px;padding:10px 16px;font-size:13px}
+.cbtn{border:0;cursor:pointer;font-family:inherit;grid-column:1/3;justify-self:start;background:var(--lacquer);color:#F3EBDD;border-radius:999px;padding:11px 18px;font-weight:600;text-decoration:none;font-size:14px;min-height:44px;line-height:22px}
 .chint{text-align:center;color:var(--dim);font-size:13px;margin:10px 0 0}
 .mapnote{font-size:12px;color:#a99679;padding:6px 0 28px}
 .mapsec + .wrap{padding-top:0}
@@ -262,6 +269,8 @@ def build_map():
             p = (sum(a for a, _ in near) / len(near) + jx, sum(b for _, b in near) / len(near) + jy)
         out.append([r["id"], r["artist"], r["title"], gi[r["genre"]], round(p[0] / 1000, 4), round(p[1] / 1000, 4),
                     1 if r.get("tracks") else 0, r.get("appleID") or "", r.get("year") or ""])
+    import similar
+    for row_, z_ in zip(out, similar.depth([r_[0] for r_ in out], [(r_[4], r_[5]) for r_ in out])): row_.append(z_)
     (OUT / "map.json").write_text(json.dumps({"genres": genres, "r": out}, ensure_ascii=False, separators=(",", ":")))
     print(f"site: map with {len(out)} dots")
     pre, suf = "https://is1-ssl.mzstatic.com/image/thumb/", "/{w}x{h}bb.jpg"
@@ -299,7 +308,7 @@ def build_neighbours(out, keep=20):
 
 
 def crates_section():
-    return ('<section class="crates" id="crates"><div class="chead"><div><h2 class="serif cname">Today\'s crates</h2><div class="cfresh"></div></div><div class="cdots"></div></div>'
+    return (f'<section class="crates" id="crates" data-store="{esc(APP_STORE)}"><div class="chead"><div><h2 class="serif cname">Today\'s crates</h2><div class="cfresh"></div></div><div class="cdots"></div></div>'
             '<div class="cstage" tabindex="0" aria-label="Today\'s crates. Up and down flips through the records, left and right changes crate."></div>'
             '<div class="cinfo"></div><p class="chint">Swipe or scroll up and down to flip through a crate, left and right for the next one. Tap a record to pull it out.</p>'
             '<script src="/crates.js" defer></script></section>')

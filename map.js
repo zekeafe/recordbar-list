@@ -21,8 +21,10 @@ function draw(){ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
  var k=view.s/fitS,r=Math.max(1.5,Math.min(6,view.s/330)),isn={};for(var q=0;q<near.length;q++)isn[near[q]]=1;
  var dim=sel>=0;
  lvl.textContent=k<LV.artists?'Genres':k<LV.records?'Artists':k<LV.art?'Records':'Album art';
- for(var g=0;g<G.length;g++){if(!on[g])continue;ctx.fillStyle=pal[g%pal.length];ctx.globalAlpha=dim?.22:.85;ctx.beginPath();
-  for(var i=0;i<R.length;i++){var p=R[i];if(p[3]!==g||isn[i]||i===sel)continue;var x=sx(p[4]),y=sy(p[5]);if(x<-8||y<-8||x>W+8||y>H+8)continue;ctx.moveTo(x+r,y);ctx.arc(x,y,r,0,6.2832)}ctx.fill()}
+ for(var g=0;g<G.length;g++){if(!on[g])continue;
+  // third dimension: each dot has a depth (R[i][9], 0 = far, 100 = near). Far dots are dimmer and smaller, near ones solid and larger.
+  for(var bn=0;bn<5;bn++){var dp=bn/4;ctx.fillStyle=dim?pal[g%pal.length]:mixc(pal[g%pal.length],.3+.7*dp);ctx.globalAlpha=dim?.22:.5+.5*dp;var rr=r*(.7+.5*dp);ctx.beginPath();
+   for(var i=0;i<R.length;i++){var p=R[i];if(p[3]!==g||isn[i]||i===sel||Math.min(4,Math.floor((p[9]==null?50:p[9])/20))!==bn)continue;var x=sx(p[4]),y=sy(p[5]);if(x<-8||y<-8||x>W+8||y>H+8)continue;ctx.moveTo(x+rr,y);ctx.arc(x,y,rr,0,6.2832)}ctx.fill()}}
  ctx.globalAlpha=1;
  if(sel<0&&NB){
   var vis=[],inv={};for(var i=0;i<R.length;i++){var p=R[i];if(on[p[3]]&&inView(p,0,0)){vis.push(i);inv[i]=1}}

@@ -17,7 +17,7 @@ function build(){
  var order=shuffle(gs,seedOf('genres'+day)).slice(0,3);
  picks=order.map(function(g){var seen={},out=[];shuffle(by[g],seedOf(day+g)).forEach(function(i){var a=R[i][1];if(!seen[a]&&out.length<12){seen[a]=1;out.push(i)}});return{name:genres[g],ids:out,at:0,pos:0}});
  stage.innerHTML=picks.map(function(c,k){return '<div class="crate" data-k="'+k+'" role="group" aria-label="'+esc(c.name)+' crate">'+c.ids.map(function(i,j){var p=R[i];return '<div class="cs" data-j="'+j+'" role="button" tabindex="-1" aria-label="'+esc(p[2]+' by '+p[1])+'"><span class="vin"><span></span></span><span class="cov"><img alt="" decoding="async" src="'+cover(i,700)+'"></span>'+'</div>'}).join('')+'</div>'}).join('');
- Array.prototype.forEach.call(stage.querySelectorAll('.cs'),function(el){el.onclick=function(){if(moved)return;var k=+el.parentNode.dataset.k,j=+el.dataset.j;if(k!==cur){goCrate(k);return}var c=picks[cur];if(j===c.at){pulled=!pulled;paint()}else{pulled=false;goRecord(j)}}});
+ Array.prototype.forEach.call(stage.querySelectorAll('.cs'),function(el){el.onclick=function(){if(moved)return;var k=+el.parentNode.dataset.k,j=+el.dataset.j;if(k!==cur){goCrate(k);return}var c=picks[cur];if(j===c.at){togglePull()}else{pulled=false;goRecord(j)}}});
  size();
 }
 function size(){var w=stage.clientWidth;side=Math.max(220,Math.min(440,w-70));step=Math.round(side*.065);head=step*7+16;stage.style.setProperty('--side',side+'px');stage.style.setProperty('--head',head+'px');stage.style.height=(side+head+24)+'px';info.style.maxWidth=Math.max(side,320)+'px';paint()}
@@ -46,7 +46,24 @@ function header(){var c=picks[cur],i=c.ids[c.at],p=R[i];
  root.querySelector('.cname').textContent=c.name;
  root.querySelector('.cdots').innerHTML=picks.map(function(q,k){return '<button type="button" class="'+(k===cur?'on':'')+'" data-k="'+k+'" aria-label="Crate '+(k+1)+', '+esc(q.name)+'"></button>'}).join('');
  Array.prototype.forEach.call(root.querySelectorAll('.cdots button'),function(b){b.onclick=function(){goCrate(+b.dataset.k)}});
- info.innerHTML='<b>'+esc(p[2])+'</b><span>'+esc(p[1])+' \u00b7 '+(p[8]?p[8]+' \u00b7 ':'')+esc(genres[p[3]])+'</span><em>'+(c.at+1)+' of '+c.ids.length+'</em><div class="cseg">'+c.ids.map(function(_,j){return '<i class="'+(j===c.at?'on':'')+'"></i>'}).join('')+'</div><a class="cbtn" href="/r/'+p[0]+'/">Listen to a preview</a>'}
+ stopAudio();pulled=false;
+ info.innerHTML='<b>'+esc(p[2])+'</b><span>'+esc(p[1])+' \u00b7 '+(p[8]?p[8]+' \u00b7 ':'')+esc(genres[p[3]])+'</span><em>'+(c.at+1)+' of '+c.ids.length+'</em><div class="cseg">'+c.ids.map(function(_,j){return '<i class="'+(j===c.at?'on':'')+'"></i>'}).join('')+'</div><button type="button" class="cbtn cplay">Play a preview</button><a class="clink" href="/r/'+p[0]+'/">Open record page</a><small class="cnow"></small>'
+  +'<div class="ccta"><b>Hear the whole album</b><p>Download Little Tokyo Record Bar and connect your Apple Music account to play full albums, flip to side B, and keep them spinning with your phone locked.</p>'+(STORE?'<a class="cstore" href="'+esc(STORE)+'">Download on the App Store</a>':'<span class="csoon">Coming soon to the App Store</span>')+'</div>';
+ info.querySelector('.cplay').onclick=function(){if(audio.paused){pulled=true;playPreview(i);paint()}else{audio.pause()}renderPlay()};
+ prefetch(i);renderPlay()}
+// --- the 30-second preview: tapping the front record pulls it out and plays it, with a way to hear the rest in the app
+var STORE=root.dataset.store||'',audio=new Audio(),pv={},playing=-1;audio.preload='none';
+['play','pause','ended'].forEach(function(e){audio.addEventListener(e,renderPlay)});
+function prefetch(i){var p=R[i];if(pv[i]||!p[7])return;pv[i]={};fetch('https://itunes.apple.com/lookup?entity=song&limit=3&id='+p[7]).then(function(r){return r.json()}).then(function(d){var s=(d.results||[]).filter(function(x){return x.wrapperType==='track'&&x.previewUrl})[0];if(s)pv[i]={url:s.previewUrl,name:s.trackName};renderPlay()}).catch(function(){})}
+function playPreview(i){playing=i;var v=pv[i];
+ if(v&&v.url){audio.src=v.url;var pr=audio.play();if(pr&&pr.catch)pr.catch(function(){})}
+ else if(!v){prefetch(i);var t=setInterval(function(){var w=pv[i];if(w&&w.url||playing!==i){clearInterval(t);if(playing===i&&w&&w.url){audio.src=w.url;var q=audio.play();if(q&&q.catch)q.catch(function(){})}}},120);setTimeout(function(){clearInterval(t)},4000)}}
+function stopAudio(){playing=-1;try{audio.pause()}catch(e){}}
+function togglePull(){var c=picks[cur],i=c.ids[c.at];pulled=!pulled;if(pulled)playPreview(i);else stopAudio();paint();renderPlay()}
+function renderPlay(){var c=picks[cur];if(!c)return;var i=c.ids[c.at],v=pv[i]||{},on=!audio.paused&&!audio.ended&&playing===i;
+ var btn=info.querySelector('.cplay');if(btn){btn.textContent=on?'Pause':'Play a preview'}
+ var n=info.querySelector('.cnow');if(n)n.textContent=on&&v.name?'Now playing \u201c'+v.name+'\u201d \u00b7 30-second preview':'';
+ info.classList.toggle('open',pulled)}
 // --- animation: one loop eases crate and record positions toward their targets
 var raf=0,tLast=0,rt={};
 function loop(now){raf=0;var dt=Math.min(48,now-tLast||16);tLast=now;var busy=false,k=1-Math.exp(-dt/(reduce?1:85));
@@ -67,13 +84,13 @@ function settle(){W.timer=0;held.r=held.c=false;var c=picks[cur];
 stage.addEventListener('wheel',function(e){
  var now=performance.now(),m=e.deltaMode?32:1,dx=e.deltaX*m,dy=e.deltaY*m,ax=Math.abs(dx),ay=Math.abs(dy),horiz=ax>ay*1.2&&ax>1,gap=now-W.t,c=picks[cur];
  if(Math.max(ax,ay)<.5)return;
- if(!horiz){var atEnd=(dy>0&&c.pos>=c.ids.length-1-.001)||(dy<0&&c.pos<=.001);if(atEnd&&!held.r&&!W.timer)return}
+ if(!horiz){var atEnd=(dy>0&&c.pos>=c.ids.length-1-.001)||(dy<0&&c.pos<=.001);if(atEnd){if(held.r){clearTimeout(W.timer);settle()}return}}
  e.preventDefault();
- var notch=gap>70&&(e.deltaMode||Math.max(ax,ay)>=50)&&!W.timer;
- W.t=now;
+ var notch=gap>70&&(e.deltaMode||Math.max(ax,ay)>=50)&&!W.timer&&!(horiz&&now-(W.ht||0)<500);
+ W.t=now;if(horiz){if(notch||!W.ht||now-W.ht>500||W.timer)W.ht=now}
  if(notch){if(horiz)goCrate(cur+(dx>0?1:-1));else nudge(dy>0?1:-1);return}
- if(horiz){W.ax='x';held.c=true;held.r=false;cpos=clamp(cpos+dx/(side*.55),0,picks.length-1);cTarget=cpos;cur=clamp(Math.round(cpos),0,picks.length-1)}
- else{W.ax='y';held.r=true;held.c=false;c.pos=clamp(c.pos+dy/(side*.42),-.15,c.ids.length-1+.15);c.tgt=null}
+ if(horiz){if(!W.timer){W.cs=Math.round(cTarget)}W.ax='x';held.c=true;held.r=false;cpos=clamp(cpos+dx/(side*1.1),Math.max(0,W.cs-1),Math.min(picks.length-1,W.cs+1));cTarget=cpos;cur=clamp(Math.round(cpos),0,picks.length-1)}
+ else{W.ax='y';held.r=true;held.c=false;c.pos=clamp(c.pos+dy/(side*.42),0,c.ids.length-1);c.tgt=null}
  start();clearTimeout(W.timer);W.timer=setTimeout(settle,90)
 },{passive:false});
 // --- touch / mouse drag
@@ -83,10 +100,10 @@ stage.addEventListener('pointermove',function(e){if(!D||e.pointerId!==D.id)retur
  if(!D.ax&&Math.abs(dx)+Math.abs(dy)>8){D.ax=Math.abs(dx)>Math.abs(dy)?'x':'y';stage.setPointerCapture(e.pointerId);stage.classList.add('drag');moved=true;if(D.ax==='y')held.r=true;else held.c=true}
  var dt=Math.max(1,now-D.lt);D.vx=.8*D.vx+.2*(e.clientX-D.lx)/dt;D.vy=.8*D.vy+.2*(e.clientY-D.ly)/dt;D.lx=e.clientX;D.ly=e.clientY;D.lt=now;
  if(D.ax==='y'){c.tgt=null;c.pos=clamp(D.p0+dy/(side*.45),-.2,c.ids.length-1+.2);start()}
- else if(D.ax==='x'){cpos=clamp(D.c0-dx/(side*.8),-.2,picks.length-1+.2);cTarget=cpos;cur=clamp(Math.round(cpos),0,picks.length-1);start()}});
+ else if(D.ax==='x'){var cs=Math.round(D.c0);cpos=clamp(D.c0-dx/(side*.8),Math.max(0,cs-1),Math.min(picks.length-1,cs+1));cTarget=cpos;cur=clamp(Math.round(cpos),0,picks.length-1);start()}});
 function up(e){if(!D||e.pointerId!==D.id)return;var d=D;D=null;stage.classList.remove('drag');held.r=held.c=false;var c=picks[cur];
  if(d.ax==='y'){c.tgt=clamp(Math.round(c.pos+clamp(d.vy*160/(side*.45),-1.2,1.2)),0,c.ids.length-1)}
- else if(d.ax==='x'){cTarget=clamp(Math.round(cpos-clamp(d.vx*200/(side*.8),-1,1)),0,picks.length-1);cur=cTarget;lastInfo=''}
+ else if(d.ax==='x'){var cs2=Math.round(d.c0);cTarget=clamp(Math.round(cpos-clamp(d.vx*200/(side*.8),-1,1)),Math.max(0,cs2-1),Math.min(picks.length-1,cs2+1));cur=cTarget;lastInfo=''}
  start();setTimeout(function(){moved=false},0)}
 stage.addEventListener('pointerup',up);stage.addEventListener('pointercancel',up);
 root.addEventListener('keydown',function(e){if(e.key==='ArrowDown'){e.preventDefault();nudge(1)}else if(e.key==='ArrowUp'){e.preventDefault();nudge(-1)}else if(e.key==='ArrowRight'){e.preventDefault();goCrate(cur+1)}else if(e.key==='ArrowLeft'){e.preventDefault();goCrate(cur-1)}});

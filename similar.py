@@ -157,3 +157,28 @@ def neighbours_for(rec_id, count=20):
     rec = byid.get(rec_id)
     if rec is None or vec(rec) is None: return []
     return [(r["id"], s) for s, r in app_rank(rec, count)]
+
+
+def depth(rec_ids, xy):
+    """A third map coordinate for each dot, 0-100, so the map can be shaded by depth.
+    It is the strongest direction in the embeddings that the flat x/y positions do not already show:
+    regress x and y on the top embedding components, drop that part, take the leading component of what is left.
+    Dots without an embedding get 50."""
+    ks = [row.get(c) for c in rec_ids]
+    have = [i for i, k in enumerate(ks) if k is not None]
+    X = V[[ks[i] for i in have]]; X = X - X.mean(0)
+    U, S, Vt = np.linalg.svd(X, full_matrices=False)
+    P = U[:, :60] * S[:60]
+    A = np.array([xy[i] for i in have], dtype='float64'); A = A - A.mean(0)
+    B = np.c_[P, np.ones(len(P))]
+    coef = np.linalg.lstsq(B, A, rcond=None)[0]
+    fit = B @ coef                      # the part of x/y the embedding explains
+    Q, _ = np.linalg.qr(np.c_[fit - fit.mean(0)])   # directions x/y already cover
+    R = P - Q @ (Q.T @ P)
+    u, s, vt = np.linalg.svd(R - R.mean(0), full_matrices=False)
+    z = u[:, 0] * s[0]
+    lo, hi = np.percentile(z, [2, 98])
+    z = np.clip((z - lo) / (hi - lo), 0, 1)
+    out = [50] * len(rec_ids)
+    for j, i in enumerate(have): out[i] = int(round(z[j] * 100))
+    return out
