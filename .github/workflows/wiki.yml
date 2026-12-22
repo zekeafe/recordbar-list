@@ -1,0 +1,29 @@
+name: Wikipedia matching (catch-up)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: nightly
+
+jobs:
+  wiki:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Match records with no wiki.json entry
+        timeout-minutes: 330
+        run: python3 wiki.py 4000 320
+      - name: Save wiki.json only (notes in catalog.json belong to another job)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add wiki.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Wikipedia matches for new records"
+          git stash -u -q || true
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 5; done
