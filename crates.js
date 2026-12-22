@@ -77,19 +77,26 @@ function goRecord(j){var c=picks[cur];j=clamp(j,0,c.ids.length-1);c.tgt=j;pulled
 function goCrate(k){k=clamp(k,0,picks.length-1);cur=k;cTarget=k;pulled=false;lastInfo='';start()}
 function nudge(d){var c=picks[cur];goRecord(Math.round(c.tgt==null?c.at:c.tgt)+d)}
 // --- wheel / trackpad: scrolling moves the records under your fingers 1:1 and they settle on release; a wheel notch flips one
-var W={t:0,timer:0,ax:'y'};
+var W={t:0,timer:0,ax:'y',cs:0,lock:null};
 function settle(){W.timer=0;held.r=held.c=false;var c=picks[cur];
  if(W.ax==='y'){c.tgt=clamp(Math.round(c.pos),0,c.ids.length-1)}else{cTarget=clamp(Math.round(cpos),0,picks.length-1);cur=cTarget;lastInfo=''}
  start()}
 stage.addEventListener('wheel',function(e){
- var now=performance.now(),m=e.deltaMode?32:1,dx=e.deltaX*m,dy=e.deltaY*m,ax=Math.abs(dx),ay=Math.abs(dy),horiz=ax>ay*1.2&&ax>1,gap=now-W.t,c=picks[cur];
+ var now=performance.now(),m=e.deltaMode?32:1,dx=e.deltaX*m,dy=e.deltaY*m,gap=now-W.t,c=picks[cur];
+ if(Math.max(Math.abs(dx),Math.abs(dy))<.5)return;
+ // one axis per gesture: wait for the first few events to say which way it goes, then stick with it
+ if(!W.timer&&gap>70||!W.lock){W.lock=null;W.sx=0;W.sy=0}
+ if(!W.lock){W.sx+=dx;W.sy+=dy;if(Math.abs(W.sx)+Math.abs(W.sy)<24&&!e.deltaMode&&Math.max(Math.abs(dx),Math.abs(dy))<50){e.preventDefault();W.t=now;return}
+  W.lock=Math.abs(W.sx)>Math.abs(W.sy)*1.2?'x':'y';dx=W.lock==='x'?W.sx:0;dy=W.lock==='y'?W.sy:0}
+ else if(W.lock==='x'){dy=0}else{dx=0}
+ var ax=Math.abs(dx),ay=Math.abs(dy),horiz=W.lock==='x';
  if(Math.max(ax,ay)<.5)return;
  if(!horiz){var atEnd=(dy>0&&c.pos>=c.ids.length-1-.001)||(dy<0&&c.pos<=.001);if(atEnd){if(held.r){clearTimeout(W.timer);settle()}return}}
  e.preventDefault();
  var notch=gap>70&&(e.deltaMode||Math.max(ax,ay)>=50)&&!W.timer&&!(horiz&&now-(W.ht||0)<500);
  W.t=now;if(horiz){if(notch||!W.ht||now-W.ht>500||W.timer)W.ht=now}
  if(notch){if(horiz)goCrate(cur+(dx>0?1:-1));else nudge(dy>0?1:-1);return}
- if(horiz){if(!W.timer){W.cs=Math.round(cTarget)}W.ax='x';held.c=true;held.r=false;cpos=clamp(cpos+dx/(side*1.1),Math.max(0,W.cs-1),Math.min(picks.length-1,W.cs+1));cTarget=cpos;cur=clamp(Math.round(cpos),0,picks.length-1)}
+ if(horiz){if(!W.timer||W.ax!=='x'){W.cs=Math.round(cTarget)}W.ax='x';held.c=true;held.r=false;cpos=clamp(cpos+dx/(side*1.1),Math.max(0,W.cs-1),Math.min(picks.length-1,W.cs+1));cTarget=cpos;cur=clamp(Math.round(cpos),0,picks.length-1)}
  else{W.ax='y';held.r=true;held.c=false;c.pos=clamp(c.pos+dy/(side*.42),0,c.ids.length-1);c.tgt=null}
  start();clearTimeout(W.timer);W.timer=setTimeout(settle,90)
 },{passive:false});
