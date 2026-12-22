@@ -37,7 +37,15 @@ jobs:
           git add catalog.json catalog-pools.json brought.json state.json heldback.json new-releases.json taste.json
           git diff --cached --quiet && exit 0
           git commit -m "Update catalog"
-          git pull --rebase
+          # A PR can change the generated files while this runs: on a conflict there, keep main's copy (the next run recomputes).
+          git pull --rebase || {
+            for f in $(git diff --name-only --diff-filter=U); do
+              case "$f" in
+                embeddings.bin|embeddings.json|context.json|artists.json) git checkout --ours -- "$f"; git add "$f";;
+              esac
+            done
+            GIT_EDITOR=true git rebase --continue
+          }
           git push
       - name: Spotify links
         timeout-minutes: 60
@@ -69,5 +77,13 @@ jobs:
           git add catalog.json catalog-pools.json brought.json state.json heldback.json new-releases.json taste.json spotify.json wiki.json context.json artists.json embeddings.bin embeddings.json
           git diff --cached --quiet && exit 0
           git commit -m "Update matches"
-          git pull --rebase
+          # A PR can change the generated files while this runs: on a conflict there, keep main's copy (the next run recomputes).
+          git pull --rebase || {
+            for f in $(git diff --name-only --diff-filter=U); do
+              case "$f" in
+                embeddings.bin|embeddings.json|context.json|artists.json) git checkout --ours -- "$f"; git add "$f";;
+              esac
+            done
+            GIT_EDITOR=true git rebase --continue
+          }
           git push
