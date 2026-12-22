@@ -208,27 +208,30 @@ MAP_CSS = """
 .mapchips span.off{opacity:.3}
 #mapres button{display:block;width:100%;text-align:left;min-height:44px;padding:8px 12px;border:0;border-bottom:1px solid #3a2a20;background:#2a1d16;color:#F3E6CF;font:inherit;cursor:pointer}
 .crates{max-width:1100px;margin:44px auto 0;padding:0 22px}
-.chead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
-.crates h2{margin:0;font-size:32px;line-height:1.1}.cfresh{font-size:13px;color:var(--dim)}.csub{margin:6px 0 18px;color:var(--dim)}
-.ctabs{display:flex;gap:6px;flex-wrap:wrap}
-.ctabs button{background:var(--lacquer);color:#E9D3A0;border:0;border-radius:8px 8px 0 0;padding:0 18px;min-height:44px;font:600 13px Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
-.ctabs button.on{background:var(--brass);color:var(--lacquer)}
-.crow{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding:34px 18px 16px;background:#E6D9C2;border-radius:0 14px 14px 14px;-webkit-overflow-scrolling:touch}
-.sl{flex:0 0 150px;scroll-snap-align:start;background:none;border:0;padding:0;text-align:left;font:inherit;color:var(--ink);cursor:pointer;transition:transform .25s}
-.sl .cv{display:block;position:relative;width:150px;height:150px;border-radius:3px;background:#cdbfa8;box-shadow:0 8px 18px rgba(26,19,16,.3)}
-.sl img{width:100%;height:100%;object-fit:cover;border-radius:3px;display:block}
-.sl b{display:block;margin-top:8px;font-size:13px;line-height:1.2;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-.sl small{display:block;font-size:12px;color:var(--dim);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-.sl:hover{transform:translateY(-8px)}.sl.pick{transform:translateY(-18px)}
-.sl.pick .cv{box-shadow:0 18px 26px rgba(26,19,16,.4),0 0 0 2px var(--brass)}
-.cdetail{min-height:64px;padding:16px 4px 0}.chint{margin:0;color:var(--dim);font-size:14px}
-.cd{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
-.cdart{position:relative;width:132px;height:112px;flex:none}
-.cdart img{position:absolute;left:0;top:0;width:112px;height:112px;border-radius:3px;object-fit:cover;box-shadow:0 8px 18px rgba(26,19,16,.3);z-index:1}
-.cdisc{position:absolute;right:0;top:6px;width:100px;height:100px;border-radius:50%;background:radial-gradient(circle,var(--amber) 0 17%,#1A1310 17.5% 19%,#241a15 19.5%);animation:spin 6s linear infinite}
-@media (prefers-reduced-motion:reduce){.cdisc{animation:none}}
-.cd b{display:block;font:700 20px Fraunces,Georgia,serif}.cd span{display:block}.cd small{display:block;color:var(--dim);margin:2px 0 10px}
-.cbtn{display:inline-block;background:var(--lacquer);color:#F3EBDD;border-radius:999px;padding:11px 18px;font-weight:600;text-decoration:none;font-size:14px;min-height:44px;line-height:22px}
+.chead{display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.crates .cname{margin:0;font-size:34px;line-height:1.1}.cfresh{font-size:13px;color:var(--dim);margin-top:4px}
+.cdots{display:flex;gap:2px}.cdots button{width:32px;height:44px;background:none;border:0;padding:0;cursor:pointer;position:relative}
+.cdots button:after{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:#cdbba3}
+.cdots button.on:after{background:var(--teal,#3F6E6A);width:12px;margin-left:-6px;border-radius:4px}
+.cstage{position:relative;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;outline:none;margin-top:6px;cursor:grab}
+.cstage.drag{cursor:grabbing}
+.crate{position:absolute;left:50%;top:0;width:var(--side);margin-left:calc(var(--side) / -2);height:100%;perspective:1500px;transition:transform .42s cubic-bezier(.3,.9,.3,1),opacity .3s}
+.cs{position:absolute;left:0;top:150px;width:var(--side);height:var(--side);transform-origin:50% 100%;transition:transform .38s cubic-bezier(.3,.9,.3,1),opacity .38s,filter .38s;cursor:pointer;outline:none}
+.cstage.drag .cs,.cstage.drag .crate{transition:none}
+.cs .cov{position:absolute;inset:0;z-index:1;background:#cdbfa8;border-radius:3px;box-shadow:0 14px 26px rgba(26,19,16,.28);overflow:hidden}
+.cs .cov img{width:100%;height:100%;object-fit:cover;display:block;-webkit-user-drag:none}
+.cs .vin{position:absolute;left:3%;top:3%;width:94%;height:94%;border-radius:50%;background:repeating-radial-gradient(circle,#0c0807 0 3px,#1f1612 3px 5px);transition:transform .4s cubic-bezier(.3,.9,.3,1)}
+.cs .vin span{position:absolute;left:35%;top:35%;width:30%;height:30%;border-radius:50%;background:var(--amber)}
+.cs.out .vin{transform:translateX(34%)}
+.cs.out .cov{box-shadow:0 22px 34px rgba(26,19,16,.34)}
+.ctab{position:absolute;top:-21px;left:18%;z-index:0;background:var(--lacquer);color:#E9D3A0;font:600 10px Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px 4px;border-radius:6px 6px 0 0}
+.cs:nth-child(3n+1) .ctab{left:48%}.cs:nth-child(3n+2) .ctab{left:8%}
+.cinfo{display:grid;grid-template-columns:1fr auto;gap:2px 12px;max-width:520px;margin:14px auto 0}
+.cinfo b{font:700 22px/1.2 Fraunces,Georgia,serif;grid-column:1/3;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.cinfo span{color:var(--dim);font-size:14px}.cinfo em{font-style:normal;color:var(--dim);font-size:13px;align-self:end}
+.cseg{grid-column:1/3;display:flex;gap:4px;margin:8px 0 14px}.cseg i{flex:1;height:3px;border-radius:2px;background:#d8cbb4}.cseg i.on{background:var(--teal,#3F6E6A)}
+.cbtn{grid-column:1/3;justify-self:start;background:var(--lacquer);color:#F3EBDD;border-radius:999px;padding:11px 18px;font-weight:600;text-decoration:none;font-size:14px;min-height:44px;line-height:22px}
+.chint{text-align:center;color:var(--dim);font-size:13px;margin:10px 0 0}
 .mapnote{font-size:12px;color:#a99679;padding:6px 0 28px}
 .mapsec + .wrap{padding-top:0}
 """
@@ -294,9 +297,9 @@ def build_neighbours(out, keep=20):
 
 
 def crates_section():
-    return ('<section class="crates" id="crates"><div class="chead"><h2 class="serif">Dig through today\'s crates</h2><span class="cfresh"></span></div>'
-            '<p class="csub">Three crates are out on the floor today. Flick through, pull one, and take a listen.</p>'
-            '<div class="ctabs"></div><div class="crow"></div><div class="cdetail"></div>'
+    return ('<section class="crates" id="crates"><div class="chead"><div><h2 class="serif cname">Today\'s crates</h2><div class="cfresh"></div></div><div class="cdots"></div></div>'
+            '<div class="cstage" tabindex="0" aria-label="Today\'s crates. Up and down flips through the records, left and right changes crate."></div>'
+            '<div class="cinfo"></div><p class="chint">Swipe or scroll up and down to flip through a crate, left and right for the next one. Tap a record to pull it out.</p>'
             '<script src="/crates.js" defer></script></section>')
 
 

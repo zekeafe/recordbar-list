@@ -23,6 +23,16 @@ function draw(){ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
  for(var g=0;g<G.length;g++){if(!on[g])continue;ctx.fillStyle=pal[g%pal.length];ctx.globalAlpha=dim?.22:.85;ctx.beginPath();
   for(var i=0;i<R.length;i++){var p=R[i];if(p[3]!==g||isn[i]||i===sel)continue;var x=sx(p[4]),y=sy(p[5]);if(x<-8||y<-8||x>W+8||y>H+8)continue;ctx.moveTo(x+r,y);ctx.arc(x,y,r,0,6.2832)}ctx.fill()}
  ctx.globalAlpha=1;
+ if(sel<0&&NB){
+  var vis=[],inv={};for(var i=0;i<R.length;i++){var p=R[i];if(on[p[3]]&&inView(p,0,0)){vis.push(i);inv[i]=1}}
+  if(vis.length<=900){ctx.strokeStyle='#E9B45C';ctx.lineCap='round';
+   for(var v=0;v<vis.length;v++){var i=vis[v],l=NB[i];if(!l)continue;var p=R[i];
+    for(var m=0;m<6&&m<l.length;m+=2){var jn=l[m];if(!inv[jn])continue;var st=l[m+1]/100,o=R[jn];ctx.globalAlpha=.03+.3*st*st*st;ctx.lineWidth=.4+1.6*st;ctx.beginPath();ctx.moveTo(sx(p[4]),sy(p[5]));ctx.lineTo(sx(o[4]),sy(o[5]));ctx.stroke()}}
+   ctx.globalAlpha=1}
+  if(hov>=0&&NB[hov]){var hl=NB[hov],hp=R[hov];ctx.strokeStyle='#E9B45C';
+   for(var m=hl.length-2;m>=0;m-=2){var o=R[hl[m]],st=hl[m+1]/100;ctx.globalAlpha=.12+.7*st*st;ctx.lineWidth=.5+2.6*st;ctx.beginPath();ctx.moveTo(sx(hp[4]),sy(hp[5]));ctx.lineTo(sx(o[4]),sy(o[5]));ctx.stroke()}
+   for(var m=hl.length-2;m>=0;m-=2){var o=R[hl[m]],st=hl[m+1]/100;ctx.globalAlpha=.3+.7*st;ctx.fillStyle=pal[o[3]%pal.length];ctx.beginPath();ctx.arc(sx(o[4]),sy(o[5]),r+.5+2.5*st,0,6.2832);ctx.fill()}
+   ctx.globalAlpha=1}}
  if(sel>=0){var s=R[sel];ctx.strokeStyle='#E9B45C';
   for(var q=near.length-1;q>=0;q--){var o=R[near[q]],st=(ST[near[q]]||50)/100;ctx.globalAlpha=.1+.75*st*st;ctx.lineWidth=.5+3*st;ctx.beginPath();ctx.moveTo(sx(s[4]),sy(s[5]));ctx.lineTo(sx(o[4]),sy(o[5]));ctx.stroke()}
   for(var q=near.length-1;q>=0;q--){var o=R[near[q]],st=(ST[near[q]]||50)/100;ctx.globalAlpha=.3+.7*st;ctx.fillStyle=pal[o[3]%pal.length];ctx.beginPath();ctx.arc(sx(o[4]),sy(o[5]),r+.5+2.5*st,0,6.2832);ctx.fill()}
@@ -73,10 +83,10 @@ function select(i,from){
  sel=i;var nn=nearest(i);ST={};nn.forEach(function(a,k){ST[a[0]]=a[1]!=null&&a[1]>=0?a[1]:Math.round(100-85*k/Math.max(1,nn.length-1))});near=nn.map(function(a){return a[0]}).filter(function(j){return on[R[j][3]]});
  var s=R[i],link=s[6]?'/r/'+s[0]+'/':(s[7]?'https://music.apple.com/album/'+s[7]:'');
  panel.style.display='block';
- panel.innerHTML='<div class="mp-h"><img alt="" id="mapart" '+(artUrl(i)?'src="'+artUrl(i)+'"':'')+'><div class="mp-t"><b>'+esc(s[1])+'</b><small>'+esc(s[2])+'<br>'+esc(G[s[3]])+(s[8]?' \u00b7 '+s[8]:'')+'</small>'+(link?'<a href="'+link+'">'+(s[6]?'Open this record':'Open in Apple Music')+'</a>':'')+'</div><button class="x" aria-label="Close">\u00d7</button></div>'
+ panel.innerHTML='<div class="mp-h"><img alt="" id="mapart" '+(artUrl(i)?'src="'+artUrl(i)+'"':'')+'><div class="mp-t"><b>'+esc(s[2])+'</b><small>'+esc(s[1])+'<br>'+esc(G[s[3]])+'</small>'+(link?'<a href="'+link+'">'+(s[6]?'Open this record':'Open in Apple Music')+'</a>':'')+'</div><button class="x" aria-label="Close">\u00d7</button></div>'
   +(trail.length?'<button class="mp-back" type="button">\u2190 Back</button>':'')
-  +'<div class="mp-l">Closest to this record<span class="mp-k">Brighter and thicker = closer</span></div>'
-  +nn.map(function(a){var q=R[a[0]];return '<button class="mp-r" data-j="'+a[0]+'" type="button"><b>'+esc(q[1])+'</b><small>'+esc(q[2])+' \u00b7 '+esc(G[q[3]])+'</small><span class="mp-bar" title="Closeness"><i style="width:'+ST[a[0]]+'%"></i></span></button>'}).join('');
+  +'<div class="mp-l">Closest to this record</div>'
+  +nn.map(function(a){var q=R[a[0]];return '<button class="mp-r" data-j="'+a[0]+'" type="button"><b>'+esc(q[2])+'</b><small>'+esc(q[1])+' \u00b7 '+esc(G[q[3]])+'</small><span class="mp-bar" title="Closeness"><i style="width:'+ST[a[0]]+'%"></i></span></button>'}).join('');
  panel.scrollTop=0;
  panel.querySelector('.x').onclick=function(){select(-1)};
  var bk=panel.querySelector('.mp-back');if(bk)bk.onclick=function(){var p=trail.pop();select(p)};
