@@ -92,7 +92,7 @@ stage.addEventListener('wheel',function(e){
  else if(W.lock==='x'){dy=0}else{dx=0}
  var ax=Math.abs(dx),ay=Math.abs(dy),horiz=W.lock==='x';
  if(Math.max(ax,ay)<.5)return;
- if(!horiz){var atEnd=(dy>0&&c.pos>=c.ids.length-1-.001)||(dy<0&&c.pos<=.001);if(atEnd){if(held.r){clearTimeout(W.timer);settle()}return}}
+ if(!horiz){var atEnd=(dy>0&&c.pos>=c.ids.length-1-.001)||(dy<0&&c.pos<=.001);if(atEnd){e.preventDefault();if(held.r){clearTimeout(W.timer);settle()}return}}
  e.preventDefault();
  var notch=gap>70&&(e.deltaMode||Math.max(ax,ay)>=50)&&!W.timer&&!(horiz&&now-(W.ht||0)<500);
  W.t=now;if(horiz){if(notch||!W.ht||now-W.ht>500||W.timer)W.ht=now}
