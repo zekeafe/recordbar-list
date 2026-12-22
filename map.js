@@ -1,7 +1,7 @@
 (function(){
 var cv=document.getElementById('mapc'),ctx=cv.getContext('2d'),tip=document.getElementById('maptip'),panel=document.getElementById('mapcard'),lvl=document.getElementById('maplevel');
 var R=[],G=[],on=[],NB=null,view={s:1,x:0,y:0},fitS=1,sel=-1,hov=-1,dpr=Math.min(2,window.devicePixelRatio||1),W=0,H=0,near=[],gpos=[],trail=[],anim=0;
-var imgs={},want={},art={},labelsA=[];
+var imgs={},want={},ART=null,labelsA=[];
 var LV={artists:2.6,records:7,art:14};
 var pal=['#4e9be0','#e0763a','#59c06a','#e04f5f','#a07ad8','#c8a24a','#3cc5c5','#e07ab8','#9bd24a','#d8d84a','#7a8fe0','#d89a6a','#6ad8a8','#c06a6a','#8ab0c8','#b08ad8','#e8c85a','#5ab08a','#d86a9a','#88a0a0','#c88840','#6a9ad8','#a8c860','#d85a40','#8a70b0','#58b8d0','#d0a0c0','#a0b858','#e09050','#70c0a0','#c0c0c0'];
 var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -13,8 +13,8 @@ function fit(){var m=24,w=usable(),h=W>700?H:H*.55;fitS=Math.min(w,h)-m*2;view.s
 function size(){var b=cv.getBoundingClientRect();W=b.width;H=b.height;cv.width=W*dpr;cv.height=H*dpr;fit();draw()}
 function lab(t,x,y,c,al){ctx.globalAlpha=al==null?1:al;ctx.lineWidth=4;ctx.strokeStyle='#120c09';ctx.strokeText(t,x,y);ctx.fillStyle=c;ctx.fillText(t,x,y);ctx.globalAlpha=1}
 function inView(p,mx,my){var x=sx(p[4]),y=sy(p[5]);return x>mx&&y>my&&x<W-mx&&y<H-my}
-function wantArt(list){var ids=[];list.forEach(function(i){var a=R[i][7];if(a&&!want[a]){want[a]=1;ids.push(a)}});
- for(var k=0;k<ids.length;k+=100){(function(ch){fetch('https://itunes.apple.com/lookup?id='+ch.join(',')).then(function(r){return r.json()}).then(function(d){(d.results||[]).forEach(function(a){var id=String(a.collectionId);if(!a.artworkUrl100)return;art[id]=a.artworkUrl100.replace('100x100','200x200');var im=new Image();im.onload=function(){imgs[id]=im;draw()};im.src=art[id]})}).catch(function(){})})(ids.slice(k,k+100))}}
+function artUrl(i){return ART&&ART[i]?'https://is1-ssl.mzstatic.com/image/thumb/'+ART[i]+'/200x200bb.jpg':''}
+function wantArt(list){list.forEach(function(i){if(want[i])return;var u=artUrl(i);if(!u)return;want[i]=1;var im=new Image();im.onload=function(){imgs[i]=im;draw()};im.src=u})}
 function draw(){ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
  var k=view.s/fitS,r=Math.max(1.5,Math.min(6,view.s/330)),isn={};for(var q=0;q<near.length;q++)isn[near[q]]=1;
  var dim=sel>=0;
@@ -34,7 +34,7 @@ function draw(){ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
  if(sel>=0){var all=[sel].concat(near);var showCov=k>=LV.records||true;
   all.forEach(function(i){var p=R[i],x=sx(p[4]),y=sy(p[5]);tiles.push([i,x,y,i===sel?52:42])})}
  var artFade=ramp(k,LV.art-1,LV.art+1);
- if(artFade>0&&!dim){var vis=[];for(var i=0;i<R.length&&vis.length<400;i++){var p=R[i];if(on[p[3]]&&p[7]&&inView(p,30,40))vis.push(i)}
+ if(artFade>0&&!dim){var vis=[];for(var i=0;i<R.length&&vis.length<400;i++){var p=R[i];if(on[p[3]]&&ART&&ART[i]&&inView(p,30,40))vis.push(i)}
   vis.forEach(function(i){if(tiles.length<60&&!tiles.some(function(t){return Math.abs(t[1]-sx(R[i][4]))<48&&Math.abs(t[2]-sy(R[i][5]))<56})){tiles.push([i,sx(R[i][4]),sy(R[i][5]),44,1])}})}
  var toLoad=[];
  tiles.forEach(function(t){taken.push([t[1]-t[3]/2-2,t[2]-t[3]-8,t[1]+t[3]/2+2,t[2]+14]);toLoad.push(t[0])});
@@ -48,7 +48,7 @@ function draw(){ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
  var rf=ramp(k,LV.records-.5,LV.records+1.5)*(1-ramp(k,LV.art,LV.art+2));
  if(rf>0){var c2=0;for(var i=0;i<R.length&&c2<90;i++){var p=R[i];if(!on[p[3]]||!inView(p,30,34))continue;var x=sx(p[4]),y=sy(p[5])-8;if(!free(x,y,124,28))continue;c2++;ctx.font='700 10px Inter,system-ui,sans-serif';lab(p[1],x,y-12,'#F3E6CF',.9*rf);ctx.font='400 9.5px Inter,system-ui,sans-serif';lab(p[2],x,y,'#cdbfae',rf)}}
  // draw covers on top
- tiles.forEach(function(t){var p=R[t[0]],im=imgs[p[7]],w=t[3],x=t[1]-w/2,y=t[2]-w-6;
+ tiles.forEach(function(t){var p=R[t[0]],im=imgs[t[0]],w=t[3],x=t[1]-w/2,y=t[2]-w-6;
   ctx.globalAlpha=t[4]?artFade:1;ctx.fillStyle='#2a1d16';ctx.fillRect(x,y,w,w);if(im)ctx.drawImage(im,x,y,w,w);
   ctx.strokeStyle=t[0]===sel?'#E9B45C':'rgba(243,230,207,.5)';ctx.lineWidth=t[0]===sel?2:1;ctx.strokeRect(x,y,w,w);
   ctx.font='600 9.5px Inter,system-ui,sans-serif';lab(p[1],t[1],t[2]+11,t[0]===sel?'#E9B45C':'#F3E6CF',t[4]?artFade:1)});
@@ -71,7 +71,7 @@ function select(i,from){
  sel=i;var nn=nearest(i);near=nn.map(function(a){return a[0]}).filter(function(j){return on[R[j][3]]});
  var s=R[i],link=s[6]?'/r/'+s[0]+'/':(s[7]?'https://music.apple.com/album/'+s[7]:'');
  panel.style.display='block';
- panel.innerHTML='<div class="mp-h"><img alt="" id="mapart" '+(art[s[7]]?'src="'+art[s[7]]+'"':'')+'><div class="mp-t"><b>'+esc(s[1])+'</b><small>'+esc(s[2])+'<br>'+esc(G[s[3]])+(s[8]?' \u00b7 '+s[8]:'')+'</small>'+(link?'<a href="'+link+'">'+(s[6]?'Open this record':'Open in Apple Music')+'</a>':'')+'</div><button class="x" aria-label="Close">\u00d7</button></div>'
+ panel.innerHTML='<div class="mp-h"><img alt="" id="mapart" '+(artUrl(i)?'src="'+artUrl(i)+'"':'')+'><div class="mp-t"><b>'+esc(s[1])+'</b><small>'+esc(s[2])+'<br>'+esc(G[s[3]])+(s[8]?' \u00b7 '+s[8]:'')+'</small>'+(link?'<a href="'+link+'">'+(s[6]?'Open this record':'Open in Apple Music')+'</a>':'')+'</div><button class="x" aria-label="Close">\u00d7</button></div>'
   +(trail.length?'<button class="mp-back" type="button">\u2190 Back</button>':'')
   +'<div class="mp-l">Closest to this record</div>'
   +nn.map(function(a){var q=R[a[0]];return '<button class="mp-r" data-j="'+a[0]+'" type="button"><span class="mp-p">'+(a[1]==null?'':a[1]+'%')+'</span><b>'+esc(q[1])+'</b><small>'+esc(q[2])+' \u00b7 '+esc(G[q[3]])+'</small></button>'}).join('');
@@ -79,7 +79,6 @@ function select(i,from){
  panel.querySelector('.x').onclick=function(){select(-1)};
  var bk=panel.querySelector('.mp-back');if(bk)bk.onclick=function(){var p=trail.pop();select(p)};
  Array.prototype.forEach.call(panel.querySelectorAll('.mp-r'),function(b){b.onclick=function(){select(+b.dataset.j,sel)}});
- if(s[7]&&!art[s[7]]){var si=i;fetch('https://itunes.apple.com/lookup?id='+s[7]).then(function(r){return r.json()}).then(function(d){var a=d.results&&d.results[0];if(a&&a.artworkUrl100){art[s[7]]=a.artworkUrl100.replace('100x100','200x200');var el=document.getElementById('mapart');if(el&&sel===si)el.src=art[s[7]]}}).catch(function(){})}
  frame([i].concat(near));
 }
 function pick(mx,my){var b=-1,bd=1e9,lim=Math.max(8,Math.min(6,view.s/330)+6);lim*=lim;for(var i=0;i<R.length;i++){var p=R[i];if(!on[p[3]])continue;var dx=sx(p[4])-mx,dy=sy(p[5])-my,d=dx*dx+dy*dy;if(d<lim&&d<bd){bd=d;b=i}}return b}
@@ -110,5 +109,6 @@ fetch('/map.json').then(function(r){return r.json()}).then(function(d){G=d.genre
  var ch=document.getElementById('mapchips');G.forEach(function(n,g){var c=document.createElement('span');c.textContent=n;c.style.color=pal[g%pal.length];c.style.borderColor=pal[g%pal.length];
   c.onclick=function(e){if(e.shiftKey){G.forEach(function(_,k){on[k]=k===g});Array.prototype.forEach.call(ch.children,function(x){x.classList.toggle('off',x!==c)})}else{on[g]=!on[g];c.classList.toggle('off',!on[g])}select(-1);draw()};ch.appendChild(c)});
  document.getElementById('mapcount').textContent=R.length.toLocaleString('en-US')+' records';size();
+ fetch('/art.json').then(function(r){return r.json()}).then(function(a){ART=a;draw()}).catch(function(){});
  fetch('/neighbours.json').then(function(r){return r.json()}).then(function(n){NB=n}).catch(function(){})});
 })();

@@ -236,6 +236,10 @@ def build_map():
                     1 if r.get("tracks") else 0, r.get("appleID") or "", r.get("year") or ""])
     (OUT / "map.json").write_text(json.dumps({"genres": genres, "r": out}, ensure_ascii=False, separators=(",", ":")))
     print(f"site: map with {len(out)} dots")
+    pre, suf = "https://is1-ssl.mzstatic.com/image/thumb/", "/{w}x{h}bb.jpg"
+    art = {r["id"]: r["artwork"] for r in cat if r.get("artwork")}
+    cov = [(art[r[0]][len(pre):-len(suf)] if art.get(r[0], "").startswith(pre) and art[r[0]].endswith(suf) else "") for r in out]
+    (OUT / "art.json").write_text(json.dumps(cov, separators=(",", ":")))
     build_neighbours(out)
     shutil.copy("map.js", OUT / "map.js")
 
