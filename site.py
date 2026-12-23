@@ -23,6 +23,8 @@ def q(s): return urllib.parse.quote(s, safe="")
 
 
 CSS = """
+@font-face{font-family:Fraunces;font-style:normal;font-weight:500 700;font-display:swap;src:url(/fonts/fraunces-latin.woff2) format("woff2")}
+@font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/inter-latin.woff2) format("woff2")}
 :root{--paper:#F4EDE0;--card:#FFFCF6;--ink:#1A1310;--dim:#6B5843;--brass:#B08D4A;--amber:#C8792A;--amberText:#A35A14;--lacquer:#1A1310;--bulb:#E9B45C;--hair:rgba(26,19,16,.12)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 Inter,-apple-system,system-ui,sans-serif;-webkit-text-size-adjust:100%}
@@ -66,10 +68,13 @@ h1{margin:22px 0 0;font-size:30px;line-height:1.1;font-weight:700}
 .tracks li:last-child{border-bottom:0}
 .tracks li span{display:inline-block;width:calc(100% - 46px);vertical-align:top;color:var(--ink)}
 .tracks time{float:right;font-size:13px;color:var(--dim)}
+.legal{margin:14px 0 0;font-size:11px;line-height:1.5;color:var(--dim)}
+.draft{background:#f3e3c3;border:1px solid #d9b977;border-radius:10px;padding:10px 14px;font-size:14px}
+.soon{display:inline-block;margin:6px 0 0;font-size:13px;font-weight:600;color:var(--ink);border:1px solid var(--ink);border-radius:999px;padding:6px 14px}
 .doc h1{margin-top:28px}.doc h2{font-size:20px;margin:26px 0 6px}.doc p,.doc li{font-size:15px}
 """
 
-FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">'
+FONTS = '<link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>'
 
 
 def head(title, desc, path, image=None):
@@ -84,9 +89,15 @@ def top():
     return f'<div class="top"><a class="brand" href="/"><span class="dot"></span>Little Tokyo Record Bar</a>{"<a class=pill href=" + APP_STORE + ">Get the app</a>" if APP_STORE else ""}</div>'
 
 
+LEGAL = ('<p class="legal">Little Tokyo Record Bar is an independent project and is not affiliated with, sponsored or endorsed by '
+         'Apple, Spotify, Google or YouTube, Bandcamp or Discogs. Apple Music and iTunes are trademarks of Apple Inc. Spotify is a trademark of Spotify AB. '
+         'YouTube is a trademark of Google LLC. Bandcamp and Discogs are trademarks of their owners. Album artwork, titles and 30-second previews '
+         'come from Apple and belong to their respective owners; we do not host any music.</p>')
+
+
 def footer():
     store = f'<a class="store" href="{esc(APP_STORE)}">Download on the App Store</a><br>' if APP_STORE else ""
-    return f'<div class="foot"><p>A fresh crate of records, every day.</p>{store}<small><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/support/">Support</a></small></div>'
+    return f'<div class="foot"><p>A fresh crate of records, every day.</p>{store}<small><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/support/">Support</a></small>{LEGAL}</div>'
 
 
 def art(r, size):
@@ -173,6 +184,7 @@ def home():
     p += '<div class="wrap">' + top()
     p += '<h1 style="font-size:44px;line-height:1.05;margin-top:48px">Dig a fresh crate every day.</h1>'
     p += '<p style="font-size:18px;color:var(--dim)">A music app that feels like a Tokyo record bar. Flick through twelve records a day across dozens of genres, drop the needle, and play full albums with Apple Music.</p>'
+    p += '<p>' + (f'<a class="store" href="{esc(APP_STORE)}">Download on the App Store</a>' if APP_STORE else '<span class="soon">Coming soon to iPhone</span>') + '</p>'
     p += '<div class="sleeve" style="margin-top:36px;aspect-ratio:1;width:min(300px,100%)"><div class="disc" style="right:auto;left:0;width:100%;top:0"></div></div>'
     p += footer() + '</div></body></html>'
     return p
@@ -182,38 +194,50 @@ def doc(title, body, path):
     return head(f"{title} · Little Tokyo Record Bar", title, path) + f'<div class="wrap doc">{top()}<h1>{esc(title)}</h1>{body}{footer()}</div></body></html>'
 
 
+DRAFT = '<p class="draft"><b>Draft.</b> This page is a working draft and has not been reviewed by a lawyer. It will be replaced before the app launches.</p>'
+OPERATOR = "[operator name to be added once the company is formed]"
+
 PRIVACY = f"""
-<p><i>Draft for review. Last updated December 2026.</i></p>
-<p>Little Tokyo Record Bar ("the app") is a music discovery app for iPhone. This page says what it keeps and why.</p>
-<h2>What stays on your phone</h2>
-<p>Your shelf, the records you set aside, your taste signals (what you save, play, flip and share, used to choose the records the owner holds for you) and your setup choices stay on your device. Your shelf may back up to your own iCloud.</p>
-<h2>Music</h2>
-<p>When you play full albums, the app uses your Apple Music subscription through Apple's MusicKit; Apple's privacy policy covers that. Previews and album art come from Apple. YouTube videos play inside the app using YouTube's player, which is covered by Google's policies. When you open a record in Spotify, Bandcamp, Discogs or YouTube you leave this app.</p>
-<h2>Accounts</h2>
-<p>If you sign in, it is with a passkey. We store only what's needed to recognise your account.</p>
+{DRAFT}
+<p><i>Last updated December 2026.</i></p>
+<p>Little Tokyo Record Bar is a music discovery project run by {OPERATOR}. The iPhone app is not available yet ("coming soon"). This page covers this website, and says in advance what the app is planned to do.</p>
 <h2>This website</h2>
-<p>The record pages load fonts from Google Fonts and a 30-second preview from Apple. We don't run ads or sell your data, and we don't use advertising trackers.</p>
-<h2>Contact</h2>
-<p>Questions or requests to delete your data: <a href="mailto:{SUPPORT}">{SUPPORT}</a>.</p>"""
+<p>We do not use cookies, analytics, advertising or tracking scripts on this site, and we do not ask you to create an account. The site is hosted by GitHub Pages, which, like any web host, receives your IP address and browser details when you load a page and may keep server logs under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>. Fonts are served from this site, not from Google.</p>
+<p>On a record page, when the preview button is available, your browser contacts Apple (itunes.apple.com) to look up a 30-second preview and plays it from Apple's servers; album covers also load from Apple's servers. Apple therefore receives your IP address and the album you are viewing, under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. Links to Apple Music, Spotify, YouTube, Bandcamp and Discogs take you to those services, which have their own policies.</p>
+<h2>Email</h2>
+<p>If you write to <a href="mailto:{SUPPORT}">{SUPPORT}</a>, your message is forwarded through an email-forwarding service to the person running the project, and we keep it only as long as needed to reply.</p>
+<h2>The app (planned)</h2>
+<p>The app is designed so that your shelf, the records you set aside, your taste signals and your setup choices stay on your device, and may back up to your own iCloud. Playing full albums will use your Apple Music subscription through Apple's MusicKit, covered by Apple's privacy policy. Sign-in is planned to use a passkey. We will update this page with exact details before the app is released.</p>
+<h2>Your requests</h2>
+<p>To ask a question or request deletion of anything we hold about you, email <a href="mailto:{SUPPORT}">{SUPPORT}</a>.</p>
+<p><i>[Lawyer to review: applicable privacy laws, children's privacy, retention, international visitors.]</i></p>"""
 
 TERMS = f"""
-<p><i>Draft for review. Last updated December 2026.</i></p>
-<p>By using Little Tokyo Record Bar you agree to these terms.</p>
-<h2>The service</h2>
-<p>The app helps you discover music. Playing full albums needs your own Apple Music subscription. Music, artwork and trademarks belong to their owners; we link to them and don't host the music.</p>
-<h2>Use</h2>
-<p>Use the app lawfully and don't try to disrupt it or copy its catalogue in bulk.</p>
-<h2>No warranty</h2>
-<p>The app is provided as is. Links to other services can change or stop working, and we aren't responsible for those services.</p>
+{DRAFT}
+<p><i>Last updated December 2026.</i></p>
+<p>These terms cover use of this website, run by {OPERATOR} ("we"). The Little Tokyo Record Bar iPhone app is not released yet; separate terms will apply to it.</p>
+<h2>What this site is</h2>
+<p>A place to look at records chosen by us and to follow links to listen to or buy them. We do not host or sell music. Artwork, titles and previews come from Apple and belong to their owners. Playing full albums requires your own subscription to a service such as Apple Music.</p>
+<h2>Third-party services and trademarks</h2>
+<p>We are independent and are not affiliated with, sponsored or endorsed by Apple, Spotify, Google or YouTube, Bandcamp or Discogs. Their names and logos are trademarks of their owners. Links to those services are provided for convenience; we are not responsible for their content, availability or terms.</p>
+<h2>Our content</h2>
+<p>The design, text and curation on this site belong to us. You may share links to it. Don't copy the site or its catalogue in bulk or try to disrupt it. [Lawyer to review: IP wording.]</p>
+<h2>Copyright and takedown</h2>
+<p>If you own rights in something shown here and want it changed or removed, email <a href="mailto:{SUPPORT}">{SUPPORT}</a> with what it is, where it appears and how to reach you, and we will respond promptly. [Lawyer to review: DMCA agent and notice procedure.]</p>
+<h2>No warranty and limit of liability</h2>
+<p>The site is provided "as is", without warranties, and links can change or stop working. [Lawyer to draft: limit of liability.]</p>
+<h2>Governing law</h2>
+<p>[Lawyer to confirm: these terms are intended to be governed by the laws of the Commonwealth of Massachusetts, USA.]</p>
 <h2>Changes</h2>
-<p>We may update these terms; continuing to use the app means you accept the update.</p>
+<p>We may update these terms; continuing to use the site means you accept the update.</p>
 <h2>Contact</h2>
 <p><a href="mailto:{SUPPORT}">{SUPPORT}</a></p>"""
 
 SUPPORT_BODY = f"""
 <p>Something not working, or a record that should be in the shop? Write to <a href="mailto:{SUPPORT}">{SUPPORT}</a>.</p>
-<h2>Full albums won't play</h2><p>You need an active Apple Music subscription and permission for the app to use Apple Music (Settings, Privacy &amp; Security, Media &amp; Apple Music). Without one the app plays 30-second previews.</p>
-<h2>Deleting your data</h2><p>Email us from the address you signed in with and we'll remove your account.</p>"""
+<h2>The app</h2><p>The iPhone app is coming soon and is not on the App Store yet.</p>
+<h2>Full albums won't play</h2><p>Once the app is out, you'll need an active Apple Music subscription and permission for the app to use Apple Music (Settings, Privacy &amp; Security, Media &amp; Apple Music). Without one the app will play 30-second previews.</p>
+<h2>Deleting your data</h2><p>Email us from the address you signed in with and we'll remove what we hold about you.</p>"""
 
 
 def main():
@@ -229,11 +253,19 @@ def main():
     for name, body, path in (("Privacy policy", PRIVACY, "privacy"), ("Terms", TERMS, "terms"), ("Support", SUPPORT_BODY, "support")):
         (OUT / path).mkdir(); (OUT / path / "index.html").write_text(doc(name, body, f"/{path}/"))
     (OUT / "404.html").write_text(doc("Record not found", '<p>That page isn\'t on the shelf. <a href="/">Back to the shop</a>.</p>', "/404.html"))
+    (OUT / "fonts").mkdir()
+    for f in Path("static/fonts").glob("*.woff2"): shutil.copy(f, OUT / "fonts" / f.name)
+    shutil.copy("static/fonts/OFL-NOTE.txt", OUT / "fonts" / "LICENSE.txt")
+    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: https://{DOMAIN}/sitemap.xml\n")
+    urls = ["/", "/support/", "/privacy/", "/terms/"]
     n = 0
     for r in json.load(open("catalog.json")):
         if r.get("held") or not r.get("tracks"): continue
         d = OUT / "r" / str(r["id"]); d.mkdir(parents=True)
         (d / "index.html").write_text(record_page(r)); n += 1
+        urls.append(f"/r/{r['id']}/")
+    (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                                     + "".join(f"<url><loc>https://{DOMAIN}{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     print(f"site: {n} record pages")
 
 
