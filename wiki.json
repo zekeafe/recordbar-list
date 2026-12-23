@@ -25798,7 +25798,9 @@
  "41812": {
   "on": "2026-12-22"
  },
- "43789": {},
+ "43789": {
+  "on": "2026-12-22"
+ },
  "41324": {
   "on": "2026-12-22"
  },
@@ -25873,7 +25875,11 @@
   "url": "https://en.wikipedia.org/wiki/Blue_Matter_(John_Scofield_album)",
   "by": "musicbrainz"
  },
- "43517": {},
+ "43517": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Multiplicity_(album)",
+  "by": "wikidata search"
+ },
  "42169": {
   "on": "2026-12-22",
   "url": "https://en.wikipedia.org/wiki/I_Heard_That!!",
@@ -25887,7 +25893,11 @@
  "41053": {
   "on": "2026-12-22"
  },
- "43057": {},
+ "43057": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Music_Can_Hear_Us",
+  "by": "wikidata search"
+ },
  "41547": {
   "on": "2026-12-22"
  },
@@ -26011,7 +26021,9 @@
  "45060": {
   "on": "2026-12-22"
  },
- "42749": {},
+ "42749": {
+  "on": "2026-12-22"
+ },
  "45028": {
   "on": "2026-12-22"
  },
@@ -26145,7 +26157,9 @@
  "45085": {
   "on": "2026-12-22"
  },
- "44189": {},
+ "44189": {
+  "on": "2026-12-22"
+ },
  "42607": {
   "on": "2026-12-22"
  },
@@ -26420,7 +26434,9 @@
  "44020": {
   "on": "2026-12-22"
  },
- "43810": {},
+ "43810": {
+  "on": "2026-12-22"
+ },
  "43846": {
   "on": "2026-12-22"
  },
@@ -26460,7 +26476,9 @@
  "40563": {
   "on": "2026-12-22"
  },
- "40375": {},
+ "40375": {
+  "on": "2026-12-22"
+ },
  "40434": {
   "on": "2026-12-22"
  },
@@ -26525,7 +26543,9 @@
  "42264": {
   "on": "2026-12-22"
  },
- "42244": {},
+ "42244": {
+  "on": "2026-12-22"
+ },
  "42270": {
   "on": "2026-12-22",
   "url": "https://en.wikipedia.org/wiki/More_Than_This_(CeCe_Winans_album)",
@@ -26590,8 +26610,14 @@
  "44497": {
   "on": "2026-12-22"
  },
- "44498": {},
- "44536": {},
+ "44498": {
+  "on": "2026-12-22"
+ },
+ "44536": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Sha_Sha_(album)",
+  "by": "musicbrainz"
+ },
  "42528": {
   "on": "2026-12-22",
   "url": "https://en.wikipedia.org/wiki/Blonde_and_Beyond",
@@ -26628,7 +26654,9 @@
   "url": "https://en.wikipedia.org/wiki/Simply_the_Best_(Tina_Turner_album)",
   "by": "musicbrainz"
  },
- "45112": {},
+ "45112": {
+  "on": "2026-12-22"
+ },
  "45125": {
   "on": "2026-12-22",
   "url": "https://en.wikipedia.org/wiki/Slipping_Out",
@@ -26652,7 +26680,9 @@
   "url": "https://en.wikipedia.org/wiki/Ultimate_Aaliyah",
   "by": "musicbrainz"
  },
- "42698": {},
+ "42698": {
+  "on": "2026-12-22"
+ },
  "42684": {
   "on": "2026-12-22"
  },
@@ -26662,18 +26692,24 @@
  "42746": {
   "on": "2026-12-22"
  },
- "42761": {},
+ "42761": {
+  "on": "2026-12-22"
+ },
  "45019": {
   "on": "2026-12-22"
  },
  "45018": {
   "on": "2026-12-22"
  },
- "45016": {},
+ "45016": {
+  "on": "2026-12-22"
+ },
  "45078": {
   "on": "2026-12-22"
  },
- "42765": {},
+ "42765": {
+  "on": "2026-12-22"
+ },
  "43874": {
   "on": "2026-12-22"
  },
@@ -26693,8 +26729,14 @@
   "url": "https://en.wikipedia.org/wiki/Spanners_(album)",
   "by": "musicbrainz"
  },
- "43179": {},
- "40303": {},
+ "43179": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Splazsh",
+  "by": "musicbrainz"
+ },
+ "40303": {
+  "on": "2026-12-22"
+ },
  "41740": {
   "on": "2026-12-22"
  },
@@ -26802,7 +26844,11 @@
   "url": "https://en.wikipedia.org/wiki/Come_to_Daddy_(EP)",
   "by": "wikidata search"
  },
- "43241": {},
+ "43241": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Color_Theory_(album)",
+  "by": "musicbrainz"
+ },
  "43256": {
   "on": "2026-12-22",
   "url": "https://en.wikipedia.org/wiki/Encyclopedia_(album)",
@@ -26857,9 +26903,2671 @@
  "44204": {
   "on": "2026-12-22"
  },
- "40661": {},
+ "40661": {
+  "on": "2026-12-22"
+ },
  "40345": {},
  "40598": {
+  "on": "2026-12-22"
+ },
+ "40602": {
+  "on": "2026-12-22"
+ },
+ "40198": {
+  "on": "2026-12-22"
+ },
+ "40601": {
+  "on": "2026-12-22"
+ },
+ "44094": {
+  "on": "2026-12-22"
+ },
+ "44128": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/White_Jesus_Black_Problems",
+  "by": "musicbrainz"
+ },
+ "44112": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Trouble_Is...",
+  "by": "musicbrainz"
+ },
+ "44106": {
+  "on": "2026-12-22"
+ },
+ "40019": {
+  "on": "2026-12-22"
+ },
+ "40559": {
+  "on": "2026-12-22"
+ },
+ "40285": {
+  "on": "2026-12-22"
+ },
+ "43736": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Book_of_Eli",
+  "by": "musicbrainz"
+ },
+ "43718": {
+  "on": "2026-12-22"
+ },
+ "43453": {
+  "on": "2026-12-22"
+ },
+ "41791": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Volcano_(Temples_album)",
+  "by": "musicbrainz"
+ },
+ "43411": {
+  "on": "2026-12-22"
+ },
+ "41803": {
+  "on": "2026-12-22"
+ },
+ "43409": {
+  "on": "2026-12-22"
+ },
+ "42250": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Fill_This_House",
+  "by": "wikidata search"
+ },
+ "44429": {
+  "on": "2026-12-22"
+ },
+ "42201": {
+  "on": "2026-12-22"
+ },
+ "42261": {},
+ "44157": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Dawn_of_a_New_Day_(O%27Donel_Levy_album)",
+  "by": "wikidata search"
+ },
+ "42063": {
+  "on": "2026-12-22"
+ },
+ "44141": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Yesterday,_Today_%26_Tomorrow_(Gene_Harris_album)",
+  "by": "wikidata search"
+ },
+ "42079": {
+  "on": "2026-12-22"
+ },
+ "44183": {
+  "on": "2026-12-22"
+ },
+ "42056": {},
+ "44572": {
+  "on": "2026-12-22"
+ },
+ "44599": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Behind_Closed_Doors_(Charlie_Rich_album)",
+  "by": "musicbrainz"
+ },
+ "44543": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Saint_of_Lost_Causes",
+  "by": "musicbrainz"
+ },
+ "44565": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Mountain_Music_(Alabama_album)",
+  "by": "musicbrainz"
+ },
+ "44600": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Reboot_(Brooks_%26_Dunn_album)",
+  "by": "musicbrainz"
+ },
+ "43090": {},
+ "43394": {},
+ "43400": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Fall_of_Math",
+  "by": "musicbrainz"
+ },
+ "43389": {
+  "on": "2026-12-22"
+ },
+ "43358": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Sunlandic_Twins",
+  "by": "musicbrainz"
+ },
+ "42342": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Sound_of_The_Smiths",
+  "by": "musicbrainz"
+ },
+ "43387": {},
+ "42456": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Mother%27s_Spiritual",
+  "by": "musicbrainz"
+ },
+ "44500": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Leave_Your_Sleep",
+  "by": "musicbrainz"
+ },
+ "44507": {
+  "on": "2026-12-22"
+ },
+ "44533": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Moonfire_(album)",
+  "by": "wikidata search"
+ },
+ "44512": {
+  "on": "2026-12-22"
+ },
+ "42506": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/All_of_This_and_Nothing",
+  "by": "musicbrainz"
+ },
+ "43994": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Suicidal_Tendencies_(album)",
+  "by": "musicbrainz"
+ },
+ "44010": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/New_Wave_(Against_Me!_album)",
+  "by": "musicbrainz"
+ },
+ "42520": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Darkadelic",
+  "by": "musicbrainz"
+ },
+ "42498": {
+  "on": "2026-12-22"
+ },
+ "42492": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Television_(Television_album)",
+  "by": "musicbrainz"
+ },
+ "42526": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Moving_(The_Raincoats_album)",
+  "by": "musicbrainz"
+ },
+ "45108": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Trammps_III",
+  "by": "musicbrainz"
+ },
+ "45098": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Break_Every_Rule",
+  "by": "musicbrainz"
+ },
+ "42599": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Breakwater_Cat",
+  "by": "wikidata search"
+ },
+ "44194": {
+  "on": "2026-12-22"
+ },
+ "45084": {
+  "on": "2026-12-22"
+ },
+ "45104": {},
+ "42686": {},
+ "44270": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Make_It_Last_Forever_(album)",
+  "by": "musicbrainz"
+ },
+ "42669": {
+  "on": "2026-12-22"
+ },
+ "44281": {},
+ "42670": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Finally_(Blackstreet_album)",
+  "by": "musicbrainz"
+ },
+ "42671": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Welcome_II_Nextasy",
+  "by": "musicbrainz"
+ },
+ "44288": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Ella_Mai_(album)",
+  "by": "musicbrainz"
+ },
+ "42629": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/8701",
+  "by": "musicbrainz"
+ },
+ "45058": {
+  "on": "2026-12-22"
+ },
+ "42744": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Mozart_252",
+  "by": "wikidata search"
+ },
+ "42707": {
+  "on": "2026-12-22"
+ },
+ "45044": {
+  "on": "2026-12-22"
+ },
+ "42728": {
+  "on": "2026-12-22"
+ },
+ "45034": {
+  "on": "2026-12-22"
+ },
+ "45063": {
+  "on": "2026-12-22"
+ },
+ "42734": {
+  "on": "2026-12-22"
+ },
+ "45068": {
+  "on": "2026-12-22"
+ },
+ "42828": {
+  "on": "2026-12-22"
+ },
+ "43864": {
+  "on": "2026-12-22"
+ },
+ "42819": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/10_(Kate_Rusby_album)",
+  "by": "musicbrainz"
+ },
+ "42792": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Life_in_a_Paper_Boat",
+  "by": "musicbrainz"
+ },
+ "40075": {
+  "on": "2026-12-22"
+ },
+ "40040": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Theory_of_Everything_(soundtrack)",
+  "by": "musicbrainz"
+ },
+ "44469": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Transformation_(album)",
+  "by": "musicbrainz"
+ },
+ "44551": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Fear_and_Saturday_Night",
+  "by": "musicbrainz"
+ },
+ "42365": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Constant_Hitmaker",
+  "by": "musicbrainz"
+ },
+ "43352": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/An_Awesome_Wave",
+  "by": "musicbrainz"
+ },
+ "43797": {
+  "on": "2026-12-22"
+ },
+ "42296": {
+  "on": "2026-12-22"
+ },
+ "43514": {
+  "on": "2026-12-22"
+ },
+ "41655": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Heritage_(Eddie_Henderson_album)",
+  "by": "musicbrainz"
+ },
+ "41653": {},
+ "41634": {},
+ "43589": {},
+ "41187": {
+  "on": "2026-12-22"
+ },
+ "41221": {
+  "on": "2026-12-22"
+ },
+ "43564": {
+  "on": "2026-12-22"
+ },
+ "41350": {
+  "on": "2026-12-22"
+ },
+ "41370": {
+  "on": "2026-12-22"
+ },
+ "44325": {
+  "on": "2026-12-22"
+ },
+ "44354": {},
+ "42168": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Pure_Ella",
+  "by": "musicbrainz"
+ },
+ "41125": {
+  "on": "2026-12-22"
+ },
+ "41000": {},
+ "43053": {},
+ "41006": {
+  "on": "2026-12-22"
+ },
+ "41086": {
+  "on": "2026-12-22"
+ },
+ "43185": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Bolted_(album)",
+  "by": "wikidata search"
+ },
+ "41590": {
+  "on": "2026-12-22"
+ },
+ "41531": {
+  "on": "2026-12-22"
+ },
+ "43224": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Rainforest_(album)",
+  "by": "musicbrainz"
+ },
+ "43187": {
+  "on": "2026-12-22"
+ },
+ "41877": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Puzzles_Like_You",
+  "by": "musicbrainz"
+ },
+ "41868": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Thank_Your_Lucky_Stars_(Beach_House_album)",
+  "by": "musicbrainz"
+ },
+ "43238": {},
+ "43653": {
+  "on": "2026-12-22"
+ },
+ "41383": {
+  "on": "2026-12-22"
+ },
+ "41401": {
+  "on": "2026-12-22"
+ },
+ "43847": {
+  "on": "2026-12-22"
+ },
+ "41998": {},
+ "40176": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/A_New_Dimension",
+  "by": "wikidata search"
+ },
+ "40517": {
+  "on": "2026-12-22"
+ },
+ "44242": {
+  "on": "2026-12-22"
+ },
+ "40111": {
+  "on": "2026-12-22"
+ },
+ "40265": {},
+ "40124": {
+  "on": "2026-12-22"
+ },
+ "40009": {
+  "on": "2026-12-22"
+ },
+ "44391": {
+  "on": "2026-12-22"
+ },
+ "40506": {
+  "on": "2026-12-22"
+ },
+ "40499": {
+  "on": "2026-12-22"
+ },
+ "40248": {
+  "on": "2026-12-22"
+ },
+ "40594": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/This_Land_(Gary_Clark_Jr._album)",
+  "by": "musicbrainz"
+ },
+ "40001": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Dig_In_Deep",
+  "by": "musicbrainz"
+ },
+ "44109": {},
+ "44078": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Bo_Diddley_(1962_album)",
+  "by": "musicbrainz"
+ },
+ "40656": {
+  "on": "2026-12-22"
+ },
+ "40114": {
+  "on": "2026-12-22"
+ },
+ "40361": {
+  "on": "2026-12-22"
+ },
+ "40429": {},
+ "40538": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone_(soundtrack)",
+  "by": "wikidata search"
+ },
+ "40194": {
+  "on": "2026-12-22"
+ },
+ "40317": {
+  "on": "2026-12-22"
+ },
+ "41866": {
+  "on": "2026-12-22"
+ },
+ "43420": {
+  "on": "2026-12-22"
+ },
+ "43415": {
+  "on": "2026-12-22"
+ },
+ "41848": {},
+ "41789": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Sex_%26_Food",
+  "by": "musicbrainz"
+ },
+ "42240": {
+  "on": "2026-12-22"
+ },
+ "42233": {
+  "on": "2026-12-22"
+ },
+ "42251": {
+  "on": "2026-12-22"
+ },
+ "42247": {
+  "on": "2026-12-22"
+ },
+ "42243": {},
+ "42106": {},
+ "44176": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Between_Us_(Steve_Cole_album)",
+  "by": "musicbrainz"
+ },
+ "44167": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Three_Degrees_(album)",
+  "by": "musicbrainz"
+ },
+ "44589": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Girl_(Maren_Morris_album)",
+  "by": "musicbrainz"
+ },
+ "44577": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/All_That_Reckoning",
+  "by": "musicbrainz"
+ },
+ "44578": {
+  "on": "2026-12-22"
+ },
+ "44590": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Songs_About_Us",
+  "by": "wikidata search"
+ },
+ "43108": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/All_4_Nothing",
+  "by": "musicbrainz"
+ },
+ "43102": {},
+ "43362": {
+  "on": "2026-12-22"
+ },
+ "43348": {
+  "on": "2026-12-22"
+ },
+ "42398": {
+  "on": "2026-12-22"
+ },
+ "43383": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Tallahassee_(album)",
+  "by": "musicbrainz"
+ },
+ "42473": {},
+ "44530": {
+  "on": "2026-12-22"
+ },
+ "42432": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Let_It_Rain_(Tracy_Chapman_album)",
+  "by": "musicbrainz"
+ },
+ "42445": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Bird_on_a_Wire_(Tim_Hardin_album)",
+  "by": "wikidata search"
+ },
+ "44535": {
+  "on": "2026-12-22"
+ },
+ "44503": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Nite_Flights_(album)",
+  "by": "musicbrainz"
+ },
+ "43998": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Wilder_(album)",
+  "by": "musicbrainz"
+ },
+ "43997": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Colossal_Youth",
+  "by": "musicbrainz"
+ },
+ "42521": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Snap!_(album)",
+  "by": "musicbrainz"
+ },
+ "42486": {
+  "on": "2026-12-22"
+ },
+ "43984": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/VI_(Circle_Jerks_album)",
+  "by": "musicbrainz"
+ },
+ "42577": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Inside_Story_(Grace_Jones_album)",
+  "by": "musicbrainz"
+ },
+ "45101": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Throw_You_Down",
+  "by": "wikidata search"
+ },
+ "42570": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/I%27m_a_Rainbow",
+  "by": "musicbrainz"
+ },
+ "42667": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Elgin_(album)",
+  "by": "musicbrainz"
+ },
+ "42695": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/11:11_(Chris_Brown_album)",
+  "by": "musicbrainz"
+ },
+ "42646": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Sonder_Son",
+  "by": "musicbrainz"
+ },
+ "44298": {
+  "on": "2026-12-22"
+ },
+ "42668": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Q,_Mike,_Slim,_Daron",
+  "by": "musicbrainz"
+ },
+ "44263": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Trapsoul",
+  "by": "musicbrainz"
+ },
+ "42626": {
+  "on": "2026-12-22"
+ },
+ "44301": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Late_Nights_%26_Early_Mornings",
+  "by": "musicbrainz"
+ },
+ "45081": {
+  "on": "2026-12-22"
+ },
+ "45047": {
+  "on": "2026-12-22"
+ },
+ "45077": {
+  "on": "2026-12-22"
+ },
+ "45012": {},
+ "42718": {
+  "on": "2026-12-22"
+ },
+ "42714": {},
+ "45067": {
+  "on": "2026-12-22"
+ },
+ "42754": {
+  "on": "2026-12-22"
+ },
+ "42821": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Amadjar",
+  "by": "musicbrainz"
+ },
+ "42838": {},
+ "43880": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Baladas_en_Espa%C3%B1ol",
+  "by": "musicbrainz"
+ },
+ "41209": {
+  "on": "2026-12-22"
+ },
+ "42143": {
+  "on": "2026-12-22"
+ },
+ "42151": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Bird_of_Paradise_(album)",
+  "by": "musicbrainz"
+ },
+ "43774": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Bing_with_a_Beat",
+  "by": "musicbrainz"
+ },
+ "41723": {
+  "on": "2026-12-22"
+ },
+ "43471": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Upfront_(David_Sanborn_album)",
+  "by": "musicbrainz"
+ },
+ "43513": {
+  "on": "2026-12-22"
+ },
+ "41731": {
+  "on": "2026-12-22"
+ },
+ "43586": {},
+ "43610": {},
+ "41347": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Hustle_Till_I_Die",
+  "by": "musicbrainz"
+ },
+ "43307": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Cypress_Hill_(album)",
+  "by": "musicbrainz"
+ },
+ "42192": {
+  "on": "2026-12-22"
+ },
+ "42195": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Mode_for_Joe",
+  "by": "musicbrainz"
+ },
+ "44321": {
+  "on": "2026-12-22"
+ },
+ "43952": {
+  "on": "2026-12-22"
+ },
+ "41170": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Epoch_(Tycho_album)",
+  "by": "musicbrainz"
+ },
+ "41104": {},
+ "43033": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Security_Screenings",
+  "by": "musicbrainz"
+ },
+ "41051": {
+  "on": "2026-12-22"
+ },
+ "41146": {},
+ "41588": {
+  "on": "2026-12-22"
+ },
+ "43210": {
+  "on": "2026-12-22"
+ },
+ "41537": {
+  "on": "2026-12-22"
+ },
+ "41897": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Giving_the_World_Away",
+  "by": "musicbrainz"
+ },
+ "43250": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/I_Wasn%27t_Born_to_Lose_You",
+  "by": "musicbrainz"
+ },
+ "41914": {
+  "on": "2026-12-22"
+ },
+ "43634": {
+  "on": "2026-12-22"
+ },
+ "43630": {
+  "on": "2026-12-22"
+ },
+ "43654": {},
+ "43629": {
+  "on": "2026-12-22"
+ },
+ "41396": {
+  "on": "2026-12-22"
+ },
+ "41432": {
+  "on": "2026-12-22"
+ },
+ "41969": {
+  "on": "2026-12-22"
+ },
+ "43843": {},
+ "43830": {
+  "on": "2026-12-22"
+ },
+ "41956": {},
+ "40629": {
+  "on": "2026-12-22"
+ },
+ "44219": {},
+ "40473": {
+  "on": "2026-12-22"
+ },
+ "40128": {
+  "on": "2026-12-22"
+ },
+ "40201": {},
+ "40249": {
+  "on": "2026-12-22"
+ },
+ "40144": {
+  "on": "2026-12-22"
+ },
+ "44400": {
+  "on": "2026-12-22"
+ },
+ "40482": {
+  "on": "2026-12-22"
+ },
+ "40475": {
+  "on": "2026-12-22"
+ },
+ "40605": {
+  "on": "2026-12-22"
+ },
+ "44121": {
+  "on": "2026-12-22"
+ },
+ "44120": {
+  "on": "2026-12-22"
+ },
+ "44124": {
+  "on": "2026-12-22"
+ },
+ "44097": {
+  "on": "2026-12-22"
+ },
+ "40187": {
+  "on": "2026-12-22"
+ },
+ "43729": {
+  "on": "2026-12-22"
+ },
+ "40497": {},
+ "40389": {},
+ "40274": {
+  "on": "2026-12-22"
+ },
+ "43427": {
+  "on": "2026-12-22"
+ },
+ "41825": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Use_of_Ashes",
+  "by": "wikidata search"
+ },
+ "41763": {
+  "on": "2026-12-22"
+ },
+ "43441": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/I_Got_Dem_Ol%27_Kozmic_Blues_Again_Mama!",
+  "by": "musicbrainz"
+ },
+ "42249": {
+  "on": "2026-12-22"
+ },
+ "44456": {
+  "on": "2026-12-22"
+ },
+ "42265": {
+  "on": "2026-12-22"
+ },
+ "42267": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Don%27t_Lose_This",
+  "by": "musicbrainz"
+ },
+ "42257": {
+  "on": "2026-12-22"
+ },
+ "42130": {
+  "on": "2026-12-22"
+ },
+ "42080": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Burchfield_Nines",
+  "by": "wikidata search"
+ },
+ "44137": {
+  "on": "2026-12-22"
+ },
+ "44138": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Song_of_Innocence",
+  "by": "musicbrainz"
+ },
+ "42077": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Journey_to_the_One",
+  "by": "musicbrainz"
+ },
+ "44563": {
+  "on": "2026-12-22"
+ },
+ "44569": {
+  "on": "2026-12-22"
+ },
+ "44566": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Feels_So_Right",
+  "by": "musicbrainz"
+ },
+ "43060": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Lights_(Ellie_Goulding_album)",
+  "by": "musicbrainz"
+ },
+ "43373": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Cowards_(album)",
+  "by": "musicbrainz"
+ },
+ "42375": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Girls_Can_Tell",
+  "by": "musicbrainz"
+ },
+ "43353": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/This_Is_All_Yours",
+  "by": "musicbrainz"
+ },
+ "43398": {
+  "on": "2026-12-22"
+ },
+ "42443": {
+  "on": "2026-12-22"
+ },
+ "42417": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/You_and_I_(Jeff_Buckley_album)",
+  "by": "musicbrainz"
+ },
+ "42465": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Summer_Side_of_Life",
+  "by": "musicbrainz"
+ },
+ "42480": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Flying_with_Angels",
+  "by": "musicbrainz"
+ },
+ "42469": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Tim_Buckley_(album)",
+  "by": "musicbrainz"
+ },
+ "42545": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Price_of_Progress",
+  "by": "musicbrainz"
+ },
+ "42499": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Shake_It_Up_(The_Cars_album)",
+  "by": "musicbrainz"
+ },
+ "44004": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Billy_Talent_II",
+  "by": "musicbrainz"
+ },
+ "42529": {
+  "on": "2026-12-22"
+ },
+ "44014": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/All_the_Best_Songs",
+  "by": "musicbrainz"
+ },
+ "42511": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/9th_%26_Walnut",
+  "by": "musicbrainz"
+ },
+ "42589": {
+  "on": "2026-12-22"
+ },
+ "45116": {
+  "on": "2026-12-22"
+ },
+ "42677": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_First_Lady_(Faith_Evans_album)",
+  "by": "wikidata search"
+ },
+ "44302": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Friends_%26_Lovers_(Marsha_Ambrosius_album)",
+  "by": "musicbrainz"
+ },
+ "44254": {
+  "on": "2026-12-22"
+ },
+ "42690": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/3D_(TLC_album)",
+  "by": "musicbrainz"
+ },
+ "44304": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Just_like_You_(Keyshia_Cole_album)",
+  "by": "musicbrainz"
+ },
+ "42609": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Highlights",
+  "by": "musicbrainz"
+ },
+ "42661": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Sex_%26_Cigarettes",
+  "by": "musicbrainz"
+ },
+ "42693": {},
+ "42624": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/20_(TLC_album)",
+  "by": "musicbrainz"
+ },
+ "45070": {
+  "on": "2026-12-22"
+ },
+ "45054": {
+  "on": "2026-12-22"
+ },
+ "42729": {
+  "on": "2026-12-22"
+ },
+ "42724": {
+  "on": "2026-12-22"
+ },
+ "45071": {
+  "on": "2026-12-22"
+ },
+ "45020": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Appalachian_Journey",
+  "by": "musicbrainz"
+ },
+ "42736": {},
+ "42726": {
+  "on": "2026-12-22"
+ },
+ "42740": {
+  "on": "2026-12-22"
+ },
+ "42835": {},
+ "42826": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Nha_Sentimento",
+  "by": "musicbrainz"
+ },
+ "42822": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Tamotait",
+  "by": "wikidata search"
+ },
+ "43881": {
+  "on": "2026-12-22"
+ },
+ "43862": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Mish_Maoul",
+  "by": "musicbrainz"
+ },
+ "42840": {
+  "on": "2026-12-22"
+ },
+ "43850": {
+  "on": "2026-12-22"
+ },
+ "42806": {
+  "on": "2026-12-22"
+ },
+ "43893": {
+  "on": "2026-12-22"
+ },
+ "43861": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Ayeshteni",
+  "by": "musicbrainz"
+ },
+ "41043": {},
+ "41449": {
+  "on": "2026-12-22"
+ },
+ "44150": {
+  "on": "2026-12-22"
+ },
+ "43776": {
+  "on": "2026-12-22"
+ },
+ "43794": {
+  "on": "2026-12-22"
+ },
+ "42289": {
+  "on": "2026-12-22"
+ },
+ "45135": {
+  "on": "2026-12-22"
+ },
+ "41644": {
+  "on": "2026-12-22"
+ },
+ "41668": {
+  "on": "2026-12-22"
+ },
+ "43474": {},
+ "41725": {
+  "on": "2026-12-22"
+ },
+ "41617": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Where_Have_I_Known_You_Before",
+  "by": "musicbrainz"
+ },
+ "43601": {
+  "on": "2026-12-22"
+ },
+ "43556": {
+  "on": "2026-12-22"
+ },
+ "43560": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Rise_(Ren%C3%A9_%26_Angela_album)",
+  "by": "musicbrainz"
+ },
+ "43311": {},
+ "41275": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Main_Source_(album)",
+  "by": "musicbrainz"
+ },
+ "41312": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Metaphorical_Music",
+  "by": "musicbrainz"
+ },
+ "44360": {
+  "on": "2026-12-22"
+ },
+ "42175": {
+  "on": "2026-12-22"
+ },
+ "42162": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Infinito_Particular",
+  "by": "musicbrainz"
+ },
+ "44357": {},
+ "44326": {
+  "on": "2026-12-22"
+ },
+ "43925": {
+  "on": "2026-12-22"
+ },
+ "43168": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Second",
+  "by": "musicbrainz"
+ },
+ "41002": {
+  "on": "2026-12-22"
+ },
+ "41161": {
+  "on": "2026-12-22"
+ },
+ "43009": {},
+ "41158": {
+  "on": "2026-12-22"
+ },
+ "41542": {},
+ "43222": {
+  "on": "2026-12-22"
+ },
+ "43176": {},
+ "41498": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Dream_(The_Orb_album)",
+  "by": "musicbrainz"
+ },
+ "41504": {
+  "on": "2026-12-22"
+ },
+ "41566": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Microgravity_(album)",
+  "by": "musicbrainz"
+ },
+ "41906": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Ceremony_(Phantogram_album)",
+  "by": "musicbrainz"
+ },
+ "41930": {},
+ "41867": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Pink_Opaque",
+  "by": "musicbrainz"
+ },
+ "43272": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Blonder_Tongue_Audio_Baton",
+  "by": "musicbrainz"
+ },
+ "41894": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Until_the_Hunter",
+  "by": "musicbrainz"
+ },
+ "43683": {
+  "on": "2026-12-22"
+ },
+ "43671": {
+  "on": "2026-12-22"
+ },
+ "43668": {
+  "on": "2026-12-22"
+ },
+ "41406": {
+  "on": "2026-12-22"
+ },
+ "44065": {
+  "on": "2026-12-22"
+ },
+ "41465": {
+  "on": "2026-12-22"
+ },
+ "41423": {
+  "on": "2026-12-22"
+ },
+ "41443": {
+  "on": "2026-12-22"
+ },
+ "41964": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Zing_Zong",
+  "by": "musicbrainz"
+ },
+ "41967": {
+  "on": "2026-12-22"
+ },
+ "40278": {
+  "on": "2026-12-22"
+ },
+ "40400": {
+  "on": "2026-12-22"
+ },
+ "40013": {},
+ "40682": {
+  "on": "2026-12-22"
+ },
+ "40348": {
+  "on": "2026-12-22"
+ },
+ "40070": {
+  "on": "2026-12-22"
+ },
+ "40633": {
+  "on": "2026-12-22"
+ },
+ "44077": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/His_Best_(Bo_Diddley_album)",
+  "by": "musicbrainz"
+ },
+ "40193": {
+  "on": "2026-12-22"
+ },
+ "40384": {
+  "on": "2026-12-22"
+ },
+ "40460": {
+  "on": "2026-12-22"
+ },
+ "44099": {
+  "on": "2026-12-22"
+ },
+ "40364": {
+  "on": "2026-12-22"
+ },
+ "40117": {},
+ "41787": {
+  "on": "2026-12-22"
+ },
+ "43458": {
+  "on": "2026-12-22"
+ },
+ "42262": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Irreplaceable_Love",
+  "by": "musicbrainz"
+ },
+ "42230": {
+  "on": "2026-12-22"
+ },
+ "42206": {
+  "on": "2026-12-22"
+ },
+ "44154": {
+  "on": "2026-12-22"
+ },
+ "42037": {
+  "on": "2026-12-22"
+ },
+ "44144": {
+  "on": "2026-12-22"
+ },
+ "42128": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/We_All_Know_Who_We_Are",
+  "by": "musicbrainz"
+ },
+ "44598": {
+  "on": "2026-12-22"
+ },
+ "44560": {},
+ "43106": {
+  "on": "2026-12-22"
+ },
+ "43096": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Two_Hearts_(Men_at_Work_album)",
+  "by": "musicbrainz"
+ },
+ "43113": {},
+ "43085": {},
+ "43074": {},
+ "42339": {
+  "on": "2026-12-22"
+ },
+ "43371": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Joy_as_an_Act_of_Resistance",
+  "by": "musicbrainz"
+ },
+ "43399": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Destruction_of_Small_Ideas",
+  "by": "musicbrainz"
+ },
+ "42350": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/You_in_Reverse",
+  "by": "musicbrainz"
+ },
+ "42356": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Trouble_Will_Find_Me",
+  "by": "musicbrainz"
+ },
+ "44517": {
+  "on": "2026-12-22"
+ },
+ "44496": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Anar_(album)",
+  "by": "musicbrainz"
+ },
+ "44525": {
+  "on": "2026-12-22"
+ },
+ "42442": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Beautiful_Maladies",
+  "by": "musicbrainz"
+ },
+ "42408": {},
+ "42476": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Whales_%26_Nightingales",
+  "by": "wikidata search"
+ },
+ "44502": {
+  "on": "2026-12-22"
+ },
+ "42487": {},
+ "42555": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Mall_(album)",
+  "by": "musicbrainz"
+ },
+ "42548": {
+  "on": "2026-12-22"
+ },
+ "44009": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Potemkin_City_Limits",
+  "by": "musicbrainz"
+ },
+ "42525": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Happy_Now_(Gang_of_Four_album)",
+  "by": "musicbrainz"
+ },
+ "42513": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Steady_Diet_of_Nothing",
+  "by": "musicbrainz"
+ },
+ "42564": {
+  "on": "2026-12-22"
+ },
+ "44011": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Against_Me!_as_the_Eternal_Cowboy",
+  "by": "musicbrainz"
+ },
+ "42567": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Build_a_Nation",
+  "by": "musicbrainz"
+ },
+ "44005": {},
+ "45119": {},
+ "42592": {
+  "on": "2026-12-22"
+ },
+ "45097": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Legendary_Zing_Album",
+  "by": "musicbrainz"
+ },
+ "42604": {
+  "on": "2026-12-22"
+ },
+ "45093": {
+  "on": "2026-12-22"
+ },
+ "42596": {},
+ "42701": {},
+ "44303": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/11:11_Reset",
+  "by": "wikidata search"
+ },
+ "42650": {
+  "on": "2026-12-22"
+ },
+ "42656": {},
+ "42635": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Part_III_(112_album)",
+  "by": "musicbrainz"
+ },
+ "42649": {
+  "on": "2026-12-22"
+ },
+ "44267": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Traces_of_My_Lipstick",
+  "by": "musicbrainz"
+ },
+ "45079": {},
+ "42712": {
+  "on": "2026-12-22"
+ },
+ "42756": {
+  "on": "2026-12-22"
+ },
+ "45075": {},
+ "42758": {
+  "on": "2026-12-22"
+ },
+ "45057": {
+  "on": "2026-12-22"
+ },
+ "45064": {
+  "on": "2026-12-22"
+ },
+ "42788": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/40_Years",
+  "by": "wikidata search"
+ },
+ "42812": {
+  "on": "2026-12-22"
+ },
+ "43868": {
+  "on": "2026-12-22"
+ },
+ "42820": {
+  "on": "2026-12-22"
+ },
+ "42776": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Motomami",
+  "by": "musicbrainz"
+ },
+ "43890": {
+  "on": "2026-12-22"
+ },
+ "42800": {
+  "on": "2026-12-22"
+ },
+ "43897": {},
+ "42787": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Fire_in_the_Kitchen",
+  "by": "musicbrainz"
+ },
+ "44340": {},
+ "41429": {
+  "on": "2026-12-22"
+ },
+ "40185": {
+  "on": "2026-12-22"
+ },
+ "45131": {
+  "on": "2026-12-22"
+ },
+ "42285": {
+  "on": "2026-12-22"
+ },
+ "41657": {
+  "on": "2026-12-22"
+ },
+ "43496": {
+  "on": "2026-12-22"
+ },
+ "41619": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Now_He_Sings,_Now_He_Sobs",
+  "by": "musicbrainz"
+ },
+ "41621": {
+  "on": "2026-12-22"
+ },
+ "41738": {
+  "on": "2026-12-22"
+ },
+ "43483": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Tales_from_the_Hudson",
+  "by": "musicbrainz"
+ },
+ "43616": {
+  "on": "2026-12-22"
+ },
+ "43627": {
+  "on": "2026-12-22"
+ },
+ "43547": {
+  "on": "2026-12-22"
+ },
+ "41185": {
+  "on": "2026-12-22"
+ },
+ "41204": {},
+ "41234": {},
+ "41336": {},
+ "42183": {
+  "on": "2026-12-22"
+ },
+ "42150": {
+  "on": "2026-12-22"
+ },
+ "42166": {},
+ "44311": {
+  "on": "2026-12-22"
+ },
+ "43927": {
+  "on": "2026-12-22"
+ },
+ "43143": {
+  "on": "2026-12-22"
+ },
+ "41091": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Joli_Mai",
+  "by": "musicbrainz"
+ },
+ "41100": {
+  "on": "2026-12-22"
+ },
+ "41015": {
+  "on": "2026-12-22"
+ },
+ "41075": {
+  "on": "2026-12-22"
+ },
+ "43029": {
+  "on": "2026-12-22"
+ },
+ "41517": {
+  "on": "2026-12-22"
+ },
+ "43226": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Lilies_(Arovane_album)",
+  "by": "musicbrainz"
+ },
+ "41485": {
+  "on": "2026-12-22"
+ },
+ "43215": {
+  "on": "2026-12-22"
+ },
+ "41597": {
+  "on": "2026-12-22"
+ },
+ "41871": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Secret_Name_(album)",
+  "by": "musicbrainz"
+ },
+ "41873": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Blood_Music_(Chapterhouse_album)",
+  "by": "musicbrainz"
+ },
+ "43253": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Teens_of_Denial",
+  "by": "musicbrainz"
+ },
+ "41883": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Indigo_(Wild_Nothing_album)",
+  "by": "musicbrainz"
+ },
+ "43681": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Master-View",
+  "by": "musicbrainz"
+ },
+ "43637": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/This_Is_What_You_Get_(Flunk_album)",
+  "by": "musicbrainz"
+ },
+ "41394": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Babylon_the_Bandit",
+  "by": "wikidata search"
+ },
+ "41441": {
+  "on": "2026-12-22"
+ },
+ "43813": {
+  "on": "2026-12-22"
+ },
+ "41977": {
+  "on": "2026-12-22"
+ },
+ "41949": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Happy_Children_(album)",
+  "by": "musicbrainz"
+ },
+ "40479": {
+  "on": "2026-12-22"
+ },
+ "40291": {
+  "on": "2026-12-22"
+ },
+ "40643": {
+  "on": "2026-12-22"
+ },
+ "40179": {
+  "on": "2026-12-22"
+ },
+ "44384": {
+  "on": "2026-12-22"
+ },
+ "40167": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Eu_Sou_Todos_N%C3%B3s",
+  "by": "musicbrainz"
+ },
+ "44402": {},
+ "40439": {
+  "on": "2026-12-22"
+ },
+ "44404": {
+  "on": "2026-12-22"
+ },
+ "44398": {
+  "on": "2026-12-22"
+ },
+ "40018": {
+  "on": "2026-12-22"
+ },
+ "40575": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Respect_the_Dead",
+  "by": "musicbrainz"
+ },
+ "44100": {
+  "on": "2026-12-22"
+ },
+ "44087": {
+  "on": "2026-12-22"
+ },
+ "40628": {
+  "on": "2026-12-22"
+ },
+ "40010": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Lucille_(album)",
+  "by": "musicbrainz"
+ },
+ "40267": {
+  "on": "2026-12-22"
+ },
+ "40100": {
+  "on": "2026-12-22"
+ },
+ "41797": {
+  "on": "2026-12-22"
+ },
+ "41750": {
+  "on": "2026-12-22"
+ },
+ "43424": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Power_and_the_Passion_(album)",
+  "by": "musicbrainz"
+ },
+ "43439": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Holy_Fire_(album)",
+  "by": "musicbrainz"
+ },
+ "41784": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Release_of_an_Oath",
+  "by": "wikidata search"
+ },
+ "42241": {
+  "on": "2026-12-22"
+ },
+ "42225": {
+  "on": "2026-12-22"
+ },
+ "42123": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Whispers_(album)",
+  "by": "musicbrainz"
+ },
+ "44180": {
+  "on": "2026-12-22"
+ },
+ "42111": {
+  "on": "2026-12-22"
+ },
+ "42058": {
+  "on": "2026-12-22"
+ },
+ "44164": {
+  "on": "2026-12-22"
+ },
+ "44561": {
+  "on": "2026-12-22"
+ },
+ "44597": {
+  "on": "2026-12-22"
+ },
+ "44559": {},
+ "44564": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/A_Trip_in_the_Country",
+  "by": "wikidata search"
+ },
+ "43114": {},
+ "42396": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Historian_(album)",
+  "by": "musicbrainz"
+ },
+ "42369": {
+  "on": "2026-12-22"
+ },
+ "42355": {},
+ "42320": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Long_Division_(Low_album)",
+  "by": "musicbrainz"
+ },
+ "42337": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Home_Video_(album)",
+  "by": "musicbrainz"
+ },
+ "42325": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Vivadixiesubmarinetransmissionplot",
+  "by": "musicbrainz"
+ },
+ "44511": {
+  "on": "2026-12-22"
+ },
+ "44488": {},
+ "42451": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Between_Two_Shores_(Glen_Hansard_album)",
+  "by": "musicbrainz"
+ },
+ "42459": {
+  "on": "2026-12-22"
+ },
+ "44506": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Nashville_(Josh_Rouse_album)",
+  "by": "musicbrainz"
+ },
+ "42412": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Gord%27s_Gold",
+  "by": "musicbrainz"
+ },
+ "42421": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Bish_Bosch",
+  "by": "musicbrainz"
+ },
+ "42532": {
+  "on": "2026-12-22"
+ },
+ "42495": {},
+ "43968": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/My_War",
+  "by": "musicbrainz"
+ },
+ "43964": {
+  "on": "2026-12-22"
+ },
+ "43993": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Lights...Camera...Revolution!",
+  "by": "musicbrainz"
+ },
+ "42510": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Black_Dots",
+  "by": "musicbrainz"
+ },
+ "42530": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Something_for_Everybody_(Devo_album)",
+  "by": "musicbrainz"
+ },
+ "43980": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Bright_Lights_of_America",
+  "by": "musicbrainz"
+ },
+ "45124": {
+  "on": "2026-12-22"
+ },
+ "42601": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Face_to_Face_(Evelyn_King_album)",
+  "by": "musicbrainz"
+ },
+ "44197": {
+  "on": "2026-12-22"
+ },
+ "45118": {
+  "on": "2026-12-22"
+ },
+ "42659": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Still_(SWV_album)",
+  "by": "musicbrainz"
+ },
+ "42625": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/I_Missed_Us",
+  "by": "musicbrainz"
+ },
+ "42655": {},
+ "42642": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Rose_Experience",
+  "by": "musicbrainz"
+ },
+ "42622": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/B7_(album)",
+  "by": "musicbrainz"
+ },
+ "44306": {},
+ "44283": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Kima,_Keisha,_and_Pam",
+  "by": "musicbrainz"
+ },
+ "42715": {
+  "on": "2026-12-22"
+ },
+ "45000": {
+  "on": "2026-12-22"
+ },
+ "45055": {},
+ "42739": {
+  "on": "2026-12-22"
+ },
+ "44617": {
+  "on": "2026-12-22"
+ },
+ "42741": {
+  "on": "2026-12-22"
+ },
+ "42745": {
+  "on": "2026-12-22"
+ },
+ "42772": {},
+ "42767": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Firin%27_in_Fouta",
+  "by": "musicbrainz"
+ },
+ "43852": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/African_Fantasy",
+  "by": "musicbrainz"
+ },
+ "42795": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Kel_Tinariwen",
+  "by": "musicbrainz"
+ },
+ "43873": {
+  "on": "2026-12-22"
+ },
+ "43870": {
+  "on": "2026-12-22"
+ },
+ "43860": {
+  "on": "2026-12-22"
+ },
+ "41232": {
+  "on": "2026-12-22"
+ },
+ "41335": {
+  "on": "2026-12-22"
+ },
+ "44315": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Na_Press%C3%A3o",
+  "by": "wikidata search"
+ },
+ "41074": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Daft_(album)",
+  "by": "wikidata search"
+ },
+ "43268": {
+  "on": "2026-12-22"
+ },
+ "42291": {
+  "on": "2026-12-22"
+ },
+ "42288": {
+  "on": "2026-12-22"
+ },
+ "42287": {
+  "on": "2026-12-22"
+ },
+ "42307": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Photographs_(Casiopea_album)",
+  "by": "musicbrainz"
+ },
+ "43463": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Energy_(Fourplay_album)",
+  "by": "musicbrainz"
+ },
+ "41699": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/A_Taste_for_Passion",
+  "by": "musicbrainz"
+ },
+ "41658": {},
+ "43598": {
+  "on": "2026-12-22"
+ },
+ "43608": {
+  "on": "2026-12-22"
+ },
+ "41217": {},
+ "41184": {
+  "on": "2026-12-22"
+ },
+ "41328": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Niggaz4Life",
+  "by": "wikidata search"
+ },
+ "43286": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Bush_(album)",
+  "by": "musicbrainz"
+ },
+ "41306": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/UGK_4_Life",
+  "by": "musicbrainz"
+ },
+ "42191": {
+  "on": "2026-12-22"
+ },
+ "44351": {
+  "on": "2026-12-22"
+ },
+ "42187": {
+  "on": "2026-12-22"
+ },
+ "44356": {
+  "on": "2026-12-22"
+ },
+ "42174": {
+  "on": "2026-12-22"
+ },
+ "42173": {
+  "on": "2026-12-22"
+ },
+ "43150": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Imagine_(John_Lennon_album)",
+  "by": "musicbrainz"
+ },
+ "41042": {},
+ "41114": {
+  "on": "2026-12-22"
+ },
+ "43031": {},
+ "41010": {},
+ "41034": {
+  "on": "2026-12-22"
+ },
+ "41570": {
+  "on": "2026-12-22"
+ },
+ "43196": {
+  "on": "2026-12-22"
+ },
+ "41523": {},
+ "41536": {
+  "on": "2026-12-22"
+ },
+ "41876": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Dionysus_(album)",
+  "by": "musicbrainz"
+ },
+ "43661": {
+  "on": "2026-12-22"
+ },
+ "43641": {},
+ "43639": {
+  "on": "2026-12-22"
+ },
+ "41393": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Now_(Black_Uhuru_album)",
+  "by": "musicbrainz"
+ },
+ "41470": {
+  "on": "2026-12-22"
+ },
+ "42008": {
+  "on": "2026-12-22"
+ },
+ "42023": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Many_Voices_of_Miriam_Makeba",
+  "by": "wikidata search"
+ },
+ "43833": {
+  "on": "2026-12-22"
+ },
+ "41981": {},
+ "43817": {
+  "on": "2026-12-22"
+ },
+ "43814": {},
+ "40431": {
+  "on": "2026-12-22"
+ },
+ "40146": {},
+ "40105": {
+  "on": "2026-12-22"
+ },
+ "40395": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Golden_(Romeo_Santos_album)",
+  "by": "musicbrainz"
+ },
+ "40659": {
+  "on": "2026-12-22"
+ },
+ "40590": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Universo_ao_Meu_Redor",
+  "by": "musicbrainz"
+ },
+ "44378": {
+  "on": "2026-12-22"
+ },
+ "40087": {
+  "on": "2026-12-22"
+ },
+ "44411": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Imunidade_Musical",
+  "by": "musicbrainz"
+ },
+ "40455": {
+  "on": "2026-12-22"
+ },
+ "44114": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Turning_Point_(John_Mayall_album)",
+  "by": "musicbrainz"
+ },
+ "40092": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Canned_Heat_(album)",
+  "by": "musicbrainz"
+ },
+ "40204": {
+  "on": "2026-12-22"
+ },
+ "40290": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Peaches!",
+  "by": "musicbrainz"
+ },
+ "40322": {
+  "on": "2026-12-22"
+ },
+ "40172": {
+  "on": "2026-12-22"
+ },
+ "40036": {
+  "on": "2026-12-22"
+ },
+ "40283": {},
+ "43447": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Timeline_(Mild_High_Club_album)",
+  "by": "musicbrainz"
+ },
+ "41818": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Weird_Scenes_Inside_the_Gold_Mine",
+  "by": "musicbrainz"
+ },
+ "43410": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Birdland_(The_Yardbirds_album)",
+  "by": "musicbrainz"
+ },
+ "41815": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Garden_(Silver_Apples_album)",
+  "by": "musicbrainz"
+ },
+ "42271": {
+  "on": "2026-12-22"
+ },
+ "44473": {
+  "on": "2026-12-22"
+ },
+ "42254": {
+  "on": "2026-12-22"
+ },
+ "42198": {
+  "on": "2026-12-22"
+ },
+ "44455": {
+  "on": "2026-12-22"
+ },
+ "42044": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Snapshot_(George_Duke_album)",
+  "by": "musicbrainz"
+ },
+ "44146": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Bobby_Caldwell_(album)",
+  "by": "wikidata search"
+ },
+ "42110": {
+  "on": "2026-12-22"
+ },
+ "42068": {
+  "on": "2026-12-22"
+ },
+ "44160": {},
+ "44552": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Mescalito_(album)",
+  "by": "musicbrainz"
+ },
+ "44570": {
+  "on": "2026-12-22"
+ },
+ "44556": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Something_More_Than_Free",
+  "by": "musicbrainz"
+ },
+ "44584": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Reckless_(SteelDrivers_album)",
+  "by": "musicbrainz"
+ },
+ "43078": {
+  "on": "2026-12-22"
+ },
+ "43367": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Sumday",
+  "by": "musicbrainz"
+ },
+ "43385": {
+  "on": "2026-12-22"
+ },
+ "42379": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Realism_(The_Magnetic_Fields_album)",
+  "by": "musicbrainz"
+ },
+ "43374": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/I_Know_I%27m_Funny_Haha",
+  "by": "musicbrainz"
+ },
+ "43372": {},
+ "42377": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/I_Am_Not_Afraid_of_You_and_I_Will_Beat_Your_Ass",
+  "by": "musicbrainz"
+ },
+ "42311": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Horn_of_Plenty_(Grizzly_Bear_album)",
+  "by": "musicbrainz"
+ },
+ "43377": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Songs_of_Praise_(Shame_album)",
+  "by": "musicbrainz"
+ },
+ "42440": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Downhill_from_Everywhere",
+  "by": "musicbrainz"
+ },
+ "44509": {
+  "on": "2026-12-22"
+ },
+ "42454": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Judith_(album)",
+  "by": "musicbrainz"
+ },
+ "42407": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/American_Standard_(James_Taylor_album)",
+  "by": "musicbrainz"
+ },
+ "42425": {
+  "on": "2026-12-22"
+ },
+ "42508": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Spring_Hill_Fair",
+  "by": "musicbrainz"
+ },
+ "42536": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Fountain_(album)",
+  "by": "musicbrainz"
+ },
+ "42522": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Get_What_You_Need",
+  "by": "musicbrainz"
+ },
+ "42542": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Milo_Goes_to_College",
+  "by": "musicbrainz"
+ },
+ "42509": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Violent_Femmes_(album)",
+  "by": "musicbrainz"
+ },
+ "43981": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Pennybridge_Pioneers",
+  "by": "musicbrainz"
+ },
+ "43972": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/...And_Out_Come_the_Wolves",
+  "by": "musicbrainz"
+ },
+ "45120": {
+  "on": "2026-12-22"
+ },
+ "42581": {
+  "on": "2026-12-22"
+ },
+ "45126": {},
+ "42591": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/I_Love_You_(Diana_Ross_album)",
+  "by": "musicbrainz"
+ },
+ "42645": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Hurry_Up_Tomorrow",
+  "by": "musicbrainz"
+ },
+ "42638": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/The_Next_Episode_(album)",
+  "by": "musicbrainz"
+ },
+ "44299": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Smoove_Jones",
+  "by": "wikidata search"
+ },
+ "44279": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Pronounced_Jah-Nay",
+  "by": "musicbrainz"
+ },
+ "42703": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Signature_(Joe_album)",
+  "by": "musicbrainz"
+ },
+ "44258": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Jagged_Little_Thrill",
+  "by": "musicbrainz"
+ },
+ "44295": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/On_and_On_(All-4-One_album)",
+  "by": "musicbrainz"
+ },
+ "42681": {
+  "on": "2026-12-22"
+ },
+ "45069": {
+  "on": "2026-12-22"
+ },
+ "42709": {
+  "on": "2026-12-22"
+ },
+ "45026": {
+  "on": "2026-12-22"
+ },
+ "45045": {
+  "on": "2026-12-22"
+ },
+ "45039": {
+  "on": "2026-12-22"
+ },
+ "42810": {
+  "on": "2026-12-22"
+ },
+ "43863": {
+  "on": "2026-12-22"
+ },
+ "43865": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Look_Up_(Bob_Neuwirth_album)",
+  "by": "wikidata search"
+ },
+ "42784": {
+  "on": "2026-12-22"
+ },
+ "43853": {
+  "on": "2026-12-22"
+ },
+ "43582": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/This_Is_My_Country_(The_Impressions_album)",
+  "by": "musicbrainz"
+ },
+ "43648": {},
+ "40045": {
+  "on": "2026-12-22"
+ },
+ "43856": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Nature%27s_Light",
+  "by": "musicbrainz"
+ },
+ "43750": {
+  "on": "2026-12-22"
+ },
+ "43777": {
+  "on": "2026-12-22"
+ },
+ "42306": {
+  "on": "2026-12-22"
+ },
+ "45130": {
+  "on": "2026-12-22"
+ },
+ "42292": {
+  "on": "2026-12-22"
+ },
+ "42280": {
+  "on": "2026-12-22"
+ },
+ "41660": {
+  "on": "2026-12-22"
+ },
+ "43481": {
+  "on": "2026-12-22"
+ },
+ "41691": {
+  "on": "2026-12-22"
+ },
+ "41737": {
+  "on": "2026-12-22"
+ },
+ "43499": {},
+ "43607": {
+  "on": "2026-12-22"
+ },
+ "43530": {
+  "on": "2026-12-22"
+ },
+ "41196": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Zapp_III",
+  "by": "wikidata search"
+ },
+ "41281": {
+  "on": "2026-12-22"
+ },
+ "41301": {
+  "on": "2026-12-22"
+ },
+ "41287": {
+  "on": "2026-12-22"
+ },
+ "44322": {
+  "on": "2026-12-22"
+ },
+ "44361": {
+  "on": "2026-12-22"
+ },
+ "44338": {},
+ "43909": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Singing_Saw_(album)",
+  "by": "musicbrainz"
+ },
+ "43122": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Pump_(album)",
+  "by": "musicbrainz"
+ },
+ "41175": {
+  "on": "2026-12-22"
+ },
+ "43043": {
+  "on": "2026-12-22"
+ },
+ "43002": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Tron_Ares:_Divergence",
+  "by": "musicbrainz"
+ },
+ "41029": {
+  "on": "2026-12-22"
+ },
+ "41600": {
+  "on": "2026-12-22"
+ },
+ "41558": {
+  "on": "2026-12-22"
+ },
+ "43204": {
+  "on": "2026-12-22"
+ },
+ "43214": {
+  "on": "2026-12-22"
+ },
+ "41492": {
+  "on": "2026-12-22"
+ },
+ "43650": {
+  "on": "2026-12-22"
+ },
+ "43633": {
+  "on": "2026-12-22"
+ },
+ "41482": {
+  "on": "2026-12-22"
+ },
+ "41453": {
+  "on": "2026-12-22"
+ },
+ "43824": {
+  "on": "2026-12-22"
+ },
+ "41978": {
+  "on": "2026-12-22"
+ },
+ "40385": {
+  "on": "2026-12-22"
+ },
+ "40498": {
+  "on": "2026-12-22"
+ },
+ "40260": {
+  "on": "2026-12-22"
+ },
+ "44427": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/JapanPopShow",
+  "by": "wikidata search"
+ },
+ "40468": {
+  "on": "2026-12-22"
+ },
+ "40252": {
+  "on": "2026-12-22"
+ },
+ "40492": {
+  "on": "2026-12-22"
+ },
+ "40005": {
+  "on": "2026-12-22"
+ },
+ "40025": {
+  "on": "2026-12-22"
+ },
+ "40442": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Living_the_Blues",
+  "by": "musicbrainz"
+ },
+ "40313": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Endless_Boogie",
+  "by": "musicbrainz"
+ },
+ "40173": {},
+ "40657": {
+  "on": "2026-12-22"
+ },
+ "44088": {
+  "on": "2026-12-22"
+ },
+ "43730": {
+  "on": "2026-12-22"
+ },
+ "43711": {
+  "on": "2026-12-22"
+ },
+ "40522": {
+  "on": "2026-12-22"
+ },
+ "43741": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Black_Widow_(soundtrack)",
+  "by": "musicbrainz"
+ },
+ "40151": {
+  "on": "2026-12-22"
+ },
+ "41850": {
+  "on": "2026-12-22"
+ },
+ "43428": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Myth_of_a_Man",
+  "by": "wikidata search"
+ },
+ "43444": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/6_Feet_Beneath_the_Moon",
+  "by": "musicbrainz"
+ },
+ "41793": {
+  "on": "2026-12-22"
+ },
+ "43438": {
+  "on": "2026-12-22"
+ },
+ "44437": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Covered:_Alive_in_Asia",
+  "by": "musicbrainz"
+ },
+ "42237": {},
+ "42220": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Ordinary_Just_Won%27t_Do",
+  "by": "musicbrainz"
+ },
+ "42051": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Love_Oh_Love",
+  "by": "musicbrainz"
+ },
+ "42118": {
+  "on": "2026-12-22"
+ },
+ "44163": {},
+ "44142": {},
+ "42101": {
+  "on": "2026-12-22"
+ },
+ "42086": {
+  "on": "2026-12-22"
+ },
+ "42085": {
+  "on": "2026-12-22"
+ },
+ "44585": {},
+ "44567": {
+  "on": "2026-12-22",
+  "url": "https://en.wikipedia.org/wiki/Diamonds_%26_Dirt",
+  "by": "musicbrainz"
+ },
+ "43075": {
+  "on": "2026-12-22"
+ },
+ "43097": {
+  "on": "2026-12-22"
+ },
+ "42370": {
   "on": "2026-12-22"
  }
 }
