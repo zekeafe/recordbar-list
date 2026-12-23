@@ -173,7 +173,7 @@ def home():
     p += '<div class="wrap">' + top()
     p += '<h1 style="font-size:44px;line-height:1.05;margin-top:48px">Dig a fresh crate every day.</h1>'
     p += '<p style="font-size:18px;color:var(--dim)">A music app that feels like a Tokyo record bar. Flick through twelve records a day across dozens of genres, drop the needle, and play full albums with Apple Music.</p>'
-    p += '</div>' + crates_section() + map_section() + '<div class="wrap" style="padding-top:0">' + footer() + '</div></body></html>'
+    p += '</div>' + crates_section() + (map_section() if SHOW_MAP else '') + '<div class="wrap" style="padding-top:0">' + footer() + '</div></body></html>'
     return p
 
 
@@ -248,6 +248,10 @@ MAP_CSS = """
 
 
 
+# The record map is built but hidden from the home page for now. Set True to bring it back (it also builds neighbours.json, ~8 min).
+SHOW_MAP = False
+
+
 def build_crates():
     """docs/crates.json: the app's crates for yesterday, today and the next two days, as {date: [{name, ids}]}. They come from match.py,
     which repeats the picks in the app's DailyCrate.swift, so the home page shows what the app does that day. Featured, the season's
@@ -303,7 +307,7 @@ def build_map():
     art = {r["id"]: r["artwork"] for r in cat if r.get("artwork")}
     cov = [(art[r[0]][len(pre):-len(suf)] if art.get(r[0], "").startswith(pre) and art[r[0]].endswith(suf) else "") for r in out]
     (OUT / "art.json").write_text(json.dumps(cov, separators=(",", ":")))
-    build_neighbours(out)
+    if SHOW_MAP: build_neighbours(out)
     shutil.copy("map.js", OUT / "map.js"); shutil.copy("crates.js", OUT / "crates.js")
 
 
