@@ -99,7 +99,7 @@ stage.addEventListener('wheel',function(e){
  W.t=now;if(horiz){if(notch||!W.ht||now-W.ht>500||W.timer)W.ht=now}
  if(notch){if(horiz)goCrate(cur+(dx>0?1:-1));else nudge(dy>0?1:-1);return}
  if(horiz){if(!W.timer||W.ax!=='x'){W.cs=Math.round(cTarget)}W.ax='x';held.c=true;held.r=false;cpos=clamp(cpos+dx/(side*1.1),Math.max(0,W.cs-1),Math.min(picks.length-1,W.cs+1));cTarget=cpos;cur=clamp(Math.round(cpos),0,picks.length-1)}
- else{W.ax='y';held.r=true;held.c=false;c.pos=clamp(c.pos+dy/(side*.42),0,c.ids.length-1);c.tgt=null}
+ else{if(!W.timer||W.ax!=='y'){W.rs=c.pos}W.ax='y';held.r=true;held.c=false;c.pos=clamp(c.pos+dy/(side*.8),Math.max(0,W.rs-2),Math.min(c.ids.length-1,W.rs+2));c.tgt=null}
  start();clearTimeout(W.timer);W.timer=setTimeout(settle,150)
 },{passive:false});
 // --- touch / mouse drag
