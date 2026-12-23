@@ -23,7 +23,7 @@ function build(){
  // decode the first few covers of every crate up front so the first flip into a crate doesn't stall on image decoding
  var warm=Array.prototype.slice.call(stage.querySelectorAll('.cs:nth-child(-n+4) img'));(function next(){var im=warm.shift();if(!im)return;var go=function(){(im.decode?im.decode():Promise.resolve()).catch(function(){}).then(function(){setTimeout(next,30)})};if(im.complete)go();else{im.onload=go;im.onerror=function(){setTimeout(next,30)}}})();
 }
-function size(){var w=stage.clientWidth;side=Math.max(220,Math.min(440,w-70));step=Math.round(side*.065);head=step*7+16;stage.style.setProperty('--side',side+'px');stage.style.setProperty('--head',head+'px');stage.style.height=(side+head+24)+'px';info.style.maxWidth=Math.max(side,320)+'px';paint()}
+function size(){var w=stage.clientWidth;root.style.setProperty('--side',Math.max(220,Math.min(440,w-70))+'px');side=Math.max(220,Math.min(440,w-70));step=Math.round(side*.065);head=step*7+16;stage.style.setProperty('--side',side+'px');stage.style.setProperty('--head',head+'px');stage.style.height=(side+head+24)+'px';info.style.maxWidth=Math.max(side,320)+'px';paint()}
 // --- drawing: everything is a function of the (fractional) position of each crate and record
 var lastInfo='';
 function paint(){
@@ -46,7 +46,7 @@ function paint(){
  var key=cur+':'+at;
  if(key!==lastInfo){lastInfo=key;header();tick()}}
 function header(){var c=picks[cur],i=c.ids[c.at],p=R[i];
- var nm=root.querySelector('.cname');nm.textContent=c.name;nm.style.fontSize='';var fs=34;while(nm.scrollWidth>nm.clientWidth&&fs>16){fs--;nm.style.fontSize=fs+'px'}
+ var nm=root.querySelector('.cname');nm.textContent=c.name;root.querySelector('.ceye').textContent=c.end?'In the app':'Today\u2019s crate';nm.style.fontSize='';var fs=38;while(nm.scrollWidth>nm.clientWidth&&fs>16){fs--;nm.style.fontSize=fs+'px'}
  stopAudio();pulled=false;
  if(c.end){info.classList.add('open');info.innerHTML='<div class="ccta"><b>Keep digging</b><p>Download Little Tokyo Record Bar and connect your Apple Music account to open all the crates, play full albums and keep them spinning with your phone locked.</p>'+(STORE?'<a class="cstore" href="'+esc(STORE)+'">Download on the App Store</a>':'<span class="csoon">Coming soon to the App Store</span>')+'</div>';return}
  info.classList.remove('open');

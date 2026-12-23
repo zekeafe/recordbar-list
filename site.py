@@ -209,9 +209,9 @@ MAP_CSS = """
 .mapchips span.off{opacity:.3}
 #mapres button{display:block;width:100%;text-align:left;min-height:44px;padding:8px 12px;border:0;border-bottom:1px solid #3a2a20;background:#2a1d16;color:#F3E6CF;font:inherit;cursor:pointer}
 .crates{max-width:1100px;margin:44px auto 0;padding:0 22px}
-@media(max-width:700px){.chead{flex-direction:column;align-items:stretch!important;min-height:0!important;gap:0!important}.cdots{width:100%}.cdots button{flex:1 1 0;width:auto!important;min-width:0}}
-.chead{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;min-height:66px}.chead>div:first-child{min-width:0;flex:1 1 auto}
-.crates .cname{margin:0;font-size:34px;line-height:1.1;white-space:nowrap;overflow:hidden}.cfresh{white-space:nowrap;font-size:13px;color:var(--dim);margin-top:4px}
+@media(max-width:700px){.chead{min-height:84px!important}.cdots{width:100%}.cdots button{flex:1 1 0;width:auto!important;min-width:0}}
+.chead{display:flex;max-width:var(--side,440px);margin:0 auto 6px;min-height:92px;align-items:flex-end}.ceye{font:700 12px/1 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--amberText);margin-bottom:8px}.chead>div:first-child{min-width:0;flex:1 1 auto}
+.crates .cname{margin:0;font-size:38px;line-height:1.1;white-space:nowrap;overflow:hidden}.cfresh{white-space:nowrap;font-size:14px;color:var(--dim);margin-top:6px}
 .cdots{display:flex;gap:2px}.cdots button{width:32px;height:44px;background:none;border:0;padding:0;cursor:pointer;position:relative}
 .cdots button:after{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:#cdbba3}
 .cdots button.on:after{background:var(--teal,#3F6E6A);width:12px;margin-left:-6px;border-radius:4px}
@@ -342,7 +342,7 @@ def build_neighbours(out, keep=20):
 
 
 def crates_section():
-    return (f'<section class="crates" id="crates" data-store="{esc(APP_STORE)}"><div class="chead"><div><h2 class="serif cname">Today\'s crates</h2><div class="cfresh"></div></div></div>'
+    return (f'<section class="crates" id="crates" data-store="{esc(APP_STORE)}"><div class="chead"><div><div class="ceye">Today\'s crate</div><h2 class="serif cname">Today\'s crates</h2><div class="cfresh"></div></div></div>'
             '<div class="cstage" tabindex="0" aria-label="Today\'s crates. Up and down flips through the records, left and right changes crate."></div>'
             '<div class="cinfo"></div><p class="chint">Swipe or scroll up and down to flip through a crate, left and right for the next one. Tap a record to pull it out.</p>'
             '<script src="/crates.js" defer></script></section>')
