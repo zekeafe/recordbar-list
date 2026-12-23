@@ -254,8 +254,7 @@ SHOW_MAP = False
 
 def build_crates():
     """docs/crates.json: the app's crates for yesterday, today and the next two days, as {date: [{name, ids}]}. They come from match.py,
-    which repeats the picks in the app's DailyCrate.swift, so the home page shows what the app does that day. Featured, the season's
-    crate, New Releases and the 13 crates every phone starts with. The page picks the day on the visitor's own clock."""
+    which repeats the picks in the app's DailyCrate.swift, so the home page shows what the app does that day. Featured and the 13 crates every phone starts with. The page picks the day on the visitor's own clock."""
     import datetime, match
     cat = [r for r in json.load(open("catalog.json")) if not r.get("held")]
     today = datetime.date.today()
@@ -265,11 +264,9 @@ def build_crates():
         if day < today - datetime.timedelta(1): continue
         genre_lists = lists[len(lists) - len(match.GENRES):]
         head = lists[:len(lists) - len(match.GENRES)]
+        # Holiday/Winter and New Releases crates exist in the app but are left off the website for now
         names = ["Featured"]
-        if len(head) == 2:
-            names.append("New Releases" if set(head[1]) == set(match.new_releases(cat, day)) else match.season(day).capitalize())
-        elif len(head) > 2:
-            names += [match.season(day).capitalize(), "New Releases"]
+        head = head[:1]
         crates = [{"name": n, "ids": ids} for n, ids in zip(names, head)]
         crates += [{"name": g, "ids": ids} for g, ids in zip(match.GENRES[:13], genre_lists[:13]) if ids]
         days[day.isoformat()] = crates
