@@ -241,8 +241,7 @@
    "days": [
     "2026-12-10",
     "2026-12-13",
-    "2026-12-21",
-    "2026-12-26"
+    "2026-12-21"
    ]
   },
   {
@@ -2389,8 +2388,7 @@
    ],
    "days": [
     "2026-12-12",
-    "2026-12-22",
-    "2026-12-23"
+    "2026-12-22"
    ]
   },
   {
@@ -2454,8 +2452,7 @@
    ],
    "days": [
     "2026-12-11",
-    "2026-12-21",
-    "2026-12-23"
+    "2026-12-21"
    ]
   },
   {
@@ -3633,8 +3630,7 @@
    ],
    "days": [
     "2026-12-12",
-    "2026-12-22",
-    "2026-12-25"
+    "2026-12-22"
    ]
   },
   {
@@ -5116,8 +5112,7 @@
     }
    ],
    "days": [
-    "2026-12-20",
-    "2026-12-23"
+    "2026-12-20"
    ]
   },
   {
@@ -5213,8 +5208,7 @@
     }
    ],
    "days": [
-    "2026-12-20",
-    "2026-12-24"
+    "2026-12-20"
    ]
   },
   {
@@ -5562,8 +5556,7 @@
     }
    ],
    "days": [
-    "2026-12-22",
-    "2026-12-24"
+    "2026-12-22"
    ]
   },
   {
@@ -6395,8 +6388,7 @@
     }
    ],
    "days": [
-    "2026-12-21",
-    "2026-12-24"
+    "2026-12-21"
    ]
   },
   {
@@ -7193,9 +7185,7 @@
      "seconds": 697
     }
    ],
-   "days": [
-    "2026-12-23"
-   ]
+   "days": []
   },
   {
    "id": 9117,
@@ -7268,9 +7258,7 @@
      "seconds": 351
     }
    ],
-   "days": [
-    "2026-12-25"
-   ]
+   "days": []
   },
   {
    "id": 9118,
@@ -7327,9 +7315,7 @@
      "seconds": 230
     }
    ],
-   "days": [
-    "2026-12-26"
-   ]
+   "days": []
   },
   {
    "id": 9119,
@@ -8633,8 +8619,7 @@
     }
    ],
    "days": [
-    "2026-12-22",
-    "2026-12-26"
+    "2026-12-22"
    ]
   },
   {
@@ -9853,8 +9838,7 @@
     }
    ],
    "days": [
-    "2026-12-20",
-    "2026-12-25"
+    "2026-12-20"
    ]
   },
   {
@@ -9893,8 +9877,7 @@
     }
    ],
    "days": [
-    "2026-12-20",
-    "2026-12-26"
+    "2026-12-20"
    ]
   },
   {
@@ -9953,8 +9936,7 @@
     }
    ],
    "days": [
-    "2026-12-21",
-    "2026-12-23"
+    "2026-12-21"
    ]
   },
   {
@@ -10021,8 +10003,7 @@
     }
    ],
    "days": [
-    "2026-12-21",
-    "2026-12-24"
+    "2026-12-21"
    ]
   },
   {
@@ -10061,8 +10042,7 @@
     }
    ],
    "days": [
-    "2026-12-21",
-    "2026-12-25"
+    "2026-12-21"
    ]
   },
   {
@@ -10105,8 +10085,7 @@
     }
    ],
    "days": [
-    "2026-12-21",
-    "2026-12-26"
+    "2026-12-21"
    ]
   },
   {
@@ -10221,8 +10200,7 @@
     }
    ],
    "days": [
-    "2026-12-21",
-    "2026-12-25"
+    "2026-12-21"
    ]
   },
   {
@@ -10269,8 +10247,7 @@
     }
    ],
    "days": [
-    "2026-12-21",
-    "2026-12-24"
+    "2026-12-21"
    ]
   },
   {
@@ -10329,8 +10306,7 @@
     }
    ],
    "days": [
-    "2026-12-21",
-    "2026-12-25"
+    "2026-12-21"
    ]
   },
   {
@@ -10425,8 +10401,7 @@
     }
    ],
    "days": [
-    "2026-12-21",
-    "2026-12-26"
+    "2026-12-21"
    ]
   },
   {
@@ -10489,8 +10464,7 @@
     }
    ],
    "days": [
-    "2026-12-22",
-    "2026-12-23"
+    "2026-12-22"
    ]
   },
   {
@@ -10561,8 +10535,7 @@
     }
    ],
    "days": [
-    "2026-12-22",
-    "2026-12-24"
+    "2026-12-22"
    ]
   },
   {
@@ -10629,8 +10602,7 @@
     }
    ],
    "days": [
-    "2026-12-22",
-    "2026-12-25"
+    "2026-12-22"
    ]
   },
   {
@@ -10689,8 +10661,7 @@
     }
    ],
    "days": [
-    "2026-12-22",
-    "2026-12-26"
+    "2026-12-22"
    ]
   },
   {
@@ -10737,8 +10708,7 @@
     }
    ],
    "days": [
-    "2026-12-22",
-    "2026-12-23"
+    "2026-12-22"
    ]
   },
   {
@@ -10777,8 +10747,7 @@
     }
    ],
    "days": [
-    "2026-12-22",
-    "2026-12-24"
+    "2026-12-22"
    ]
   },
   {
@@ -15759,6 +15728,596 @@
     }
    ],
    "days": []
+  },
+  {
+   "id": 9245,
+   "artist": "Sault",
+   "title": "UNTITLED (Courage)",
+   "genre": "Soul",
+   "date": "2026-12-22",
+   "score": 6.7,
+   "appleID": "6849282205",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/d5/b8/8cd5b811-b2c8-f4e0-37b6-06f703e712ef/859760149937_cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "No Limit",
+     "seconds": 201
+    },
+    {
+     "title": "Pete Rock",
+     "seconds": 264
+    },
+    {
+     "title": "Olive & Popeye",
+     "seconds": 389
+    },
+    {
+     "title": "You Make Me Feel Alive",
+     "seconds": 262
+    },
+    {
+     "title": "Unconditional",
+     "seconds": 186
+    },
+    {
+     "title": "Big City",
+     "seconds": 215
+    },
+    {
+     "title": "Real Life",
+     "seconds": 326
+    },
+    {
+     "title": "No One Believes You",
+     "seconds": 209
+    },
+    {
+     "title": "Not for Sale",
+     "seconds": 97
+    },
+    {
+     "title": "Courage",
+     "seconds": 384
+    }
+   ],
+   "days": [
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ]
+  },
+  {
+   "id": 9246,
+   "artist": "Pastor Danny Brown",
+   "title": "God Is Moving Things",
+   "genre": "Hip hop",
+   "date": "2026-12-21",
+   "score": 3.0,
+   "appleID": "6851201479",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/63/ed/5663edc6-83b2-b310-d760-f9a6d7020b20/859760580570_cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Ive Seen Too Many Sunsets",
+     "seconds": 224
+    },
+    {
+     "title": "God Is Moving Things",
+     "seconds": 342
+    },
+    {
+     "title": "Friend of the Broken Heart",
+     "seconds": 285
+    },
+    {
+     "title": "Love That Man of Hate",
+     "seconds": 275
+    },
+    {
+     "title": "My Life Is an Open Book",
+     "seconds": 423
+    },
+    {
+     "title": "Ride out Your Storm",
+     "seconds": 211
+    },
+    {
+     "title": "Lord Make Me to Know My End",
+     "seconds": 297
+    },
+    {
+     "title": "Praying Changes Everything",
+     "seconds": 270
+    },
+    {
+     "title": "I Am Precious in Your Eyes",
+     "seconds": 388
+    },
+    {
+     "title": "Give Me Your Heart",
+     "seconds": 260
+    },
+    {
+     "title": "Blessed Beyond Blessed",
+     "seconds": 381
+    },
+    {
+     "title": "The Least of These",
+     "seconds": 314
+    }
+   ],
+   "days": [
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ]
+  },
+  {
+   "id": 9247,
+   "artist": "John Maus",
+   "title": "Mausoleum 1",
+   "genre": "Dream pop",
+   "date": "2026-12-18",
+   "score": 3.0,
+   "appleID": "6841469759",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/23/e3/a023e39e-773e-4070-ee8d-db78bba7cc75/889030054579.png/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Alien",
+     "seconds": 154
+    },
+    {
+     "title": "All Joy For All Eternity",
+     "seconds": 253
+    },
+    {
+     "title": "Building a Castle",
+     "seconds": 216
+    },
+    {
+     "title": "Chained to Dust & Gold (feat. Eyedress)",
+     "seconds": 192
+    },
+    {
+     "title": "Christ Energy",
+     "seconds": 122
+    },
+    {
+     "title": "Cruelish",
+     "seconds": 126
+    },
+    {
+     "title": "De Torrente in Via Bibet",
+     "seconds": 198
+    },
+    {
+     "title": "Enterprise",
+     "seconds": 291
+    },
+    {
+     "title": "Es Du Est",
+     "seconds": 129
+    },
+    {
+     "title": "Fantastic Light",
+     "seconds": 140
+    },
+    {
+     "title": "Galloping Madness",
+     "seconds": 136
+    },
+    {
+     "title": "Gigue",
+     "seconds": 62
+    },
+    {
+     "title": "Hit the Ball",
+     "seconds": 68
+    },
+    {
+     "title": "I Hate Music",
+     "seconds": 171
+    },
+    {
+     "title": "Interior Designs (by Lilly)",
+     "seconds": 98
+    },
+    {
+     "title": "Just Want to Speak",
+     "seconds": 288
+    },
+    {
+     "title": "Maus Is Back!",
+     "seconds": 202
+    },
+    {
+     "title": "Monsters & Shit",
+     "seconds": 181
+    },
+    {
+     "title": "Night of the World",
+     "seconds": 150
+    },
+    {
+     "title": "Nightmare",
+     "seconds": 238
+    },
+    {
+     "title": "Setting Fires",
+     "seconds": 182
+    },
+    {
+     "title": "Spot",
+     "seconds": 174
+    },
+    {
+     "title": "Street Machine",
+     "seconds": 31
+    },
+    {
+     "title": "Study of the Soul",
+     "seconds": 142
+    },
+    {
+     "title": "The River",
+     "seconds": 293
+    },
+    {
+     "title": "Watch Me Die (feat. BONES)",
+     "seconds": 192
+    }
+   ],
+   "days": [
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ]
+  },
+  {
+   "id": 9248,
+   "artist": "Alessandro Alessandroni",
+   "title": "Inchiesta",
+   "genre": "Soundtracks & library",
+   "date": "2026-12-18",
+   "score": 3.0,
+   "appleID": "6838368587",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/d9/d5/e6d9d5a2-6df9-6db0-cf2d-8799dfb55ebe/cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "La Metropoli",
+     "seconds": 129
+    },
+    {
+     "title": "Femminismo",
+     "seconds": 147
+    },
+    {
+     "title": "Collettivo",
+     "seconds": 95
+    },
+    {
+     "title": "Il Corrispondente",
+     "seconds": 148
+    },
+    {
+     "title": "Il Porto",
+     "seconds": 193
+    },
+    {
+     "title": "Pubblica Informazione",
+     "seconds": 105
+    },
+    {
+     "title": "Indagine",
+     "seconds": 187
+    },
+    {
+     "title": "Piattaforma Politica",
+     "seconds": 149
+    },
+    {
+     "title": "Prima Età",
+     "seconds": 154
+    },
+    {
+     "title": "Programma Di Sviluppo",
+     "seconds": 130
+    },
+    {
+     "title": "Ultimo Soggiorno",
+     "seconds": 175
+    },
+    {
+     "title": "Notizie Tendenziose",
+     "seconds": 155
+    },
+    {
+     "title": "Malcontento Popolare",
+     "seconds": 155
+    },
+    {
+     "title": "Femminismo N. 2",
+     "seconds": 148
+    },
+    {
+     "title": "Metropoli (Bonus track)",
+     "seconds": 130
+    },
+    {
+     "title": "Piattaforma Politica (Bonus track)",
+     "seconds": 152
+    },
+    {
+     "title": "Collettivo (Bonus track)",
+     "seconds": 98
+    },
+    {
+     "title": "Pubblica Informazione (Bonus track)",
+     "seconds": 95
+    },
+    {
+     "title": "Corrispondente (Bonus track)",
+     "seconds": 151
+    },
+    {
+     "title": "Collettivo N. 2 (Bonus track)",
+     "seconds": 96
+    },
+    {
+     "title": "Il Corrispondente N. 2 (Bonus track)",
+     "seconds": 151
+    },
+    {
+     "title": "La Metropoli N. 2 (Bonus track)",
+     "seconds": 128
+    },
+    {
+     "title": "Piattaforma Politica N. 2 (Bonus track)",
+     "seconds": 150
+    },
+    {
+     "title": "Pubblica Informazione N. 2 (Bonus track)",
+     "seconds": 93
+    }
+   ],
+   "days": [
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ]
+  },
+  {
+   "id": 9249,
+   "artist": "Less Than Jake",
+   "title": "Uncharted",
+   "genre": "Punk & new wave",
+   "date": "2026-12-15",
+   "score": 3.0,
+   "appleID": "6805646334",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/1e/8b/9a1e8be2-9780-c26c-3de0-191e231f1f4f/885288392647.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Broken Words",
+     "seconds": 172
+    },
+    {
+     "title": "Walking Pipebomb",
+     "seconds": 165
+    },
+    {
+     "title": "Not My Problem",
+     "seconds": 205
+    },
+    {
+     "title": "Brand New Day",
+     "seconds": 207
+    },
+    {
+     "title": "Sunny Side",
+     "seconds": 228
+    },
+    {
+     "title": "Dead Days (Over and Over)",
+     "seconds": 187
+    },
+    {
+     "title": "Shake Loose the Truth",
+     "seconds": 171
+    },
+    {
+     "title": "Another Hostage Situation",
+     "seconds": 155
+    },
+    {
+     "title": "Overloaded",
+     "seconds": 171
+    }
+   ],
+   "days": [
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ]
+  },
+  {
+   "id": 9250,
+   "artist": "Tommy Olivencia",
+   "title": "La Descendencia",
+   "genre": "Latin & salsa",
+   "date": "2026-12-15",
+   "score": 3.0,
+   "appleID": "6844740924",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/2d/65/422d657a-d499-a7e7-8432-b71bacbc1b77/095507425159.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Asfalto y Cuero",
+     "seconds": 136
+    },
+    {
+     "title": "Bandera de Colores",
+     "seconds": 140
+    },
+    {
+     "title": "Brisa del Malecón",
+     "seconds": 208
+    },
+    {
+     "title": "Brisas del Malecón de verano",
+     "seconds": 137
+    },
+    {
+     "title": "Café, Tabaco y Son",
+     "seconds": 205
+    },
+    {
+     "title": "Candela en los Pies",
+     "seconds": 137
+    },
+    {
+     "title": "Carnaval en la Avenida",
+     "seconds": 146
+    },
+    {
+     "title": "Coctel de Esperanza",
+     "seconds": 145
+    },
+    {
+     "title": "El Callejón del Sabor",
+     "seconds": 210
+    },
+    {
+     "title": "El Código de la Pasión",
+     "seconds": 187
+    },
+    {
+     "title": "El Corazón Timbalero",
+     "seconds": 267
+    },
+    {
+     "title": "El Espejo Tropical",
+     "seconds": 205
+    },
+    {
+     "title": "El Huracán de Sabor",
+     "seconds": 258
+    },
+    {
+     "title": "El Juramento del Sabor",
+     "seconds": 232
+    },
+    {
+     "title": "El Latido Sincopado",
+     "seconds": 198
+    },
+    {
+     "title": "El Piano de la Medianoche",
+     "seconds": 222
+    },
+    {
+     "title": "El Pregón de la Montaña",
+     "seconds": 179
+    },
+    {
+     "title": "El Pregonero del Barrio",
+     "seconds": 157
+    },
+    {
+     "title": "El Retorno del Swing",
+     "seconds": 218
+    },
+    {
+     "title": "El Ritmo Eterno",
+     "seconds": 228
+    },
+    {
+     "title": "El Ritual del Mambo",
+     "seconds": 227
+    },
+    {
+     "title": "El Sabor del Desquite",
+     "seconds": 203
+    },
+    {
+     "title": "El Sazón de Mi Tierra",
+     "seconds": 217
+    },
+    {
+     "title": "Café y Melao",
+     "seconds": 200
+    },
+    {
+     "title": "El Heredero del Swing",
+     "seconds": 111
+    }
+   ],
+   "days": [
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ]
+  },
+  {
+   "id": 9251,
+   "artist": "Tavares",
+   "title": "Ten Songs for You",
+   "genre": "Funk",
+   "date": "2026-12-14",
+   "score": 3.0,
+   "appleID": "6844136007",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/51/ec/2e/51ec2ee0-ccec-04cd-b054-59e30de2537e/8033210013869_Cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Heaven Must Be Missing an Angel",
+     "seconds": 208
+    },
+    {
+     "title": "Don't Take Away the Music",
+     "seconds": 370
+    },
+    {
+     "title": "More Than a Woman",
+     "seconds": 195
+    },
+    {
+     "title": "She's Gone",
+     "seconds": 218
+    },
+    {
+     "title": "It Only Takes a Minute",
+     "seconds": 240
+    },
+    {
+     "title": "Hard Core Poetry",
+     "seconds": 261
+    },
+    {
+     "title": "Guiding Star",
+     "seconds": 283
+    },
+    {
+     "title": "I'm in Love",
+     "seconds": 231
+    },
+    {
+     "title": "Check It Out",
+     "seconds": 207
+    },
+    {
+     "title": "Remember What I Told You to Forget",
+     "seconds": 250
+    }
+   ],
+   "days": [
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ]
   }
  ]
 }

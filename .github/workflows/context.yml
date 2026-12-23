@@ -1,0 +1,46 @@
+name: Wikipedia intros for new matches (catch-up)
+
+on:
+  workflow_dispatch:
+    inputs:
+      artists:
+        description: "Also run artist.py (artist articles for records with no album article)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency: context
+
+jobs:
+  context:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Intros and genres for records matched since the last run
+        timeout-minutes: 170
+        continue-on-error: true
+        run: python3 context.py 160
+      - name: Artist articles
+        if: ${{ inputs.artists }}
+        timeout-minutes: 170
+        continue-on-error: true
+        run: python3 artist.py 160
+      - name: Save context.json and artists.json only
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add context.json artists.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Wikipedia intros and genres for new matches"
+          git stash -u -q || true
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q || {
+              for f in $(git diff --name-only --diff-filter=U); do git checkout --ours -- "$f"; git add "$f"; done
+              GIT_EDITOR=true git rebase --continue
+            }
+            git push && break; sleep 5
+          done
