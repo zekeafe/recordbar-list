@@ -185,7 +185,7 @@ def home():
     p += '<h1 style="font-size:44px;line-height:1.05;margin-top:48px">Dig a fresh crate every day.</h1>'
     p += '<p style="font-size:18px;color:var(--dim)">A music app that feels like a Tokyo record bar. Flick through twelve records a day across dozens of genres, drop the needle, and play full albums with Apple Music.</p>'
     p += '<p>' + (f'<a class="store" href="{esc(APP_STORE)}">Download on the App Store</a>' if APP_STORE else '<span class="soon">Coming soon to iPhone</span>') + '</p>'
-    p += '<div class="sleeve" style="margin-top:36px;aspect-ratio:1;width:min(300px,100%)"><div class="disc" style="right:auto;left:0;width:100%;top:0"></div></div>'
+    p += '<img src="/img/icon-512.png" alt="Little Tokyo Record Bar logo" width="256" height="256" style="display:block;margin:40px auto 0;width:min(256px,70%);height:auto;border-radius:22.5%;box-shadow:0 14px 30px rgba(26,19,16,.28)">'
     p += footer() + '</div></body></html>'
     return p
 
