@@ -23,7 +23,7 @@ function build(){
  // decode the first few covers of every crate up front so the first flip into a crate doesn't stall on image decoding
  var warm=Array.prototype.slice.call(stage.querySelectorAll('.cs:nth-child(-n+4) img'));(function next(){var im=warm.shift();if(!im)return;var go=function(){(im.decode?im.decode():Promise.resolve()).catch(function(){}).then(function(){setTimeout(next,30)})};if(im.complete)go();else{im.onload=go;im.onerror=function(){setTimeout(next,30)}}})();
 }
-function size(){var w=stage.clientWidth;root.style.setProperty('--side',Math.max(220,Math.min(440,w-70))+'px');side=Math.max(220,Math.min(440,w-70));step=Math.round(side*.065);head=step*7+16;stage.style.setProperty('--side',side+'px');stage.style.setProperty('--head',head+'px');stage.style.height=(side+head+24)+'px';info.style.maxWidth=Math.max(side,320)+'px';paint()}
+function size(){var w=stage.clientWidth;root.style.setProperty('--side',Math.max(220,Math.min(440,w-70))+'px');side=Math.max(220,Math.min(440,w-70));step=Math.round(side*.065);head=step*7+16;stage.style.setProperty('--side',side+'px');stage.style.setProperty('--head',head+'px');stage.style.marginTop=(-Math.round(step*3))+'px';stage.style.height=(side+head+24)+'px';info.style.maxWidth=Math.max(side,320)+'px';paint()}
 // --- drawing: everything is a function of the (fractional) position of each crate and record
 var lastInfo='';
 function paint(){
@@ -46,7 +46,7 @@ function paint(){
  var key=cur+':'+at;
  if(key!==lastInfo){lastInfo=key;header();tick()}}
 function header(){var c=picks[cur],i=c.ids[c.at],p=R[i];
- var nm=root.querySelector('.cname');nm.textContent=c.name;root.querySelector('.ceye').textContent=c.end?'In the app':'Today\u2019s crate';nm.style.fontSize='';var fs=38;while(nm.scrollWidth>nm.clientWidth&&fs>16){fs--;nm.style.fontSize=fs+'px'}
+ var nm=root.querySelector('.cname');nm.textContent=c.name;root.querySelector('.ceye').textContent=c.end?'In the app':'Today\u2019s crate';nm.style.fontSize='';var fs=28;while(nm.scrollWidth>nm.clientWidth&&fs>15){fs--;nm.style.fontSize=fs+'px'}
  stopAudio();pulled=false;
  if(c.end){info.classList.add('open');info.innerHTML='<div class="ccta"><b>Keep digging</b><p>Download Little Tokyo Record Bar and connect your Apple Music account to open all the crates, play full albums and keep them spinning with your phone locked.</p>'+(STORE?'<a class="cstore" href="'+esc(STORE)+'">Download on the App Store</a>':'<span class="csoon">Coming soon to the App Store</span>')+'</div>';return}
  info.classList.remove('open');
@@ -83,7 +83,7 @@ function nudge(d){var c=picks[cur];goRecord(Math.round(c.tgt==null?c.at:c.tgt)+d
 // --- wheel / trackpad: scrolling moves the records under your fingers 1:1 and they settle on release; a wheel notch flips one
 var W={t:0,timer:0,ax:'y',cs:0,lock:null};
 function settle(){W.timer=0;W.done=true;W.lock=null;held.r=held.c=false;var c=picks[cur];
- if(W.ax==='y'){var dd=c.pos-W.rs;c.tgt=clamp(Math.round(W.rs)+(Math.abs(dd)>.15?(dd>0?1:-1):0),0,c.ids.length-1)}else{var dc=cpos-W.cs;cTarget=clamp(Math.round(W.cs)+(Math.abs(dc)>.15?(dc>0?1:-1):0),0,picks.length-1);cur=cTarget;lastInfo='';centre()}
+ if(W.ax==='y'){var dd=c.pos-W.rs;c.tgt=clamp(Math.round(W.rs)+(Math.abs(dd)>.07?(dd>0?1:-1):0),0,c.ids.length-1)}else{var dc=cpos-W.cs;cTarget=clamp(Math.round(W.cs)+(Math.abs(dc)>.07?(dc>0?1:-1):0),0,picks.length-1);cur=cTarget;lastInfo='';centre()}
  start()}
 stage.addEventListener('wheel',function(e){
  var now=performance.now(),m=e.deltaMode?32:1,dx=e.deltaX*m,dy=e.deltaY*m,gap=now-W.t,c=picks[cur];
@@ -94,7 +94,7 @@ stage.addEventListener('wheel',function(e){
  W.mag=mag;if(gap>=160)W.done=false;
  // one axis per gesture: wait for the first few events to say which way it goes, then stick with it
  if(!W.timer&&gap>220||!W.lock){W.lock=null;W.sx=0;W.sy=0}
- if(!W.lock){W.sx+=dx;W.sy+=dy;if(Math.abs(W.sx)+Math.abs(W.sy)<24&&!e.deltaMode&&Math.max(Math.abs(dx),Math.abs(dy))<50){e.preventDefault();W.t=now;return}
+ if(!W.lock){W.sx+=dx;W.sy+=dy;if(Math.abs(W.sx)+Math.abs(W.sy)<12&&!e.deltaMode&&Math.max(Math.abs(dx),Math.abs(dy))<50){e.preventDefault();W.t=now;return}
   W.lock=Math.abs(W.sx)>Math.abs(W.sy)*1.2?'x':'y';dx=W.lock==='x'?W.sx:0;dy=W.lock==='y'?W.sy:0}
  else if(W.lock==='x'){dy=0}else{dx=0}
  var ax=Math.abs(dx),ay=Math.abs(dy),horiz=W.lock==='x';
@@ -104,11 +104,11 @@ stage.addEventListener('wheel',function(e){
  var notch=gap>70&&(e.deltaMode||Math.max(ax,ay)>=50)&&!W.timer&&!(horiz&&now-(W.ht||0)<500);
  W.t=now;if(horiz){if(notch||!W.ht||now-W.ht>500||W.timer)W.ht=now}
  if(notch){if(horiz)goCrate(cur+(dx>0?-1:1));else nudge(dy>0?1:-1);return}
- if(horiz){if(!W.timer||W.ax!=='x'){W.cs=Math.round(cTarget)}W.ax='x';held.c=true;held.r=false;cpos=clamp(cpos-dx/(side*.8),Math.max(0,W.cs-1),Math.min(picks.length-1,W.cs+1));cTarget=cpos;cur=clamp(Math.round(cpos),0,picks.length-1)}
+ if(horiz){if(!W.timer||W.ax!=='x'){W.cs=Math.round(cTarget)}W.ax='x';held.c=true;held.r=false;cpos=clamp(cpos-dx/(side*.6),Math.max(0,W.cs-1),Math.min(picks.length-1,W.cs+1));cTarget=cpos;cur=clamp(Math.round(cpos),0,picks.length-1)}
  else{if(!W.timer||W.ax!=='y'){W.rs=c.pos}W.ax='y';held.r=true;held.c=false;c.pos=clamp(c.pos+dy/(side*.8),Math.max(0,W.rs-1),Math.min(c.ids.length-1,W.rs+1));c.tgt=null}
  start();clearTimeout(W.timer);
  // flip as soon as the swipe has clearly gone one way, without waiting for the fingers to lift
- if(horiz?Math.abs(cpos-W.cs)>.14:Math.abs(c.pos-W.rs)>.14){settle();return}
+ if(horiz?Math.abs(cpos-W.cs)>.1:Math.abs(c.pos-W.rs)>.14){settle();return}
  W.timer=setTimeout(settle,90)
 },{passive:false});
 // --- touch / mouse drag
