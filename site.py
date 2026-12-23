@@ -194,42 +194,31 @@ def doc(title, body, path):
     return head(f"{title} · Little Tokyo Record Bar", title, path) + f'<div class="wrap doc">{top()}<h1>{esc(title)}</h1>{body}{footer()}</div></body></html>'
 
 
-DRAFT = '<p class="draft"><b>Draft.</b> This page is a working draft and has not been reviewed by a lawyer. It will be replaced before the app launches.</p>'
-OPERATOR = "[operator name to be added once the company is formed]"
+DRAFT = '<p class="draft"><b>Draft.</b> Plain-language notes for the website while the app is in development. A fuller version comes with the app.</p>'
 
 PRIVACY = f"""
 {DRAFT}
 <p><i>Last updated December 2026.</i></p>
-<p>Little Tokyo Record Bar is a music discovery project run by {OPERATOR}. The iPhone app is not available yet ("coming soon"). This page covers this website, and says in advance what the app is planned to do.</p>
-<h2>This website</h2>
-<p>We do not use cookies, analytics, advertising or tracking scripts on this site, and we do not ask you to create an account. The site is hosted by GitHub Pages, which, like any web host, receives your IP address and browser details when you load a page and may keep server logs under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>. Fonts are served from this site, not from Google.</p>
-<p>On a record page, when the preview button is available, your browser contacts Apple (itunes.apple.com) to look up a 30-second preview and plays it from Apple's servers; album covers also load from Apple's servers. Apple therefore receives your IP address and the album you are viewing, under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. Links to Apple Music, Spotify, YouTube, Bandcamp and Discogs take you to those services, which have their own policies.</p>
+<p>Little Tokyo Record Bar is a music discovery project. This page covers this website and its shared record pages.</p>
+<h2>What we collect</h2>
+<p>Nothing on purpose. There are no accounts, cookies, analytics or ads on this site. The site is hosted by GitHub Pages, which, like any web host, receives your IP address and browser details when you load a page; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>. Fonts are served from this site.</p>
+<h2>Apple previews and artwork</h2>
+<p>On a record page, album covers load from Apple's servers, and your browser asks Apple (itunes.apple.com) for a 30-second preview and plays it from there. Apple therefore sees your IP address and which album you are viewing; see <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
+<h2>Links to other services</h2>
+<p>Links to Apple Music, Spotify, YouTube, Bandcamp and Discogs take you to those services, which have their own policies.</p>
 <h2>Email</h2>
-<p>If you write to <a href="mailto:{SUPPORT}">{SUPPORT}</a>, your message is forwarded through an email-forwarding service to the person running the project, and we keep it only as long as needed to reply.</p>
-<h2>The app (planned)</h2>
-<p>The app is designed so that your shelf, the records you set aside, your taste signals and your setup choices stay on your device, and may back up to your own iCloud. Playing full albums will use your Apple Music subscription through Apple's MusicKit, covered by Apple's privacy policy. Sign-in is planned to use a passkey. We will update this page with exact details before the app is released.</p>
-<h2>Your requests</h2>
-<p>To ask a question or request deletion of anything we hold about you, email <a href="mailto:{SUPPORT}">{SUPPORT}</a>.</p>
-<p><i>[Lawyer to review: applicable privacy laws, children's privacy, retention, international visitors.]</i></p>"""
+<p>If you write to <a href="mailto:{SUPPORT}">{SUPPORT}</a>, your message is forwarded to the person running the project and kept only as long as needed to reply. To ask about or delete anything we hold about you, write to the same address.</p>"""
 
 TERMS = f"""
 {DRAFT}
 <p><i>Last updated December 2026.</i></p>
-<p>These terms cover use of this website, run by {OPERATOR} ("we"). The Little Tokyo Record Bar iPhone app is not released yet; separate terms will apply to it.</p>
-<h2>What this site is</h2>
-<p>A place to look at records chosen by us and to follow links to listen to or buy them. We do not host or sell music. Artwork, titles and previews come from Apple and belong to their owners. Playing full albums requires your own subscription to a service such as Apple Music.</p>
-<h2>Third-party services and trademarks</h2>
-<p>We are independent and are not affiliated with, sponsored or endorsed by Apple, Spotify, Google or YouTube, Bandcamp or Discogs. Their names and logos are trademarks of their owners. Links to those services are provided for convenience; we are not responsible for their content, availability or terms.</p>
-<h2>Our content</h2>
-<p>The design, text and curation on this site belong to us. You may share links to it. Don't copy the site or its catalogue in bulk or try to disrupt it. [Lawyer to review: IP wording.]</p>
-<h2>Copyright and takedown</h2>
-<p>If you own rights in something shown here and want it changed or removed, email <a href="mailto:{SUPPORT}">{SUPPORT}</a> with what it is, where it appears and how to reach you, and we will respond promptly. [Lawyer to review: DMCA agent and notice procedure.]</p>
-<h2>No warranty and limit of liability</h2>
-<p>The site is provided "as is", without warranties, and links can change or stop working. [Lawyer to draft: limit of liability.]</p>
-<h2>Governing law</h2>
-<p>[Lawyer to confirm: these terms are intended to be governed by the laws of the Commonwealth of Massachusetts, USA.]</p>
-<h2>Changes</h2>
-<p>We may update these terms; continuing to use the site means you accept the update.</p>
+<p>This site shows records chosen by Little Tokyo Record Bar and links to places to listen to or buy them. We do not host or sell music. Artwork, titles and previews come from Apple and belong to their owners.</p>
+<h2>Third-party services</h2>
+<p>We are independent and not affiliated with, sponsored or endorsed by Apple, Spotify, Google or YouTube, Bandcamp or Discogs. Their names are trademarks of their owners. We are not responsible for those services or their content.</p>
+<h2>Using the site</h2>
+<p>You may share links to it. Please don't copy the site or its catalogue in bulk or try to disrupt it. The site is provided "as is" and links may change or stop working.</p>
+<h2>Copyright concerns</h2>
+<p>If you own rights in something shown here and want it changed or removed, email <a href="mailto:{SUPPORT}">{SUPPORT}</a> with what it is and where it appears.</p>
 <h2>Contact</h2>
 <p><a href="mailto:{SUPPORT}">{SUPPORT}</a></p>"""
 
