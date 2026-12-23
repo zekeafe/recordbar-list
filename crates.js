@@ -15,7 +15,7 @@ function dayStamp(){var d=new Date(),z=function(n){return n<10?'0'+n:''+n};retur
 function build(){
  var idx={};R.forEach(function(p,i){idx[p[0]]=i});
  var keys=Object.keys(DAYS).sort(),day=dayStamp(),k=keys.filter(function(x){return x<=day}).pop()||keys[0];
- picks=(DAYS[k]||[]).map(function(c){return{name:c.name,ids:c.ids.map(function(id){return idx[id]}).filter(function(i){return i!=null}),at:0,pos:0}}).filter(function(c){return c.ids.length});
+ picks=(DAYS[k]||[]).map(function(c){return{end:c.end,name:c.name,ids:c.ids.map(function(id){return idx[id]}).filter(function(i){return i!=null}),at:0,pos:0}}).filter(function(c){return c.ids.length});
  if(!picks.length){root.style.display='none';return}
  stage.innerHTML=picks.map(function(c,k){return '<div class="crate" data-k="'+k+'" role="group" aria-label="'+esc(c.name)+' crate">'+c.ids.map(function(i,j){var p=R[i];return '<div class="cs" data-j="'+j+'" role="button" tabindex="-1" aria-label="'+esc(p[2]+' by '+p[1])+'"><span class="vin"><span></span></span><span class="cov"><img alt="" decoding="async" src="'+cover(i,700)+'"></span>'+'</div>'}).join('')+'</div>'}).join('');
  Array.prototype.forEach.call(stage.querySelectorAll('.cs'),function(el){el.onclick=function(){if(moved)return;var k=+el.parentNode.dataset.k,j=+el.dataset.j;if(k!==cur){goCrate(k);return}var c=picks[cur];if(j===c.at){togglePull()}else{pulled=false;goRecord(j)}}});
@@ -42,10 +42,12 @@ function paint(){
    var out=pulled&&isCur&&front;if(out!==!!s._o){s._o=out;s.classList.toggle('out',out)}}});
  var c=picks[cur];if(!c)return;var at=clamp(Math.round(c.pos),0,c.ids.length-1);c.at=at;
  var key=cur+':'+at;
- if(key!==lastInfo){lastInfo=key;header()}}
+ if(key!==lastInfo){lastInfo=key;header();tick()}}
 function header(){var c=picks[cur],i=c.ids[c.at],p=R[i];
  var nm=root.querySelector('.cname');nm.textContent=c.name;nm.style.fontSize='';var fs=34;while(nm.scrollWidth>nm.clientWidth&&fs>16){fs--;nm.style.fontSize=fs+'px'}
  stopAudio();pulled=false;
+ if(c.end){info.classList.add('open');info.innerHTML='<div class="ccta"><b>Keep digging</b><p>Download Little Tokyo Record Bar and connect your Apple Music account to open all the crates, play full albums and keep them spinning with your phone locked.</p>'+(STORE?'<a class="cstore" href="'+esc(STORE)+'">Download on the App Store</a>':'<span class="csoon">Coming soon to the App Store</span>')+'</div>';return}
+ info.classList.remove('open');
  info.innerHTML='<b>'+esc(p[2])+'</b><span>'+esc(p[1])+' \u00b7 '+(p[8]?p[8]+' \u00b7 ':'')+esc(genres[p[3]])+'</span><button type="button" class="cbtn cplay">Play a preview</button><a class="clink" href="/r/'+p[0]+'/">Open record page</a><small class="cnow"></small>'
   +'<div class="ccta"><b>Hear the whole album</b><p>Download Little Tokyo Record Bar and connect your Apple Music account to play full albums, flip to side B, and keep them spinning with your phone locked.</p>'+(STORE?'<a class="cstore" href="'+esc(STORE)+'">Download on the App Store</a>':'<span class="csoon">Coming soon to the App Store</span>')+'</div>';
  info.querySelector('.cplay').onclick=function(){if(audio.paused){pulled=true;playPreview(i);paint()}else{audio.pause()}renderPlay()};
@@ -58,8 +60,8 @@ function playPreview(i){playing=i;var v=pv[i];
  if(v&&v.url){audio.src=v.url;var pr=audio.play();if(pr&&pr.catch)pr.catch(function(){})}
  else if(!v){prefetch(i);var t=setInterval(function(){var w=pv[i];if(w&&w.url||playing!==i){clearInterval(t);if(playing===i&&w&&w.url){audio.src=w.url;var q=audio.play();if(q&&q.catch)q.catch(function(){})}}},120);setTimeout(function(){clearInterval(t)},4000)}}
 function stopAudio(){playing=-1;try{audio.pause()}catch(e){}}
-function togglePull(){var c=picks[cur],i=c.ids[c.at];pulled=!pulled;if(pulled)playPreview(i);else stopAudio();paint();renderPlay()}
-function renderPlay(){var c=picks[cur];if(!c)return;var i=c.ids[c.at],v=pv[i]||{},on=!audio.paused&&!audio.ended&&playing===i;
+function togglePull(){var c=picks[cur],i=c.ids[c.at];if(c.end)return;pulled=!pulled;if(pulled)playPreview(i);else stopAudio();paint();renderPlay()}
+function renderPlay(){var c=picks[cur];if(!c||c.end)return;var i=c.ids[c.at],v=pv[i]||{},on=!audio.paused&&!audio.ended&&playing===i;
  var btn=info.querySelector('.cplay');if(btn){btn.textContent=on?'Pause':'Play a preview'}
  var n=info.querySelector('.cnow');if(n)n.textContent=on&&v.name?'Now playing \u201c'+v.name+'\u201d \u00b7 30-second preview':'';
  info.classList.toggle('open',pulled)}
@@ -119,7 +121,7 @@ function up(e){if(!D||e.pointerId!==D.id)return;var d=D;D=null;stage.classList.r
 stage.addEventListener('pointerup',up);stage.addEventListener('pointercancel',up);
 root.addEventListener('keydown',function(e){if(e.key==='ArrowDown'){e.preventDefault();nudge(1)}else if(e.key==='ArrowUp'){e.preventDefault();nudge(-1)}else if(e.key==='ArrowRight'){e.preventDefault();goCrate(cur+1)}else if(e.key==='ArrowLeft'){e.preventDefault();goCrate(cur-1)}});
 addEventListener('resize',size);
-function tick(){var n=new Date(),m=new Date(n.getFullYear(),n.getMonth(),n.getDate()+1),ms=m-n,h=Math.floor(ms/36e5),mi=Math.floor(ms%36e5/6e4);root.querySelector('.cfresh').textContent='12 records \u00b7 fresh crates in '+h+'h '+mi+'m'}
+function tick(){var n=new Date(),m=new Date(n.getFullYear(),n.getMonth(),n.getDate()+1),ms=m-n,h=Math.floor(ms/36e5),mi=Math.floor(ms%36e5/6e4);root.querySelector('.cfresh').textContent=(picks[cur]&&picks[cur].end?'Fresh crates every day':'12 records \u00b7 fresh crates in '+h+'h '+mi+'m')}
 tick();setInterval(tick,60000);
 function refreshCovers(){Array.prototype.forEach.call(stage.querySelectorAll('.cs'),function(el){var k=+el.parentNode.dataset.k,j=+el.dataset.j;el.querySelector('img').src=cover(picks[k].ids[j],700)})}
 Promise.all([fetch('/map.json').then(function(r){return r.json()}),fetch('/art.json').then(function(r){return r.json()}),fetch('/crates.json').then(function(r){return r.json()})]).then(function(a){R=a[0].r;genres=a[0].genres;ART=a[1];DAYS=a[2];build();window.addEventListener('ltrbpack',refreshCovers)}).catch(function(){root.style.display='none'});

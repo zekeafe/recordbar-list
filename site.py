@@ -269,6 +269,9 @@ def build_crates():
         head = head[:1]
         crates = [{"name": n, "ids": ids} for n, ids in zip(names, head)]
         crates += [{"name": g, "ids": ids} for g, ids in zip(match.GENRES[:13], genre_lists[:13]) if ids]
+        # a last crate that points to the rest of the genres: one record from each genre the home page leaves out
+        extra = [ids[0] for ids in genre_lists[13:] if ids]
+        if extra: crates.append({"name": f"{len(extra)} more genres in the app", "ids": extra, "end": 1})
         days[day.isoformat()] = crates
     (OUT / "crates.json").write_text(json.dumps(days, separators=(",", ":")))
 
