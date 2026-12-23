@@ -68,7 +68,7 @@ h1{margin:22px 0 0;font-size:30px;line-height:1.1;font-weight:700}
 .tracks li:last-child{border-bottom:0}
 .tracks li span{display:inline-block;width:calc(100% - 46px);vertical-align:top;color:var(--ink)}
 .tracks time{float:right;font-size:13px;color:var(--dim)}
-.legal{margin:14px 0 0;font-size:11px;line-height:1.5;color:var(--dim)}
+.foot .legal{margin:14px 0 0;font:11px/1.5 Inter,-apple-system,system-ui,sans-serif;color:var(--dim)}
 .draft{background:#f3e3c3;border:1px solid #d9b977;border-radius:10px;padding:10px 14px;font-size:14px}
 .soon{display:inline-block;margin:6px 0 0;font-size:13px;font-weight:600;color:var(--ink);border:1px solid var(--ink);border-radius:999px;padding:6px 14px}
 .doc h1{margin-top:28px}.doc h2{font-size:20px;margin:26px 0 6px}.doc p,.doc li{font-size:15px}
