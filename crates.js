@@ -79,7 +79,7 @@ function nudge(d){var c=picks[cur];goRecord(Math.round(c.tgt==null?c.at:c.tgt)+d
 // --- wheel / trackpad: scrolling moves the records under your fingers 1:1 and they settle on release; a wheel notch flips one
 var W={t:0,timer:0,ax:'y',cs:0,lock:null};
 function settle(){W.timer=0;held.r=held.c=false;var c=picks[cur];
- if(W.ax==='y'){c.tgt=clamp(Math.round(c.pos),0,c.ids.length-1)}else{cTarget=clamp(Math.round(cpos),0,picks.length-1);cur=cTarget;lastInfo='';centre()}
+ if(W.ax==='y'){var dd=c.pos-W.rs;c.tgt=clamp(Math.round(W.rs)+(Math.abs(dd)>.15?(dd>0?1:-1):0),0,c.ids.length-1)}else{cTarget=clamp(Math.round(cpos),0,picks.length-1);cur=cTarget;lastInfo='';centre()}
  start()}
 stage.addEventListener('wheel',function(e){
  var now=performance.now(),m=e.deltaMode?32:1,dx=e.deltaX*m,dy=e.deltaY*m,gap=now-W.t,c=picks[cur];
@@ -97,7 +97,7 @@ stage.addEventListener('wheel',function(e){
  W.t=now;if(horiz){if(notch||!W.ht||now-W.ht>500||W.timer)W.ht=now}
  if(notch){if(horiz)goCrate(cur+(dx>0?1:-1));else nudge(dy>0?1:-1);return}
  if(horiz){if(!W.timer||W.ax!=='x'){W.cs=Math.round(cTarget)}W.ax='x';held.c=true;held.r=false;cpos=clamp(cpos+dx/(side*1.1),Math.max(0,W.cs-1),Math.min(picks.length-1,W.cs+1));cTarget=cpos;cur=clamp(Math.round(cpos),0,picks.length-1)}
- else{if(!W.timer||W.ax!=='y'){W.rs=c.pos}W.ax='y';held.r=true;held.c=false;c.pos=clamp(c.pos+dy/(side*.8),Math.max(0,W.rs-2),Math.min(c.ids.length-1,W.rs+2));c.tgt=null}
+ else{if(!W.timer||W.ax!=='y'){W.rs=c.pos}W.ax='y';held.r=true;held.c=false;c.pos=clamp(c.pos+dy/(side*.8),Math.max(0,W.rs-1),Math.min(c.ids.length-1,W.rs+1));c.tgt=null}
  start();clearTimeout(W.timer);W.timer=setTimeout(settle,150)
 },{passive:false});
 // --- touch / mouse drag
