@@ -88,8 +88,8 @@ stage.addEventListener('wheel',function(e){
  if(Math.max(Math.abs(dx),Math.abs(dy))<.5)return;
  // momentum after a swipe has ended must not start another one: until the wheel has been quiet for 400 ms, only a clearly stronger push counts as new
  var mag=Math.max(Math.abs(dx),Math.abs(dy));
- if(!W.timer&&gap<260&&W.done&&!e.deltaMode&&mag<(W.mag||0)*1.5+6){e.preventDefault();W.t=now;W.mag=mag;return}
- W.mag=mag;if(gap>=260)W.done=false;
+ if(!W.timer&&gap<200&&W.done&&!e.deltaMode&&mag<(W.mag||0)*1.5+6){e.preventDefault();W.t=now;W.mag=mag;return}
+ W.mag=mag;if(gap>=200)W.done=false;
  // one axis per gesture: wait for the first few events to say which way it goes, then stick with it
  if(!W.timer&&gap>220||!W.lock){W.lock=null;W.sx=0;W.sy=0}
  if(!W.lock){W.sx+=dx;W.sy+=dy;if(Math.abs(W.sx)+Math.abs(W.sy)<24&&!e.deltaMode&&Math.max(Math.abs(dx),Math.abs(dy))<50){e.preventDefault();W.t=now;return}
@@ -102,11 +102,11 @@ stage.addEventListener('wheel',function(e){
  var notch=gap>70&&(e.deltaMode||Math.max(ax,ay)>=50)&&!W.timer&&!(horiz&&now-(W.ht||0)<500);
  W.t=now;if(horiz){if(notch||!W.ht||now-W.ht>500||W.timer)W.ht=now}
  if(notch){if(horiz)goCrate(cur+(dx>0?1:-1));else nudge(dy>0?1:-1);return}
- if(horiz){if(!W.timer||W.ax!=='x'){W.cs=Math.round(cTarget)}W.ax='x';held.c=true;held.r=false;cpos=clamp(cpos+dx/(side*1.1),Math.max(0,W.cs-1),Math.min(picks.length-1,W.cs+1));cTarget=cpos;cur=clamp(Math.round(cpos),0,picks.length-1)}
+ if(horiz){if(!W.timer||W.ax!=='x'){W.cs=Math.round(cTarget)}W.ax='x';held.c=true;held.r=false;cpos=clamp(cpos+dx/(side*.8),Math.max(0,W.cs-1),Math.min(picks.length-1,W.cs+1));cTarget=cpos;cur=clamp(Math.round(cpos),0,picks.length-1)}
  else{if(!W.timer||W.ax!=='y'){W.rs=c.pos}W.ax='y';held.r=true;held.c=false;c.pos=clamp(c.pos+dy/(side*.8),Math.max(0,W.rs-1),Math.min(c.ids.length-1,W.rs+1));c.tgt=null}
  start();clearTimeout(W.timer);
  // flip as soon as the swipe has clearly gone one way, without waiting for the fingers to lift
- if(horiz?Math.abs(cpos-W.cs)>.3:Math.abs(c.pos-W.rs)>.3){settle();return}
+ if(horiz?Math.abs(cpos-W.cs)>.2:Math.abs(c.pos-W.rs)>.2){settle();return}
  W.timer=setTimeout(settle,90)
 },{passive:false});
 // --- touch / mouse drag
