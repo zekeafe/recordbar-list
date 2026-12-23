@@ -33,7 +33,7 @@ a{color:var(--amberText)}
 .wrap{max-width:560px;margin:0 auto;padding:18px 22px 40px}
 .top{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .brand{display:flex;align-items:center;gap:8px;font:700 15px Fraunces,Georgia,serif;color:var(--ink);text-decoration:none}
-.dot{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle,var(--amber) 0 30%,#1A1310 32%)}
+.logo{width:28px;height:28px;border-radius:7px;display:block;box-shadow:0 1px 3px rgba(26,19,16,.25)}
 .pill{font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;border:1px solid var(--ink);border-radius:999px;padding:6px 12px}
 .from{margin:22px 0 0;font-size:14px;color:var(--dim)}
 .sleeve{position:relative;margin:18px auto 0;width:min(346px,100%);aspect-ratio:346/300}
@@ -71,7 +71,7 @@ h1{margin:22px 0 0;font-size:30px;line-height:1.1;font-weight:700}
 .foot .legal{margin:14px 0 0;font:11px/1.5 Inter,-apple-system,system-ui,sans-serif;color:var(--dim)}
 .draft{background:#f3e3c3;border:1px solid #d9b977;border-radius:10px;padding:10px 14px;font-size:14px}
 .soon{display:inline-block;margin:6px 0 0;font-size:13px;font-weight:600;color:var(--ink);border:1px solid var(--ink);border-radius:999px;padding:6px 14px}
-.doc h1{margin-top:28px}.doc h2{font-size:20px;margin:26px 0 6px}.doc p,.doc li{font-size:15px}
+.doc h1{margin:32px 0 14px;font-size:34px;line-height:1.15}.doc h2{font:600 17px/1.3 Inter,-apple-system,system-ui,sans-serif;margin:30px 0 8px}.doc p,.doc li{font-size:16px;line-height:1.65;margin:0 0 14px}.doc .draft{margin:0 0 18px;font-size:14px;line-height:1.5}.doc>p>i{color:var(--dim);font-size:14px}
 """
 
 FONTS = '<link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>'
@@ -82,11 +82,11 @@ def head(title, desc, path, image=None):
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
 <meta property="og:site_name" content="Little Tokyo Record Bar"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="https://{DOMAIN}{path}">{img}
-<link rel="canonical" href="https://{DOMAIN}{path}">{FONTS}<link rel="stylesheet" href="/site.css"></head><body>'''
+<link rel="canonical" href="https://{DOMAIN}{path}"><link rel="icon" type="image/png" sizes="48x48" href="/img/favicon-48.png"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png">{FONTS}<link rel="stylesheet" href="/site.css"></head><body>'''
 
 
 def top():
-    return f'<div class="top"><a class="brand" href="/"><span class="dot"></span>Little Tokyo Record Bar</a>{"<a class=pill href=" + APP_STORE + ">Get the app</a>" if APP_STORE else ""}</div>'
+    return f'<div class="top"><a class="brand" href="/"><img class="logo" src="/img/logo-96.png" alt="" width="28" height="28">Little Tokyo Record Bar</a>{"<a class=pill href=" + APP_STORE + ">Get the app</a>" if APP_STORE else ""}</div>'
 
 
 LEGAL = ('<p class="legal">Little Tokyo Record Bar is an independent project and is not affiliated with, sponsored or endorsed by '
@@ -242,6 +242,7 @@ def main():
     for name, body, path in (("Privacy policy", PRIVACY, "privacy"), ("Terms", TERMS, "terms"), ("Support", SUPPORT_BODY, "support")):
         (OUT / path).mkdir(); (OUT / path / "index.html").write_text(doc(name, body, f"/{path}/"))
     (OUT / "404.html").write_text(doc("Record not found", '<p>That page isn\'t on the shelf. <a href="/">Back to the shop</a>.</p>', "/404.html"))
+    shutil.copytree("static/img", OUT / "img")
     (OUT / "fonts").mkdir()
     for f in Path("static/fonts").glob("*.woff2"): shutil.copy(f, OUT / "fonts" / f.name)
     shutil.copy("static/fonts/OFL-NOTE.txt", OUT / "fonts" / "LICENSE.txt")
