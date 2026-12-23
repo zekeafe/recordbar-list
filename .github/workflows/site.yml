@@ -5,7 +5,7 @@ name: Website
 on:
   push:
     branches: [main]
-    paths: [site.py, .github/workflows/site.yml]
+    paths: [site.py, similar.py, near.json, map.js, crates.js, recordmap.json, .github/workflows/site.yml]
   workflow_run:
     workflows: ["Nightly YouTube batch"]
     types: [completed]
@@ -30,6 +30,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - run: pip install numpy
       - run: python3 site.py
       - uses: actions/upload-pages-artifact@v3
         with:
