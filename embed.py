@@ -21,7 +21,7 @@ BIN, META = "embeddings.bin", "embeddings.json"
 def clean(text, r):
     """Wikipedia intro without the artist's or album's name (same rule as the rest of the text)."""
     for name in (r.get("title"), r.get("artist")):
-        for part in {name, *(name or "").replace("/", " ").replace("&", " ").split(" and ")}:
+        for part in sorted({name, *(name or "").replace("/", " ").replace("&", " ").split(" and ")} - {None}, key=lambda p: (-len(p), p)):
             if part and len(part) > 2:
                 text = re.sub(re.escape(part), "", text, flags=re.I)
     # The release-details boilerplate ("is the second studio album by ..., released on <date> by <label>") is the same for every
@@ -30,6 +30,16 @@ def clean(text, r):
     text = re.sub(r"\b(this album|)\s*(is|was)\s+(the|a|an)\s+(\w+\s+){0,3}?(studio album|album|extended play|EP|soundtrack album|compilation album|live album|mixtape)\s+(by|from)\b", "A record by", text, flags=re.I)
     text = re.sub(r"\bthis album\b", "", text, flags=re.I)
     return re.sub(r"\s+", " ", text).strip()
+
+def strip_note(n, r):
+    n = re.sub(r"\s*Start with .*$", "", n)
+    for name in (r.get("title"), r.get("artist")):
+        for part in sorted({name, *(name or "").replace("/", " ").replace("&", " ").split(" and ")} - {None}, key=lambda p: (-len(p), p)):
+            if part and len(part) > 2:
+                n = re.sub(re.escape(part), "", n, flags=re.I)
+    n = re.sub(r"\s+'s?(?=\s)", "", n)
+    n = re.sub(r"\s+", " ", n).strip()
+    return n
 
 def describe(r, blurbs, ctx={}, artists={}):
     y = r.get("year")
@@ -40,7 +50,7 @@ def describe(r, blurbs, ctx={}, artists={}):
     # Without it they group by kind of music, era, notes and songs; "more by this artist" uses the artist field, not the vectors.
     parts = [f"{era}{r['genre']} album from {y}." if y else f"{r['genre']} album."]
     if r.get("note"):
-        parts.append(r["note"])
+        parts.append(strip_note(r["note"], r))
     c = ctx.get(str(r["id"])) or artists.get(r["artist"]) or {}
     if c.get("g"):
         parts.append("Styles: " + ", ".join(c["g"][:5]) + ".")
