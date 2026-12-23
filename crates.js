@@ -81,15 +81,15 @@ function nudge(d){var c=picks[cur];goRecord(Math.round(c.tgt==null?c.at:c.tgt)+d
 // --- wheel / trackpad: scrolling moves the records under your fingers 1:1 and they settle on release; a wheel notch flips one
 var W={t:0,timer:0,ax:'y',cs:0,lock:null};
 function settle(){W.timer=0;W.done=true;W.lock=null;held.r=held.c=false;var c=picks[cur];
- if(W.ax==='y'){var dd=c.pos-W.rs;c.tgt=clamp(Math.round(W.rs)+(Math.abs(dd)>.15?(dd>0?1:-1):0),0,c.ids.length-1)}else{cTarget=clamp(Math.round(cpos),0,picks.length-1);cur=cTarget;lastInfo='';centre()}
+ if(W.ax==='y'){var dd=c.pos-W.rs;c.tgt=clamp(Math.round(W.rs)+(Math.abs(dd)>.15?(dd>0?1:-1):0),0,c.ids.length-1)}else{var dc=cpos-W.cs;cTarget=clamp(Math.round(W.cs)+(Math.abs(dc)>.15?(dc>0?1:-1):0),0,picks.length-1);cur=cTarget;lastInfo='';centre()}
  start()}
 stage.addEventListener('wheel',function(e){
  var now=performance.now(),m=e.deltaMode?32:1,dx=e.deltaX*m,dy=e.deltaY*m,gap=now-W.t,c=picks[cur];
  if(Math.max(Math.abs(dx),Math.abs(dy))<.5)return;
  // momentum after a swipe has ended must not start another one: until the wheel has been quiet for 400 ms, only a clearly stronger push counts as new
  var mag=Math.max(Math.abs(dx),Math.abs(dy));
- if(!W.timer&&gap<400&&W.done&&!e.deltaMode&&mag<(W.mag||0)*1.5+6){e.preventDefault();W.t=now;W.mag=mag;return}
- W.mag=mag;if(gap>=400)W.done=false;
+ if(!W.timer&&gap<260&&W.done&&!e.deltaMode&&mag<(W.mag||0)*1.5+6){e.preventDefault();W.t=now;W.mag=mag;return}
+ W.mag=mag;if(gap>=260)W.done=false;
  // one axis per gesture: wait for the first few events to say which way it goes, then stick with it
  if(!W.timer&&gap>220||!W.lock){W.lock=null;W.sx=0;W.sy=0}
  if(!W.lock){W.sx+=dx;W.sy+=dy;if(Math.abs(W.sx)+Math.abs(W.sy)<24&&!e.deltaMode&&Math.max(Math.abs(dx),Math.abs(dy))<50){e.preventDefault();W.t=now;return}
@@ -104,7 +104,10 @@ stage.addEventListener('wheel',function(e){
  if(notch){if(horiz)goCrate(cur+(dx>0?1:-1));else nudge(dy>0?1:-1);return}
  if(horiz){if(!W.timer||W.ax!=='x'){W.cs=Math.round(cTarget)}W.ax='x';held.c=true;held.r=false;cpos=clamp(cpos+dx/(side*1.1),Math.max(0,W.cs-1),Math.min(picks.length-1,W.cs+1));cTarget=cpos;cur=clamp(Math.round(cpos),0,picks.length-1)}
  else{if(!W.timer||W.ax!=='y'){W.rs=c.pos}W.ax='y';held.r=true;held.c=false;c.pos=clamp(c.pos+dy/(side*.8),Math.max(0,W.rs-1),Math.min(c.ids.length-1,W.rs+1));c.tgt=null}
- start();clearTimeout(W.timer);W.timer=setTimeout(settle,150)
+ start();clearTimeout(W.timer);
+ // flip as soon as the swipe has clearly gone one way, without waiting for the fingers to lift
+ if(horiz?Math.abs(cpos-W.cs)>.3:Math.abs(c.pos-W.rs)>.3){settle();return}
+ W.timer=setTimeout(settle,90)
 },{passive:false});
 // --- touch / mouse drag
 var D=null;
