@@ -5,7 +5,7 @@ Reads catalog.json, builds a short description per record (genre, era, title,
 staff note, Wikidata styles and Wikipedia intro from context.json, track titles, plus blurbs.json if present), embeds it with a small free
 open-source model (all-MiniLM-L6-v2 via fastembed, runs on CPU), and writes:
 
-  embeddings.bin   "LTR2", uint32 count, uint32 dim, int32 ids[count], int8 vectors[count*dim]
+  embeddings.bin   "LTRB", uint32 count, uint32 dim, int32 ids[count], int8 vectors[count*dim]
                    (each vector L2-normalised then scaled by 127, so a dot product / 16129 = cosine)
   embeddings.json  {"model":..., "dim":..., "hashes": {id: text hash}}  (only new or changed records are re-embedded)
 
@@ -174,7 +174,7 @@ def main():
     vecs = np.stack([np.round(final[i] * 127).astype("i1") for i in ids])
     dim = vecs.shape[1]
     with open(BIN, "wb") as f:
-        f.write(b"LTR2" + struct.pack("<II", len(ids), dim))
+        f.write(b"LTRB" + struct.pack("<II", len(ids), dim))
         f.write(np.array(ids, "<i4").tobytes())
         f.write(vecs.astype("i1").tobytes())
     json.dump({"model": MODEL, "dim": dim, "hashes": hashes, "blend": {"weight": BLEND, "with": "mean of near artists' records (near.json)"}}, open(META, "w"), separators=(",", ":"))
