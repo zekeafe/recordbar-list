@@ -338,7 +338,7 @@ def build_neighbours(out, keep=20):
 
 
 def crates_section():
-    return (f'<section class="crates" id="crates" data-store="{esc(APP_STORE)}"><div class="chead"><div><h2 class="serif cname">Today\'s crates</h2><div class="cfresh"></div></div><div class="cdots"></div></div>'
+    return (f'<section class="crates" id="crates" data-store="{esc(APP_STORE)}"><div class="chead"><div><h2 class="serif cname">Today\'s crates</h2><div class="cfresh"></div></div></div>'
             '<div class="cstage" tabindex="0" aria-label="Today\'s crates. Up and down flips through the records, left and right changes crate."></div>'
             '<div class="cinfo"></div><p class="chint">Swipe or scroll up and down to flip through a crate, left and right for the next one. Tap a record to pull it out.</p>'
             '<script src="/crates.js" defer></script></section>')

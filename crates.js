@@ -45,10 +45,8 @@ function paint(){
  if(key!==lastInfo){lastInfo=key;header()}}
 function header(){var c=picks[cur],i=c.ids[c.at],p=R[i];
  var nm=root.querySelector('.cname');nm.textContent=c.name;nm.style.fontSize='';var fs=34;while(nm.scrollWidth>nm.clientWidth&&fs>16){fs--;nm.style.fontSize=fs+'px'}
- root.querySelector('.cdots').innerHTML=picks.map(function(q,k){return '<button type="button" class="'+(k===cur?'on':'')+'" data-k="'+k+'" aria-label="Crate '+(k+1)+', '+esc(q.name)+'"></button>'}).join('');
- Array.prototype.forEach.call(root.querySelectorAll('.cdots button'),function(b){b.onclick=function(){goCrate(+b.dataset.k)}});
  stopAudio();pulled=false;
- info.innerHTML='<b>'+esc(p[2])+'</b><span>'+esc(p[1])+' \u00b7 '+(p[8]?p[8]+' \u00b7 ':'')+esc(genres[p[3]])+'</span><div class="cseg">'+c.ids.map(function(_,j){return '<i class="'+(j===c.at?'on':'')+'"></i>'}).join('')+'</div><button type="button" class="cbtn cplay">Play a preview</button><a class="clink" href="/r/'+p[0]+'/">Open record page</a><small class="cnow"></small>'
+ info.innerHTML='<b>'+esc(p[2])+'</b><span>'+esc(p[1])+' \u00b7 '+(p[8]?p[8]+' \u00b7 ':'')+esc(genres[p[3]])+'</span><button type="button" class="cbtn cplay">Play a preview</button><a class="clink" href="/r/'+p[0]+'/">Open record page</a><small class="cnow"></small>'
   +'<div class="ccta"><b>Hear the whole album</b><p>Download Little Tokyo Record Bar and connect your Apple Music account to play full albums, flip to side B, and keep them spinning with your phone locked.</p>'+(STORE?'<a class="cstore" href="'+esc(STORE)+'">Download on the App Store</a>':'<span class="csoon">Coming soon to the App Store</span>')+'</div>';
  info.querySelector('.cplay').onclick=function(){if(audio.paused){pulled=true;playPreview(i);paint()}else{audio.pause()}renderPlay()};
  prefetch(i);renderPlay()}
