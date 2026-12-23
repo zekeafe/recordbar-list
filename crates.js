@@ -103,8 +103,8 @@ stage.addEventListener('wheel',function(e){
  e.preventDefault();
  var notch=gap>70&&(e.deltaMode||Math.max(ax,ay)>=50)&&!W.timer&&!(horiz&&now-(W.ht||0)<500);
  W.t=now;if(horiz){if(notch||!W.ht||now-W.ht>500||W.timer)W.ht=now}
- if(notch){if(horiz)goCrate(cur+(dx>0?1:-1));else nudge(dy>0?1:-1);return}
- if(horiz){if(!W.timer||W.ax!=='x'){W.cs=Math.round(cTarget)}W.ax='x';held.c=true;held.r=false;cpos=clamp(cpos+dx/(side*.8),Math.max(0,W.cs-1),Math.min(picks.length-1,W.cs+1));cTarget=cpos;cur=clamp(Math.round(cpos),0,picks.length-1)}
+ if(notch){if(horiz)goCrate(cur+(dx>0?-1:1));else nudge(dy>0?1:-1);return}
+ if(horiz){if(!W.timer||W.ax!=='x'){W.cs=Math.round(cTarget)}W.ax='x';held.c=true;held.r=false;cpos=clamp(cpos-dx/(side*.8),Math.max(0,W.cs-1),Math.min(picks.length-1,W.cs+1));cTarget=cpos;cur=clamp(Math.round(cpos),0,picks.length-1)}
  else{if(!W.timer||W.ax!=='y'){W.rs=c.pos}W.ax='y';held.r=true;held.c=false;c.pos=clamp(c.pos+dy/(side*.8),Math.max(0,W.rs-1),Math.min(c.ids.length-1,W.rs+1));c.tgt=null}
  start();clearTimeout(W.timer);
  // flip as soon as the swipe has clearly gone one way, without waiting for the fingers to lift
