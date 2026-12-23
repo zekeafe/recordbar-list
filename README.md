@@ -8,6 +8,7 @@ The album list for the Little Tokyo Record Bar app.
 - `heldback.json`: records in `catalog-pools.json` that can't be added yet, and why; and records taken out of the shop by hand, which stay in `catalog.json` with a `held` reason (so shelves keep them) until the mark is deleted.
 - `new-releases.json`: new albums found by `releases.py` each Friday; `taste.json` is the artists similar to the shop's.
 - `spotify.json`: each record's album on Spotify, found by `spotify.py`.
+- `popularity.json`: each song's listen count from ListenBrainz (null when unmatched), found by `popularity.py` (new records only, nightly).
 - `wiki.json`: each record's English Wikipedia article, found by `wiki.py` (Wikidata by Apple Music ID, then MusicBrainz), only when artist, title and year agree.
 - `state.json`: what has been searched so far.
 
