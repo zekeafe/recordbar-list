@@ -50,7 +50,7 @@ function header(){var c=picks[cur],i=c.ids[c.at],p=R[i];
  stopAudio();pulled=false;
  if(c.end){info.classList.add('open');info.innerHTML='<div class="ccta"><b>Keep digging</b><p>Download Little Tokyo Record Bar and connect your Apple Music account to open all the crates, play full albums and keep them spinning with your phone locked.</p>'+(STORE?'<a class="cstore" href="'+esc(STORE)+'">Download on the App Store</a>':'<span class="csoon">Coming soon to the App Store</span>')+'</div>';return}
  info.classList.remove('open');
- info.innerHTML='<b>'+esc(p[2])+'</b><span>'+esc(p[1])+' \u00b7 '+(p[8]?p[8]+' \u00b7 ':'')+esc(genres[p[3]])+'</span><button type="button" class="cbtn cplay">Play a preview</button><a class="clink" href="/r/'+p[0]+'/">Open record page</a><small class="cnow"></small>'
+ info.innerHTML='<b>'+esc(p[2])+'</b><span>'+esc(p[1])+' \u00b7 '+(p[8]?p[8]+' \u00b7 ':'')+esc(genres[p[3]])+'</span><div class="crow"><button type="button" class="cbtn cplay">Play a preview</button><a class="clink" href="/r/'+p[0]+'/">Open record page</a></div><small class="cnow"></small>'
   +'<div class="ccta"><b>Hear the whole album</b><p>Download Little Tokyo Record Bar and connect your Apple Music account to play full albums, flip to side B, and keep them spinning with your phone locked.</p>'+(STORE?'<a class="cstore" href="'+esc(STORE)+'">Download on the App Store</a>':'<span class="csoon">Coming soon to the App Store</span>')+'</div>';
  info.querySelector('.cplay').onclick=function(){if(audio.paused){pulled=true;playPreview(i);paint()}else{audio.pause()}renderPlay()};
  prefetch(i);renderPlay()}
