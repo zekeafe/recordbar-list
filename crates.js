@@ -44,7 +44,7 @@ function paint(){
  var key=cur+':'+at;
  if(key!==lastInfo){lastInfo=key;header()}}
 function header(){var c=picks[cur],i=c.ids[c.at],p=R[i];
- root.querySelector('.cname').textContent=c.name;
+ var nm=root.querySelector('.cname');nm.textContent=c.name;nm.style.fontSize='';var fs=34;while(nm.scrollWidth>nm.clientWidth&&fs>16){fs--;nm.style.fontSize=fs+'px'}
  root.querySelector('.cdots').innerHTML=picks.map(function(q,k){return '<button type="button" class="'+(k===cur?'on':'')+'" data-k="'+k+'" aria-label="Crate '+(k+1)+', '+esc(q.name)+'"></button>'}).join('');
  Array.prototype.forEach.call(root.querySelectorAll('.cdots button'),function(b){b.onclick=function(){goCrate(+b.dataset.k)}});
  stopAudio();pulled=false;

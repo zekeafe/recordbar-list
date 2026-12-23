@@ -209,8 +209,9 @@ MAP_CSS = """
 .mapchips span.off{opacity:.3}
 #mapres button{display:block;width:100%;text-align:left;min-height:44px;padding:8px 12px;border:0;border-bottom:1px solid #3a2a20;background:#2a1d16;color:#F3E6CF;font:inherit;cursor:pointer}
 .crates{max-width:1100px;margin:44px auto 0;padding:0 22px}
-.chead{display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
-.crates .cname{margin:0;font-size:34px;line-height:1.1}.cfresh{font-size:13px;color:var(--dim);margin-top:4px}
+@media(max-width:700px){.chead{flex-direction:column;align-items:stretch!important;min-height:0!important;gap:0!important}.cdots{width:100%}.cdots button{flex:1 1 0;width:auto!important;min-width:0}}
+.chead{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;min-height:66px}.chead>div:first-child{min-width:0;flex:1 1 auto}
+.crates .cname{margin:0;font-size:34px;line-height:1.1;white-space:nowrap;overflow:hidden}.cfresh{white-space:nowrap;font-size:13px;color:var(--dim);margin-top:4px}
 .cdots{display:flex;gap:2px}.cdots button{width:32px;height:44px;background:none;border:0;padding:0;cursor:pointer;position:relative}
 .cdots button:after{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:#cdbba3}
 .cdots button.on:after{background:var(--teal,#3F6E6A);width:12px;margin-left:-6px;border-radius:4px}
@@ -230,7 +231,7 @@ MAP_CSS = """
 .cs:nth-child(3n+1) .ctab{left:48%}.cs:nth-child(3n+2) .ctab{left:8%}
 .cinfo{display:grid;grid-template-columns:1fr auto;gap:2px 12px;max-width:440px;margin:14px auto 0}
 .cinfo b{font:700 22px/1.2 Fraunces,Georgia,serif;grid-column:1/3;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-.cinfo span{color:var(--dim);font-size:14px}.cinfo em{font-style:normal;color:var(--dim);font-size:13px;align-self:end}
+.cinfo span{color:var(--dim);font-size:14px;grid-column:1/3;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.cinfo em{font-style:normal;color:var(--dim);font-size:13px;align-self:end}
 .cseg{grid-column:1/3;display:flex;gap:4px;margin:8px 0 14px}.cseg i{flex:1;height:3px;border-radius:2px;background:#d8cbb4}.cseg i.on{background:var(--teal,#3F6E6A)}
 .cinfo .cnow{grid-column:1/3;color:var(--dim);font-size:12px;min-height:16px;margin-top:6px}
 .clink{grid-column:2;grid-row:6;justify-self:end;align-self:center;font-size:14px;color:var(--amberText)}
