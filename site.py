@@ -222,6 +222,7 @@ MAP_CSS = """
 .cshelf a{flex:0 1 96px;display:block;line-height:0}.cshelf img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:2px 2px 0 0;box-shadow:0 -1px 6px rgba(26,19,16,.18);background:#cdbfa8;transition:transform .2s}.cshelf a:hover img{transform:translateY(-4px)}
 .cs{position:absolute;left:0;top:var(--head,150px);width:var(--side);height:var(--side);transform-origin:50% 100%;cursor:pointer;outline:none;will-change:transform,opacity;backface-visibility:hidden}
 .cs .cov{position:absolute;inset:0;z-index:1;background:#cdbfa8;border-radius:3px;box-shadow:0 14px 26px rgba(26,19,16,.28);overflow:hidden}
+.cs .dim{position:absolute;inset:0;z-index:2;background:#000;opacity:0;border-radius:3px;pointer-events:none}
 .cs .cov img{width:100%;height:100%;object-fit:cover;display:block;-webkit-user-drag:none}
 .cs .vin{position:absolute;left:3%;top:3%;width:94%;height:94%;border-radius:50%;background:repeating-radial-gradient(circle,#0c0807 0 3px,#1f1612 3px 5px);transition:transform .4s cubic-bezier(.3,.9,.3,1)}
 .cs .vin span{position:absolute;left:35%;top:35%;width:30%;height:30%;border-radius:50%;background:var(--amber)}

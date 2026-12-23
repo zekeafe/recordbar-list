@@ -17,9 +17,11 @@ function build(){
  var keys=Object.keys(DAYS).sort(),day=dayStamp(),k=keys.filter(function(x){return x<=day}).pop()||keys[0];
  picks=(DAYS[k]||[]).map(function(c){return{end:c.end,name:c.name,ids:c.ids.map(function(id){return idx[id]}).filter(function(i){return i!=null}),at:0,pos:0}}).filter(function(c){return c.ids.length});
  if(!picks.length){root.style.display='none';return}
- stage.innerHTML=picks.map(function(c,k){return '<div class="crate" data-k="'+k+'" role="group" aria-label="'+esc(c.name)+' crate">'+c.ids.map(function(i,j){var p=R[i];return '<div class="cs" data-j="'+j+'" role="button" tabindex="-1" aria-label="'+esc(p[2]+' by '+p[1])+'"><span class="vin"><span></span></span><span class="cov"><img alt="" decoding="async" src="'+cover(i,700)+'"></span>'+'</div>'}).join('')+'</div>'}).join('');
+ stage.innerHTML=picks.map(function(c,k){return '<div class="crate" data-k="'+k+'" role="group" aria-label="'+esc(c.name)+' crate">'+c.ids.map(function(i,j){var p=R[i];return '<div class="cs" data-j="'+j+'" role="button" tabindex="-1" aria-label="'+esc(p[2]+' by '+p[1])+'"><span class="vin"><span></span></span><span class="cov"><img alt="" decoding="async" src="'+cover(i,700)+'"></span><span class="dim"></span></div>'}).join('')+'</div>'}).join('');
  Array.prototype.forEach.call(stage.querySelectorAll('.cs'),function(el){el.onclick=function(){if(moved)return;var k=+el.parentNode.dataset.k,j=+el.dataset.j;if(k!==cur){goCrate(k);return}var c=picks[cur];if(j===c.at){togglePull()}else{pulled=false;goRecord(j)}}});
  size();
+ // decode the first few covers of every crate up front so the first flip into a crate doesn't stall on image decoding
+ var warm=Array.prototype.slice.call(stage.querySelectorAll('.cs:nth-child(-n+4) img'));(function next(){var im=warm.shift();if(!im)return;var go=function(){(im.decode?im.decode():Promise.resolve()).catch(function(){}).then(function(){setTimeout(next,30)})};if(im.complete)go();else{im.onload=go;im.onerror=function(){setTimeout(next,30)}}})();
 }
 function size(){var w=stage.clientWidth;side=Math.max(220,Math.min(440,w-70));step=Math.round(side*.065);head=step*7+16;stage.style.setProperty('--side',side+'px');stage.style.setProperty('--head',head+'px');stage.style.height=(side+head+24)+'px';info.style.maxWidth=Math.max(side,320)+'px';paint()}
 // --- drawing: everything is a function of the (fractional) position of each crate and record
@@ -37,7 +39,7 @@ function paint(){
    if(rel<0){var a=-rel;t='rotateX('+(-86*a).toFixed(1)+'deg) translate3d(0,'+(14*a).toFixed(1)+'px,0)';o=1-Math.max(0,a-.6)*2.5;z=101}
    else{var q=rel;t='translate3d(0,'+(-q*step).toFixed(1)+'px,0) scale('+(1-q*.03).toFixed(4)+')';o=q>7?clamp(8-q,0,1):1;f=1-Math.min(q,6)*.045}
    if(pulled&&isCur&&rel>=.5)o=0;
-   s.style.transform=t;s.style.opacity=o.toFixed(3);s.style.filter=f<.999?'brightness('+f.toFixed(3)+')':'';s.style.zIndex=z;
+   s.style.transform=t;s.style.opacity=o.toFixed(3);var dv=(1-f).toFixed(3);if(s._dv!==dv){s._dv=dv;(s._dm||(s._dm=s.querySelector('.dim'))).style.opacity=dv}s.style.zIndex=z;
    var front=Math.abs(rel)<.5;if(front!==!!s._f){s._f=front;s.classList.toggle('front',front);s.tabIndex=front&&isCur?0:-1}
    var out=pulled&&isCur&&front;if(out!==!!s._o){s._o=out;s.classList.toggle('out',out)}}});
  var c=picks[cur];if(!c)return;var at=clamp(Math.round(c.pos),0,c.ids.length-1);c.at=at;
@@ -75,7 +77,7 @@ function loop(now){raf=0;var dt=Math.min(48,now-tLast||16);tLast=now;var busy=fa
 function start(){if(!raf){tLast=performance.now();raf=requestAnimationFrame(loop)}}
 var held={c:false,r:false},moved=false;
 function goRecord(j){var c=picks[cur];j=clamp(j,0,c.ids.length-1);c.tgt=j;pulled=false;start()}
-function centre(){var b=stage.getBoundingClientRect(),m=(b.top+b.bottom)/2-innerHeight/2;if(Math.abs(m)>30&&b.height<innerHeight)scrollBy({top:m,behavior:reduce?'auto':'smooth'})}
+function centre(){var b=stage.getBoundingClientRect(),m=(b.top+b.bottom)/2-innerHeight/2;if((b.top<0||b.bottom>innerHeight)&&b.height<innerHeight)scrollBy({top:m,behavior:reduce?'auto':'smooth'})}
 function goCrate(k){var ch=k!==cur;k=clamp(k,0,picks.length-1);cur=k;if(ch)centre();cTarget=k;pulled=false;lastInfo='';start()}
 function nudge(d){var c=picks[cur];goRecord(Math.round(c.tgt==null?c.at:c.tgt)+d)}
 // --- wheel / trackpad: scrolling moves the records under your fingers 1:1 and they settle on release; a wheel notch flips one
@@ -88,8 +90,8 @@ stage.addEventListener('wheel',function(e){
  if(Math.max(Math.abs(dx),Math.abs(dy))<.5)return;
  // momentum after a swipe has ended must not start another one: until the wheel has been quiet for 400 ms, only a clearly stronger push counts as new
  var mag=Math.max(Math.abs(dx),Math.abs(dy));
- if(!W.timer&&gap<200&&W.done&&!e.deltaMode&&mag<(W.mag||0)*1.5+6){e.preventDefault();W.t=now;W.mag=mag;return}
- W.mag=mag;if(gap>=200)W.done=false;
+ if(!W.timer&&gap<160&&W.done&&!e.deltaMode&&mag<(W.mag||0)*1.5+6){e.preventDefault();W.t=now;W.mag=mag;return}
+ W.mag=mag;if(gap>=160)W.done=false;
  // one axis per gesture: wait for the first few events to say which way it goes, then stick with it
  if(!W.timer&&gap>220||!W.lock){W.lock=null;W.sx=0;W.sy=0}
  if(!W.lock){W.sx+=dx;W.sy+=dy;if(Math.abs(W.sx)+Math.abs(W.sy)<24&&!e.deltaMode&&Math.max(Math.abs(dx),Math.abs(dy))<50){e.preventDefault();W.t=now;return}
@@ -106,7 +108,7 @@ stage.addEventListener('wheel',function(e){
  else{if(!W.timer||W.ax!=='y'){W.rs=c.pos}W.ax='y';held.r=true;held.c=false;c.pos=clamp(c.pos+dy/(side*.8),Math.max(0,W.rs-1),Math.min(c.ids.length-1,W.rs+1));c.tgt=null}
  start();clearTimeout(W.timer);
  // flip as soon as the swipe has clearly gone one way, without waiting for the fingers to lift
- if(horiz?Math.abs(cpos-W.cs)>.2:Math.abs(c.pos-W.rs)>.2){settle();return}
+ if(horiz?Math.abs(cpos-W.cs)>.14:Math.abs(c.pos-W.rs)>.14){settle();return}
  W.timer=setTimeout(settle,90)
 },{passive:false});
 // --- touch / mouse drag
