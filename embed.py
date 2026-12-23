@@ -41,28 +41,55 @@ def strip_note(n, r):
     n = re.sub(r"\s+", " ", n).strip()
     return n
 
+YEAR = re.compile(r"\b(1[5-9]\d\d|20\d\d)s?\b")
+
+def no_years(text):
+    """Years and decades cut from free text: the era is said once, in the closing line, so it can't outweigh the sound."""
+    text = YEAR.sub(" ", text or "")
+    prep = r"(?:in|from|since|during|of|by|until|circa|around|between|and|to)"
+    for _ in range(3):
+        text = re.sub(r"\b" + prep + r"\s+(?=" + prep + r"\b|[,.;:)]|$)", " ", text)       # "formed in ," left behind where a year was
+    text = re.sub(r"(^|\s)['\u2019]s\b", " ", text)                                      # "'s" left where a name was cut
+    text = re.sub(r"\s+([,.;:])", r"\1", text)
+    text = re.sub(r"([,;])\s*(?=[,.;])", "", text)
+    text = re.sub(r"\(\s*\)", "", text)
+    text = re.sub(r"^[\s,.;]+", "", text)
+    return re.sub(r"\s+", " ", text).strip()
+
+def first_sentence(text, n=240):
+    m = re.match(r"(.+?[.!?])(\s|$)", text.strip())
+    return (m.group(1) if m else text)[:n].strip()
+
 def describe(r, blurbs, ctx={}, artists={}):
+    """What the record sounds like, in the order that matters: the notes and styles lead, the era comes once and last.
+    The album's own Wikipedia context and its artist's are merged field by field (an album entry that is empty used to hide the
+    artist's styles and intro altogether, as `a or b` took the album's empty one)."""
     y = r.get("year")
-    era = f"{y // 10 * 10}s " if y else ""
-    # No title either: titles pulled in look-alikes by wording ("Midnights" by Taylor Swift and Katy Perry's "Teenage Dream" came up
-    # next to Midnight Marauders). Without it, 83% of a record's ten nearest are its own genre (was 72%).
-    # No artist name: with it, a record's neighbours were 20% the same artist (and look-alike names like Fugees and Fugazi).
-    # Without it they group by kind of music, era, notes and songs; "more by this artist" uses the artist field, not the vectors.
-    parts = [f"{era}{r['genre']} album from {y}." if y else f"{r['genre']} album."]
+    alb = ctx.get(str(r["id"])) or {}
+    art = artists.get(r["artist"]) or {}
+    parts = []
     if r.get("note"):
-        parts.append(strip_note(r["note"], r))
-    c = ctx.get(str(r["id"])) or artists.get(r["artist"]) or {}
-    if c.get("g"):
-        parts.append("Styles: " + ", ".join(c["g"][:5]) + ".")
-    if c.get("w"):
-        parts.append(clean(c["w"], r))
+        parts.append(no_years(strip_note(r["note"], r)))
+    styles = []
+    for g in (alb.get("g") or []) + (art.get("g") or []):
+        if g not in styles:
+            styles.append(g)
+    if styles:
+        parts.append("Styles: " + ", ".join(styles[:6]) + ".")
+    if alb.get("w"):
+        parts.append(no_years(clean(alb["w"], r)))
+    if art.get("w"):
+        # the artist's own article: who they are and what scene they came from (one sentence; names and years cut)
+        parts.append("The act: " + re.sub(r"^(the\s+)?(are|is|was|were)\s+", "", no_years(first_sentence(clean(art["w"], r))), flags=re.I))
     b = blurbs.get(str(r["id"]))
     if b:
         parts.append(b)
-    tr = [t["title"] for t in r.get("tracks", [])[:8]]
+    tr = [re.sub(r"\s*[\(\[][^)\]]*(remaster|deluxe|edition|version|mix|live|bonus)[^)\]]*[\)\]]", "", t["title"], flags=re.I).strip() for t in r.get("tracks", [])[:6]]
     if tr:
         parts.append("Tracks: " + "; ".join(tr) + ".")
-    return " ".join(parts)
+    era = f"{y // 10 * 10}s" if y else ""
+    parts.append(f"{era} {r['genre']} record.".strip())
+    return " ".join(p for p in parts if p)
 
 def load_old():
     if not (os.path.exists(BIN) and os.path.exists(META)):
