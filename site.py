@@ -48,13 +48,13 @@ h1{margin:22px 0 0;font-size:30px;line-height:1.1;font-weight:700}
 .play .b{width:34px;height:34px;border-radius:50%;background:var(--brass);display:flex;align-items:center;justify-content:center;flex:none}
 .play[hidden]{display:none}
 .play small{display:block;font-size:12px;color:#cdbfae}
-.note{margin-top:16px;background:var(--card);border:1px solid #e4d6c1;border-radius:12px;padding:14px 16px}
+.note{margin-top:24px;background:var(--card);border:1px solid #e4d6c1;border-radius:12px;padding:14px 16px}
 .note b{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#3F6E6A;margin-bottom:6px}
 .note p{margin:0;font-size:14px;line-height:1.5}
-.label{margin:22px 0 8px;font-size:13px;font-weight:600;color:var(--dim)}
+.label{margin:30px 0 10px;font:600 11px/1.2 Inter,-apple-system,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#3F6E6A}
 .main{display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-radius:12px;background:var(--amber);color:var(--lacquer);text-decoration:none;font-weight:600;margin-bottom:10px}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.three a{min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:10px;border:1px solid #cdbba3;color:var(--ink);text-decoration:none;font-size:13px;font-weight:500}
+.three a{min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:10px;border:1px solid #cdbba3;color:var(--ink);text-decoration:none;font-size:13px;font-weight:500}
 .chips{display:flex;gap:8px;flex-wrap:wrap}
 .chips a{font-size:13px;padding:8px 12px;border-radius:999px;background:#e8dcc8;color:var(--ink);text-decoration:none}
 .foot{margin-top:28px;border-top:1px solid var(--hair);padding-top:18px;text-align:center}
@@ -62,7 +62,7 @@ h1{margin:22px 0 0;font-size:30px;line-height:1.1;font-weight:700}
 .foot small,.foot small a{font-size:12px;color:var(--dim)}
 .store{display:inline-block;background:var(--lacquer);color:#fff;text-decoration:none;border-radius:10px;padding:10px 18px;font-size:14px;font-weight:600;margin-bottom:12px}
 .tracks{background:var(--card);border:1px solid #e4d6c1;border-radius:12px;padding:6px 16px 10px}
-.tracks h2{margin:12px 0 2px;font:600 11px Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#3F6E6A}
+.tracks h2{margin:14px 0 2px;font:600 11px Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#3F6E6A}
 .tracks ol{margin:0;padding-left:26px;color:var(--dim);font-size:14px}
 .tracks li{padding:7px 0;border-bottom:1px solid var(--hair)}
 .tracks li:last-child{border-bottom:0}
@@ -96,8 +96,9 @@ LEGAL = ('<p class="legal">Little Tokyo Record Bar is an independent project and
 
 
 def footer():
+    soon = '' if APP_STORE else '<span class="soon" style="margin:0 0 12px">iPhone app coming soon</span><br>'
     store = f'<a class="store" href="{esc(APP_STORE)}">Download on the App Store</a><br>' if APP_STORE else ""
-    return f'<div class="foot"><p>A fresh crate of records, every day.</p>{store}<small><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/support/">Support</a></small>{LEGAL}</div>'
+    return f'<div class="foot"><p>A fresh crate of records, every day.</p>{store}{soon}<small><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/support/">Support</a></small>{LEGAL}</div>'
 
 
 def art(r, size):
@@ -155,11 +156,11 @@ def record_page(r):
     p += f'<h1>{esc(title)}</h1><p class="artist">{esc(artist)}</p><p class="meta">{esc(meta)}</p>'
     if aid:
         p += f'<button class="play" id="play" hidden type="button" data-id="{esc(aid)}"><span class="b"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path id="ic" d="M2 1l11 6-11 6z" fill="#1A1310"/></svg></span><span><b id="pt">Play a preview</b><small id="ps">30 seconds</small></span></button><audio id="au" preload="none"></audio>'
+    p += '<p class="label">Listen to the whole album</p>'
+    p += f'<div class="three"><a href="{esc(apple)}">Apple Music</a><a href="{esc(spot)}">Spotify</a><a href="{esc(yurl)}">YouTube</a></div>'
     if r.get("note"):
         p += f'<div class="note"><b>From behind the counter</b><p>{esc(r["note"])}</p></div>'
     p += tracklist(r)
-    p += '<p class="label">Listen to the whole album</p>'
-    p += f'<div class="three"><a href="{esc(apple)}">Apple Music</a><a href="{esc(spot)}">Spotify</a><a href="{esc(yurl)}">YouTube</a></div>'
     p += '<p class="label">Own the record</p><div class="chips">'
     p += f'<a href="https://bandcamp.com/search?item_type=a&amp;q={q(term)}">Bandcamp</a><a href="https://www.discogs.com/search/?type=all&amp;format_exact=Vinyl&amp;q={q(term)}">Discogs</a></div>'
     p += footer() + '</div>'
