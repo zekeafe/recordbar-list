@@ -9782,8 +9782,7 @@
     }
    ],
    "days": [
-    "2026-12-20",
-    "2026-12-26"
+    "2026-12-20"
    ]
   },
   {
@@ -16314,6 +16313,117 @@
    ],
    "days": [
     "2026-12-23",
+    "2026-12-26"
+   ]
+  },
+  {
+   "id": 9252,
+   "artist": "The American Dollar",
+   "title": "Ambient Four",
+   "genre": "Ambient",
+   "date": "2026-12-24",
+   "score": 3.0,
+   "appleID": "6848621941",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/25/09/02250949-aad5-04a8-cec3-175f12dbc24e/5064195447748_cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Legends from a Different World (Part One)",
+     "seconds": 201
+    },
+    {
+     "title": "1949 Hudson",
+     "seconds": 261
+    },
+    {
+     "title": "A Moment Between Us",
+     "seconds": 275
+    },
+    {
+     "title": "Looking up We Danced",
+     "seconds": 218
+    },
+    {
+     "title": "Lost Symhony",
+     "seconds": 171
+    },
+    {
+     "title": "Wudao",
+     "seconds": 135
+    },
+    {
+     "title": "Guided by the Glowing Sea",
+     "seconds": 255
+    },
+    {
+     "title": "Dragonfly Sunshower",
+     "seconds": 263
+    },
+    {
+     "title": "4Bc",
+     "seconds": 251
+    },
+    {
+     "title": "High Sunset",
+     "seconds": 229
+    },
+    {
+     "title": "Acrobats",
+     "seconds": 62
+    },
+    {
+     "title": "Graceful Voyager",
+     "seconds": 297
+    },
+    {
+     "title": "Fifty Miles of Ice",
+     "seconds": 245
+    },
+    {
+     "title": "The Spirit Lives",
+     "seconds": 252
+    },
+    {
+     "title": "Thunder Rising",
+     "seconds": 331
+    },
+    {
+     "title": "Interlude",
+     "seconds": 68
+    },
+    {
+     "title": "Path of Totality",
+     "seconds": 189
+    },
+    {
+     "title": "The Escape Plan",
+     "seconds": 214
+    },
+    {
+     "title": "Loves",
+     "seconds": 234
+    },
+    {
+     "title": "Birds Eye View",
+     "seconds": 196
+    },
+    {
+     "title": "Mosaic",
+     "seconds": 215
+    },
+    {
+     "title": "Chill Kingdom",
+     "seconds": 170
+    },
+    {
+     "title": "Stood in Highland Winds",
+     "seconds": 215
+    },
+    {
+     "title": "Everything",
+     "seconds": 116
+    }
+   ],
+   "days": [
     "2026-12-24",
     "2026-12-25",
     "2026-12-26"
