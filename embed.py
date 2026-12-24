@@ -21,6 +21,7 @@ Usage: python3 embed.py                      (incremental: only new or changed t
        python3 embed.py --artist-intro       (put the artist's own Wikipedia intro back in as a fallback; off by default: it made an artist's
                                              records read alike and crowd out other artists)
        python3 embed.py --blend 0            (no blend)
+       python3 embed.py --no-discogs         (skip the Discogs styles/links blend from discogs.json; --styles W / --links W change the weights)
 """
 import json, struct, hashlib, sys, os, re
 import numpy as np
@@ -33,6 +34,9 @@ OUT = arg("--out", "embeddings")
 BIN, META = OUT + ".bin", OUT + ".json"
 RAW, RAWMETA = OUT + ".raw.bin", OUT + ".raw.json"       # the unblended vectors, same format as the .bin
 BLEND = arg("--blend", 0.2, float)       # weight of the near-artists' mean vector
+STYLE_W = arg("--styles", 0.2, float)    # weight of the Discogs styles text vector (discogs.json), after the near blend
+LINK_W = arg("--links", 0.15, float)     # weight of the mean vector of Discogs-linked artists (members, groups, aliases)
+STYLECACHE = OUT + ".styles.npz"
 
 def tidy(t):
     """What stripping a name leaves behind: a lone possessive ("'s ,"), doubled or leading punctuation, empty brackets."""
@@ -135,6 +139,42 @@ def blend(catalog, raw, weight, near):
     print(f"blended {used} of {len(catalog)} records ({weight:.0%} toward near artists)", flush=True)
     return out
 
+def discogs_blend(catalog, vecs, d, model):
+    """After the near-artist blend: nudge each vector toward its Discogs styles (embedded as text, e.g. "Modal, Jazz music") and toward
+    the records of artists linked to it on Discogs (same band, side projects, aliases). Tested 2026-12-24: sharper sub-genres
+    (Kind of Blue -> Blue Train, Abbey Road -> Kinks/Beach Boys); styles above ~20% hurt era accuracy."""
+    rec = d["records"]
+    texts = {i: ", ".join(rec[str(i)]["s"] + rec[str(i)]["g"]) + " music" for i in vecs if str(i) in rec and rec[str(i)]["s"]}
+    cache = dict(np.load(STYLECACHE, allow_pickle=True)["c"].item()) if os.path.exists(STYLECACHE) else {}
+    todo = sorted({t for t in texts.values() if t not in cache})
+    if todo:
+        from fastembed import TextEmbedding
+        for t, v in zip(todo, TextEmbedding(model).embed(todo, batch_size=64)):
+            cache[t] = (v / np.linalg.norm(v)).astype("f4")
+        np.savez(STYLECACHE, c=np.array(cache, dtype=object))
+    cent = {}
+    by_artist = {}
+    for r in catalog:
+        a = rec.get(str(r["id"]), {}).get("a")
+        if a:
+            by_artist.setdefault(a, []).append(vecs[r["id"]])
+    cent = {a: np.mean(v, axis=0) for a, v in by_artist.items()}
+    out, ns, nl = {}, 0, 0
+    for r in catalog:
+        i = r["id"]
+        v = vecs[i]
+        if i in texts and STYLE_W > 0:
+            v = (1 - STYLE_W) * v + STYLE_W * cache[texts[i]]
+            v = v / np.linalg.norm(v); ns += 1
+        a = rec.get(str(i), {}).get("a")
+        cs = [cent[b] for b in d["links"].get(a, []) if b in cent and b != a] if a else []
+        if cs and LINK_W > 0:
+            v = (1 - LINK_W) * v + LINK_W * np.mean(cs, axis=0)
+            v = v / np.linalg.norm(v); nl += 1
+        out[i] = v
+    print(f"discogs: styles on {ns} records ({STYLE_W:.0%}), artist links on {nl} ({LINK_W:.0%})", flush=True)
+    return out
+
 def main():
     import time
     catalog = json.load(open("catalog.json"))
@@ -170,6 +210,8 @@ def main():
         save_raw(raw, {**rawh, **hashes})
     catalog = [r for r in catalog if r["id"] in raw]
     final = blend(catalog, raw, BLEND, near)
+    if os.path.exists("discogs.json") and "--no-discogs" not in sys.argv:
+        final = discogs_blend(catalog, final, json.load(open("discogs.json")), MODEL)
     ids = [r["id"] for r in catalog]
     vecs = np.stack([np.round(final[i] * 127).astype("i1") for i in ids])
     dim = vecs.shape[1]
@@ -177,7 +219,7 @@ def main():
         f.write(b"LTRB" + struct.pack("<II", len(ids), dim))
         f.write(np.array(ids, "<i4").tobytes())
         f.write(vecs.astype("i1").tobytes())
-    json.dump({"model": MODEL, "dim": dim, "hashes": hashes, "blend": {"weight": BLEND, "with": "mean of near artists' records (near.json)"}}, open(META, "w"), separators=(",", ":"))
+    json.dump({"model": MODEL, "dim": dim, "hashes": hashes, "blend": {"weight": BLEND, "with": "mean of near artists' records (near.json)"}, "discogs": {"styles": STYLE_W, "links": LINK_W} if os.path.exists("discogs.json") and "--no-discogs" not in sys.argv else None}, open(META, "w"), separators=(",", ":"))
     print("wrote", BIN, os.path.getsize(BIN), "bytes")
 
 if __name__ == "__main__":
