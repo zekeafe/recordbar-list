@@ -6,6 +6,7 @@
 4. Plans the week, Friday to Thursday: 12 albums a day, ones that haven't been in the crate first.
 new-releases.json holds what's been found and the days each was in; "cut" are ones the shop's owner turned down."""
 import collections, datetime, json, re, sys, time, urllib.parse
+import ai
 from match import GENRES, Stop, alike, apple, fetch, load, plain, save
 
 AGENT = {'User-Agent': 'record-list/1.0'}
@@ -250,7 +251,9 @@ def squeeze(book, new, today):
 
 
 def publish(book, catalog, today):
-    """Into catalog.json. Past ones stay on the list, out of the crates, for people who saved them."""
+    """Into catalog.json. Past ones stay on the list, out of the crates, for people who saved them.
+    Anything that looks AI-made or a fake upload is taken out first (ai.py)."""
+    for why in ai.audit(book, catalog).items(): print('left out:', *why)
     by = {r['id']: r for r in catalog}
     for a in book['albums']:
         r = by.setdefault(a['id'], dict(id=a['id']))
@@ -275,6 +278,7 @@ def main():
             publish(book, catalog, today)
             return
     if 'plan' not in sys.argv: find(book, catalog, today)
+    for why in ai.audit(book, catalog).items(): print('left out:', *why)      # before planning, so no day is short
     plan(book, today)
     save('new-releases.json', book)
     publish(book, catalog, today)
