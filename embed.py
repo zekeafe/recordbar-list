@@ -34,8 +34,8 @@ OUT = arg("--out", "embeddings")
 BIN, META = OUT + ".bin", OUT + ".json"
 RAW, RAWMETA = OUT + ".raw.bin", OUT + ".raw.json"       # the unblended vectors, same format as the .bin
 BLEND = arg("--blend", 0.2, float)       # weight of the near-artists' mean vector
-STYLE_W = arg("--styles", 0.2, float)    # weight of the Discogs styles text vector (discogs.json), after the near blend
-LINK_W = arg("--links", 0.15, float)     # weight of the mean vector of Discogs-linked artists (members, groups, aliases)
+STYLE_W = arg("--styles", 0.1, float)    # weight of the Discogs styles text vector (discogs.json), after the near blend
+LINK_W = arg("--links", 0.075, float)     # weight of the mean vector of Discogs-linked artists (members, groups, aliases)
 STYLECACHE = OUT + ".styles.npz"
 
 def tidy(t):
