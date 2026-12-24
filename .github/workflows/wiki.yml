@@ -26,4 +26,24 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "Wikipedia matches for new records"
           git stash -u -q || true
-          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 5; done
+          ok=0
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q || {
+              # wiki.json changed upstream meanwhile (the nightly): merge both versions, an entry with an article wins
+              git show :2:wiki.json > /tmp/up.json; git show :3:wiki.json > /tmp/mine.json
+              python3 - <<'PY'
+          import json
+          a, b = json.load(open('/tmp/up.json')), json.load(open('/tmp/mine.json'))
+          for k, v in b.items():
+              u = a.get(k)
+              if not u or (v.get('url') and not u.get('url')) or (not u.get('url') and v.get('on', '') > u.get('on', '')): a[k] = v
+          from match import save
+          save('wiki.json', a)
+          PY
+              git add wiki.json
+              GIT_EDITOR=true git rebase --continue
+            }
+            if git push; then ok=1; break; fi
+            sleep 5
+          done
+          [ "$ok" = 1 ] || { echo "push failed"; exit 1; }
