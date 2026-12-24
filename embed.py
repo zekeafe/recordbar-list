@@ -167,7 +167,7 @@ def discogs_blend(catalog, vecs, d, model):
             v = (1 - STYLE_W) * v + STYLE_W * cache[texts[i]]
             v = v / np.linalg.norm(v); ns += 1
         a = rec.get(str(i), {}).get("a")
-        cs = [cent[b] for b in d["links"].get(a, []) if b in cent and b != a] if a else []
+        cs = [cent[b] for b in (x["id"] for x in d["links"].get(a, [])) if b in cent and b != a] if a else []
         if cs and LINK_W > 0:
             v = (1 - LINK_W) * v + LINK_W * np.mean(cs, axis=0)
             v = v / np.linalg.norm(v); nl += 1
