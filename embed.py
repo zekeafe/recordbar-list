@@ -34,8 +34,8 @@ OUT = arg("--out", "embeddings")
 BIN, META = OUT + ".bin", OUT + ".json"
 RAW, RAWMETA = OUT + ".raw.bin", OUT + ".raw.json"       # the unblended vectors, same format as the .bin
 BLEND = arg("--blend", 0.2, float)       # weight of the near-artists' mean vector
-STYLE_W = arg("--styles", 0.1, float)    # weight of the Discogs styles text vector (discogs.json), after the near blend
-LINK_W = arg("--links", 0.075, float)     # weight of the mean vector of Discogs-linked artists (members, groups, aliases)
+STYLE_W = arg("--styles", 0.25, float)    # weight of the Discogs styles text vector (discogs.json), after the near blend
+LINK_W = arg("--links", 0.15, float)     # weight of the mean vector of Discogs-linked artists (members, groups, aliases)
 STYLECACHE = OUT + ".styles.npz"
 
 def tidy(t):
@@ -142,7 +142,7 @@ def blend(catalog, raw, weight, near):
 def discogs_blend(catalog, vecs, d, model):
     """After the near-artist blend: nudge each vector toward its Discogs styles (embedded as text, e.g. "Modal, Jazz music") and toward
     the records of artists linked to it on Discogs (same band, side projects, aliases). Tested 2026-12-24: sharper sub-genres
-    (Kind of Blue -> Blue Train, Abbey Road -> Kinks/Beach Boys); styles above ~20% hurt era accuracy."""
+    (Kind of Blue -> Blue Train, Abbey Road -> Kinks/Beach Boys); styles above ~20% were thought to hurt era accuracy; a Dec 25 retest at 25% (links 15%) kept classics intact and fixed off-sound neighbours for newer artists."""
     rec = d["records"]
     texts = {i: ", ".join(rec[str(i)]["s"] + rec[str(i)]["g"]) + " music" for i in vecs if str(i) in rec and rec[str(i)]["s"]}
     cache = dict(np.load(STYLECACHE, allow_pickle=True)["c"].item()) if os.path.exists(STYLECACHE) else {}
