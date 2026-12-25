@@ -10,7 +10,15 @@ import json,sys,re,time,os,requests
 S=requests.Session(); B=100
 OUT='popularity.json'
 old=json.load(open(OUT)) if os.path.exists(OUT) else {}
-cat=[r for r in json.load(open('catalog.json')) if len(old.get(str(r['id']),[]))!=len(r['tracks'])]
+import datetime
+whole=json.load(open('catalog.json'))
+# New records, and records whose tracklist changed. Once a week (Sundays, or with --refresh) the recent records are counted again:
+# a new release has almost no listens in its first weeks, so its first count says nothing about which songs turn out to be the hits.
+refresh=datetime.datetime.utcnow().weekday()==6 or '--refresh' in sys.argv
+recent=datetime.datetime.utcnow().year-1
+try: fresh_ids={a.get('id') for a in json.load(open('new-releases.json')).get('albums',[]) if isinstance(a,dict)}
+except Exception: fresh_ids=set()
+cat=[r for r in whole if len(old.get(str(r['id']),[]))!=len(r['tracks']) or (refresh and (r.get('year',0)>=recent or r['id'] in fresh_ids))]
 if not cat: print('nothing new'); sys.exit(0)
 print('records to look up',len(cat),flush=True)
 def clean(t):
@@ -75,6 +83,10 @@ for i,(rid,n,a,t,rl) in enumerate(items):
     for e in extra.get(i,[]):
         if cnt.get(e,0)>c: c,m=cnt[e],e
     out.setdefault(rid,[None]*0).append(c if m else None)
-old.update({str(k):v for k,v in out.items()})
+for k,v in out.items():
+    prev=old.get(str(k))
+    # A refresh only ever raises a count (a lookup that missed a song shouldn't wipe what was known).
+    if prev and len(prev)==len(v): v=[max(a or 0,b or 0) or (None if a is None and b is None else 0) for a,b in zip(prev,v)]
+    old[str(k)]=v
 json.dump(old,open(OUT,'w'),separators=(',',':'))
 print('done',round(time.time()-t0),'records',len(out),'total',len(old),flush=True)

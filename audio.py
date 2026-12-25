@@ -120,7 +120,10 @@ def main():
 
     def need(r):
         return sum(1.0 / (1 + measured.get(st, 0)) for st, g in guards.items() if r.get("genre") in g)
-    todo.sort(key=lambda r: (-round(need(r) * 1000), -fame(r)))
+    try: fresh = {a.get("id") for a in json.load(open("new-releases.json")).get("albums", []) if isinstance(a, dict)}
+    except Exception: fresh = set()
+    # The New Releases crate and its radio come first (their records are the least measured), then what the stations play.
+    todo.sort(key=lambda r: (r["id"] not in fresh, -round(need(r) * 1000), -fame(r)))
     n = tried = 0
     workers = 4          # the runner's four cores
     # A hard stop, whatever hangs: the run saves what it has and ends.
