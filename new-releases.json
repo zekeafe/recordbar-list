@@ -16137,9 +16137,7 @@
    ],
    "days": [
     "2026-12-23",
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26"
+    "2026-12-24"
    ]
   },
   {
@@ -16256,7 +16254,6 @@
    "days": [
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25",
     "2026-12-26"
    ]
   },
@@ -16312,8 +16309,7 @@
     }
    ],
    "days": [
-    "2026-12-23",
-    "2026-12-26"
+    "2026-12-23"
    ]
   },
   {
@@ -16425,6 +16421,106 @@
    ],
    "days": [
     "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ]
+  },
+  {
+   "id": 9253,
+   "artist": "The Alchemist",
+   "title": "The Alchemist Museum Of Sound",
+   "genre": "Hip hop",
+   "date": "2026-12-25",
+   "score": 3.0,
+   "appleID": "6850890810",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/e8/a3/6ae8a325-af9d-3218-0d64-64831085ab89/199316905496_cover.jpg/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Big Sur (feat. Larry June & 2 Chainz)",
+     "seconds": 123
+    },
+    {
+     "title": "Still Living It (feat. Prodigy)",
+     "seconds": 110
+    },
+    {
+     "title": "Service Dog (feat. Earl Sweatshirt)",
+     "seconds": 148
+    },
+    {
+     "title": "Tetris (feat. Boldy James)",
+     "seconds": 141
+    },
+    {
+     "title": "Big Sur (Instrumental)",
+     "seconds": 123
+    },
+    {
+     "title": "Still Living It (Instrumental)",
+     "seconds": 110
+    },
+    {
+     "title": "Service Dog (Instrumental)",
+     "seconds": 148
+    },
+    {
+     "title": "Tetris (Instrumental)",
+     "seconds": 141
+    }
+   ],
+   "days": [
+    "2026-12-25",
+    "2026-12-26"
+   ]
+  },
+  {
+   "id": 9254,
+   "artist": "Emily A. Sprague",
+   "title": "The Trees Are Thinking About Sleep",
+   "genre": "Ambient",
+   "date": "2026-12-24",
+   "score": 3.0,
+   "appleID": "6848677449",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e8/d9/41/e8d9411e-2c2c-c3ca-b1e6-8042de560877/4550797801664_cover.png/{w}x{h}bb.jpg",
+   "tracks": [
+    {
+     "title": "Amber",
+     "seconds": 231
+    },
+    {
+     "title": "Mist",
+     "seconds": 344
+    },
+    {
+     "title": "Preparation",
+     "seconds": 473
+    },
+    {
+     "title": "Maple",
+     "seconds": 343
+    },
+    {
+     "title": "New Air",
+     "seconds": 264
+    },
+    {
+     "title": "Leaf Light",
+     "seconds": 304
+    },
+    {
+     "title": "Restore",
+     "seconds": 352
+    },
+    {
+     "title": "Migration",
+     "seconds": 297
+    },
+    {
+     "title": "Festival",
+     "seconds": 144
+    }
+   ],
+   "days": [
     "2026-12-25",
     "2026-12-26"
    ]
