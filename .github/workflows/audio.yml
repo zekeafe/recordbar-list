@@ -3,6 +3,7 @@ name: Song tempo and loudness
 on:
   schedule:
     - cron: "40 11 * * *"
+    - cron: "40 23 * * *"       # a second run each day while the shop is being measured
   workflow_dispatch:
 
 permissions:

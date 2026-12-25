@@ -96,9 +96,31 @@ def main():
     cat = json.load(open("catalog.json"))
     done = json.load(open(OUT)) if os.path.exists(OUT) else {}
     todo = [r for r in cat if str(r["id"]) not in done and not r.get("held") and r.get("appleID") and r.get("tracks")]
-    # Genres the radio stations lean on that have no measurements yet go first; the rest keep their order.
-    first = {"Disco & dance", "Afrobeat & highlife", "Latin & salsa", "Pop", "Punk & new wave", "Jazz-funk & boogie"}
-    todo.sort(key=lambda r: r.get("genre") not in first)      # stable: False (a priority genre) sorts before True
+    # What the sound-filtered stations actually play goes first (a record in a station's genre list is worth more the fewer
+    # measured records that station has), then the better-known records within that. The rest keep their order.
+    guards = {
+        "Slow jams": {"R&B", "Soul", "Jazz-funk & boogie"}, "Back porch": {"Americana & country", "Folk"},
+        "Kissa": {"Jazz", "Ambient", "Trip hop", "Blues", "Soundtracks & library", "Fusion", "Classical & modern classical", "R&B"},
+        "Sunday": {"Soul", "Gospel", "Singer-songwriter", "Americana & country", "Blues", "Jazz"},
+        "Skate": {"Punk & new wave", "Rock", "Hip hop"}, "Dance": {"Disco & dance", "Jazz-funk & boogie", "Funk", "Afrobeat & highlife", "City pop", "Electronic"},
+        "Workout": {"Hip hop", "Rock", "Electronic", "Punk & new wave", "Funk", "Disco & dance"},
+        "Cleaning": {"Soul", "Funk", "Disco & dance", "Pop", "Rock"}, "Cookout": {"Soul", "Funk", "R&B", "Hip hop", "Jazz-funk & boogie", "Disco & dance", "Reggae & dub"},
+        "Morning": {"Bossa nova", "Folk", "Ambient", "Brazilian", "Dream pop", "Classical & modern classical", "World & Celtic", "Jazz"},
+        "Dinner": {"Jazz", "Soul", "Brazilian", "Bossa nova", "Latin & salsa", "Fusion", "Blues", "World & Celtic"},
+    }
+    measured = {}
+    for r in cat:
+        if str(r["id"]) in done:
+            for st, g in guards.items():
+                if r.get("genre") in g: measured[st] = measured.get(st, 0) + 1
+    pop = json.load(open("popularity.json")) if os.path.exists("popularity.json") else {}
+
+    def fame(r):
+        return max([x for x in pop.get(str(r["id"]), []) if x] or [0])
+
+    def need(r):
+        return sum(1.0 / (1 + measured.get(st, 0)) for st, g in guards.items() if r.get("genre") in g)
+    todo.sort(key=lambda r: (-round(need(r) * 1000), -fame(r)))
     n = tried = 0
     workers = 4          # the runner's four cores
     # A hard stop, whatever hangs: the run saves what it has and ends.
